@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:53-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>\(SU(2)\)</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-lie-algebras.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-Lie-groups.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-general-remarks.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-lie-algebras.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-Lie-groups.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-general-remarks.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2" class="active">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-su2"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">4.4</span> <span class="title">\(SU(2)\)</span>
+</h2>
+<a href="section-su2.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-31"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-49"><p id="p-696">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-110">Determine the Lie algebra \(\mathfrak{su}(2)\text{.}\)</li>
+<li id="li-111">Explain the statement that \(SU(2)\) is a double cover of \(SO(3)\text{.}\)</li>
+</ul></article><section class="introduction" id="introduction-50"><p id="p-697">In this course we will mostly focus on the two most important Lie groups in physics, namely \(SO(3)\) and \(SU(2)\text{.}\) We have already calculated the Lie algebra \(\mathfrak{so}(3)\) associated to the Lie group \(SO(3)\) in <a href="section-rotations.html" class="internal" title="Section 4.2: Rotations in two and three dimensions">Section 4.2</a>. We obtained that \(\mathfrak{so}(3)\) is the three-dimensional vector spanned by elements \(L_1, L_2, L_3\) with the bracket</p>
+<div class="displaymath">
+\begin{equation*}
+[L_i, L_j] = i \sum_{k=1}^3 \epsilon_{ijk} L_k .
+\end{equation*}
+</div></section><section class="subsection" id="subsection-66"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">4.4.1</span> <span class="title">The Lie algebra \(\mathfrak{su}(2)\)</span>
+</h3>
+<p id="p-698">Let us now study the Lie algebra \(\mathfrak{su}(2)\) associated to the special unitary group \(SU(2)\text{.}\) The fundamental representation of \(SU(2)\) consists in \(2 \times 2\) unitary matrices \(U\) with determinant one:</p>
+<div class="displaymath">
+\begin{equation*}
+U^\dagger U = I, \qquad \det U = 1.
+\end{equation*}
+</div>
+<p data-braille="continuation">To obtain the Lie algebra, we do a first order expansion \(U = I + i L.\) To first order, the unitarity condition becomes</p>
+<div class="displaymath">
+\begin{equation*}
+U^\dagger U \cong (I + i L)^\dagger (I + i L) \cong I - i L^\dagger + i L = I.
+\end{equation*}
+</div>
+<p data-braille="continuation">Therefore \(L^\dagger = L,\) which says that \(L\) is a Hermitian matrix. We also need to impose the condition that \(\det U = 1\text{.}\) We can write a general \(2 \times 2\) complex-valued matrix as</p>
+<div class="displaymath">
+\begin{equation*}
+L = \begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix},
+\end{equation*}
+</div>
+<p data-braille="continuation">for \(a,b,c,d \in \mathbb{C}\text{.}\) Then</p>
+<div class="displaymath">
+\begin{equation*}
+\det U \cong \det(I+ i L) = \det \begin{pmatrix} 1+a \amp b \\ c \amp 1+d \end{pmatrix} = (1+a)(1+d) - b c.
+\end{equation*}
+</div>
+<p data-braille="continuation">Since we keep only terms of first order in \(L\text{,}\) we can ignore any terms that are order two in the complex numbers \(a,b,c,d\text{.}\) Thus, to first order, we have</p>
+<div class="displaymath">
+\begin{equation*}
+\det U \cong 1 + a + d. 
+\end{equation*}
+</div>
+<p data-braille="continuation">For this to be equal to one we must have \(a=-d\text{,}\) that is, the matrix \(L\) is traceless (has vanishing trace).</p>
+<p id="p-699">The conclusion is that \(L\) must be a \(2 \times 2\) traceless Hermitian matrix. Any such matrix can be written as</p>
+<div class="displaymath">
+\begin{equation*}
+L = \begin{pmatrix} t_1 \amp t_2 + i t_3 \\ t_2 - i t_3 \amp - t_1 \end{pmatrix}
+\end{equation*}
+</div>
+<p data-braille="continuation">for some real numbers \(t_1, t_2, t_3 \in \mathbb{R}\text{.}\) Indeed, since the matrix is Hermitian, the diagonal terms must be real, and since it is traceless they must add up to zero. The off-diagonal terms must be complex conjugate since the matrix is Hermitian.</p>
+<p id="p-700">It thus follows that the Lie algebra \(\mathfrak{su}(2)\) is three-dimensional. A natural basis for the vector space consists of the matrices:</p>
+<div class="displaymath">
+\begin{equation}
+T_1 = \frac{1}{2} \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix},\qquad
+T_2 = \frac{1}{2} \begin{pmatrix} 0 \amp -i \\ i \amp 0 \end{pmatrix},\qquad
+T_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.\label{equation-pauli}\tag{4.4.1}
+\end{equation}
+</div>
+<p data-braille="continuation">Those are known as <dfn class="terminology">Pauli matrices</dfn>. By calculating the commutators, one finds:</p>
+<div class="displaymath">
+\begin{equation*}
+[T_1,T_2] = i T_3, \qquad [T_2, T_3] = i T_1, \qquad [T_3, T_1] = i T_2.
+\end{equation*}
+</div>
+<p data-braille="continuation">In other words,</p>
+<div class="displaymath">
+\begin{equation*}
+[T_i, T_j] = i \sum_{k=1}^3 \epsilon_{ijk} T_k.
+\end{equation*}
+</div>
+<p id="p-701">What? This is the same abstract algebra as \(\mathfrak{so}(3)\text{!}\) Indeed, it turns out that the Lie algebras \(\mathfrak{so}(3)\) and \(\mathfrak{su}(2)\) are isomorphic. Really, they are the same. This is absolutely fundamental, and, as we will see, is the reason for the appearance of fermions (particles with half-integer spin) in non-relativistic physics.</p>
+<p id="p-702">This does not mean however that the Lie groups \(SO(3)\) and \(SU(2)\) are isomorphic: in fact they are not. But they are certainly closely related. More precisely, there exists a two-to-one group homomorphism from \(SU(2)\) to \(SO(3)\text{.}\) We say that \(SU(2)\) is a “double covering” of \(SO(3)\text{.}\)</p></section><section class="subsection" id="subsection-67"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">4.4.2</span> <span class="title">\(SU(2)\) vs \(SO(3)\)</span>
+</h3>
+<p id="p-703">We have seen in the previous section that the Lie algebras \(\mathfrak{su}(2)\) and \(\mathfrak{so}(3)\) are isomorphic. What does this mean for the Lie groups \(SU(2)\) and \(SO(3)\text{?}\)</p>
+<p id="p-704">The fact that their Lie algebras are the same means that the two groups are “locally isomorphic”, which is a rather striking statement. What this means is that, using exponentiation of the Lie algebra, we would recover the same group structure locally near the identity. This does not mean however that the two groups are globally isomorphic: in fact they are not.</p>
+<p id="p-705">But they are certainly closely related. The precise statement is that there exists a group homomorphism from \(SU(2)\) to \(SO(3)\) that is two-to-one. This is what we show next. We say that \(SU(2)\) is a “double covering” of \(SO(3)\text{.}\)</p>
+<p id="p-706">Let us now construct the group homomorphism \(f: SU(2) \to SO(3)\text{.}\)</p>
+<article class="theorem theorem-like" id="theorem-23"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">4.4.1</span><span class="period">.</span><span class="space"> </span><span class="title">\(SU(2)\) covers \(SO(3)\).</span>
+</h6>
+<p id="p-707">There exists a two-to-one group homomorphism \(f: SU(2) \to SO(3)\text{,}\) which means that the Lie groups \(SU(2)\) and \(SO(3)\text{,}\) which share the same Lie algebras \(\mathfrak{su}(2) \cong \mathfrak{so}(3)\text{,}\) are only locally isomorphic.</p></article><p id="p-708">We provide a formal proof of this statement using the adjoint representation of the Lie group \(SU(2)\) below. But before we do that, let us write down an informal argument, which may be more enlightening.</p>
+<p id="p-709">Both \(SU(2)\) and \(SO(3)\) share the same Lie algebra. For \(SU(2)\text{,}\) we obtained the Lie algebra by constructing the generators of \(SU(2)\text{,}\) which is given by the vector space spanned by the Pauli matrices <a class="xref" data-knowl="./knowl/equation-pauli.html" title="Equation 4.4.1">(4.4.1)</a>, which we reproduce here for convenience:</p>
+<div class="displaymath">
+\begin{equation*}
+T_1 = \frac{1}{2} \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix},\qquad
+T_2 = \frac{1}{2} \begin{pmatrix} 0 \amp -i \\ i \amp 0 \end{pmatrix},\qquad
+T_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.
+\end{equation*}
+</div>
+<p data-braille="continuation">For \(SO(3)\text{,}\) we obtained the algebra by looking at the generators of rotations in three dimensions <a class="xref" data-knowl="./knowl/equation-so3-gen.html" title="Equation 4.2.4">(4.2.4)</a>, which we also reproduce here:</p>
+<div class="displaymath">
+\begin{equation*}
+L_1 = -i \begin{pmatrix} 0 \amp 0 \amp 0\\ 0 \amp 0 \amp 1 \\ 0 \amp -1 \amp 0 \end{pmatrix},\qquad
+L_2 = -i \begin{pmatrix} 0 \amp 0 \amp -1\\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix},\qquad
+L_3 = -i \begin{pmatrix} 0 \amp 1 \amp 0\\ -1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}.
+\end{equation*}
+</div>
+<p data-braille="continuation">One can show that all special unitary matrices in \(SU(2)\) can be obtained by exponentiation, and similarly for special orthogonal matrices in \(SO(3)\) (this is because \(SU(2)\) and \(SO(3)\) are compact and connected). Thus we can write an arbitrary \(U \in SU(2)\) as</p>
+<div class="displaymath">
+\begin{equation*}
+U(\theta_1, \theta_2, \theta_3) = \exp\left(i \sum_{k=1}^3 \theta_k T_k \right),
+\end{equation*}
+</div>
+<p data-braille="continuation">and an arbitrary \(R \in SO(3)\) as</p>
+<div class="displaymath">
+\begin{equation*}
+R(\theta_1, \theta_2, \theta_3) = \exp\left(i \sum_{k=1}^3 \theta_k L_k \right).
+\end{equation*}
+</div>
+<p data-braille="continuation">The mapping \(f: SU(2) \to SO(3)\) is then given by \(U(\theta_1, \theta_2, \theta_3) \mapsto R(\theta_1, \theta_2, \theta_3)\text{.}\)</p>
+<p id="p-710">How do we see that the mapping is two-to-one? Let us argue that it is two-to-one by looking at the special case with \(\theta_1=\theta_2=0\text{,}\) but the argument is general (although a bit more tedious) and can be written explicitly for any choice of parameters.</p>
+<p id="p-711">We know that \(R(0,0,\theta) = R(0,0,\theta+ 2 \pi)\text{,}\) since \(R(0,0,\theta)\) corrrespond to a rotation in three dimensions by angle \(\theta\) about an axis, hence rotating further by \(2 \pi\) does not do anything. On the other hand, since \(T_3\) is diagonal, we can write</p>
+<div class="displaymath">
+\begin{equation*}
+U(0,0,\theta) = \exp \left(i \theta T_3 \right) = \begin{pmatrix} e^{i \frac{\theta}{2}} \amp 0 \\ 0 \amp e^{- i \frac{\theta}{2}} \end{pmatrix}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus,</p>
+<div class="displaymath">
+\begin{equation*}
+U(0,0,\theta+2\pi) = \begin{pmatrix} e^{i \frac{\theta}{2} + i \pi} \amp 0 \\ 0 \amp e^{- i \frac{\theta}{2} - i \pi} \end{pmatrix} = - U(0,0,\theta).
+\end{equation*}
+</div>
+<p data-braille="continuation">So shifting \(\theta\) by \(2 \pi\) does not send the unitary matrix \(U(0,0,\theta)\) to itself; rather it sends it to minus itself. Shifting by \(4 \pi\) would bring back \(U(0,0,\theta)\) to itself.</p>
+<p id="p-712">As a result, we see that both \(U(0,0,\theta)\) and \(U(0,0,\theta+2\pi) = - U(0,0,\theta)\) are mapped to the same rotation matrix \(R(0,0,\theta)\text{,}\) and hence the mapping is two-to-one. The point here is that rotations have period \(2 \pi\text{,}\) while unitary matrices as written in terms of Pauli matrices have period \(4 \pi\text{.}\) This is why \(SU(2)\) covers \(SO(3)\) twice.</p>
+<p id="p-713">Let us now write down a formal proof of the theorem.</p>
+<article class="hiddenproof" id="proof-35"><a data-knowl="" class="id-ref original" data-refid="hk-proof-35"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-35"><article class="hiddenproof"><p id="p-714">We will construct the group homomorphism explicitly. In fact, it will be given by the adjoint representation of the group \(SU(2)\text{,}\) so let us construct this explicitly.</p>
+<p id="p-715">The adjoint representation of a Lie group \(G\) is given by a representation of the group elements of \(G\) as linear operators acting on the Lie algebra \(\mathfrak{g}\) of \(G\text{.}\) Since the Lie algebra \(\mathfrak{g}\) is a \(n\)-dimensional vector space, where \(n\) is the dimension of the Lie group, the adjoint representation maps the group elements to \(n \times n\)matrices acting on \(\mathfrak{g}\text{.}\) So it gives a representation \(T: G \to GL(\mathfrak{g})\) of the same dimension as the dimension of the Lie group \(G\text{.}\) In the case of \(G=SU(2)\text{,}\) which has dimension \(3\text{,}\) the adjoint representation is three-dimensional, and represents the group of elements of \(SU(2)\) as \(3 \times 3\) matrices in \(GL(\mathfrak{su}(2) )\text{.}\) As we will show, it turns out that the image of the adjoint representation is \(SO(3) \subset GL(\mathfrak{su}(2) )\text{,}\) and hence it provides the group homomorphism \(SU(2) \to SO(3)\) that we are looking for.</p>
+<p id="p-716">Let us now construct the adjoint representation explicitly. We start with an element \(X \in \mathfrak{su}(2)\text{,}\) which we think of as a \(2 \times 2\) traceless Hermitian matrix. We take an element \(U \in SU(2)\text{,}\) which is a \(2 \times 2\) special unitary matrix. Then we define:</p>
+<div class="displaymath">
+\begin{equation*}
+Ad_U(X) = U X U^\dagger,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is basically a similarity transformation of \(X\) by \(U\text{.}\)</p>
+<p id="p-717">Let us now show that \(Ad_U(X) \in \mathfrak{su}(2)\text{,}\) i.e. \(Ad_U(X)\) is traceless Hermitian. The tracelessness property follows since</p>
+<div class="displaymath">
+\begin{equation*}
+\Tr Ad_U(X) = \Tr (U X U^\dagger) = \Tr (X U^\dagger U) = \Tr X = 0,
+\end{equation*}
+</div>
+<p data-braille="continuation">by the cyclic property of traces. As for being Hermitian, we find:</p>
+<div class="displaymath">
+\begin{equation*}
+(Ad_U(X))^\dagger = (U X U^\dagger)^\dagger = U X^\dagger U^\dagger = U X U^\dagger = Ad_U(X),
+\end{equation*}
+</div>
+<p data-braille="continuation">since \(X = X^\dagger\text{.}\) Therefore, \(Ad_U(X)\) is Hermitian and traceless. In other words, we have a mapping \(Ad_U : \mathfrak{su}(2) \to \mathfrak{su}(2)\text{,}\) which takes \(X \mapsto Ad_U(X) = U X U^\dagger\text{.}\) That is, \(Ad_U \in GL(\mathfrak{su}(2) )\text{.}\)</p>
+<p id="p-718">We can now define the adjoint representation of \(SU(2)\text{.}\) It is given by the group homomorphism \(Ad: SU(2) \to GL(\mathfrak{su}(2))\text{,}\) with \(U \mapsto Ad_U\text{.}\) In other words, it takes a special unitary matrix \(U \in SU(2)\text{,}\) and maps it to the linear operator \(Ad_U\) on \(\mathfrak{su}(2)\text{.}\) Since \(\mathfrak{su}(2)\) is a three-dimensional vector space, this gives a three-dimensional representation of \(SU(2)\text{.}\) Note that it is straightforward to show that \(Ad\) is a group homomorphism, since \(Ad: U_1 U_2 \mapsto Ad_{U_1 U_2} = Ad_{U_1} \circ Ad_{U_2}\) by definition of \(Ad_U\text{.}\)</p>
+<p id="p-719">The image of \(Ad\) is in \(GL(\mathfrak{su(2)})\text{.}\) We can write any \(2 \times 2\) Hermitian traceless matrix \(X\) as a real linear combination of the Pauli matrices <a class="xref" data-knowl="./knowl/equation-pauli.html" title="Equation 4.4.1">(4.4.1)</a>:</p>
+<div class="displaymath">
+\begin{equation*}
+X = x_1 T_1 + x_2 T_2 + x_3 T_3.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus we can identify \(\mathfrak{su}(2) \cong \mathbb{R}^3\text{,}\) where we map an Hermitian traceless matrix \(X\) to the vector of coefficients \(\vec{x}\) in the basis for \(\mathfrak{su}(2)\) given by Pauli matrices. With this identification we can see \(Ad: SU(2) \to GL(3,\mathbb{R})\text{.}\) But in fact, the image is in \(SO(3) \subset GL(3,\mathbb{R})\text{,}\) as we now show.</p>
+<p id="p-720">We notice that for any Hermitian matrix \(X = x_1 T_1 + x_2 T_2 + x_3 T_3\text{,}\) the determinant is calculated as:</p>
+<div class="displaymath">
+\begin{equation*}
+4 \det X =  (x_3)(-x_3) - (x_1-i x_2)(x_1 + i x_2) = - |\vec{x}|^2. 
+\end{equation*}
+</div>
+<p data-braille="continuation">So we can identify the determinant of \(X \in \mathfrak{su}(2)\) with the length of the vector \(\vec{x} \in \mathbb{R}^3.\) Since the determinant is preserved by similarity transformations, it follows that</p>
+<div class="displaymath">
+\begin{equation*}
+\det X = \det U X U^\dagger = \det Ad_U(X).
+\end{equation*}
+</div>
+<p data-braille="continuation">This means that the vectors in \(\mathbb{R}^3\) corresponding to \(X\) and \(Ad_U(X)\) have the same length. In other words, \(Ad_U\) is a linear operator on \(\mathbb{R}^3\) that preserves the length of vectors: it is an orthogonal transformation in \(O(3) \subset GL(3,\mathbb{R})\text{.}\) Thus \(Ad : SU(2) \to O(3) \subset GL(3,\mathbb{R})\text{.}\) But in fact, we know even more. From <a class="xref" data-knowl="./knowl/example-unitary-lie.html" title="Example 4.1.10: \(U(n)\) and \(SU(n)\)">Example 4.1.10</a>, we know that the underlying manifold structure of \(SU(2)\) is \(S^3\text{.}\) In particular, it is connected (in fact, it is also simply connected). Therefore, the image of the continuous mapping \(Ad: SU(2) \to O(3)\) must be connected to the identity in \(O(3)\text{,}\) which means that it must be a subgroup of \(SO(3) \subset O(3)\text{.}\) Thus \(Ad: SU(2) \to SO(3).\)</p>
+<p id="p-721">What remains to be shown is that the group homomorphism \(Ad: SU(2) \to SO(3)\) is surjective, and that it is two-to-one.</p>
+<p id="p-722">We will leave the proof that \(Ad: SU(2) \to SO(3)\) is surjective as an exercise. (Note that there are many ways that this can be done.)</p>
+<p id="p-723">To show that \(Ad: SU(2) \to SO(3)\) is two-to-one, pick any unitary matrix \(U_1\text{,}\) and set \(U_2 := - U_1\text{.}\) Then</p>
+<div class="displaymath">
+\begin{equation*}
+Ad(U_1) = Ad_{U_1} = Ad_{U_2} = Ad(U_2),
+\end{equation*}
+</div>
+<p data-braille="continuation">since for any Hermitian matrix \(X\text{,}\)</p>
+<div class="displaymath">
+\begin{equation*}
+Ad_{U_1}(X) = U_1 X U_1^\dagger = (-U_1) X (-U_1)^\dagger = U_2 X U_2^\dagger = Ad_{U_2}(X).
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus the mapping \(Ad: SU(2) \to SO(3)\) is two-to-one.</p>
+<p id="p-724">Equivalently, we could show that the kernel is non-trivial. The kernel of \(Ad\) corresponds to \(2 \times 2\) unitary matrices \(U\) that are mapped to \(Ad_U\) being the identity element of \(SO(3)\text{.}\) There are two such matrices,</p>
+<div class="displaymath">
+\begin{equation*}
+\begin{pmatrix} 1 \amp 0 \\ 0 \amp 1 \end{pmatrix}, \qquad \begin{pmatrix} -1 \amp 0 \\ 0 \amp -1 \end{pmatrix},
+\end{equation*}
+</div>
+<p data-braille="continuation">since in both cases \(Ad_U(X) = X\text{,}\) i.e. \(Ad_U\) is the identity in \(SO(3)\text{.}\) Thus \(\ker(f) \cong \mathbb{Z}_2\text{,}\) where \(\mathbb{Z}_2\) is realized as \(\pm 1\) times the identity matrix. Since the kernel has two elements, this means that \(Ad: SU(2) \to SO(3)\) is two-to-one.</p></article></div>
+<article class="remark remark-like" id="remark-18"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">4.4.2</span><span class="period">.</span>
+</h6>
+<p id="p-725">We have shown that there is a two-to-one group homomorphism \(Ad : SU(2) \to SO(3)\text{.}\) The kernel is \(\mathbb{Z}_2\text{,}\) realized as \(\pm 1\) times the identity matrix in \(SU(2)\text{.}\) Thus, by the first isomorphism theorem, we can write</p>
+<div class="displaymath">
+\begin{equation*}
+SO(3) \cong SU(2) / \mathbb{Z}_2.
+\end{equation*}
+</div>
+<p data-braille="continuation">The groups however are said to be “locally isomorphic”, since they have isomorphic Lie algebras. Equivalently, this can be seen since if \(U \in SU(2)\) is near the identity, then \(-U \in SU(2)\) is not. And hence in a neighborhoud of the identity the map is a local isomorphism.</p></article></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

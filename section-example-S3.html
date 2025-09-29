@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>An example: \(S_3\)</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-reducibility-decomposition.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-regular.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-reducibility-decomposition.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-regular.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3" class="active">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-example-S3"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">2.10</span> <span class="title">An example: \(S_3\)</span>
+</h2>
+<a href="section-example-S3.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-21"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-28"><p id="p-436">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-69">Apply the orthogonality theorems to calculate the character table of a finite group.</li>
+<li id="li-70">Apply the reducibility criterion to find whether a representation is reducible.</li>
+<li id="li-71">Apply the decomposition theorem to calculate the direct sum decomposition of a reducible representation.</li>
+</ul></article><section class="introduction" id="introduction-29"><p id="p-437">Let us now study representations of our favourite symmetric group \(S_3\) using all that we have seen about characters. This should make the various theorems and constructions more explicit.</p></section><section class="subsection" id="subsection-39"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">2.10.1</span> <span class="title">The character table</span>
+</h3>
+<p id="p-438">First, recall that \(S_3\) is the group of permutations of three objects. It has six elements. They are split into three conjugacy classes, corresponding to the three possible cycle structures. There is one permutation with three one-cycles (the identity permutation); 3 permutations with one two-cycle and one one-cycle (the transpositions); and 2 permutations with a three-cycle (the cyclic permutations of length 3). Let us denote the corresponding conjugacy classes as \(C_1\text{,}\) \(C_2\)and \(C_3\text{,}\) with number of elements respectively \(n_1=1\text{,}\) \(n_2=3\) and \(n_3=2\text{.}\)</p>
+<p id="p-439">Since the number of inequivalent irreducible representations is equal to the number of conjugacy classes (<a class="xref" data-knowl="./knowl/theorem-number-of-irreps.html" title="Theorem 2.8.4: The number of irreps of a finite group">Theorem 2.8.4</a>), we know that \(S_3\) has three inequivalent irreducible representations. Let us denote those by \(T^{(\alpha)}\) with \(\alpha=1,2,3.\) We have already found two of them: the identity representation (\(T^{(1)}\)) and the parity representation (\(T^{(2)}\)), which are both one-dimensional. We do not know yet the third one.</p>
+<p id="p-440">From <a class="xref" data-knowl="./knowl/theorem-dimensions-irreducible.html" title="Theorem 2.8.6: Dimensions of irreducible representations">Theorem 2.8.6</a>, we know that the dimensions of the three irreducible representations must satisfy the equation</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{\alpha=1}^3 d_\alpha^2 = |S_3| = 6. 
+\end{equation*}
+</div>
+<p data-braille="continuation">The only possibility is that two of the representations are one-dimensional (we know them already), and the third one is two-dimensional.</p>
+<p id="p-441">Even if we do not know the third two-dimensional irreducible representation explicitly, we can still construct the character table of \(S_3\) using orthogonality of characters. The character table should look like:</p>
+<figure class="table figure-like" id="table-5"><table>
+<tr>
+<td class="l m b1 r1 l1 t1 lines"></td>
+<td class="l m b1 r0 l0 t1 lines">\(C_1\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(C_2\)</td>
+<td class="l m b1 r1 l0 t1 lines" data-braille="last-cell">\(C_3\)</td>
+</tr>
+<tr>
+<td class="l m b0 r1 l1 t0 lines">\(T^{(1)}\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(1\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(1\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(1\)</td>
+</tr>
+<tr>
+<td class="l m b0 r1 l1 t0 lines">\(T^{(2)}\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(1\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(-1\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(1\)</td>
+</tr>
+<tr>
+<td class="l m b1 r1 l1 t0 lines">\(T^{(3)}\)</td>
+<td class="l m b1 r0 l0 t0 lines">\(2\)</td>
+<td class="l m b1 r0 l0 t0 lines">\(a\)</td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell">\(b\)</td>
+</tr>
+</table>
+<figcaption><span class="type">Table</span><span class="space"> </span><span class="codenumber">2.10.1<span class="period">.</span></span><span class="space"> </span>Constructing the character table for \(S_3\)</figcaption></figure><p id="p-442">We have already filled many entries, and left two unknowns (\(a\) and \(b\)), which we will determine shortly. The first column is given by the trace of the matrices corresponding to the identity element of the group, which are just identity matrices. So these entries are just the dimension of the representations. This is true in general: the first column is always given by the dimensions of the representations.</p>
+<p id="p-443">The first row corresponds to the identity representation, which assigns 1 to all group elements. So the characters are always 1.</p>
+<p id="p-444">The second row corresponds to the parity representation, which assigns 1 to even permutations and -1 to odd permutations. The permutations in the conjugacy classes \(C_1\) and \(C_3\) are even, while those in \(C_2\) are odd, so we can fill the second row appropriately.</p>
+<p id="p-445">There are two entries left, \(a\) and \(b\text{.}\) To find them, we use orthogonality of characters. We will use orthogonality of columns, which is just the statement of the second orthogonality relation <a class="xref" data-knowl="./knowl/theorem-orthogonality-characters-two.html" title="Theorem 2.8.3: Orthogonality of characters II">Theorem 2.8.3</a>. This relation says that</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{\alpha=1}^3 (\chi_i^{(\alpha)} )^* \chi_j^{(\alpha)} = \frac{|G|}{n_i} \delta_{ij}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Applying this to the first and second conjugacy classes (the first and second columns), that is, setting \(i=1\) and \(j=2\text{,}\) the right-hand-side becomes zero, and we get:</p>
+<div class="displaymath">
+\begin{equation*}
+(1)(1) + (1)(-1) + (2) (a) = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">Therefore \(a=0\text{.}\) Similarly, using the first and third columns (\(i=1\) and \(j=3\)), we get:</p>
+<div class="displaymath">
+\begin{equation*}
+(1)(1) + (1)(1) + (2)(b) = 0,
+\end{equation*}
+</div>
+<p data-braille="continuation">that is \(b = -1\text{.}\) We have thus completed the character table of \(S_3\text{:}\)</p>
+<figure class="table figure-like" id="table-character-S3"><table>
+<tr>
+<td class="l m b1 r1 l1 t1 lines"></td>
+<td class="l m b1 r0 l0 t1 lines">\(C_1\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(C_2\)</td>
+<td class="l m b1 r1 l0 t1 lines" data-braille="last-cell">\(C_3\)</td>
+</tr>
+<tr>
+<td class="l m b0 r1 l1 t0 lines">\(T^{(1)}\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(1\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(1\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(1\)</td>
+</tr>
+<tr>
+<td class="l m b0 r1 l1 t0 lines">\(T^{(2)}\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(1\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(-1\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(1\)</td>
+</tr>
+<tr>
+<td class="l m b1 r1 l1 t0 lines">\(T^{(3)}\)</td>
+<td class="l m b1 r0 l0 t0 lines">\(2\)</td>
+<td class="l m b1 r0 l0 t0 lines">\(0\)</td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell">\(-1\)</td>
+</tr>
+</table>
+<figcaption><span class="type">Table</span><span class="space"> </span><span class="codenumber">2.10.2<span class="period">.</span></span><span class="space"> </span>The character table for \(S_3\)</figcaption></figure><p id="p-446">For fun we can check that the other orthogonality relations are also satisfied. For instance, sticking with the second orthogonality relation <a class="xref" data-knowl="./knowl/theorem-orthogonality-characters-two.html" title="Theorem 2.8.3: Orthogonality of characters II">Theorem 2.8.3</a>, but applying it to the third column (\(i=j=3\)), we get:</p>
+<div class="displaymath">
+\begin{equation*}
+(1)(1) + (1)(1) + (-1)(-1) = \frac{|G|}{2} = \frac{6}{2} = 3,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is indeed true.</p>
+<p id="p-447">The first orthogonality relation <a class="xref" data-knowl="./knowl/theorem-orthogonality-characters-one.html" title="Theorem 2.8.1: Orthogonality of characters">Theorem 2.8.1</a> correspond to orthogonality between rows. Recall that it says that:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{i=1}^3 n_i (\chi_i^{(\alpha)} )^* \chi_i^{(\beta)} = |G| \delta_{\alpha \beta}.
+\end{equation*}
+</div>
+<p data-braille="continuation">For instance, using it for the second and third irreducible representations (\(\alpha=2\) and \(\beta=3\)), we get:</p>
+<div class="displaymath">
+\begin{equation*}
+1 (1)(2) + 3 (1)(0) + 2(1)(-1) = 0,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is indeed correct. Applying to the third row (\(\alpha=\beta=3\)), we get:</p>
+<div class="displaymath">
+\begin{equation*}
+1 (2)(2) + 3 (0)(0) + 2(-1)(-1) = |G| = 6,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is again correct. Orthogonality relations are indeed satisfied!</p>
+<p id="p-448">We can also check that the reducibility criterion <a class="xref" data-knowl="./knowl/theorem-reducibility-criterion.html" title="Theorem 2.9.1: Criterion for reducibility">Theorem 2.9.1</a> is satisfied for the irreducible representations. For instance, looking at the two-dimensional irreducible representation \(T^{(3)}\text{,}\) we get:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{i=1}^3 n_i |\chi_i^{(3)}|^2 = 1 (2)^2 + 3 (0)^2 + 2 (-1)^2 = 6,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is indeed equal to \(|G|=6\text{,}\) therefore the representation is irreducible, as we know. In fact, we know this two-dimensional irreducible representation of \(S^3\) very well: it is the two-dimensional representation constructed from symmetries of the equilateral triangle in <a class="xref" data-knowl="./knowl/example-other-sn.html" title="Example 2.1.6: Other representations for \(S_n\)">Example 2.1.6</a>. Indeed, one can check that the characters of this representation match with the third row of the character table for \(S^3\text{.}\)</p></section><section class="subsection" id="subsection-40"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">2.10.2</span> <span class="title">The decomposition theorem</span>
+</h3>
+<p id="p-449">Let us now study the reducibility criterion and decomposition theorem. Let us consider the three-dimensional permutation representation \(T\) of \(S_3\) from <a class="xref" data-knowl="./knowl/example-representation-sn.html" title="Example 2.1.4: The permutation representation of the symmetric group \(S_n\)">Example 2.1.4</a>. Writing down the \(3 \times 3\) matrices explicitly, it is easy to calculate the characters by taking the traces. The trace of the identity matrix is 3; the trace of the three matrices corresponding to the transpositions is 1; and the trace of the two matrices corresponding to the cyclic permutations are 0. Thus, the characters of \(T\) are:</p>
+<div class="displaymath">
+\begin{equation*}
+\chi_1^{(T)} = 3, \qquad \chi_2^{(T)} = 1, \qquad \chi_3^{(T)} = 0.
+\end{equation*}
+</div>
+<p id="p-450">Let us first show that this representation is reducible (we already know that since \(S_3\) has only three irreducible representations of dimensions 1, 1 and 2.) We use the reducibility criterion <a class="xref" data-knowl="./knowl/theorem-reducibility-criterion.html" title="Theorem 2.9.1: Criterion for reducibility">Theorem 2.9.1</a>. We calculate:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{i=1}^3 n_i |\chi_i^{(T)}|^2 = 1 (3)^2 + 3 (1)^2 + 2 (0)^2 = 12,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is certainly greater than \(|G| = 6\text{.}\) Thus the representation is reducible, as expected.</p>
+<p id="p-451">We now want to find its direct sum decomposition. Recall the decomposition theorem <a class="xref" data-knowl="./knowl/theorem-decomposition.html" title="Theorem 2.9.2: The decomposition theorem">Theorem 2.9.2</a>. If we write the direct sum decomposition as</p>
+<div class="displaymath">
+\begin{equation*}
+T = \bigoplus_{\alpha=1}^c m_\alpha T^{(\alpha)},
+\end{equation*}
+</div>
+<p data-braille="continuation">then the coefficients are given by</p>
+<div class="displaymath">
+\begin{equation*}
+m_\alpha = \frac{1}{|G|} \sum_{i=1}^c n_i \chi_i^{(T)} (\chi_i^{(\alpha)})^*.
+\end{equation*}
+</div>
+<p data-braille="continuation">Let us calculate these coefficients using the character table <a class="xref" data-knowl="./knowl/table-character-S3.html" title="Table 2.10.2">Table 2.10.2</a>. We get:</p>
+<div class="displaymath">
+\begin{align*}
+m_1 =\amp \frac{1}{6} \left( 1 (3)(1) + 3 (1)(1) + 2 (0)(1) \right) = 1,\\
+m_2 =\amp \frac{1}{6} \left( 1 (3)(1) + 3 (1)(-1) + 2 (0)(1) \right) = 0,\\
+m_3 =\amp \frac{1}{6} \left(1 (3)(2) + 3 (1)(0) + 2 (0)(-1) \right) = 1.
+\end{align*}
+</div>
+<p data-braille="continuation">We thus obtain the direct sum decomposition:</p>
+<div class="displaymath">
+\begin{equation*}
+T = T^{(1)} \oplus T^{(3)}.
+\end{equation*}
+</div>
+<p data-braille="continuation">What this means is that the three-dimensional permutation representation of \(S_3\) is equivalent to the direct sum of the trivial one-dimensional representation \(T^{(1)}\text{,}\) and the two-dimensional irreducible representation \(T^{(3)}\text{.}\) This is something that you could show explicitly by finding a similarity transformation that brings all six \(3 \times 3\) matrices in block diagonal form. But you see how much faster this was using characters! No need to find similarity transformations, only simple algebraic calculations are needed! Characters are really awesome!</p></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

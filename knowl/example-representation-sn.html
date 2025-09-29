@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:54-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<article class="example example-like"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">2.1.4</span><span class="period">.</span><span class="space"> </span><span class="title">The permutation representation of the symmetric group \(S_n\).</span>
+</h6>
+<p>Let us look at a more interesting example. Consider the symmetric group \(S_n\text{,}\) which can be understood as the group of permutations of \(n\) objects. Let us focus on \(S_3\) for simplicity. We can think of the three objects as vectors \(v_1 = \begin{pmatrix}1 \\ 0 \\ 0 \end{pmatrix}\text{,}\)  \(v_2 = \begin{pmatrix}0 \\ 1 \\ 0 \end{pmatrix}\) and \(v_3 = \begin{pmatrix}0 \\ 0 \\ 1 \end{pmatrix}\text{.}\) Then a permutation can be represented as a \(3 \times 3\) matrix acting on the vector space spanned by these vectors. That is, we can define a representation \(T: S_3 \to GL(V)\) with \(V\) the three-dimensional vector space spanned by the vectors \(\{v_1, v_2, v_3 \}\text{.}\) For instance, the cyclic permutation \(\pi = (1 2 3)\) can be represented by the matrix:</p>
+<div class="displaymath">
+\begin{equation*}
+T(\pi) = \begin{pmatrix}
+0 \amp 0 \amp 1 \\
+1 \amp 0 \amp 0\\
+0 \amp 1 \amp 0
+\end{pmatrix},
+\end{equation*}
+</div>
+<p data-braille="continuation">since by matrix multiplication \(T(\pi) v_1 = v_2\text{,}\) \(T(\pi) v_2 = v_3\) and \(T(\pi) v_3 = v_1\text{.}\) We could do the same thing for the other permutations in \(S_3\text{:}\) this gives a three-dimensional representation of \(S_3\text{.}\) In this way, for \(S_n\) we would construct an \(n\)-dimensional representation. This is a faithful representation, and is sometimes called the <dfn class="terminology">permutation representation of \(S_n\)</dfn>.</p></article><span class="incontext"><a href="section-representation.html#example-representation-sn">in-context</a></span>
+</body>
+</html>

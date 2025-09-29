@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Semisimplicity</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-unitary.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-schur.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-unitary.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-schur.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple" class="active">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-semisimple"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">2.4</span> <span class="title">Semisimplicity</span>
+</h2>
+<a href="section-semisimple.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-15"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-18"><p id="p-343">You should be able to:</p></div>
+<ul class="disc"><li id="li-55">Recall that every representation of a finite group is semisimple.</li></ul></article><p id="p-344">In <a class="xref" data-knowl="./knowl/definition-reducible.html" title="Definition 2.2.3: Reducible and irreducible representations">Definition 2.2.3</a> and <a class="xref" data-knowl="./knowl/definition-semisimple.html" title="Definition 2.2.6: Semisimple representations">Definition 2.2.6</a> we introduced reducible and semisimple representations. We then asked whether all representations of a given group are semisimple. That is, whether all representations are either irreducible or can be written as direct sums of irreducible representations. With our detour study of unitary representations, we are now in a position to answer this question for finite groups.</p>
+<p id="p-345">We said earlier that unitary representations are quite nice, and satisfy properties that are not shared by all representations. An example of this is the following important theorem.</p>
+<article class="theorem theorem-like" id="theorem-unitary-semisimple"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">2.4.1</span><span class="period">.</span><span class="space"> </span><span class="title">Unitary representations are semisimple.</span>
+</h6>
+<p id="p-346">All finite-dimensional unitary representations are semisimple. That is, all finite-dimensional unitary representations are either irreducible or direct sums of irreducible representations.</p></article><article class="hiddenproof" id="proof-15"><a data-knowl="" class="id-ref original" data-refid="hk-proof-15"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-15"><article class="hiddenproof"><p id="p-347">Let \(T:G \to GL(V)\) be a unitary representation. If \(T\) is irreducible, then we are done. So let us assume that \(T\) is reducible. Then there exists a \(T\)-invariant subspace \(U \subset V\text{.}\) Let \(W\) be the orthogonal complement of \(U\) in \(V\text{.}\) Then \(V = U \oplus W\text{.}\) We now show that \(W\) is also \(T\)-invariant, and hence the representation \(T\) must leave both \(U\) and its orthogonal complement \(W\) invariant. This means that it must decompose in block diagonal form, i.e. it is a direct sum of representations.</p>
+<p id="p-348">To prove this, we formulate the \(T\)-invariance condition using projection operators. Recall a few facts from linear algebra. A projection \(P\) on a vector space \(V\) is an operator \(P: V \to V\) such that \(P^2 = P\text{.}\) Let \(U \subset V\) be the range of \(P\text{,}\) and \(W \subset V\) be its kernel. Then one can think of \(P\) as projecting vectors onto the subspace \(U\text{.}\) Further, it follows that \(V = U \oplus W\text{,}\) and that \(Q = I - P \) is also a projection, but now onto the subspace \(W \subset V\text{.}\) If we have a notion of inner product on \(V\text{,}\) we can define an orthogonal projection \(P\text{:}\) a projection for which the range \(U\) and the kernel \(W\) are orthogonal. A projection is orthogonal if and only if it is given by a Hermitian matrix.</p>
+<p id="p-349">Let us then introduce an orthogonal (thus Hermitian) projection matrix onto the subspace \(U \subset V\text{,}\) that is \(P:V \to U\text{,}\) with \(P^2 = P\) and \(P = P^\dagger\text{.}\) Then the statement that \(U\) is \(T\)-invariant can be written as the condition that</p>
+<div class="displaymath">
+\begin{equation*}
+P T(g) P = T(g) P
+\end{equation*}
+</div>
+<p data-braille="continuation">for all \(g \in G\text{.}\) This is because the projection operator \(P\) acts as the identity operator on the subspace \(U \subset V\text{,}\) and \(P v \in U\) for all \(v \in V\text{,}\) so the condition that \(T(g) u \in U\) for all \(u \in U\) will be satisfied if and only if \(P T(g) P v = T(g) P v\) for all \(v \in V\text{.}\)</p>
+<p id="p-350">Take the Hermitian conjugate on both sides. We get the condition \(P T^\dagger(g) P = P T^\dagger (g)\text{.}\) We know that the matrices \(T(g)\) are unitary, and hence \(T^\dagger(g) = T^{-1}(g) = T(g^{-1})\text{.}\) Thus the condition becomes \(P T(g^{-1}) P = P T(g^{-1})\text{,}\) but since this must be true for all \(g \in G\text{,}\) we can write it simply as</p>
+<div class="displaymath">
+\begin{equation*}
+P T(g) P = P T(g)
+\end{equation*}
+</div>
+<p data-braille="continuation">for all \(g \in G\text{.}\) Reorganizing, we get:</p>
+<div class="displaymath">
+\begin{equation*}
+P T(g) P - P T(g) - T(g) P + T(g) = - T(g) P + T(g),
+\end{equation*}
+</div>
+<p data-braille="continuation">that is,</p>
+<div class="displaymath">
+\begin{equation*}
+(1-P)T(g)(1-P) = T(g) (1-P).
+\end{equation*}
+</div>
+<p data-braille="continuation">But the projection matrix \(1-P\) projects on the orthogonal complement \(W\) of the subspace \(U \subset V\text{.}\) Since \(V = U \oplus W\text{,}\) this means that \(T\) must decompose in block diagonal form, i.e. it is a direct sum of representations.</p>
+<p id="p-351">We continue this process inductively. Since the representation is finite-dimensional, the process must stop at some point, and we end up with \(T\) being a direct sum of irreducible representations, that is, a semisimple representation.</p></article></div>
+<p id="p-352">Now we can use this key result to study whether representations of finite groups can be written as direct sums of irreducible representations. Indeed, in <a class="xref" data-knowl="./knowl/theorem-unitarity.html" title="Theorem 2.3.8: Unitarity theorem">Theorem 2.3.8</a> we showed that all finite-dimensional representations of finite groups are equivalent to unitary representations. Therefore <a class="xref" data-knowl="./knowl/theorem-unitary-semisimple.html" title="Theorem 2.4.1: Unitary representations are semisimple">Theorem 2.4.1</a> implies the following corollary:</p>
+<article class="corollary theorem-like" id="corollary-finite-semisimple"><h6 class="heading">
+<span class="type">Corollary</span><span class="space"> </span><span class="codenumber">2.4.2</span><span class="period">.</span><span class="space"> </span><span class="title">Finite-dimensional representations of finite groups are semisimple.</span>
+</h6>
+<p id="p-353">All finite-dimensional representations of finites groups are equivalent to semisimple representations. That is, they are either irreducible or equivalent to direct sums of irreducible representations.</p></article><p id="p-354">Thus as far as finite groups are concerned, irreducible representations really are the true building blocks, since all finite-dimensional representations can be constructed as direct sums of irreducible representations.</p>
+<article class="remark remark-like" id="remark-8"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">2.4.3</span><span class="period">.</span>
+</h6>
+<p id="p-355">The key result here is <a class="xref" data-knowl="./knowl/theorem-unitary-semisimple.html" title="Theorem 2.4.1: Unitary representations are semisimple">Theorem 2.4.1</a>, which applies to finite-dimensional unitary representations in general, regardless of whether the group is finite or infinite. Moreover, for the case of compact groups, such as \(SU(n)\) and \(SO(n)\text{,}\) the unitarity theorem <a class="xref" data-knowl="./knowl/theorem-unitarity.html" title="Theorem 2.3.8: Unitarity theorem">Theorem 2.3.8</a> also holds. Thus one can generalize <a class="xref" data-knowl="./knowl/corollary-finite-semisimple.html" title="Corollary 2.4.2: Finite-dimensional representations of finite groups are semisimple">Corollary 2.4.2</a> to compact groups: <em class="emphasis">all finite-dimensional representations of compact groups are either irreducible or equivalent to direct sums of irreducible representations.</em></p>
+<p id="p-356">However, just like the unitarity theorem, this is not true in general for infinite groups. For instance, consider the two-dimensional representation of \((\mathbb{R},+)\) given by</p>
+<div class="displaymath">
+\begin{equation*}
+\begin{pmatrix}1 \amp 0 \\ u \amp 1 \end{pmatrix}, \qquad u \in \mathbb{R}
+\end{equation*}
+</div>
+<p data-braille="continuation">This representation is not a direct sum, hence it is not semisimple, but it is reducible. Indeed, the subspace spanned by \(\begin{pmatrix}0\\1 \end{pmatrix}\) is invariant, hence this two-dimensional representation has a one-dimensional subrepresentation, even if it is not block diagonal and cannot be brought into block diagonal form by a similarity transformation.</p></article><p id="p-357">The outcome of the last two sections is that, as long as finite (or compact) groups are concerned, we only have to deal with direct sums of irreducible representations (up to equivalence). Phew!</p></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

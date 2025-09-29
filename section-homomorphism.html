@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Homomorphisms and isomorphisms</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-quotient.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-group.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-fun-stuff-groups.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-quotient.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-group.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-fun-stuff-groups.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism" class="active">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-homomorphism"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">1.11</span> <span class="title">Homomorphisms and isomorphisms</span>
+</h2>
+<a href="section-homomorphism.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-11"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-12"><p id="p-220">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-40">Show when a given mapping between groups is a group homomorphism, isomorphism and automorphism.</li>
+<li id="li-41">Find the kernel of a group homomorphism.</li>
+<li id="li-42">Use the first isomorphism theorem to show that a given subgroup is normal.</li>
+</ul></article><section class="introduction" id="introduction-13"><p id="p-221">Let us define what we mean more precisely when we say that two groups are “the same” as abstract groups. We want to define the notion of isomorphisms for groups. But to start we define homomorphisms. In a few words, those are maps between groups that preserve the group structure. Isomorphisms are then defined as homomorphisms that are bijective.</p></section><section class="subsection" id="subsection-17"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.11.1</span> <span class="title">Definitions and examples</span>
+</h3>
+<article class="definition definition-like" id="definition-23"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.11.1</span><span class="period">.</span><span class="space"> </span><span class="title">Group homomorphism.</span>
+</h6>
+<p id="p-222">Let \((G,\star)\) and \((H,\cdot)\) be groups, with corresponding group operations denoted by \(*\) and \(\cdot\) respectively. A <dfn class="terminology">group homomorphism</dfn> \(f: G \to H\) is a map that preserves the group structure, that is</p>
+<div class="displaymath">
+\begin{equation*}
+f(a \star b) = f(a) \cdot f(b) \qquad \text{for all } a,b \in G.
+\end{equation*}
+</div></article><p id="p-223">In other words, a group homomorphism is a map between sets that is consistent with their group structures.</p>
+<article class="example example-like" id="example-44"><a data-knowl="" class="id-ref original" data-refid="hk-example-44"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.11.2</span><span class="period">.</span><span class="space"> </span><span class="title">Trivial homomorphism.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-44"><article class="example example-like"><p id="p-224">The most simple example of a homomorphism is called the <dfn class="terminology">trivial homomorphism</dfn>. Take any group \((G,\star)\text{,}\) and let \(H\) be the group consisting of a single element \(\{e\}\text{.}\) Then the trivial homomorphism is given by the mapping \(f(a) = e\) for all \(a \in G\text{,}\) which trivially preserves the group structure. For any \(G\) with order \(&gt;1\text{,}\) it is of course not an isomorphism, since the mapping is not one-to-one (all elements of \(G\) are mapped into \(e \in H\)).</p></article></div>
+<p id="p-225">While a group homomorphism is a mapping between groups that is consistent with their group structures, in general it may “lose information”, if many group elements are mapped to the same group element. This is clear by looking at the trivial group homomorphism, which maps all groups to the trivial group with a single element. So we want to define a group isomorphism as an homomorphism that “preserves all information about the group.”</p>
+<article class="definition definition-like" id="definition-homomorphism"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.11.3</span><span class="period">.</span><span class="space"> </span><span class="title">Group isomorphism and automorphism.</span>
+</h6>
+<p id="p-226">An <dfn class="terminology">isomorphism</dfn> is a group homomorphism that is bijective. We say that two groups are <dfn class="terminology">isomorphic</dfn>, denoted by \(G \simeq H\text{,}\) if there is an isomorphism \(f:G \to H\text{.}\) An isomorphism of a group into itself is called an <dfn class="terminology">automorphism</dfn>.</p></article><article class="example example-like" id="example-45"><a data-knowl="" class="id-ref original" data-refid="hk-example-45"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.11.4</span><span class="period">.</span><span class="space"> </span><span class="title">The exponential map.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-45"><article class="example example-like"><p id="p-227">An interesting example of an isomorphism is given by the exponential map, \(\exp: (\mathbb{R},+ ) \to (\mathbb{R}_{&gt;0}, \cdot)\text{.}\) The notation \((\mathbb{R},+ )\) denotes the group of real numbers under addition, while \((\mathbb{R}_{&gt;0}, \cdot)\) denotes the group of positive real numbers under multiplication. The mapping \(\exp\) takes any real number and outputs its exponential, which is a positive real number. This mapping preserves the group structure  (the operation in the first group is addition, while in the second group it is multiplication). What this means is that the exponential of the sum of two real numbers should be equal to the product of the exponential of these real numbers. Indeed:</p>
+<div class="displaymath">
+\begin{equation*}
+\exp(a+b) = \exp(a) \cdot \exp(b) \qquad \text{for all } a,b \in \mathbb{R}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus \(\exp\) is a group homomorphism. Moreover, from standard properties of the real exponential it is easy to see that the homomorphism is bijective, thus it is an isomorphism.</p></article></div>
+<article class="example example-like" id="example-so2-isomorphism"><a data-knowl="" class="id-ref original" data-refid="hk-example-so2-isomorphism"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.11.5</span><span class="period">.</span><span class="space"> </span><span class="title">\(\mathbb{R}/\mathbb{Z}\) and \(U(1)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-so2-isomorphism"><article class="example example-like"><p id="p-228">A similar example was studied in the previous section (see <a class="xref" data-knowl="./knowl/example-so2-quotient.html" title="Example 1.10.6: \(SO(2)\) as a quotient group">Example 1.10.6</a>). We considered the quotient group \(\mathbb{R} / \mathbb{Z}\text{,}\) and define a mapping \(f: \mathbb{R} / \mathbb{Z} \to U(1)\) by \(f(a+\mathbb{Z}) = \mathrm{e}^{2 \pi i a}\text{.}\) As in the previous example, it follows from properties of the exponential that this mapping preserves the group structure (being coset multiplication in \(\mathbb{R} /  \mathbb{Z}\) and multiplication of exponentials in \(U(1)\)), and hence it is a group homomorphism. Moreover, one can see that it is bijective, therefore it is a group isomorphism. This is what we meant when we said that the two groups were “the same as abstract groups”.</p></article></div></section><section class="subsection" id="subsection-18"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.11.2</span> <span class="title">First isomorphism theorem</span>
+</h3>
+<p id="p-229">Given an homomorphism \(f:G \to H\text{,}\) we can define its kernel as being the subset of elements of \(G\) that are mapped to the identity element in \(H\text{.}\) It is straightforward to show that it is a subgroup of \(G\text{:}\)</p>
+<article class="definition definition-like" id="definition-25"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.11.6</span><span class="period">.</span><span class="space"> </span><span class="title">The kernel of an homomorphism.</span>
+</h6>
+<p id="p-230">Let \(G\) and \(H\) be groups, and \(f:G \to H\) a homomorphism. The <dfn class="terminology">kernel</dfn> of \(f\) is</p>
+<div class="displaymath">
+\begin{equation*}
+\ker(f) = \{ g \in G | f(g) = e \in H \}.
+\end{equation*}
+</div>
+<p data-braille="continuation">One can show that \(\ker(f)\) is a subgroup of \(G\text{.}\)</p></article><article class="exercise exercise-like" id="exercise-5"><a data-knowl="" class="id-ref original" data-refid="hk-exercise-5"><h6 class="heading">
+<span class="type">Checkpoint</span><span class="space"> </span><span class="codenumber">1.11.7</span><span class="period">.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-exercise-5"><article class="exercise exercise-like"><p id="p-231">Prove that \(\ker(f)\) is a subgroup of \(G\text{.}\)</p></article></div>
+<p id="p-232">In fact, one of the important theorems in group theory is known as the <dfn class="terminology">first isomorphism theorem</dfn> (also sometimes called the fundamental theorem of homomorphisms). It is quite fundamental, as it relates the structure of the kernel and image of any group homomorphism. The statement of the theorem goes as follows:</p>
+<article class="theorem theorem-like" id="theorem-5"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">1.11.8</span><span class="period">.</span><span class="space"> </span><span class="title">First isomorphism theorem.</span>
+</h6>
+<p id="p-233">Let \(f: G \to H\) be a group homomorphism. Then \(\ker(f)\) is a normal subgroup of \(G\text{,}\) and the image \(f(G)\) is isomorphic to the quotient group \(G/\ker(f)\text{.}\)</p></article><article class="hiddenproof" id="proof-12"><a data-knowl="" class="id-ref original" data-refid="hk-proof-12"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-12"><article class="hiddenproof"><p id="p-234">We know that \(\ker(f)\) is a subgroup of \(G\text{.}\) Let us show that it is normal. Let \(x \in \ker(f)\text{,}\) and pick any \(g \in G\text{.}\) We want to show that \(g x g^{-1} \in \ker(f)\text{.}\) Since \(f:G \to H\) is a group homomorphism, we have:</p>
+<div class="displaymath">
+\begin{equation*}
+f( g x g^{-1} ) = f(g) f(x) f(g^{-1}) = f(g) e_H f(g^{-1}) = f(g) f(g^{-1}) = f( g g^{-1}) = f( e_G)= e_H,
+\end{equation*}
+</div>
+<p data-braille="continuation">where \(e_H\) (resp. \(e_G\)) denotes the identity element in \(H\) (resp. in \(G\)). Thus we conclude that \(g x g^{-1}\) is in the kernel of \(f\text{,}\) and hence \(\ker(f)\) is normal.</p>
+<p id="p-235">The isomorphism \(\phi\) between \(G/\ker(f)\)and \(f(G)\) is simply given by sending the coset \(g \ker(f)\) generated by \(g \in G\) to the image \(f(g) \in f(G)\) of \(g\) under the group homomorphism. \(\phi\) is of course surjective, and it is a good exercise to show that it is also one-to-one, hence and isomorphism.</p></article></div>
+<p id="p-236">This theorem is quite deep. In particular, it implies the following result:</p>
+<article class="corollary theorem-like" id="corollary-normal-kernel"><h6 class="heading">
+<span class="type">Corollary</span><span class="space"> </span><span class="codenumber">1.11.9</span><span class="period">.</span><span class="space"> </span><span class="title">Normal subgroups are kernels of group homomorphisms.</span>
+</h6>
+<p id="p-237">Any normal subgroup \(N \subset G\) can be realized as the kernel of a group homomorphism.</p></article><article class="hiddenproof" id="proof-13"><a data-knowl="" class="id-ref original" data-refid="hk-proof-13"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-13"><article class="hiddenproof"><p id="p-238">Given any group \(G\) and normal subgroup \(N \subset G\text{,}\) there is a natural group homomorphism \(\pi: G \to G/N\text{,}\) which sends each element of \(G\) to the coset to which it belongs. This homomorphism is surjective, but not one-to-one (unless \(N\) is trivial). The kernel of \(\pi\) consists of all elements of \(G\) that are mapped to the identity coset of \(N\) in \(G\text{,}\) which is just a copy of \(N\) itself. Thus one can identify \(\ker(\pi) = N\text{.}\)</p></article></div>
+<p id="p-239">The first isomorphism theorem (and the direct corollary above, which is also referred to as first isomorphism theorem) is useful for many reasons. In particular, it can be used to show that a given subgroup is normal, by realizing it as the kernel of a group homomorphism. It can also be used to construct quotient groups as images of group homomorphisms.</p>
+<article class="example example-like" id="example-47"><a data-knowl="" class="id-ref original" data-refid="hk-example-47"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.11.10</span><span class="period">.</span><span class="space"> </span><span class="title">The determinant homomorphism.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-47"><article class="example example-like"><p id="p-240">Consider the general linear group \(GL(n,\mathbb{C})\) and define the mapping \(\det : GL(n,\mathbb{C}) \to \mathbb{C}^*\) by taking the determinant of the matrices (zero is not in the image since \(GL(n,\mathbb{C})\) contains invertible matrices). The image \(\mathbb{C}^*\) here is the group of non-zero complex numbers under multiplication. First, let us argue that \(\det\) is a group homomorphism. That is, we must show that it respects the group structure (in the first group the operation is matrix multiplication, in the second group it is product of complex numbers). For any two matrices \(A, B \in GL(n,\mathbb{C})\text{,}\) \(\det ( A B) = \det(A) \det(B)\text{,}\) therefore \(\det\) is a group homomorphism.</p>
+<p id="p-241">Since the identity element in the multiplicative group \(\mathbb{C}^*\) is \(1\text{,}\) the kernel of \(\det\) is given by the subgroup of \(GL(n,\mathbb{C})\) consisting of matrices with unit determinant, that is \(SL(n, \mathbb{C})\text{.}\) The first isomorphism theorem then implies that \(SL(n,\mathbb{C})\) is a normal subgroup of \(GL(n,\mathbb{C})\text{.}\)</p></article></div>
+<p id="p-242">We have seen another example of group homomorphism when we discussed parity of permutations in \(S_n\) and the definition of the alternating group \(A_n\text{.}\) In this case the first isomorphism theorem can be used to show directly that \(A_n\) is always a normal subgroup of \(S_n\text{.}\)</p>
+<article class="example example-like" id="example-48"><a data-knowl="" class="id-ref original" data-refid="hk-example-48"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.11.11</span><span class="period">.</span><span class="space"> </span><span class="title">The parity homomorphism for \(S_n\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-48"><article class="example example-like"><p id="p-243">Consider the group \(H=\{1,-1\}\) under multiplication. Consider the mapping \(\epsilon : S_n \to H\) that assigns \(1\) to even permutations and \(-1\) to odd permutations. Let us first show that \(\epsilon\) is a group homomorphism.</p>
+<p id="p-244">For any permutations \(\pi_1, \pi_2 \in S_n\text{,}\) we need to show that \(\epsilon(\pi_1 \circ \pi_2) = \epsilon(\pi_1) \epsilon(\pi_2)\text{.}\) What this means is that we must show that the composition of two even or odd permutations is even, while the composition of an even and an odd permutation is odd. But this is clear by definition of parity. If \(r_1\) (resp. \(r_2\)) is the number of transpositions in the decomposition of \(\pi_1\) (resp. \(\pi_2\)), then the number of transpositions in the decomposition of \(\pi_1 \circ \pi_2\) is \(r_1 + r_2\text{,}\) and thus if \(r_1\) and \(r_2\) are both even or odd, then \(r_1 + r_2\) is even, while if \(r_1\) is even and \(r_2\) odd, or vice-versa, then \(r_1+r_2\) is odd.</p>
+<p id="p-245">Then \(\epsilon\) is a group homomorphism, and its kernel is the alternating group \(A_n\) consisting of even permutations. It thus follows from the first isomorphism theorem that \(A_n\) is a normal subgroup of \(S_n\text{,}\) and that the quotient group \(S_n / A_n\) is isomorphic to \(H\text{.}\)</p></article></div></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

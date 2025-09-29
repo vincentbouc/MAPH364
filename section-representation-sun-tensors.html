@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:54-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Tensor representations of \(SU(N)\)</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-projective-spin.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-SM-GUT.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-projective-spin.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-SM-GUT.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors" class="active">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-representation-sun-tensors"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">5.5</span> <span class="title">Tensor representations of \(SU(N)\)</span>
+</h2>
+<a href="section-representation-sun-tensors.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-36"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-60"><p id="p-846">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-123">Recognize tensors as objects that transform according to representations of \(SU(N)\text{.}\)</li>
+<li id="li-124">Determine the dimension of the irreducible representations of \(SU(N)\) by looking at the corresponding tensors.</li>
+<li id="li-125">Show that the defining representation of \(SU(2)\) is pseudo-real.</li>
+<li id="li-126">List the irreducible representations of \(SU(3)\) as tensor representations.</li>
+</ul></article><section class="introduction" id="introduction-61"><p id="p-847">In <a href="section-representation-so3-tensors.html" class="internal" title="Section 5.1: Tensor representations of \(SO(3)\)">Section 5.1</a> we studied representations of \(SO(3)\) by looking at how tensors transform under rotations. In this section we use a similar approach to study tensor representations of \(SU(N)\text{.}\)</p></section><section class="subsection" id="subsection-81"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.5.1</span> <span class="title">Tensor representations of \(SO(N)\)</span>
+</h3>
+<p id="p-848">Let us start with a brief recap of the construction of tensor representations of \(SO(3)\) in <a href="section-representation-so3-tensors.html" class="internal" title="Section 5.1: Tensor representations of \(SO(3)\)">Section 5.1</a>, which applies just as well to tensor representations of \(SO(N)\text{.}\) The idea was to construct representations of \(SO(N)\) by constructing objects that transform according to these representations. These objects were called “tensors”, and denoted by a letter with many indices, for instance: \(T_{ijk}\text{.}\) The number of indices (called the “rank” of the tensor) tells us how these objects transform under a rotation \(R \in SO(3)\text{:}\)</p>
+<div class="displaymath">
+\begin{equation}
+T'_{abc} = \sum_{i,j,k=1}^3 R_{ai} R_{bj} R_{ck} T_{ijk}.\label{equation-trans-tensors-son}\tag{5.5.1}
+\end{equation}
+</div>
+<p data-braille="continuation">If we were to put all independent components of \(T_{ijk}\) in a column vector, the transformation rule above would define a matrix representation of \(SO(3)\text{,}\) which in this case would be the \(27\)-dimensional tensor product representation \(\mathbf{27} = \mathbf{3} \otimes \mathbf{3} \otimes \mathbf{3}\text{.}\)</p>
+<p id="p-849">We also noticed that symmetry properties of the objects \(T_{ijk}\) under permutations of indices are preserved by the transformation rules (for instance, symmetric tensors are mapped to symmetric tensors). Thus restricting to tensors with specific symmetry properties defines proper invariant subspaces, or subrepresentations. In this way we can build all kinds of tensor representations of \(SO(3)\text{.}\) We claimed in <a href="section-representation-so3-tensors.html" class="internal" title="Section 5.1: Tensor representations of \(SO(3)\)">Section 5.1</a> that for \(SO(3)\text{,}\) all irreducible representations correspond to symmetric traceless tensors, which are indexed by a non-negative integer \(j\) (the rank of the tensor, or the number of indices), and have dimension \(2j + 1\text{.}\)</p>
+<p id="p-850">The case of \(SO(N)\) is very similar. Tensors are still defined by how they transform under \(n\)-dimensional rotations, as in <a class="xref" data-knowl="./knowl/equation-trans-tensors-son.html" title="Equation 5.5.1">(5.5.1)</a>, but with \(R \in SO(N)\text{.}\) For instance, a tensor \(T_{ijk}\text{,}\) as in <a class="xref" data-knowl="./knowl/equation-trans-tensors-son.html" title="Equation 5.5.1">(5.5.1)</a>, transforms in the \(N^3\)-dimensional tensor product representation \(\mathbf{N}^3 = \mathbf{N} \otimes \mathbf{N} \otimes \mathbf{N}\text{.}\) As for \(SO(3)\text{,}\) tensors with particular symmetry properties define subrepresentations of these tensor product representations. However, for \(SO(N)\) irreducible representations are not simply given by symmetric traceless tensors anymore. The study of irreducible representations of \(SO(N)\) in terms of symmetry properties of tensors uses <dfn class="terminology">Young tableaux</dfn>, which we will not discuss in this class (but feel free to research them if you are interested!). The idea is to look at the general tensor product representation \(\mathbf{N} \otimes \cdots \otimes \mathbf{N}\text{,}\) which is generally reducible, and look at how it decomposes as a direct sum of irreducible representations. This involves the study of <dfn class="terminology">Clebsch-Gordan coefficients,</dfn> which is another interesting topic that we will not study in this class.</p>
+<p id="p-851">Let us also remark that we can identify the special representation known as the adjoint representation (which is the exponentiated version of the adjoint representation for the Lie algebra) in terms of tensors for \(SO(N)\) in general. Rank two anti-symmetric tensors \(A_{ij} = - A_{ji}\) transform under the adjoint representation. Indeed, a rank two anti-symmetric tensor has \(\frac{1}{2} N (N-1)\) independent components, which is the dimension of the adjoint representation of \(SO(N)\) (also the dimension of the Lie group).</p></section><section class="subsection" id="subsection-82"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.5.2</span> <span class="title">Tensor representations of \(SU(N)\)</span>
+</h3>
+<p id="p-852">Let us now move on to the study of tensor representations of \(SU(N)\text{.}\) We now want to contruct tensors that transform in certain ways under special unitary transformations \(U \in SU(N)\text{.}\) The key difference with \(SO(N)\) is that the matrices \(U\) are unitary, and, in particular, complex-valued. So the transformations \(U\) and \(U^\dagger\) are different transformations. So we should really construct objects that transform according to products of \(U\)s and \(U^\dagger\)s. More precisely, what we are saying here is that the defining \(\mathbf{N}\) representation of \(SU(N)\) is complex-valued, so we can construct tensor products of \(\mathbf{N}\) with itself, but also with its complex conjugate representation \(\overline{\mathbf{N}}\text{.}\)</p>
+<p id="p-853">There is a neat way of keeping track of objects that transform according to \(U\) and \(U^\dagger\text{.}\) We will use upper and lower indices. An object with upper indices will transform according to products of \(U\)s, while an object with lower indices will transform according to products of \(U^\dagger\)s. We can of course also have objects with both lower and upper indices, which will transform accordingly. Concretely, what we are doing is identifying the operation of complex conjugation as raising or lowering an index:</p>
+<div class="displaymath">
+\begin{equation*}
+\psi_i := (\psi^*)^i.
+\end{equation*}
+</div>
+<p data-braille="continuation">This is of course just a notational convention, but it is very useful to keep track of the transformation properties of tensors.</p>
+<p id="p-854">We then denote the components of a unitary matrix \(U\) by \({U^i}_a\text{.}\) Its transpose matrix \(U^\dagger\) then have components \({(U^\dagger)^a}_i\text{.}\) With this convention the upshot is that to construct objects with appropriate transformation properties under unitary transformations, we should always sum only over one index that is upper and one that is lower. This follows because of the unitary property that \(U^\dagger U = I\text{,}\) or, in index notation,</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{j=1}^N {(U^\dagger)^b}_j {U^j}_a = \delta^b_a.
+\end{equation*}
+</div>
+<p id="p-855">As an example, a tensor \(T^{ij}_k\) transforms as</p>
+<div class="displaymath">
+\begin{equation*}
+(T')^{ij}_k =  \sum_{a, b, c =1}^N {U^i}_a {U^j}_b {(U^\dagger)^c}_k T^{a b}_c.
+\end{equation*}
+</div>
+<p data-braille="continuation">It thus defines the tensor product representation \(\mathbf{N} \otimes \mathbf{N} \otimes \overline{\mathbf{N}}\text{.}\)</p>
+<p id="p-856">The task now is to identify proper invariant subspaces, or subrepresentations, of these tensor representations. Using the exact same argument as for \(SO(N)\text{,}\) it is straightforward to show that symmetry properties of tensor according to permutations of upper indices and lower indices separately are preserved by the transformation rule. For instance, a tensor that is fully symmetric under permutations of its upper indices is mapped to a tensor that is also fully symmetric under permutations of its upper indices. However, we cannot exchange upper and lower indices; symmetries under such permutations would not be preserved by the transformation rule.</p>
+<p id="p-857">Is there an analog of the trace that was preserved by special orthogonal transformations? Yes, but it must now involve summing over an upper and lower index. Indeed, one sees that, for instance,</p>
+<div class="displaymath">
+\begin{align*}
+\sum_{i=1}^N (T')^{ji}_i =\amp \sum_{i=1}^N \sum_{a,b,c=1}^N  {U^j}_a {U^i}_b {(U^\dagger)^c}_i T^{a b}_c\\
+=\amp \sum_{a,b,c=1}^N  {U^j}_a \left( \sum_{i=1}^N {U^i}_b {(U^\dagger)^c}_i \right) T^{a b}_c\\
+=\amp \sum_{a,b,c=1}^N  {U^j}_a \left( \delta_b^c\right) T^{a b}_c\\
+=\amp \sum_{a=1}^N {U^j}_a \left(\sum_{b=1}^N T^{a b}_b \right).
+\end{align*}
+</div>
+<p data-braille="continuation">Therefore, the object \(\sum_{i=1}^N T^{j i}_i\) transforms like a tensor with one single upper index (i.e. in the \(\mathbf{N}\) defining representation of \(SU(N)\)). So summing over one upper and one lower index for any tensor creates a subrepresentation. We call this operation taking the trace of a tensor.</p>
+<p id="p-858">Since taking the trace always defines a subrepresentation, to understand irreducible representations of \(SU(N)\) we know that we should look for traceless tensors that have appropriate symmetry properties upstairs and downstairs. In general, the study of irreducible representations from this point of view involves Young tableaux, as already mentioned for \(SO(N)\text{.}\) The idea is similar, where we now look at general tensor products \(\mathbf{N} \otimes \cdots \mathbf{N} \otimes \overline{\mathbf{N}} \otimes \cdots \otimes \overline{\mathbf{N}},\) and study their decompositions as direct sums of irreducible representations using Clebsch-Gordan coefficients.</p>
+<p id="p-859">We will not discuss Young tableaux in this course, but let us at least enumerate the first few non-trivial tensor representations of \(SU(N)\text{:}\)</p>
+<figure class="table figure-like" id="table-7"><table>
+<tr>
+<td class="l m b1 r0 l1 t1 lines">Tensor</td>
+<td class="l m b1 r0 l0 t1 lines">Symmetry property</td>
+<td class="l m b1 r1 l0 t1 lines" data-braille="last-cell">Dimension of the representation</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\(T^i\)</td>
+<td class="l m b0 r0 l0 t0 lines">-</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(N\)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\(T^{ij} = - T^{ji}\)</td>
+<td class="l m b0 r0 l0 t0 lines">Anti-symmetric</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(\frac{1}{2}N (N-1)\)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\(T^{ij} = T^{ji}\)</td>
+<td class="l m b0 r0 l0 t0 lines">Symmetric</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(\frac{1}{2}N(N+1)\)</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l1 t0 lines">\(T^i_j\)</td>
+<td class="l m b1 r0 l0 t0 lines">Traceless (\(\sum_{i=1}^N T^i_i = 0\))</td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell">\(N^2-1\)</td>
+</tr>
+</table>
+<figcaption><span class="type">Table</span><span class="space"> </span><span class="codenumber">5.5.1<span class="period">.</span></span><span class="space"> </span>The first few tensor representations of \(SU(N)\)</figcaption></figure><p id="p-860">We note that the \(N\)-dimensional, \(\frac{1}{2}N (N-1)\)-dimensional and \(\frac{1}{2}N (N+1)\)-dimensional representations also have complex conjugate representations, corresponding to similar tensors but with lower indices. We also note that the representation given by the traceless tensor \(T^i_j\) is the adjoint representation of \(SU(N)\text{,}\) which is equivalent to its complex conjugate.</p></section><section class="subsection" id="subsection-83"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.5.3</span> <span class="title">Tensor representations of \(SU(2)\)</span>
+</h3>
+<p id="p-861">We already know the irreducible representations of \(SU(2)\text{,}\) since they are in one-to-one correspondence, through exponentiation, with the irreducible representations of its Lie algebra \(\mathfrak{su}(2)\text{.}\) We already constructed those using the highest weight construction, and obtained an infinite family indexed by a non-negative half-integer \(j\text{,}\) with dimensions \(2j+1\text{.}\) Let us see how those arise from the point of view of tensor representations.</p>
+<p id="p-862">Just as for \(SO(3)\text{,}\) it turns that \(SU(2)\) is very special. In the case of \(SO(3)\text{,}\) what was particular about it is that irreducible representations were all given by symmetric traceless tensors. In the case of \(SU(2)\text{,}\) it turns out that <em class="emphasis">all irreducible representations are constructed from symmetric tensors with only upper indices</em>. In other words, for \(SU(2)\text{,}\) we do not need tensors with lower indices. We will see in a second why.</p>
+<p id="p-863">So all irreducible representations of \(SU(2)\) correspond to fully symmetric tensors \(T^{i_1 \cdots i_n}\text{.}\) So we obtain an infinite family of irreducible representations, indexed by a non-negative integer \(n\text{.}\) What is the dimension of such a representation? Recall that the indices \(i_1\) to \(i_n\) can only take values \(1\) or \(2\text{,}\) since we are considering \(SU(2)\text{,}\) and its defining representation is two-dimensional. Thus the independent components of a fully symmetric tensor \(T^{i_1 \cdots i_n}\) are:</p>
+<div class="displaymath">
+\begin{equation*}
+T^{1 1 \cdots 1}, \qquad T^{2 1 \cdots 1}, \qquad T^{2 2 1 \cdots 1}, \qquad \ldots \qquad T^{2 2 \cdots 2}.
+\end{equation*}
+</div>
+<p data-braille="continuation">There are exactly \(n+1\) of them. So we obtain an infinite family of irreducible representations indexed by a non-negative integer \(n\) with dimensions \(n+1\text{.}\) This is exactly what we obtained before with the highest weight construction, if we let \(n= 2 j\) with \(j\) a half-integer. Great!</p>
+<p id="p-864">But why is it that we only have to consider tensors with upper indices for \(SU(2)\text{?}\) Concretely, this means that we are only considering tensor products of the defining representation \(\mathbf{2}\) with itself: we do not consider tensor products with its complex conjugate \(\overline{\mathbf{2}}\text{.}\) Why?</p>
+<p id="p-865">Well, let us look at the defining representation \(\mathbf{2}\) more closely. Recall that it is given by the Pauli matrices <a class="xref" data-knowl="./knowl/equation-pauli.html" title="Equation 4.4.1">(4.4.1)</a>:</p>
+<div class="displaymath">
+\begin{equation*}
+T_1 = \frac{1}{2} \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix},\qquad
+T_2 = \frac{1}{2} \begin{pmatrix} 0 \amp -i \\ i \amp 0 \end{pmatrix},\qquad
+T_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.
+\end{equation*}
+</div>
+<p data-braille="continuation">The question is: is the group representation obtained by exponentiating the Pauli matrices complex, real, or pseudo-real (see <a href="section-real-complex.html" class="internal" title="Section 2.12: Real, pseudoreal and complex representations">Section 2.12</a>)? If it was real or pseudo-real, this would mean that it is equivalent to its complex conjugate representation, which would justify only looking at tensor products of \(\mathbf{2}\) with itself (since \(\overline{\mathbf{2}}\) would be equivalent to \(\mathbf{2}\)).</p>
+<article class="lemma theorem-like" id="lemma-su2-pseudoreal"><h6 class="heading">
+<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">5.5.2</span><span class="period">.</span><span class="space"> </span><span class="title">The defining representation of \(SU(2)\) is pseudo-real.</span>
+</h6>
+<p id="p-866">The defining, two-dimensional, representation of \(SU(2)\) is pseudo-real.</p></article><article class="hiddenproof" id="proof-40"><a data-knowl="" class="id-ref original" data-refid="hk-proof-40"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-40"><article class="hiddenproof"><p id="p-867">Recall that a representation is real or pseudo-real if it is equivalent to its complex conjugate representation. That is, there exists an invertible matrix \(S\) such that</p>
+<div class="displaymath">
+\begin{equation*}
+T(g)^* = S T(g) S^{-1}
+\end{equation*}
+</div>
+<p data-braille="continuation">for all \(g \in SU(2)\text{.}\) It is real if \(S\) is symmetric, and pseudo-real if \(S\) is anti-symmetric.</p>
+<p id="p-868">The defining representation of \(SU(2)\) is obtained by exponentiating a general real linear combination of Pauli matrices:</p>
+<div class="displaymath">
+\begin{equation*}
+T(g) = \exp(i \sum_{k=1}^3 \theta_k T_k ).
+\end{equation*}
+</div>
+<p data-braille="continuation">Then its complex conjugate is:</p>
+<div class="displaymath">
+\begin{equation*}
+T(g)^* = \exp(- i \sum_{k=1}^3 \theta_k T_k^* ).
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus,</p>
+<div class="displaymath">
+\begin{equation*}
+T(g)^* = S T(g) S^{-1}
+\end{equation*}
+</div>
+<p data-braille="continuation">for some \(S\) if and only if</p>
+<div class="displaymath">
+\begin{equation*}
+T_k^* = - S T_k S^{-1}
+\end{equation*}
+</div>
+<p data-braille="continuation">for the Pauli matrices \(T_k\text{,}\) \(k=1,2,3\text{.}\)</p>
+<p id="p-869">One can check using matrix multiplication that Pauli matrices satisfy the property that</p>
+<div class="displaymath">
+\begin{equation*}
+T_i T_j = - T_j T_i \qquad \text{for } i \neq j, \qquad T_i^2 = I.
+\end{equation*}
+</div>
+<p data-braille="continuation">Since \(T_1\) and \(T_3\) are real-valued, it thus follows that</p>
+<div class="displaymath">
+\begin{equation*}
+T_2 T_1^* T_2 = T_2 T_1 T_2 = - T_1, \qquad T_2 T_3^* T_2 = T_2 T_3 T_2 = - T_3.
+\end{equation*}
+</div>
+<p data-braille="continuation">As for \(T_2\text{,}\) we see that \(T_2^* = - T_2\text{,}\) and thus</p>
+<div class="displaymath">
+\begin{equation*}
+T_2 T_2^* T_2 = - T_2 T_2 T_2 = - T_2.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus, if we set \(S=T_2\text{,}\) and hence \(S^{-1} = T_2\text{,}\) we get that \(T_k^* = - S T_k S^{-1},\) as required. Finally, since \(T_2\) is anti-symmetric, we conclude that the defining representation of \(SU(2)\) is pseudo-real.</p></article></div>
+<p id="p-870">This is the key property that makes \(SU(2)\) special. Since its defining representation is pseudo-real, that is, \(\mathbf{2} \cong \overline{\mathbf{2}},\) we do not need to consider tensor products involving both \(\mathbf{2}\) and \(\overline{\mathbf{2}}\text{,}\) since</p>
+<div class="displaymath">
+\begin{equation*}
+\mathbf{2} \otimes \cdots \otimes \mathbf{2} \otimes \overline{\mathbf{2}} \otimes \cdots \otimes \overline{\mathbf{2}} \cong \mathbf{2} \otimes \cdots \otimes \mathbf{2}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Concretely, what this means is that we only need to consider tensors with upper indices for \(SU(2)\text{.}\)</p>
+<p id="p-871">Note that this is certainly not true for \(SU(N)\) in general though. The defining representation is pseudo-real only for \(SU(2)\text{.}\) For \(N&gt;2\text{,}\) the defining representation is complex.</p></section><section class="subsection" id="subsection-84"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.5.4</span> <span class="title">Tensor representations of \(SU(3)\)</span>
+</h3>
+<p id="p-872">Let us now look at \(SU(3)\text{.}\) In this case, the defining representation \(\mathbf{3}\) is complex, and we need to consider general tensor products \(\mathbf{3} \otimes \cdots \mathbf{3} \otimes \overline{\mathbf{3}} \otimes \cdots \otimes \overline{\mathbf{3}}.\)</p>
+<p id="p-873">For \(SU(3)\text{,}\) the statement is that <em class="emphasis">all irreducible representations are given by traceless tensors that are fully symmetric upstairs an downstairs individually</em>. That is, tensors of the form \(T^{i_1 \cdots i_p}_{k_1 \cdots k_q}\) that are traceless and fully symmetric under permutations of the \(i_a\) and the \(k_b\) separately.</p>
+<p id="p-874">Thus we conclude that irreducible representations of \(SU(3)\) are indexed by two non-negative integers \((p,q)\text{,}\) corresponding to the number of upper and lower indices respectively. What is the dimension of such a representation?</p>
+<article class="lemma theorem-like" id="lemma-19"><h6 class="heading">
+<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">5.5.3</span><span class="period">.</span><span class="space"> </span><span class="title">Dimension of irreducible representations of \(SU(3)\).</span>
+</h6>
+<p id="p-875">A traceless tensor \(T^{i_1 \cdots i_p}_{k_1 \cdots k_q}\) that is fully symmetric under permutations of the \(i_a\) and the \(k_b\) separately has</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{1}{2}(p+1)(q+1)(p+q+2)
+\end{equation*}
+</div>
+<p data-braille="continuation">independent components. Thus, the dimension of the \((p,q)\) irreducible representation of \(SU(3)\) is \(\frac{1}{2}(p+1)(q+1)(p+q+2)\text{.}\)</p></article><article class="hiddenproof" id="proof-41"><a data-knowl="" class="id-ref original" data-refid="hk-proof-41"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-41"><article class="hiddenproof"><p id="p-876">A tensor \(T^{i_1 \cdots i_p}_{k_1 \cdots k_q}\) that is fully symmetric under permutations of the \(i_a\) and the \(k_b\) separately has</p>
+<div class="displaymath">
+\begin{equation}
+\left( \frac{1}{2}(p+1)(p+2) \right) \left( \frac{1}{2}(q+1)(q+2) \right)\label{equation-number-fully}\tag{5.5.2}
+\end{equation}
+</div>
+<p data-braille="continuation">independent components. We then need to impose the tracelessness condition, which will impose a number of constraints. Let us count the number of constraints, which are independent, and then substract this number from the number of above to get the number of independent components of a traceless tensor that is fully symmetric upstairs and downstairs.</p>
+<p id="p-877">To impose that a tensor is traceless, we need to sum over one upper and one lower index. We can choose any of those, since the tensor is fully symmetric upstairs and downstairs. Thus we need to impose the conditions</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^3 T^{a i_2 \cdots i_p}_{a k_2 \cdots k_p} = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">How many constraints does this give? Well, the indices \(i_2, \ldots, i_p\) and \(k_2,\ldots, k_p\) can take any values here. So the number of constraints is the number of independent components of a tensor with \(p-1\) upper indices and \(q-1\) lower indices that is fully symmetric upstairs and downstairs. By <a class="xref" data-knowl="./knowl/equation-number-fully.html" title="Equation 5.5.2">(5.5.2)</a>, this is</p>
+<div class="displaymath">
+\begin{equation}
+\left( \frac{1}{2}(p)(p+1) \right) \left( \frac{1}{2}(q)(q+1) \right).\label{equation-number-constraints}\tag{5.5.3}
+\end{equation}
+</div>
+<p id="p-878">Therefore, the number of independent components of a traceless tensor \(T^{i_1 \cdots i_p}_{k_1 \cdots k_q}\) that is fully symmetric under permutations of the \(i_a\) and the \(k_b\) separately is <a class="xref" data-knowl="./knowl/equation-number-fully.html" title="Equation 5.5.2">(5.5.2)</a> minus <a class="xref" data-knowl="./knowl/equation-number-constraints.html" title="Equation 5.5.3">(5.5.3)</a>, that is,</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{1}{4} (p+1)(p+2)(q+1)(q+2) - \frac{1}{4} p (p+1)q(q+1) = \frac{1}{2}(p+1)(q+1)(p+q+2).
+\end{equation*}
+</div></article></div>
+<p id="p-879">To end this section, let us list the first few irreducible representations of \(SU(3)\) in terms of the integers \((p,q)\text{.}\) We write the representation in terms of dimension, and give its name when appropriate.</p>
+<figure class="table figure-like" id="table-8"><table>
+<tr>
+<td class="l m b1 r0 l1 t1 lines">\((p,q)\)</td>
+<td class="l m b1 r1 l0 t1 lines" data-braille="last-cell">Representation (name)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\((0,0)\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(\mathbf{1}\) (trivial)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\((1,0)\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(\mathbf{3}\) (fundamental)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\((0,1)\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(\overline{\mathbf{3}}\) (anti-fundamental)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\((2,0)\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(\mathbf{6}\)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\((0,2)\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(\overline{\mathbf{6}}\)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\((1,1)\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(\mathbf{8}\) (adjoint)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\((3,0)\)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\(\mathbf{10}\)</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l1 t0 lines">\((0,3)\)</td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell">\(\overline{\mathbf{10}}\)</td>
+</tr>
+</table>
+<figcaption><span class="type">Table</span><span class="space"> </span><span class="codenumber">5.5.4<span class="period">.</span></span><span class="space"> </span>The first few irreducible representations of \(SU(3)\)</figcaption></figure><p id="p-880">In fact, there is an interesting story here. In the early 1960s, nine short-lived baryonic particles had been observed. They all shared similar properties and masses. So it was believes that those should live some irreducible representation of the symmetry group of the theory. Using the fact that 8 spin 0 mesons and 8 spin 1/2 baryons, Gell-Mann proposed that the symmetry group of the strong force should be \(SU(3)\text{,}\) and that those came in the adjoint representation of \(SU(3)\text{.}\) Then, since there is no \(9\)-dimensional irreducible representation for \(SU(3)\text{,}\) he made the striking prediction that there should be a 10th short-lived baryonic particle with similar properties and masses as the nine other ones, so that they transformed in the \(10\)-dimensional irreducible representations of \(SU(3)\text{.}\) The missing particle was soon found. Gell-Mann's prediction is a remarkable achivement of representation theory in particle physics!</p></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:53-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Coupled harmonic oscillators</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-quantum-mechanics.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-applications.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-lagrangian.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-quantum-mechanics.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-applications.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-lagrangian.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic" class="active">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-coupled-harmonic"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">3.3</span> <span class="title">Coupled harmonic oscillators</span>
+</h2>
+<a href="section-coupled-harmonic.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-26"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-38"><p id="p-555">You should be able to:</p></div>
+<ul class="disc"><li id="li-88">Determine the form of the normal modes of a system of masses tied by springs with particular symmetries using representation theory.</li></ul></article><section class="introduction" id="introduction-39"><p id="p-556">In the previous section we argued that quantum mechanics was somewhat easier than classical mechanics, because Schrodinger equation is linear, and hence representation theory naturally plays a role. But there is one particular context in classical mechanics where the equation of motion is linear: it is the case of a system of coupled harmonic oscillators. As Michael Peskin, a famous physicist, said: “Physics is that subset of human experience which can be reduced to coupled harmonic oscillators.” The dynamics of systems of coupled harmonic oscillators is crucial in physics, and in fact forms the basis of much of quantum mechanics and quantum field theory.</p>
+<p id="p-557">In classical mechanics, one can think of a system of coupled harmonic oscillators as a system of masses connected by springs. But in fact what we will do in this section applies more generally to study oscillations of any physical system about a stable equilibrium point, as you may have studied in your classical mechanics course.</p>
+<p id="p-558">Going back to the spring-mass system, the system is governed by Hooke's law, which says that the force on the mass by the spring is proportional to its displacement from equilibrium. For instance, if we consider the very simple system of a mass moving in one dimension, and attached by a spring to a fixed wall, then the equation of motion would be</p>
+<div class="displaymath">
+\begin{equation*}
+m \frac{d^2}{dt^2} x = - k x,
+\end{equation*}
+</div>
+<p data-braille="continuation">where \(m\) is the mass, \(k\) is Hooke's constant, and \(x\) is the displacement of the mass from its equilibrium position. The goal of classical mechanics is to solve the equation of motion to find the displacement \(x\) as a function of time. In this case, we see that the equation of motion is linear. We know that the general solution will take the form \(x(t) = C \cos(\omega t + \delta)\text{,}\) with \(\omega = \sqrt{k/m}\text{.}\)</p>
+<p id="p-559">For a more general system of \(N\) masses moving in \(D\) dimensions, each mass can move in \(D\) independent directions, and hence the displacement of the whole system is given by \(N\) \(D\)-dimensional displacement vectors. All-in-all, this can be packaged in a \(N D\)-dimensional real vector, which we call \(\vec{\eta}(t)\text{.}\) The equation of motions will look like (in vector form):</p>
+<div class="displaymath">
+\begin{equation}
+\frac{d^2}{dt^2} \vec{\eta} = - H \vec{\eta},\label{equation-coupled-harmonic}\tag{3.3.1}
+\end{equation}
+</div>
+<p data-braille="continuation">for some \(N D \times N D\) matrix of coefficients \(H\text{.}\) The key point here is that the equation is still linear. But given a particular spring-mass system, the precise form of the matrix \(H\) may be mess, and in fact not so easy to write down. The goal of this section will be to extract a lot of information about the motion of the system without ever having to write down \(H\) explicitly. As you could guess, what we will use is simply the symmetries of the system, and representation theory.</p></section><section class="subsection" id="subsection-50"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.3.1</span> <span class="title">Normal modes</span>
+</h3>
+<p id="p-560">To analyze the behaviour of spring-mass systems in more than one dimension, one needs to understand the concept of <em class="alert">normal modes</em> of the system.</p>
+<article class="definition definition-like" id="definition-41"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">3.3.1</span><span class="period">.</span><span class="space"> </span><span class="title">Normal modes.</span>
+</h6>
+<p id="p-561">We say that a system is in a <em class="alert">normal mode</em> if all its parts are oscillating with the same frequency.</p></article><p id="p-562">Let us go back to <a class="xref" data-knowl="./knowl/equation-coupled-harmonic.html" title="Equation 3.3.1">(3.3.1)</a>. To solve this equation, we will assume that normal modes exist, and see what they look like. We take the ansatz</p>
+<div class="displaymath">
+\begin{equation*}
+\vec{\eta}(t) = \vec{a} \cos(\omega t + \delta),
+\end{equation*}
+</div>
+<p data-braille="continuation">for some positive constant \(\omega\) and a vector of coefficients \(\vec{a}\) (for the case \(\omega=0\text{,}\) we would take the ansatz \(\vec{\eta}(t) = \vec{a} t + \vec{b}\)). Plugging back in <a class="xref" data-knowl="./knowl/equation-coupled-harmonic.html" title="Equation 3.3.1">(3.3.1)</a>, we obtain the equation</p>
+<div class="displaymath">
+\begin{equation*}
+H \vec{a} = \omega^2 \vec{a},
+\end{equation*}
+</div>
+<p data-braille="continuation">which is nothing but an eigenvalue problem for the \(N D \times N D\) matrix of coefficients \(H\text{!}\)</p>
+<p id="p-563">In other words, what we have found is that the normal modes are given by eigenvectors of \(H\text{,}\) with oscillating frequency given by the square root of their eigenvalues. Because the equations of motion are linear, we can conclude that the general motion of the system will be given by a linear combination (superposition) of these \(N D\) normal modes.</p>
+<p id="p-564">A few things to note: for the motion to be oscillatory, all eigenvalues of \(H\) must be non-negative (otherwise we would have an unstable equilibrium point). For a normal mode with positive \(\omega\text{,}\) all masses are oscillating with the same frequency \(\omega\text{.}\) For a normal mode with a zero eigenvalue, the corresponding motion is uniform translation of all masses.</p>
+<p id="p-565">The upshot of this discussion is that to understand the motion of the system, we need to find its normal modes, and to find its normal modes, we need to find the eigenvectors of the \(N D \times N D\) matrix \(H\text{.}\) This is where representation theory comes into play!</p></section><section class="subsection" id="subsection-51"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.3.2</span> <span class="title">Representation theory to the rescue</span>
+</h3>
+<p id="p-566">Our goal is now to find the eigenvectors and eigenvalues of \(H\text{.}\) As mentioned previously, for large systems of masses, \(H\) may be a mess. Can we get information about the normal modes without writing \(H\) explicitly?</p>
+<p id="p-567">The idea is to use symmetries of the system. We consider the group \(G\) of symmetries that leave the system invariant. Concretely, this means that it leaves \(H\) invariant. As before, this means that \(G\) acts on the space of solutions as an \(N D\)-dimensional representation that commutes with \(H\text{.}\) This representation is in general reducible, but one can choose a basis for the space of states such that it decomposes as a direct sum of irreducible representations. By Schur's lemma, then we know that in this basis, the matrix \(H\) becomes diagonal. Thus the basis vectors are eigenvectors of \(H\text{.}\) Moreover, the space of states also decomposes as a direct sum of subspaces that transform according to the irreducible representations in the decomposition, and any two states in the same subspace share the same eigenvalue.</p>
+<p id="p-568">So given a particular spring-mass system, to understand the different normal modes, or eigenstates of the system, one proceeds as follows:</p>
+<ul class="disc">
+<li id="li-89">We find the symmetry group \(G\) of the system, and how it acts on the space of states as an \(N D\)-dimensional (reducible) representation (in fact we only need its characters).</li>
+<li id="li-90">We use <a class="xref" data-knowl="./knowl/theorem-decomposition.html" title="Theorem 2.9.2: The decomposition theorem">Theorem 2.9.2</a> to calculate how it decomposes as a direct sum of irreducible representations.</li>
+<li id="li-91">We know that in this basis, the matrix \(H\) becomes diagonal, with eigenvalues appearing with degeneracy equal to the dimension of the corresponding irreducible representation. The different eigenvalues give us the possible different normal modes of the system.</li>
+<li id="li-92">We use physical insight or further calculations to determine what these normal modes are.</li>
+</ul></section><section class="subsection" id="subsection-52"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.3.3</span> <span class="title">Examples</span>
+</h3>
+<p id="p-569">In this section we consider two examples. The first one is very simple, and is studied simply to set the stage; the second one is more involved.</p>
+<article class="example example-like" id="example-62"><a data-knowl="" class="id-ref original" data-refid="hk-example-62"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">3.3.2</span><span class="period">.</span><span class="space"> </span><span class="title">Two masses connected by a spring in one dimension.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-62"><article class="example example-like"><p id="p-570">We start with the simple example of two masses connected by a spring and restricted to move in one dimension. We want to understand the normal modes of the system. In this case we can do everything explicitly, so let us start by doing that. But the goal of this example is to show how representation theory can be used to gain information on the system without solving explicitly.</p>
+<p id="p-571">Let \(\eta_1(t)\) and \(\eta_2(t)\) be the displacements of the two masses. The equations of motion are (setting the constants \(m_1=m_2=k=1\) for simplicity):</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{d^2}{dt^2} \eta_1 = -(\eta_1-\eta_2), \qquad \frac{d^2}{dt^2}\eta_2 = -(\eta_2-\eta_1).
+\end{equation*}
+</div>
+<p data-braille="continuation">In matrix form, those reads:</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{d^2}{dt^2} \vec{\eta} = - \begin{pmatrix} 1 \amp -1 \\ -1 \amp 1 \end{pmatrix} \vec{\eta}.
+\end{equation*}
+</div>
+<p data-braille="continuation">We could of course solve this equation explicitly here. But let us use representation theory instead. To get the normal modes we want to find eigenvectors for the matrix</p>
+<div class="displaymath">
+\begin{equation}
+H = \begin{pmatrix} 1 \amp -1 \\ -1 \amp 1 \end{pmatrix}.\label{equation-H}\tag{3.3.2}
+\end{equation}
+</div>
+<p data-braille="continuation">We want to do so using symmetries of the system.</p>
+<p id="p-572">The symmetry group \(G\) here is rather simple. It has two elements: the identity, and the exchange of the two masses. Thus \(G \cong \mathbb{Z}_2\text{.}\) It acts on the two-dimensional space of states in a two-dimensional representation \(T\text{.}\) We can write down the two-dimensional representation explicitly (we will do that below for completeness), but to find its decomposition in terms of irreducible representations we only need its characters. The identity element has character \(\chi(e) = 2\text{,}\) while the non-trivial element does not leave any mass fixed, hence it must have character \(\chi(a) = 0\text{.}\) For completeness, the two-dimensional representation is given by the matrices:</p>
+<div class="displaymath">
+\begin{equation*}
+T(e) = \begin{pmatrix} 1 \amp 0 \\ 0 \amp 1 \end{pmatrix}, \qquad T(a) = \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix}.
+\end{equation*}
+</div>
+<p id="p-573">Now let us decompose \(T\) as a direct sum of irreducible representations. Using the character table for \(\mathbb{Z}_2\text{,}\) and the decomposition theorem <a class="xref" data-knowl="./knowl/theorem-decomposition.html" title="Theorem 2.9.2: The decomposition theorem">Theorem 2.9.2</a>, we can find the decomposition of \(T\text{.}\) If we denote by \(T^{(1)}\) the trivial representation, and \(T^{(2)}\) the parity representation (the other irreducible representation of \(\mathbb{Z}_2\)), then we can write \(T = m_1 T^{(1)} \oplus m_2 T^{(2)}\text{.}\) From <a class="xref" data-knowl="./knowl/theorem-decomposition.html" title="Theorem 2.9.2: The decomposition theorem">Theorem 2.9.2</a>, we find the coefficients to be:</p>
+<div class="displaymath">
+\begin{gather*}
+m_1 = \frac{1}{2} ( (2)(1) + (0)(1) ) = 1,\\
+m_2 = \frac{1}{2} ( (2)(1) + (0)(-1) ) = 1.
+\end{gather*}
+</div>
+<p data-braille="continuation">Thus \(T = T^{(1)} \oplus T^{(2)}\text{.}\) In this basis the representation is given by diagonal matrices.</p>
+<p id="p-574">By Schur's lemma, we know that in this basis \(H\) is also diagonal, i.e. the basis vectors are eigenvectors of \(H\text{,}\) and hence give normal modes of the system. The eigenvalues here are non-degenerate since the irreducible representations are one-dimensional. We do not know from symmetry alone however what the diagonal entries of \(H\) should be; those correspond to the eigenvalues (of frequencies of the normal modes).</p>
+<p id="p-575">But since here we know the specific form of \(H\) (see <a class="xref" data-knowl="./knowl/equation-H.html" title="Equation 3.3.2">(3.3.2)</a>), and see that the trace is 2 and the determinant is 0, the diagonal form of \(H\text{,}\) must be</p>
+<div class="displaymath">
+\begin{equation*}
+H = \begin{pmatrix} 0 \amp 0 \\ 0 \amp 2 \end{pmatrix}.
+\end{equation*}
+</div>
+<p data-braille="continuation">So there is one normal mode with zero frequency, and one normal mode with a non-zero frequency. It is easy to identify these normal modes physically. The first mode corresponds to linear translation of the whole system (the spring is not stretched at all). The second mode corresponds to the masses oscillating with the same frequency in opposite directions (the “breathing mode”).</p>
+<p id="p-576">Of course this example was rather trivial. We could have solved the equations of motion explicitly. But in more complicated systems, \(H\) may be difficult to write down, and studying symmetries provides valuable information on the normal modes of the system without having to solve any equation of motion.</p></article></div>
+<article class="example example-like" id="example-63"><a data-knowl="" class="id-ref original" data-refid="hk-example-63"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">3.3.3</span><span class="period">.</span><span class="space"> </span><span class="title">The triangular molecule.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-63"><article class="example example-like"><p id="p-577">We now consider the more interesting example of 3 masses in two dimensions connected by three springs in the form of an equilateral triangle. Each mass has two displacement coordinates (horizontal and vertical directions), and hence the displacement vector is \(3 \times 2 = 6\)-dimensional.</p>
+<p id="p-578">Writing down the matrix \(H\) for this system would be pretty annoying. So let us not do that. We will use symmetry instead to gain information on the normal modes of the system.</p>
+<p id="p-579">The symmetry group here is the dihedral group \(D_3\) which is isomorphic to the symmetric group \(S_3\text{.}\) It acts on the space of states in the form of a \(6\)-dimensional representation \(T\text{.}\) We will not write down the representation explicitly, but simply deduce its characters on the three conjugacy classes of \(S_3\text{.}\) We will use the notation in <a href="section-example-S3.html" class="internal" title="Section 2.10: An example: \(S_3\)">Section 2.10</a>.</p>
+<p id="p-580">In the conjugacy class \(C_1\) containing the identity element, the character of \(T\) is \(\chi_1 = 6\text{.}\) In the conjugacy class \(C_2\) corresponding to the transpositions, the action should leave one mass fixed, and hence its two displacement coordinates invariant. Therefore, the character must be \(\chi_2 = 2\text{.}\) For the class \(C_3\) corresponding to the cyclic permutations, nothing is left invariant, and hence \(\chi_3 = 0\text{.}\)</p>
+<p id="p-581">From this we can get the decomposition of \(T\text{.}\) Using <a class="xref" data-knowl="./knowl/theorem-decomposition.html" title="Theorem 2.9.2: The decomposition theorem">Theorem 2.9.2</a> and the character table <a class="xref" data-knowl="./knowl/table-character-S3.html" title="Table 2.10.2">Table 2.10.2</a> (with the notation that \(T^{(1)}\) is the trivial irrep, \(T^{(2)}\) is the parity one-dimensional irrep, and \(T^{(3)}\) is the two-dimensional irrep) we get the coefficients:</p>
+<div class="displaymath">
+\begin{gather*}
+m_1 = \frac{1}{6} ( 1 (6)(1) + 3 (2)(1) + 2 (0)(1) ) = 2,\\
+m_2 = \frac{1}{6} ( 1 (6)(1) + 3 (2)(-1) + 2 (0) (1) ) = 0,\\
+m_3 = \frac{1}{6} ( 1 (6)(2) + 3 (2)(0) + 2 (0)(-1) ) = 2.
+\end{gather*}
+</div>
+<p data-braille="continuation">Thus \(T = T^{(1)} \oplus T^{(1)} \oplus T^{(3)} \oplus T^{(3)}\text{.}\) So in this basis the matrix \(H\) takes the diagonal form:</p>
+<div class="displaymath">
+\begin{equation*}
+H = \text{diag}(\omega_1, \omega_2, \omega_3, \omega_3, \omega_4, \omega_4),
+\end{equation*}
+</div>
+<p data-braille="continuation">for some eigenvalues \(\omega_1, \omega_2, \omega_3, \omega_4\text{.}\) Thus there should be four types of normal modes, two of which would have a two-dimensional eigenspace. At least that's what we get from symmetry; there could be additional accidental degeneracies (i.e. some of the \(\omega_i\) could be identical).</p>
+<p id="p-582">In fact one can identify the zero modes physically. Two of them correspond to horizontal and vertical translations of the whole system; those have zero frequency. This corresponds to one of the two-dimensional irreps. There is in fact an accidental degeneracy here; there is another mode with zero frequency, corresponding to cyclic rotation of the whole system. This corresponds to one of the one-dimensional irreps. So there are three zero modes for this system.</p>
+<p id="p-583">We still have one one-dimensonal irrep and one two-dimensional irrep. There is one “breathing mode”, where all masses oscillate inwards and outwards simultaneously. This corresponds to the remaining one-dimensional irrep. The two other normal modes are not so easy to guess, but one could calculate the eigenvectors from linear algebra, since they should be orthogonal to the four eigenvectors that we have already determined, and then see how they act on the three masses. See for instance Section III.2 in Zee's book.</p></article></div></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

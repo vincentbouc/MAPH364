@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<pretext xmlns:xi="http://www.w3.org/2001/XInclude">
+    
+    <docinfo>
+        <macros>
+            \DeclareMathOperator{\Tr}{Tr}
+        </macros>
+    </docinfo>
+    
+    <book xml:id="notes">
+    	<title>MA PH 464 - Group Theory in Physics</title>
+    	<subtitle>Lecture Notes</subtitle>
+    	
+    	<xi:include href="MAPH364_front_matter.xml" />
+        
+        <xi:include href="MAPH364_basic_groups.xml" />
+        
+        <xi:include href="MAPH364_representation_theory.xml" />
+        
+        <xi:include href="MAPH364_applications.xml"/>
+        
+        <xi:include href="MAPH364_Lie_groups.xml"/>
+        
+        <xi:include href="MAPH364_Lie_representations.xml"/>
+
+    </book>
+</pretext>

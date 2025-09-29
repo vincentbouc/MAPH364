@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:56-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<h6 class="heading"><span class="type">Paragraph</span></h6>
+<p>Let us first work out an example. Consider the spin-\(1/2\) representation of \(\mathfrak{su}(2)\text{,}\) with \(j=1/2\text{.}\) The representation is given by the Pauli matrices <a class="xref" data-knowl="./knowl/equation-pauli.html" title="Equation 4.4.1">(4.4.1)</a>, reproduced here for convenience:</p>
+<div class="displaymath">
+\begin{equation*}
+T_1 = \frac{1}{2} \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix},\qquad
+T_2 = \frac{1}{2} \begin{pmatrix} 0 \amp -i \\ i \amp 0 \end{pmatrix},\qquad
+T_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Now consider two elements of the Lie algebra given by \(\theta_1 T_3\) and \(\theta_2 T_3\) for some \(\theta_1, \theta_2 \in \mathbb{R}\text{.}\) By exponentiation, these give rise to matrices</p>
+<div class="displaymath">
+\begin{equation*}
+R(\theta_1) = e^{i \theta_1 T_3}, \qquad R(\theta_2) = e^{i \theta_2 T_3}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Since exponentiating a diagonal matrix means exponentiating the diagonal components, we get:</p>
+<div class="displaymath">
+\begin{equation*}
+R(\theta_1) = \begin{pmatrix} e^{i \theta_1 /2} \amp 0 \\ 0 \amp e^{-i\theta_1 /2} \end{pmatrix}, \qquad R(\theta_2) = \begin{pmatrix} e^{i \theta_2 /2} \amp 0 \\ 0 \amp e^{-i\theta_2 /2} \end{pmatrix}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Now suppose that \(\theta_1 + \theta_2 = 2 \pi\text{.}\) Then we get:</p>
+<div class="displaymath">
+\begin{align*}
+R(\theta_1)R(\theta_2) =\amp \begin{pmatrix} e^{i (\theta_1 + \theta_2)/2} \amp 0 \\ 0 \amp e^{-i (\theta_1 + \theta_2)/2} \end{pmatrix} \\
+=\amp - \begin{pmatrix} 1 \amp 0 \\ 0 \amp 1 \end{pmatrix}\\
+=\amp - I,
+\end{align*}
+</div>
+<p data-braille="continuation">where \(I\) is the \(2 \times 2\) identity matrix. But in \(SO(3)\text{,}\) rotating about an axis by \(2 \pi\) should be the identity transformation, not minus the identity transformation! Thus we conclude that this representation does not quite preserve the group structure: it preserves it only up to sign. That is, it is a spin representation of \(SO(3)\text{!}\)</p>
+<span class="incontext"><a href="section-projective-spin.html#p-840">in-context</a></span>
+</body>
+</html>

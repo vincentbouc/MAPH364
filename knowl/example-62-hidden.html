@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:55-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body><article class="example example-like"><p>We start with the simple example of two masses connected by a spring and restricted to move in one dimension. We want to understand the normal modes of the system. In this case we can do everything explicitly, so let us start by doing that. But the goal of this example is to show how representation theory can be used to gain information on the system without solving explicitly.</p>
+<p>Let \(\eta_1(t)\) and \(\eta_2(t)\) be the displacements of the two masses. The equations of motion are (setting the constants \(m_1=m_2=k=1\) for simplicity):</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{d^2}{dt^2} \eta_1 = -(\eta_1-\eta_2), \qquad \frac{d^2}{dt^2}\eta_2 = -(\eta_2-\eta_1).
+\end{equation*}
+</div>
+<p data-braille="continuation">In matrix form, those reads:</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{d^2}{dt^2} \vec{\eta} = - \begin{pmatrix} 1 \amp -1 \\ -1 \amp 1 \end{pmatrix} \vec{\eta}.
+\end{equation*}
+</div>
+<p data-braille="continuation">We could of course solve this equation explicitly here. But let us use representation theory instead. To get the normal modes we want to find eigenvectors for the matrix</p>
+<div class="displaymath">
+\begin{equation}
+H = \begin{pmatrix} 1 \amp -1 \\ -1 \amp 1 \end{pmatrix}.\tag{3.3.2}
+\end{equation}
+</div>
+<p data-braille="continuation">We want to do so using symmetries of the system.</p>
+<p>The symmetry group \(G\) here is rather simple. It has two elements: the identity, and the exchange of the two masses. Thus \(G \cong \mathbb{Z}_2\text{.}\) It acts on the two-dimensional space of states in a two-dimensional representation \(T\text{.}\) We can write down the two-dimensional representation explicitly (we will do that below for completeness), but to find its decomposition in terms of irreducible representations we only need its characters. The identity element has character \(\chi(e) = 2\text{,}\) while the non-trivial element does not leave any mass fixed, hence it must have character \(\chi(a) = 0\text{.}\) For completeness, the two-dimensional representation is given by the matrices:</p>
+<div class="displaymath">
+\begin{equation*}
+T(e) = \begin{pmatrix} 1 \amp 0 \\ 0 \amp 1 \end{pmatrix}, \qquad T(a) = \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix}.
+\end{equation*}
+</div>
+<p>Now let us decompose \(T\) as a direct sum of irreducible representations. Using the character table for \(\mathbb{Z}_2\text{,}\) and the decomposition theorem <a class="xref" data-knowl="./knowl/theorem-decomposition.html" title="Theorem 2.9.2: The decomposition theorem">Theorem 2.9.2</a>, we can find the decomposition of \(T\text{.}\) If we denote by \(T^{(1)}\) the trivial representation, and \(T^{(2)}\) the parity representation (the other irreducible representation of \(\mathbb{Z}_2\)), then we can write \(T = m_1 T^{(1)} \oplus m_2 T^{(2)}\text{.}\) From <a class="xref" data-knowl="./knowl/theorem-decomposition.html" title="Theorem 2.9.2: The decomposition theorem">Theorem 2.9.2</a>, we find the coefficients to be:</p>
+<div class="displaymath">
+\begin{gather*}
+m_1 = \frac{1}{2} ( (2)(1) + (0)(1) ) = 1,\\
+m_2 = \frac{1}{2} ( (2)(1) + (0)(-1) ) = 1.
+\end{gather*}
+</div>
+<p data-braille="continuation">Thus \(T = T^{(1)} \oplus T^{(2)}\text{.}\) In this basis the representation is given by diagonal matrices.</p>
+<p>By Schur's lemma, we know that in this basis \(H\) is also diagonal, i.e. the basis vectors are eigenvectors of \(H\text{,}\) and hence give normal modes of the system. The eigenvalues here are non-degenerate since the irreducible representations are one-dimensional. We do not know from symmetry alone however what the diagonal entries of \(H\) should be; those correspond to the eigenvalues (of frequencies of the normal modes).</p>
+<p>But since here we know the specific form of \(H\) (see <a class="xref" data-knowl="./knowl/equation-H.html" title="Equation 3.3.2">(3.3.2)</a>), and see that the trace is 2 and the determinant is 0, the diagonal form of \(H\text{,}\) must be</p>
+<div class="displaymath">
+\begin{equation*}
+H = \begin{pmatrix} 0 \amp 0 \\ 0 \amp 2 \end{pmatrix}.
+\end{equation*}
+</div>
+<p data-braille="continuation">So there is one normal mode with zero frequency, and one normal mode with a non-zero frequency. It is easy to identify these normal modes physically. The first mode corresponds to linear translation of the whole system (the spring is not stretched at all). The second mode corresponds to the masses oscillating with the same frequency in opposite directions (the “breathing mode”).</p>
+<p>Of course this example was rather trivial. We could have solved the equations of motion explicitly. But in more complicated systems, \(H\) may be difficult to write down, and studying symmetries provides valuable information on the normal modes of the system without having to solve any equation of motion.</p></article></body>
+</html>

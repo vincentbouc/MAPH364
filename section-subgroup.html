@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Subgroups</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-group.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-group.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-direct-product.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-group.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-group.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-direct-product.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup" class="active">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-subgroup"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">1.2</span> <span class="title">Subgroups</span>
+</h2>
+<a href="section-subgroup.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-2"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-2"><p id="p-29">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-17">Determine whether a subset of a group is a subgroup.</li>
+<li id="li-18">Construct the orthogonal and unitary groups as subgroups of the general linear groups.</li>
+<li id="li-19">Determine the centre of a group.</li>
+<li id="li-20">Determine the cyclic subgroup generated by an element of a group.</li>
+</ul></article><section class="subsection" id="subsection-3"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.2.1</span> <span class="title">Definition</span>
+</h3>
+<p id="p-30">The notion of a subgroup is rather obvious. But these are important in physics, for instance in the context of symmetry breaking. Suppose that a physical system is symmetric under a certain group of transformation. Then one could think of adding a perturbation to the system, for instance an extra term in the Lagrangian or Hamiltonian, that lowers the symmetry group to a subgroup of symmetries. This is captured by the concept of a subgroup.</p>
+<p id="p-31">The idea of subgroups is just like subspaces for vector spaces, which consist of subspaces that are vector spaces in their own right.</p>
+<article class="definition definition-like" id="definition-5"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.2.1</span><span class="period">.</span><span class="space"> </span><span class="title">Subgroups.</span>
+</h6>
+<p id="p-32">A subset \(H\) of a group \(G\) is a <dfn class="terminology">subgroup</dfn> if it is a group in its own right. We write \(H \subset G\text{.}\)</p></article><p id="p-33">Since \(H\) is a group in its own right, it follows that any subgroup of \(G\) contains the identity element \(e \in G\text{.}\) According to the definition, the group \(G\) is a subgroup of itself. Also, for any \(G\text{,}\) the subset \(\{e\}\) containing only the identity element is a subgroup, known as the <em class="emphasis">trivial subgroup</em>. Those two subgroups are rather boring; we call them <em class="emphasis">improper</em>. We are interested in studying <em class="emphasis">proper</em> subgroups.</p></section><section class="subsection" id="subsection-4"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.2.2</span> <span class="title">Examples</span>
+</h3>
+<p id="p-34">Some examples of subgroups:</p>
+<article class="example example-like" id="example-11"><a data-knowl="" class="id-ref original" data-refid="hk-example-11"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.2</span><span class="period">.</span><span class="space"> </span><span class="title">Rotations in 3D around a fixed axis.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-11"><article class="example example-like"><p id="p-35">Consider only rotations in three dimensions around a fixed axis. This gives a subgroup \(SO(2) \subset SO(3)\text{.}\)</p></article></div>
+<article class="example example-like" id="example-12"><a data-knowl="" class="id-ref original" data-refid="hk-example-12"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.3</span><span class="period">.</span><span class="space"> </span><span class="title">Permutations that leave some objects fixed.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-12"><article class="example example-like"><p id="p-36">Consider only permutations of \(n\) objects that leave \(n-m\) objects fixed. This gives a subgroup \(S_m \subset S_n\text{,}\) with \(m \lt n\text{.}\)</p></article></div>
+<article class="example example-like" id="example-13"><a data-knowl="" class="id-ref original" data-refid="hk-example-13"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.4</span><span class="period">.</span><span class="space"> </span><span class="title">The alternating group \(A_n\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-13"><article class="example example-like"><p id="p-37">We have not defined the parity of a permutation yet, but if we consider the subgroup of permutations that are even, we get the so-called <dfn class="terminology">alternating subgroup</dfn> \(A_n \subset S_n\text{.}\)</p></article></div>
+<article class="example example-like" id="example-14"><a data-knowl="" class="id-ref original" data-refid="hk-example-14"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.5</span><span class="period">.</span><span class="space"> </span><span class="title">Cyclic subgroup in \(\mathbb{Z}_n\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-14"><article class="example example-like"><p id="p-38">Consider the cyclic group \(\mathbb{Z}_n\text{,}\) represented as the \(n\)'th roots of unity under multiplication. Let \(m\) be an integer that divides \(n\text{.}\) Then there are a subset of \(n\)'th roots of unity that are also \(m\)'th roots of unity; those form the subgroup \(\mathbb{Z}_m \subset \mathbb{Z}_n\text{.}\) For instance, if we write \(\mathbb{Z}_4 = \{1, -i, -1, i\}\text{,}\) then we have a subgroup \(\mathbb{Z}_2 =\{1,-1 \} \subset \mathbb{Z}_4\text{.}\)</p></article></div>
+<article class="example example-like" id="example-15"><a data-knowl="" class="id-ref original" data-refid="hk-example-15"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.6</span><span class="period">.</span><span class="space"> </span><span class="title">Integers and reals.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-15"><article class="example example-like"><p id="p-39">The real numbers \(\mathbb{R}\) form a group under addition. If we restrict to the integers \(\mathbb{Z}\text{,}\) then we get a subgroup \(\mathbb{Z} \subset \mathbb{R}\) under addition.</p></article></div>
+<article class="example example-like" id="example-16"><a data-knowl="" class="id-ref original" data-refid="hk-example-16"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.7</span><span class="period">.</span><span class="space"> </span><span class="title">The subgroup \(m \mathbb{Z}\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-16"><article class="example example-like"><p id="p-40">The set of all multiples of a positive integer \(m\text{,}\) denoted by \(m \mathbb{Z}\text{,}\) is a subgroup of \(\mathbb{Z}\) with respect to addition. In fact, all subgroups of \(\mathbb{Z}\) are of this form.</p></article></div>
+<p id="p-41">We can in fact construct many subgroups of \(GL(n,\mathbb{R})\) and \(GL(n,\mathbb{C})\text{.}\) Recall that we can think of \(GL(n,\mathbb{R})\) and \(GL(n,\mathbb{C})\) either as groups of real and complex invertible matrices (respectively), or as groups of invertible linear transformations on \(\mathbb{R}^n\) and \(\mathbb{C}^n\text{.}\) We can construct subgroups by restricting to matrices of special types, or by looking at linear transformations that preserve special structures on \(\mathbb{R}^n\) or \(\mathbb{C}^n\text{.}\)</p>
+<article class="example example-like" id="example-17"><a data-knowl="" class="id-ref original" data-refid="hk-example-17"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.8</span><span class="period">.</span><span class="space"> </span><span class="title">The special linear groups.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-17"><article class="example example-like"><p id="p-42">Since \(SL(n, \mathbb{R})\) and \(SL(n,\mathbb{C})\) consist of \(n \times n\) matrices with determinant 1, they form subgroups of \(GL(,n\mathbb{R})\) and \(GL(n,\mathbb{C})\) respectively.</p></article></div>
+<article class="example example-like" id="example-18"><a data-knowl="" class="id-ref original" data-refid="hk-example-18"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.9</span><span class="period">.</span><span class="space"> </span><span class="title">The orthogonal group \(O(n)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-18"><article class="example example-like"><p id="p-43">We can start with \(GL(n,\mathbb{R})\text{,}\) and consider the subset of orthogonal matrices, which we denote by \(O(n)\text{.}\) Recall that a matrix \(M \in GL(n,\mathbb{R})\) is orthogonal if \(M^T M = I\text{.}\)</p>
+<p id="p-44">The subset \(O(n)\) is a subgroup of \(GL(n,\mathbb{R})\text{,}\) which we now check. First, the identity \(I \in O(n)\text{.}\) Second, if \(A,B \in O(n)\text{,}\) then \(A B \in O(n)\text{,}\) since \((A B)^T A B = B^T A^T A B = B^T B = I\text{.}\) Therefore the subset \(O(n)\) is closed under matrix multiplication. Finally, if \(A \in O(n)\text{,}\) then its inverse \(A^{-1}\) is also orthogonal, and hence in \(O(n)\text{.}\) Indeed, since \(A^{-1} = A^T\text{,}\) we have \((A^{-1})^T A^{-1} = (A^T)^T A^T = A A^T = I\text{.}\)</p>
+<p id="p-45">Orthogonal matrices also have a special interpretation in terms of linear transformations of \(\mathbb{R}^n\text{.}\) We want to look at linear transformations that preserve special structures on \(\mathbb{R}^n\text{.}\) In this case, we are interested in preserving the Euclidean scalar product on \(\mathbb{R}^n\text{.}\) Recall that given two column vectors \(u, v \in \mathbb{R}^n\text{,}\) the Euclidean scalar product is given by</p>
+<div class="displaymath">
+\begin{equation*}
+u^T v = u_1 v_1 + u_2 v_2 + \ldots + u_n v_n .
+\end{equation*}
+</div>
+<p data-braille="continuation">If we apply a linear transformation \(M: \mathbb{R}^n \to \mathbb{R}^n\text{,}\) to get new vectors \(u' = M u\) and \(v' = M v\text{,}\) then</p>
+<div class="displaymath">
+\begin{equation*}
+(u')^T v' = (M u)^T (M v) = u^T M^T M v.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus \((u')^T v' = u^T v \) for all \(u,v \in \mathbb{R}^n\) if and only if \(M^T M = I\text{.}\) In other words, \(M\) is orthogonal, i.e. in \(O(n)\text{.}\) Therefore, \(O(n)\) can be thought of as the subgroup of invertible linear transformations of \(\mathbb{R}^n\) that preserve the Euclidean scalar product.</p>
+<p id="p-46">These transformations preserve length and angle. Indeed, the length square of a vector \(u\) is \(|u|^2 = u^T u\text{,}\) thus if \(u' = M u\) with \(M\) orthogonal, then \(|u'|^2 = |u|^2\text{,}\) and the length is preserved. But then, since \(u^T v = |u| |v| \cos \theta\) with \(\theta\) the angle between the vectors \(u\) and \(v\text{,}\) it follows from \((u')^T v' = u^T v\) and the fact that \(|u'| = |u|\) and \(|v'| = |v|\) that \(\theta'= \theta\text{,}\) i.e. the angle between the vectors is also preserved.</p>
+<p id="p-47">But what transformations preserve length and angle? Rotations and reflections! So \(O(n)\) is the group generated by rotations and reflections in \(n\) dimensions.</p></article></div>
+<article class="example example-like" id="example-19"><a data-knowl="" class="id-ref original" data-refid="hk-example-19"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.10</span><span class="period">.</span><span class="space"> </span><span class="title">The special orthogonal group \(SO(n)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-19"><article class="example example-like"><p id="p-48">Consider \(n \times n\) orthogonal matrices \(M\text{.}\) Then \(M^T M = I\text{,}\) and \(\det(M^T M) = \det(M)^2 = \det(I) = 1\text{,}\) and hence \(\det(M) = \pm 1\text{.}\) It is easy to convince yourself that rotations correspond to the subgroup of transformations with \(\det(M) = 1\) (which is the component of \(O(n)\) that is connected to the identity). We call this subgroup the <dfn class="terminology">special orthogonal group</dfn> \(SO(n) \subset GL(n,\mathbb{R})\text{.}\) This is the group of rotations in \(n\) dimensions.</p></article></div>
+<article class="exercise exercise-like" id="exercise-2"><a data-knowl="" class="id-ref original" data-refid="hk-exercise-2"><h6 class="heading">
+<span class="type">Checkpoint</span><span class="space"> </span><span class="codenumber">1.2.11</span><span class="period">.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-exercise-2"><article class="exercise exercise-like"><p id="p-49">Check that \(SO(n)\) is a subgroup of \(O(n)\text{.}\)</p></article></div>
+<article class="example example-like" id="example-20"><a data-knowl="" class="id-ref original" data-refid="hk-example-20"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.12</span><span class="period">.</span><span class="space"> </span><span class="title">The unitary group \(U(n)\) and special unitary group \(SU(n)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-20"><article class="example example-like"><p id="p-50">We can do a similar construction for \(GL(n,\mathbb{C})\text{.}\) Thinking of it as the group of \(n \times n\) invertible matrices with complex entries, we can first restrict to the subset of unitary matrices, namely matrices \(M \in GL(n,\mathbb{C})\) such that \(M^\dagger M = I\text{.}\) Here we defined the <dfn class="terminology">adjoint</dfn> (or Hermitian conjugate) of a matrix \(M\) as \(M^\dagger = (M^*)^T\text{,}\) where \(M^*\) denotes the matrix \(M\) with the entries complex conjugated. Following the exact same steps as in the orthgonal case for real matrices, one can show that the subset of unitary matrices is a subgroup, which we call the <dfn class="terminology">unitary group</dfn> \(U(n) \subset GL(n,\mathbb{C})\text{.}\) As for orthogonal matrices, \((\det M)^2 = 1\text{,}\) and if we restrict to matrices with \(\det M = 1\text{,}\) we get the <dfn class="terminology">special unitary group</dfn> \(SU(n) \subset GL(n,\mathbb{C})\text{.}\)</p>
+<p id="p-51">We can also think of unitary matrices as linear transformations of \(\mathbb{C}^n\text{.}\) What kind of transformations are those? They are the transformations that preserve the standard inner product on \(\mathbb{C}^n\text{.}\) Recall that given two vectors \(u,v \in \mathbb{C}^n\text{,}\) we define the inner product as</p>
+<div class="displaymath">
+\begin{equation*}
+(u^*)^T v = u_1^* v_1 + u_2^* v_2 + \ldots + u_n^* v_n.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus, just as for orthogonal transformations, it is easy to see that unitary transformations preserve the inner product on \(\mathbb{C}^n\text{.}\) So the unitary subgroup \(U(n) \subset GL(n,\mathbb{C})\) can be understood as the subgroup of invertible linear transformations on \(\mathbb{C}^n\) that preserve the standard inner product.</p></article></div>
+<article class="example example-like" id="example-21"><a data-knowl="" class="id-ref original" data-refid="hk-example-21"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.13</span><span class="period">.</span><span class="space"> </span><span class="title">The Lorentz group and its generalizations.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-21"><article class="example example-like"><p id="p-52">Recall that the orthogonal group \(O(n)\) can be thought of as the subgroup of invertible linear transformations of \(\mathbb{R}^n\) that preserve the Euclidean scalar product. But instead of looking at the Euclidean notion of distance on \(\mathbb{R}^n\text{,}\) we could have started with a different scalar product. For instance, we could take \(\mathbb{R}^4\) to be Minkowski space, that is, equipped with the Minkowski scalar product:</p>
+<div class="displaymath">
+\begin{equation*}
+u \cdot v = - u_0 v_0 + u_1 v_1 + u_2 v_2 + u_3 v_3.
+\end{equation*}
+</div>
+<p data-braille="continuation">Note the different sign for the first term, which corresponds to the time direction in Minkowski space. We can look at the subset of linear transformations of \(\mathbb{R}^4\) that leave this notion of scalar product invariant. It forms a subgroup, which is denoted by \(O(1,3) \subset GL(4,\mathbb{R})\text{.}\) This is nothing but the <dfn class="terminology">Lorentz group</dfn> of special relativity! Indeed, one can check that elements of \(O(1,3)\) are Lorentz transformations. So one can think of Lorentz transformations as "rotations in Minkowski space".</p>
+<p id="p-53">(More precisely, \(O(1,3)\) is obtained by composing Lorentz transformations with parity and time reversal transformations, just as \(O(n)\) is obtained by composing reflections with rotations. Lorentz transformations correspond to the component of \(O(1,3)\) connected to the identity.)</p>
+<p id="p-54">In general, if we start with \(\mathbb{R}^n\) with a scalar product of the form</p>
+<div class="displaymath">
+\begin{equation*}
+u \cdot v = - u_1 v_1 - \ldots - u_p v_p + u_{p+1} v_{p+1} + \ldots + u_n v_n,
+\end{equation*}
+</div>
+<p data-braille="continuation">the subset of linear transformations that preserve this inner product is denoted by \(O(p,n-p)\text{,}\) and is a subgroup of \(GL(n,\mathbb{R})\text{.}\)</p></article></div>
+<article class="example example-like" id="example-22"><a data-knowl="" class="id-ref original" data-refid="hk-example-22"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.2.14</span><span class="period">.</span><span class="space"> </span><span class="title">The symplectic group \(Sp(2n,\mathbb{R})\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-22"><article class="example example-like"><p id="p-55">Another interesting subgroup that plays an important role in physics is the symplectic group. Let \(x, y \in \mathbb{R}^{2n}\text{,}\) and \(J\) be the \(2n \times 2n\) symplectic matrix \(J = \begin{pmatrix} 0 \amp I \\ - I \amp 0 \end{pmatrix}\text{,}\) where \(I\) is the \(n \times n\) identity matrix. The subset of \(GL(2n, \mathbb{R})\) that leave the “antisymmetric bilinear form” \(x^T J y\) invariant is a subgroup of \(GL(2n, \mathbb{R})\text{,}\) which is called the <dfn class="terminology">sympletric group</dfn> and is denoted by \(Sp(2n, \mathbb{R})\text{.}\) It is for instance fundamental in the more geometrical treatment of Hamiltonian mechanics.</p></article></div>
+<p id="p-56">Many of those groups will play a fundamental in physics. In particular, we will see that \(SO(3)\) and \(SU(2)\) are intimately related, and so are \(SO(1,3)\) and \(SL(2,\mathbb{C})\text{.}\)</p></section><section class="subsection" id="subsection-5"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.2.3</span> <span class="title">A few universal subgroups</span>
+</h3>
+<p id="p-57">There are a few particular subgroups that are rather universal. In some way, what we are doing now parallels what we you did in linear algebra for vector spaces. We want to define the analog of the span of a subset, and the commutator of two elements, but in the context of abstract groups.</p>
+<article class="definition definition-like" id="definition-6"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.2.15</span><span class="period">.</span><span class="space"> </span><span class="title">Subgroup generated by a subset of a group.</span>
+</h6>
+<p id="p-58">Let \(S\) be a subset of finite group \(G\text{.}\) The <dfn class="terminology">subgroup generated by \(S\)</dfn>, denoted by \(\langle S \rangle\text{,}\) is the union of \(S\) and all inverses and products of the elements in \(S\)</p>
+<p id="p-59">In particular, if \(S\) consists of a single element \(S = \{a\}\) with \(a \in G\text{,}\) then we write \(\langle a \rangle\) for the subgroup generated by \(a\text{,}\) which consists in the collection of integer powers of \(a\text{.}\) Note that because \(G\) is finite, we know that at some point \(a^k = e\) for some integer \(k\text{.}\) \(\langle a \rangle\) is called the <dfn class="terminology">cyclic subgroup generated by \(a\)</dfn>.</p></article><p id="p-60">In fact, based on this, we can define the notion of cyclic groups.</p>
+<article class="definition definition-like" id="definition-7"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.2.16</span><span class="period">.</span><span class="space"> </span><span class="title">Cyclic group.</span>
+</h6>
+<p id="p-61">A <dfn class="terminology">cyclic group</dfn> is a group generated by a single element. In other  words, it is equal to one of its cyclic subgroups \(G = \langle g \rangle \) for some element \(g \in G\text{,}\) called a generator of \(G\text{.}\)</p></article><p id="p-62">Given a particular element of a group, we can also look at all elements that commute with it.</p>
+<article class="definition definition-like" id="definition-8"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.2.17</span><span class="period">.</span><span class="space"> </span><span class="title">Centralizer and the centre of a group.</span>
+</h6>
+<p id="p-63">Let \(a \in G\text{.}\) The set of elements of \(G\) that commuate with \(a\text{,}\) denoted by \(C_G(a)\text{,}\) is called the <dfn class="terminology">centralizer of \(a\) in \(G\)</dfn>. The set of elements of \(G\) that commute with all elements of \(G\) is called the <dfn class="terminology">centre of \(G\)</dfn>, and denoted by \(Z(G)\text{.}\)</p></article><p id="p-64">It is easy to to show that both \(C_G(a)\) and \(Z(G)\) are subgroups of \(G\text{.}\) Moreover, \(Z(G)\) is abelian by definition, and, clearly, \(G\) is abelian if and only if \(Z(G) = G\text{,}\) since all its elements commute with each other.</p>
+<article class="remark remark-like" id="remark-1"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">1.2.18</span><span class="period">.</span>
+</h6>
+<p id="p-65">The definitions that we are making look very similar to the analogous definitions for vector places, but with \(0\) replaced by the identity element \(e\text{.}\) Indeed, the definitions that we are proposing reduce to the previous propositions for vector spaces when the group operation is considered to be vector space addition. In this case, the identity element for addition in a vector space is the zero vector, so \(e\) would be replaced by \(0\text{,}\) as needed.</p></article><p id="p-66">We can also define the “commutator” of two elements of a group \(G\text{.}\) But we need to keep in mind that we only have one operation to work with, namely group multiplication. The commutator should somehow measure how non-abelian a group \(G\) is.</p>
+<article class="definition definition-like" id="definition-9"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.2.19</span><span class="period">.</span><span class="space"> </span><span class="title">The commutator subgroup of a group.</span>
+</h6>
+<p id="p-67">Let \(a,b \in G\text{.}\) The <dfn class="terminology">commutator</dfn> \([a,b]\) of \(a\) and \(b\) is defined by</p>
+<div class="displaymath">
+\begin{equation*}
+[a,b] = a^{-1} \cdot b^{-1} \cdot a \cdot b.
+\end{equation*}
+</div>
+<p data-braille="continuation">If \(a\) and \(b\) commute, then \([a,b]=e\text{,}\) thus we can think of the commutator as measuring how far from being abelian a group is. The subgroup generated by all commutators of elements \(G\) is called the <dfn class="terminology">commutator subgroup</dfn> of \(G\text{.}\)</p></article><p id="p-68">If \(G\) is abelian, then \([a,b]=e\) for all \(a,b \in G\text{.}\) The implication goes in the other direction as well. Thus a group \(G\) is abelian if and only if its commutator subgroup is the trivial subgroup \(\{e\} \subset G\text{.}\)</p></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:54-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Representations of the Lorentz group</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-SM-GUT.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-poincare.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-SM-GUT.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-poincare.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz" class="active">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-lorentz"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">5.7</span> <span class="title">Representations of the Lorentz group</span>
+</h2>
+<a href="section-lorentz.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-38"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-64"><p id="p-911">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-133">Construct the ordinary and spin representations of \(SO(4)\) by looking at its spin group.</li>
+<li id="li-134">Recognize the representations of the Lorentz group, and determine which ones are spin representations.</li>
+</ul></article><section class="introduction" id="introduction-65"><p id="p-912">So far we studied representations of \(SU(N)\text{,}\) and ordinary and spin representations for \(SO(3)\text{.}\) But the symmetry group of spacetime in special relativity is the Lorentz group, which is composed of Lorentz transformations. Thus in quantum field theory, which is the unique formalism that naturally combines quantum mechanics and special relativity, we want to think of our fields in terms of how they transform under the Lorentz group. That is, we want to think of them in terms of representations of the Lorentz group. This is what we study in this section.</p></section><section class="subsection" id="subsection-89"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.7.1</span> <span class="title">Representations of \(SO(4)\)</span>
+</h3>
+<section class="introduction" id="introduction-66"><p id="p-913">Before we look at the Lorentz group it is instructive to look at the group of rotations in four dimensions, \(SO(4)\text{.}\) This is because the Lorentz group \(SO(3,1)\) is also a group of rotations in four dimensions, but with respect to the Minkowski metric instead of the Euclidean metric. As a result, many of the properties of representations of \(SO(4)\) carry through to the Lorentz group \(SO(3,1)\text{.}\)</p>
+<article class="remark remark-like" id="remark-26"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.7.1</span><span class="period">.</span>
+</h6>
+<p id="p-914">More precisely, in this section we focus on the component of \(SO(3,1)\) that is connected to the identity, which is often denoted by \(SO(3,1)^+\text{.}\) This is the group that is physically represented in terms of Lorentz transformations of spacetime. To avoid cluttering notation in the following we will denote this component by \(SO(3,1)\text{,}\) but keep in mind that we always only consider its component connected to the identity.</p></article></section><section class="subsubsection" id="subsubsection-3"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span> <span class="codenumber">5.7.1.1</span> <span class="title">The spin group \(Spin(4)\)</span>
+</h4>
+<p id="p-915">The double cover of \(SO(4)\) is the spin group \(Spin(4)\text{.}\) We know that the representations of \(Spin(4)\) all descend to either ordinary or spin representations of \(SO(4)\text{,}\) depending on whether they assign the same matrix to the elements of the kernel of the map \(Spin(4) \to SO(4)\) (if they do, they descend to ordinary representations; if they do not, they descend to spin representations). Thus, to understand the representations of \(SO(4)\text{,}\) we want to study representations of \(Spin(4)\text{.}\)</p>
+<p id="p-916">In the case of \(SO(3)\text{,}\) we found that \(Spin(3) \cong SU(2)\text{,}\) which was nice and easy. It turns out that \(Spin(4)\) is also isomorphic to nice and easy group: \(Spin(4) \cong SU(2) \times SU(2)\text{.}\)</p>
+<article class="remark remark-like" id="remark-27"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.7.2</span><span class="period">.</span>
+</h6>
+<p id="p-917">Note that the spin groups \(Spin(N)\) in general are not necessarily isomorphic to such nice and easy groups. But there are such isomorphisms for small enough \(N\text{.}\) For instance, \(Spin(6) \cong SU(4)\text{.}\)</p></article><p id="p-918">How can we see that \(Spin(4) \cong SU(2) \times SU(2)\text{?}\) Intuitively, one can think of it as follows. The group \(SU(2)\) is in fact the unit three-sphere \(S^3\) as a manifold, as we saw in <a class="xref" data-knowl="./knowl/example-unitary-lie.html" title="Example 4.1.10: \(U(n)\) and \(SU(n)\)">Example 4.1.10</a>. In other words, an element of \(SU(2)\) corresponds to a point on a \(S^3\text{,}\) that is, a point in \(\mathbb{R}^4\) that satisfies the equation</p>
+<div class="displaymath">
+\begin{equation*}
+x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus, specifying an element of the product group \(SU(2) \times SU(2)\) is equivalent to specifying two elements of \(SU(2)\text{,}\) or, in other words, two points on the three-sphere \(S^3\text{.}\) But the group of symmetries of a three-sphere is the group of rotations \(SO(4)\) in four dimensions. Thus, these two points will be related by a rotation. In summary, to an element of \(SU(2) \times SU(2)\text{,}\) we can assign an element of \(SO(4)\text{,}\) corresponding to the rotation that brings the first point on \(S^3\) to the second. Finally, one sees that this mapping is not one-to-one, since the two points \(U,V \in S^3\) and the opposite points \(-U, -V \in S^3\) will be mapped to the same rotation in \(SO(4)\text{.}\)</p>
+<p id="p-919">From the point of view of Lie algebras, the statement that \(SU(2) \times SU(2)\) is a double cover of \(SO(4)\) implies that they must share the same Lie algebra \(\mathfrak{so}(4) \cong \mathfrak{su}(2) \oplus \mathfrak{su}(2)\) (the Lie algebra of a product group is the direct sum of the Lie algebras of the individual factors). Let us see this explicitly.</p>
+<article class="lemma theorem-like" id="lemma-20"><h6 class="heading">
+<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">5.7.3</span><span class="period">.</span><span class="space"> </span><span class="title">The isomorphism between \(\mathfrak{so}(4)\) and \(\mathfrak{su}(2) \oplus \mathfrak{su}(2)\).</span>
+</h6>
+<p id="p-920">The Lie algebra \(\mathfrak{so}(4)\) is isomorphic to the Lie algebra \(\mathfrak{su}(2) \oplus \mathfrak{su}(2)\text{.}\)</p></article><article class="hiddenproof" id="proof-42"><a data-knowl="" class="id-ref original" data-refid="hk-proof-42"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-42"><article class="hiddenproof"><p id="p-921">Following along the same lines as we did for \(\mathfrak{so}(3)\) and \(\mathfrak{su}(2)\text{,}\) we can find an explicit description of the Lie algebra \(\mathfrak{so}(4)\text{.}\) It is six-dimensional, and there is a natural choice of basis, which we denote by \(J_i, K_i\) with \(i=1,2,3\text{,}\) with the bracket:</p>
+<div class="displaymath">
+\begin{align}
+[J_i, J_j] =\amp i \sum_{k=1}^3 \epsilon_{ijk} J_k,\tag{5.7.1}\\
+[J_i, K_j] =\amp i \sum_{k=1}^3 \epsilon_{ijk} K_k,\tag{5.7.2}\\
+[K_i, K_j] =\amp i \sum_{k=1}^3 \epsilon_{ijk} J_k.\label{equation-lie-so4}\tag{5.7.3}
+\end{align}
+</div>
+<p data-braille="continuation">To see the isomorphism with the Lie algebra \(\mathfrak{su}(2) \oplus \mathfrak{su}(2)\text{,}\) we do a change of basis. We define a new basis</p>
+<div class="displaymath">
+\begin{equation*}
+J_{\pm, i} = \frac{1}{2}(J_i \pm K_i), \qquad i=1,2,3.
+\end{equation*}
+</div>
+<p data-braille="continuation">It is straightforward to check that the bracket becomes, in this new basis,</p>
+<div class="displaymath">
+\begin{align*}
+[J_{+,i}, J_{-,j}] =\amp 0, \qquad \text{for all } i,j=1,2,3,\\
+[J_{+,i}, J_{+,j} =\amp i \sum_{k=1}^3 \epsilon_{ijk} J_{+, k},\\
+[J_{-,i}, J_{-,j} =\amp i \sum_{k=1}^3 \epsilon_{ijk} J_{-, k}.
+\end{align*}
+</div>
+<p data-braille="continuation">We recognize that the \(J_{+,i}\) and the \(J_{-,i}\) generate two copies of the \(\mathfrak{su}(2)\) Lie algebra. Moreover, those commute, and hence the Lie algebra is a direct sum \(\mathfrak{su}(2) \oplus \mathfrak{su}(2)\text{.}\) We conclude that \(\mathfrak{so}(4) \cong \mathfrak{su}(2) \oplus \mathfrak{su}(2).\)</p></article></div></section><section class="subsubsection" id="subsubsection-4"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span> <span class="codenumber">5.7.1.2</span> <span class="title">Representations of \(SO(4)\)</span>
+</h4>
+<p id="p-922">Now that we have established that \(Spin(4) \cong SU(2) \times SU(2)\text{,}\) we can find the irreducible representations of \(Spin(4)\text{.}\) The irreducible representations of \(SU(2) \times SU(2)\) are given by tensor products \(T \otimes S\) of irreducible representations \(S\) and \(T\) of \(SU(2)\text{.}\) But from <a href="section-highest-weight.html" class="internal" title="Section 5.3: The highest weight construction for \(\mathfrak{su}(2)\)">Section 5.3</a>, we already know the irreducible representations of \(SU(2)\text{.}\) There is an infinite tower of finite-dimensional irreducible representations, indexed by a non-negative half-integer \(j\text{,}\) of dimension \(2j+1\text{.}\) Therefore, the irreducible representations of \(SU(2) \times SU(2)\) are indexed by two non-negative half-integers \(j_1\) and \(j_2\text{,}\) and have dimensions \((2j_1 + 1)(2j_2 + 1)\text{.}\)</p>
+<p id="p-923">We know that all these representations descend to either ordinary irreducible representations of \(SO(4)\text{,}\) or spin representations. We also know that all irreducible ordinary and spin representations of \(SO(4)\) arise from irreducible representations of \(Spin(4)\text{.}\) So to conclude our study of representation theory of \(SO(4)\text{,}\) all we need to do is determine which of the representations above descend to ordinary representations of \(SO(4)\text{,}\) and which descend to spin representations.</p>
+<article class="theorem theorem-like" id="theorem-25"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">5.7.4</span><span class="period">.</span><span class="space"> </span><span class="title">Representations of \(SO(4)\).</span>
+</h6>
+<p id="p-924">The finite-dimensional irreducible projective representations of \(SO(4)\) are indexed by two non-negative half-integers \(j_1\) and \(j_2\) and have dimensions \((2j_1 + 1) (2j_2 +1)\text{.}\) They are ordinary representations if \(j_1 + j_2 \in \mathbb{Z}\text{,}\) and spin representations otherwise.</p></article><article class="hiddenproof" id="proof-43"><a data-knowl="" class="id-ref original" data-refid="hk-proof-43"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-43"><article class="hiddenproof"><p id="p-925">We will simply give a rough argument here. To determine whether a representation of \(SU(2) \times SU(2)\) descends to ordinary representation of \(SO(4)\text{,}\) we look at the kernel of the double covering \(SU(2) \times SU(2) \to SO(4)\text{.}\) If the given representation assigns the same matrix to all elements of the kernel, then it descends to an ordinary representation of \(SO(4)\text{.}\) If it doesn't, it descends to a spin representation of \(SO(4)\text{.}\)</p>
+<p id="p-926">The kernel of the double covering \(SU(2) \times SU(2) \to SO(4)\) is \(\mathbb{Z}_2\text{.}\) Its non-trivial element is given by the tensor product of the two non-trivial elements in the kernel of the mapping \(SU(2) \to SO(3)\) that we studied before. In terms of the fundamental representation of \(SU(2)\) given by \(2 \times 2\) special unitary matrices, the kernel of \(SU(2) \to SO(3)\) was given by the two matrices \(\{I, -I \}\text{,}\) where \(I\) is the \(2 \times 2\) identity matrix. For the mapping \(SU(2) \times SU(2) \to SO(4)\text{,}\) the kernel is then given by the tensor products \(\{U \otimes I, (-I) \otimes (-I) \}\text{.}\)</p>
+<p id="p-927">Let us continue with this particular representation. It corresponds to \(j_1 = j_2 = 1/2\text{.}\) It is a four-dimensional representation of \(SU(2) \times SU(2)\text{.}\) Does it descend to an ordinary representation of \(SO(4)\text{?}\) To the identity element it assigns the matrix \(I \otimes I\text{,}\) which is of course the \(4 \times 4\) identity matrix. To the non-trivial element in the kernel, it assigns the \(4 \times 4\) matrix given by the tensor product</p>
+<div class="displaymath">
+\begin{equation*}
+(-I) \otimes (-I) = I \otimes I,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is again the \(4 \times 4\) identity matrix. Therefore, it descends to an ordinary representation of \(SO(4)\text{:}\) it is in fact the fundamental representation of \(SO(4)\) (which is interestingly built by taking the tensor product of two copies of the spin-\(1/2\) representation of \(SU(2)\)).</p>
+<p id="p-928">In general, the non-trivial element of the kernel is given by the matrix obtained as the tensor product \(e^{2 \pi i T_3^{(1)}} \otimes e^{2 \pi i T_3^{(2)}}\text{,}\) where we use the notation of <a href="section-projective-spin.html" class="internal" title="Section 5.4: Projective and spin representations">Section 5.4</a>. Recall that for a given irreducible representation of \(SU(2)\) indexed by a half-integer \(j\text{,}\) the matrix \(T_3\) is a diagonal matrix with entries that are half-integers (but not integers). Thus \(e^{2 \pi i T_3}\) becomes minus the identity matrix. If \(j\) is an integer, then \(T_3\) is a diagonal matrix with integer entries, and hence \(e^{2 \pi i T_3}\) is the identity matrix. Therefore, since minus signs cancel in the tensor product, we conclude that a representation of \(SU(2) \times SU(2)\) descends to an ordinary representation if and only if \(j_1 + j_2\) is an integer. It is spin otherwise.</p></article></div>
+<p id="p-929">In the case of \(SO(3)\text{,}\) we showed in <a class="xref" data-knowl="./knowl/lemma-su2-pseudoreal.html" title="Lemma 5.5.2: The defining representation of \(SU(2)\) is pseudo-real">Lemma 5.5.2</a> that the \(2\)-dimensional spin representation of \(SO(3)\text{,}\) which descends from the fundamental representation of \(Spin(3) \cong SU(2)\text{,}\) is pseudo-real. For \(SO(4)\text{,}\) we have found two lowest-dimensional spin representations, the \((1/2,0)\) and \((0,1/2)\text{,}\) which also have dimension \(2\text{.}\) One can ask: are those complex conjugate of each other, or are they both independently real or pseudo-real?</p>
+<p id="p-930">We will not prove this here, but it turns out that for \(SO(4)\text{,}\) the two \(2\)-dimensional spin representations are pseudo-real. In fact, there is a nice classification result about spin representations of \(SO(N)\) in general. One needs to distinguish between \(SO(2N)\) and \(SO(2N+1)\text{.}\) For \(SO(2N)\text{,}\) there are always two lowest-dimensional spin representations, and they have dimension \(2^{N-1}\text{.}\) For \(SO(2N+1)\text{,}\) there is only one lowest-dimensional spin representation, and it has dimension \(2^{N-1}\text{.}\) The type of these spin representations (complex, real or pseudo-real) is summarized in the table below. It turns out that the pattern is periodic, with periodicity eight. So, if we write \(SO(8 k +m)\) for some integers \(k \in \mathbb{Z}\) and \(0 \leq m \leq 7\text{,}\) then the type of spin representations depends only on \(m\text{.}\)</p>
+<figure class="table figure-like" id="table-spin-son"><table>
+<tr>
+<td class="l m b1 r1 l1 t1 lines">\(m\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(0\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(1\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(2\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(3\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(4\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(5\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(6\)</td>
+<td class="l m b1 r1 l0 t1 lines" data-braille="last-cell">\(7\)</td>
+</tr>
+<tr>
+<td class="l m b1 r1 l1 t0 lines">Type</td>
+<td class="l m b1 r0 l0 t0 lines">Real</td>
+<td class="l m b1 r0 l0 t0 lines">Real</td>
+<td class="l m b1 r0 l0 t0 lines">Complex</td>
+<td class="l m b1 r0 l0 t0 lines">Pseudo-real</td>
+<td class="l m b1 r0 l0 t0 lines">Pseudo-real</td>
+<td class="l m b1 r0 l0 t0 lines">Pseudo-real</td>
+<td class="l m b1 r0 l0 t0 lines">Complex</td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell">Real</td>
+</tr>
+</table>
+<figcaption><span class="type">Table</span><span class="space"> </span><span class="codenumber">5.7.5<span class="period">.</span></span><span class="space"> </span>Spin representations for \(SO(8 k + m)\)</figcaption></figure><p id="p-931">To end this section, let us check that the table is consistent with what we have found so far. \(SO(3)\) corresponds to \(k=0\) and \(m=3\text{,}\) which says that the one \(2\)-dimensional spin reprepresentation is pseudo-real, which is what we have found. For \(SO(4)\text{,}\) we have \(k=0\) and \(m=4\text{,}\) and hence from the table we conclude that the two \(2\)-dimensional spin representations are pseudo-real, which is indeed what we stated above. Great!</p></section></section><section class="subsection" id="subsection-90"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.7.2</span> <span class="title">Representation theory of the Lorentz group</span>
+</h3>
+<p id="p-932">This is all very nice, but what does it have to do with the Lorentz group \(SO(3,1)\text{?}\) The Lorentz group is certainly more complicated. For instance, it is non-compact, which implies that it has no non-trivial finite-dimensional unitary representations. Fortunately, it is however still semi-simple, so all representations are equivalent to direct sums of irreducible representations. So we only need to care about irreducible representations. In any case, at the level of Lie algebras, the irreducible representations of \(SO(3,1)\)are indexed in a way very similar to those  of \(SO(4)\text{.}\) Let us see why.</p>
+<p id="p-933">The Lie algebra \(\mathfrak{so}(4)\) was presented in <a class="xref" data-knowl="./knowl/equation-lie-so4.html" title="Equation 5.7.3">(5.7.3)</a>. It turns out that the Lie algebra \(\mathfrak{so}(3,1)\) of the Lorentz group is very similar. It is also six-dimensional, and can be written in terms of generators \(J_i, K_i\) with \(i=1,2,3\) as</p>
+<div class="displaymath">
+\begin{align}
+[J_i, J_j] =\amp i \sum_{k=1}^3 \epsilon_{ijk} J_k,\tag{5.7.4}\\
+[J_i, K_j] =\amp i \sum_{k=1}^3 \epsilon_{ijk} K_k,\tag{5.7.5}\\
+[K_i, K_j] =\amp - i \sum_{k=1}^3 \epsilon_{ijk} J_k.\label{equation-lie-so31}\tag{5.7.6}
+\end{align}
+</div>
+<p data-braille="continuation">The only difference with <a class="xref" data-knowl="./knowl/equation-lie-so4.html" title="Equation 5.7.3">(5.7.3)</a> is the sign in the bracket \([K_i, K_j]\text{.}\) This sign is however quite important.</p>
+<p id="p-934">To determine the representations of \(SO(3,1)\text{,}\) we want to construct its double cover, as we did for \(SO(4)\text{.}\) Let us first do it at the level of Lie algebras. As in <a class="xref" data-knowl="./knowl/equation-lie-so4.html" title="Equation 5.7.3">(5.7.3)</a>, we want to find a change of basis to construct an isomorphism of Lie algebras.</p>
+<p id="p-935">The key is to realize that if we do a change of basis \(K_j \mapsto i K_j\text{,}\) the brackets in <a class="xref" data-knowl="./knowl/equation-lie-so31.html" title="Equation 5.7.6">(5.7.6)</a> become exactly equal to those in <a class="xref" data-knowl="./knowl/equation-lie-so4.html" title="Equation 5.7.3">(5.7.3)</a>. But we are only allowed to do such a change of basis if we consider the “complexified Lie algebra”, that is, we consider the complex vector space with basis given by the \(J_i, K_i\text{.}\) We denote this complex Lie algebra as \(\mathfrak{so}(3,1)_{\mathbb{C}}\text{.}\) Thus what we have found is that the complexified Lie algebra \(\mathfrak{so}(3,1)_{\mathbb{C}}\) and \(\mathfrak{so}(4)_{\mathbb{C}}\) are isomorphic. In particular, doing the change of basis as for <a class="xref" data-knowl="./knowl/equation-lie-so4.html" title="Equation 5.7.3">(5.7.3)</a>, we conclude that</p>
+<div class="displaymath">
+\begin{equation*}
+\mathfrak{so}(3,1)_{\mathbb{C}} \cong \mathfrak{su}(2)_{\mathbb{C}} \oplus \mathfrak{su}(2)_{\mathbb{C}}.
+\end{equation*}
+</div>
+<p data-braille="continuation">But in the end we want to work with the real Lie algebra \(\mathfrak{so}(3,1)\text{.}\) So we want to turn the right-hand-side into the complexification of a single Lie algebra (instead of direct sum of complex Lie algebras).</p>
+<p id="p-936">To do so we proceed through a sequence of isomorphisms of Lie algebra. The key is the isomorphism \(\mathfrak{su}(2)_{\mathbb{C}} \cong \mathfrak{sl}_2(\mathbb{C})\text{,}\) which can be checked from the commutation relations of those. Then we get:</p>
+<div class="displaymath">
+\begin{align}
+\mathfrak{so}(3,1)_{\mathbb{C}} \cong\amp \mathfrak{su}(2)_{\mathbb{C}} \oplus \mathfrak{su}(2)_{\mathbb{C}}\tag{5.7.7}\\
+\cong \amp \mathfrak{sl}_2(\mathbb{C}) \oplus \mathfrak{sl}_2(\mathbb{C})\tag{5.7.8}\\
+\cong \amp \mathfrak{sl}_2(\mathbb{C}) \oplus i \mathfrak{sl}_2(\mathbb{C})\tag{5.7.9}\\
+\cong \amp \mathfrak{sl}_2(\mathbb{C})_{\mathbb{C}},\label{equation-iso-lorentz}\tag{5.7.10}
+\end{align}
+</div>
+<p data-braille="continuation">where in the last line we mean the complexification of the real Lie algebra \(\mathfrak{sl}_2(\mathbb{C})\) associated to the Lie group \(SL(2,\mathbb{C})\text{.}\)</p>
+<p id="p-937">As a result, we get \(\mathfrak{so}(3,1)_{\mathbb{C}} \cong \mathfrak{sl}_2(\mathbb{C})_{\mathbb{C}}\text{,}\) which is an isomorphism between the complexifications of two Lie algebras. Upon restriction to the real Lie algebras this becomes the isomorphism</p>
+<div class="displaymath">
+\begin{equation*}
+\mathfrak{so}(3,1) \cong \mathfrak{sl}_2(\mathbb{C}).
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus the Lie groups \(SO(3,1)\) and \(SL(2,\mathbb{C})\) share the same Lie algebra.</p>
+<p id="p-938">It turns out that \(SL(2,\mathbb{C})\) is simply connected, and is in fact the universal cover of \(SO(3,1)\text{.}\) Moreover, the map \(SL(2,\mathbb{C}) \to SO(3,1)\) is a double covering, and hence \(Spin(3,1) \cong SL(2,\mathbb{C})\text{.}\) We have found the spin group \(Spin(3,1)\text{!}\) Thus all finite-dimensional irreducible projective representations of \(SO(3,1)\) descend from irreducible finite-dimensional representations of \(SL(2,\mathbb{C}).\)</p>
+<p id="p-939">What are the irreducible representations of \(SL(2,\mathbb{C})\text{?}\) Well, it is easier to work at the level of Lie algebras. I will be rather sketchy here for brevity. The isomorphisms <a class="xref" data-knowl="./knowl/equation-iso-lorentz.html" title="Equation 5.7.10">(5.7.10)</a> are very useful. First, it turns out that the complex representations of the complexification \(\mathfrak{sl}_2(\mathbb{C})_{\mathbb{C}}\) are in one-to-one correspondence with the real representations of \(\mathfrak{sl}_2(\mathbb{C})\text{.}\) Thus, the latter are in one-to-one correspondence with the complex representations of \(\mathfrak{su}(2)_\mathbb{C} \oplus \mathfrak{su}(2)_\mathbb{C}\text{.}\) But those are equivalent to the representations we constructed earlier when we studied \(SO(4)\text{.}\) They are indexed by two half-integers \(j_1\) and \(j_2\) and have dimensions \((2j_1 + 1)(2j_2+1)\text{.}\) Therefore, the same is true of the real irreducible representations of \(SL(2,\mathbb{C})\text{.}\)</p>
+<p id="p-940">It turns out that as for \(SO(4)\text{,}\) the representations with \(j_1 + j_2 \in \mathbb{Z}\) descend to ordinary irreducible representations of \(SO(3,1)\text{,}\) while the other ones are spin. The \((1/2,0)\) and \((0,1/2)\) are the two \(2\)-dimensional spin representations; the \((1/2,1/2)\) is the four-dimensional representation (which corresponds to how a four-vector in spacetime transforms).</p>
+<p id="p-941">As for \(SO(4)\text{,}\) we can ask whether the spin representations are real, pseudo-real, or complex. It turns out that for \(SO(3,1)\text{,}\) the two \(2\)-dimensional spin representations are in fact complex conjugate of each other. This is one key difference with \(SO(4)\text{,}\) in which case they were pseudo-real.</p>
+<p id="p-942">In fact, the table <a class="xref" data-knowl="./knowl/table-spin-son.html" title="Table 5.7.5">Table 5.7.5</a> can be generalized for arbitrary special orthogonal groups \(SO(p,q)\text{.}\) The type of spin representations is again periodic with periodic eight, but it now depends on \(p-q\) mod \(8\text{.}\) We get the following generalized table, which reduces to <a class="xref" data-knowl="./knowl/table-spin-son.html" title="Table 5.7.5">Table 5.7.5</a> for \(q=0\text{.}\)</p>
+<figure class="table figure-like" id="table-spin-sopq"><table>
+<tr>
+<td class="l m b1 r1 l1 t1 lines">\(p-q\) mod \(8\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(0\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(1\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(2\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(3\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(4\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(5\)</td>
+<td class="l m b1 r0 l0 t1 lines">\(6\)</td>
+<td class="l m b1 r1 l0 t1 lines" data-braille="last-cell">\(7\)</td>
+</tr>
+<tr>
+<td class="l m b1 r1 l1 t0 lines">Type</td>
+<td class="l m b1 r0 l0 t0 lines">Real</td>
+<td class="l m b1 r0 l0 t0 lines">Real</td>
+<td class="l m b1 r0 l0 t0 lines">Complex</td>
+<td class="l m b1 r0 l0 t0 lines">Pseudo-real</td>
+<td class="l m b1 r0 l0 t0 lines">Pseudo-real</td>
+<td class="l m b1 r0 l0 t0 lines">Pseudo-real</td>
+<td class="l m b1 r0 l0 t0 lines">Complex</td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell">Real</td>
+</tr>
+</table>
+<figcaption><span class="type">Table</span><span class="space"> </span><span class="codenumber">5.7.6<span class="period">.</span></span><span class="space"> </span>Spin representations for \(SO(p,q)\)</figcaption></figure></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

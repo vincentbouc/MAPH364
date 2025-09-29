@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:56-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<h6 class="heading"><span class="type">Paragraph</span></h6>
+<p>We notice that for any Hermitian matrix \(X = x_1 T_1 + x_2 T_2 + x_3 T_3\text{,}\) the determinant is calculated as:</p>
+<div class="displaymath">
+\begin{equation*}
+4 \det X =  (x_3)(-x_3) - (x_1-i x_2)(x_1 + i x_2) = - |\vec{x}|^2. 
+\end{equation*}
+</div>
+<p data-braille="continuation">So we can identify the determinant of \(X \in \mathfrak{su}(2)\) with the length of the vector \(\vec{x} \in \mathbb{R}^3.\) Since the determinant is preserved by similarity transformations, it follows that</p>
+<div class="displaymath">
+\begin{equation*}
+\det X = \det U X U^\dagger = \det Ad_U(X).
+\end{equation*}
+</div>
+<p data-braille="continuation">This means that the vectors in \(\mathbb{R}^3\) corresponding to \(X\) and \(Ad_U(X)\) have the same length. In other words, \(Ad_U\) is a linear operator on \(\mathbb{R}^3\) that preserves the length of vectors: it is an orthogonal transformation in \(O(3) \subset GL(3,\mathbb{R})\text{.}\) Thus \(Ad : SU(2) \to O(3) \subset GL(3,\mathbb{R})\text{.}\) But in fact, we know even more. From <a class="xref" data-knowl="./knowl/example-unitary-lie.html" title="Example 4.1.10: \(U(n)\) and \(SU(n)\)">Example 4.1.10</a>, we know that the underlying manifold structure of \(SU(2)\) is \(S^3\text{.}\) In particular, it is connected (in fact, it is also simply connected). Therefore, the image of the continuous mapping \(Ad: SU(2) \to O(3)\) must be connected to the identity in \(O(3)\text{,}\) which means that it must be a subgroup of \(SO(3) \subset O(3)\text{.}\) Thus \(Ad: SU(2) \to SO(3).\)</p>
+<span class="incontext"><a href="section-su2.html#p-720">in-context</a></span>
+</body>
+</html>

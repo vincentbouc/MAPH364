@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Crystallography</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="chapter-applications.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-applications.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-quantum-mechanics.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="chapter-applications.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-applications.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-quantum-mechanics.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography" class="active">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-crystallography"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">3.1</span> <span class="title">Crystallography</span>
+</h2>
+<a href="section-crystallography.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-24"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-34"><p id="p-497">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-74">Define what point and space groups are.</li>
+<li id="li-75">Prove the crystallographic restriction theorem.</li>
+</ul></article><section class="introduction" id="introduction-35"><p id="p-498">Group theory is really all about symmetries. In this section we will see how group theory can be applied to study objects with symmetries, such as molecules and crystals. We will see that symmetries are highly constraining, and that studying symmetries of physical objects such as crystals gives rise to highly non-trivial, and perhaps unexpected, results.</p>
+<p id="p-499">One should note that there is extensive literature on this subject, in fact there are whole books dedicated to the study of symmetries of crystals. Physicists and chemists have invented their own notation to denote the symmetry groups, and reading through this literature can quickly become confusing and even overwhelming. So what we will do here is just quickly go through some of the basic results that highlight how group theory is useful to understand the physics and chemistry of crystals.</p></section><section class="subsection" id="subsection-43"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.1.1</span> <span class="title">Point groups</span>
+</h3>
+<section class="subsubsection" id="subsubsection-1"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span> <span class="codenumber">3.1.1.1</span> <span class="title">Definition</span>
+</h4>
+<p id="p-500">The starting point of the discussion involves the definition of <dfn class="terminology">point groups</dfn>. Point groups are groups of geometric symmetries (or isometries) of objects that fix a point (usually set to be the origin of the coordinate system). The dihedral groups \(D_n\) that we have encountered previously are examples of discrete point groups in two dimensions.</p>
+<p id="p-501">One can think of points groups in \(N\) dimensions as being subgroups of the orthogonal group \(O(N)\text{.}\) Roughly speaking, the elements of points groups correspond to the symmetry operations of rotations, reflections, and “improper rotations” (i.e. elements with determinant equal to \(-1\)). There are infinite point groups (as an example, think of the group generated by a rotation in two dimensions by an irrational number of turns), and finite point groups. In the following we will mostly focus on finite point groups, which are the most interesting for crystallography.</p>
+<p id="p-502">Finite point groups can be classified.</p>
+<ul class="disc">
+<li id="li-76">In one dimension, there are two finite points groups: the trivial group, and the reflection group about the origin, which is isomorphic to \(\mathbb{Z}_2\text{.}\)</li>
+<li id="li-77">In two dimensions, there are two infinite families of finite point groups: the cyclic groups of rotations by angle \(2 \pi/n\text{,}\) which are isomorphic to \(\mathbb{Z}_n\text{,}\) and the dihedral groups \(D_n\text{.}\) However, as we will, if we also impose consistency with the translational symmetries of crystals, only a finite (and very small) number of those survive, which is the essence of the crystallographic restriction theorem.</li>
+<li id="li-78">In three dimensions, there is of course more possibilities. There are 7 infinite familes of finite point groups, and 7 additional point groups. For more information on those, see for instance the <a class="external" href="https://en.wikipedia.org/wiki/Point_group" target="_blank">Wikipedia page on point groups</a> and on <a class="external" href="https://en.wikipedia.org/wiki/Point_groups_in_three_dimensions" target="_blank">point groups in 3D specifically</a>. Again, imposing consistency with translational symmetries lead to the 32 crystallographic point groups.</li>
+</ul></section><section class="subsubsection" id="subsubsection-2"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span> <span class="codenumber">3.1.1.2</span> <span class="title">Molecular point groups</span>
+</h4>
+<p id="p-503">Three-dimensional point groups are sometimes called <dfn class="terminology">molecular point groups</dfn>, because they are important in the study of molecules, see for instance the <a class="external" href="https://en.wikipedia.org/wiki/Molecular_symmetry" target="_blank">Wikipedia page on molecular symmetry</a>. For instance, the chemical compound of <a class="external" href="https://en.wikipedia.org/wiki/Xenon_tetrafluoride" target="_blank">Xenon tetrafluoride \(Xe F_4\)</a>, which consists of four atoms of fluoride placed in a square planar configuration around an atome of xenon, has point group the dihedral group \(D_4\) of symmetries of the square.</p>
+<p id="p-504">It turns out that representations and characters are crucial in the study of molecular symmetry. This is because the orbitals of the molecules transform according to irreducible representations of the point group. Thus, to understand the possible states of the system, it is essential to gain information about irreducible representations of the point group, which is encapsulated in its character table. In fact, a lot of the properties of molecules (such as optical activity, spectroscopy, dipole moments, electronic properties, what not - note that I have no idea what these terms really mean :-) ) can be analyzed using irreducible representations of the point group. If you are not convinced, <a class="external" href="http://goo.gl/eSzocj" target="_blank">google orbitals irreducible representations</a>, or something like that. You would be surprised how much group and representation theory appears in quantum chemistry! Representations and characters are so important that Wikipedia even has a <a class="external" href="https://en.wikipedia.org/wiki/List_of_character_tables_for_chemically_important_3D_point_groups" target="_blank">list of character tables for chemically important 3D point groups</a>...</p></section></section><section class="subsection" id="subsection-44"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.1.2</span> <span class="title">Space groups</span>
+</h3>
+<p id="p-505">In the description of crystals, we need more than just point groups. We need <dfn class="terminology">space groups</dfn>, also called <dfn class="terminology">crystallographic groups</dfn>. Roughly speaking, space groups are symmetry groups of particular configurations of objects in space. We do not impose the restriction that a point (the origin) is fixed anymore. So we allow symmetries such as translational symmetries, which are crucial in the study of crystals.</p>
+<p id="p-506">In general, one can think of space groups as combinations of point groups with translational symmetries. More precisely, given a space group, there is an abelian subgroup of translations. Such a subgroup gives rise to the structure of a lattice of points that are invariant under these translations. For particular such lattices, there are sometimes extra symmetries (such as rotations, reflections, etc.), which, together with translations, form the structure of the space group.</p>
+<p id="p-507">Just as for point groups, space groups can be classified.</p>
+<ul class="disc">
+<li id="li-79">In one dimension, there are two space groups (also known as “line groups”): the group of translations, which is isomorphic to the group of integers \(\mathbb{Z}\text{,}\) and the <a class="external" href="https://en.wikipedia.org/wiki/Infinite_dihedral_group" target="_blank">infinite dihedral group</a>, which includes reflections.</li>
+<li id="li-80">In two dimensions, there are 17 space groups, also known as <a class="external" href="https://en.wikipedia.org/wiki/Wallpaper_group" target="_blank">wallpaper groups</a> (have a look at this page, it's super fun!). Those are obtained by combining the 5 types of two-dimensional lattices (known as “Bravais lattices”) specifying the translational symmetries with the two-dimensional point groups that are consistent with translational symmetries.</li>
+<li id="li-81">In three dimensions, there is a total of 230 different space groups. Those are obtained by combining the 14 types of three-dimensional Bravais lattices with the 32 point groups that are consistent with translational symmetries.</li>
+</ul></section><section class="subsection" id="subsection-45"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.1.3</span> <span class="title">Crystals</span>
+</h3>
+<p id="p-508">We are now ready to discuss symmetry groups of crystals, and the famous <dfn class="terminology">crystallographic restriction theorem</dfn>, which shows how powerful the study of symmetries can be in physics and chemistry.</p>
+<p id="p-509">To start with: what is a crystal? In physics and chemistry, a crystal is a solid material which has a highly ordered microscopic structure: it consists in a lattice of atoms that extends in all directions and is invariant under translations. Examples include snowflakes, diamonds, table salt, etc.</p>
+<p id="p-510">Let us focus on crystals in three dimensions. Mathematically, the lattice of atoms in a crystal is a <dfn class="terminology">Bravais lattice</dfn>: this is an infinite array of discrete points that are generated by a translation:</p>
+<div class="displaymath">
+\begin{equation*}
+\vec{T} = n_1 \vec{v_1} + n_2 \vec{v_2} + n_3 \vec{v_3},
+\end{equation*}
+</div>
+<p data-braille="continuation">where \(n_1,n_2,n_3 \in \mathbb{Z}\) and \(\vec{v_1}, \vec{v_2}, \vec{v_3}\) are primitive vectors in three dimensions which lie in different directions (not necessarily perpendicular) and span the lattice. Thus a crystal is invariant under translations generated by \(\vec{T}\text{.}\)</p>
+<p id="p-511">Furthermore, a given crystal may be invariant under symmetry operations that leave a point fixed, such as rotations and reflections. The group of such symmetry operations is a point group; in this context, it is known as a crystallographic point group. Together with translations, it forms the space group of the crystal.</p>
+<p id="p-512">We have seen that finite point groups in three dimensions can be classified: there are 7 infinite familes, and 7 additional point groups. But can all of those be point groups of crystals? In other words, can all of these point groups arise as symmetry groups of lattices? The answer to this question is the essence of the crystallographic restriction theorem, and may appear surprising: only a very small, finite, number of point groups are symmetry groups of crystals! For instance, there is no crystal that is invariant under rotations by an angle \(2\pi / 5\text{!}\) Isn't that surprising?</p>
+<article class="theorem theorem-like" id="theorem-21"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">3.1.1</span><span class="period">.</span><span class="space"> </span><span class="title">Crystallographic restriction theorem.</span>
+</h6>
+<p id="p-513">Consider a crystal in three dimensions that is invariant under rotations by an angle \(2 \pi/n\) around an axis. Then the only allowed possibilities are \(n=1,2,3,4,6\text{,}\) with the case \(n=1\) being the trivial case with no rotational symmetry.</p>
+<p id="p-514">Note that the same result holds for a crystal in two dimensions invariant under rotations.</p></article><p id="p-515">What? Really? Those are the only possibilities? Imposing translational symmetry is that constraining? Let's prove this! There are a number of different proofs of this theorem. We will first present a geometric proof, and then present a representation theoretic, or matrix based, proof, for fun.</p>
+<article class="hiddenproof" id="proof-32"><a data-knowl="" class="id-ref original" data-refid="hk-proof-32"><h6 class="heading"><span class="title">Geometric proof.</span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-32"><article class="hiddenproof"><p id="p-516">First, we forget about the case \(n=1\) since it is trivial, as it involves no rotational symmetry.</p>
+<p id="p-517">Now suppose that a lattice is invariant under rotations by an angle \(2 \pi/n\) about an axis. Consider two lattice points \(A\) and \(B\) in the plane perpendicular to the axis of rotation, and separated by a translation vector \(\vec{v}\) of minimal length (by which I mean that there is no lattice point on the line between \(A\) and \(B\)). Let us rotate point \(A\) about point \(B\) by an angle \(2 \pi/n\) and call the resulting point \(A'\text{.}\) Similarly, let us rotate point \(B\) about \(A\) by the same angle \(2\pi /n\) but in the opposite direction, and call the resulting point \(B'\text{.}\)</p>
+<p id="p-518">Let us call \(\vec{v'}\) the vector joining \(A'\) and \(B'\text{.}\) We notice that \(\vec{v'}\) is parallel to \(\vec{v}\text{.}\) Thus, if rotation by an angle \(2 \pi/n\) is a symmetry of the lattice, it follows that the new translation vector \(\vec{v'}\) must be an integer multiple of \(\vec{v}\text{,}\) that is,</p>
+<div class="displaymath">
+\begin{equation*}
+\vec{v'} = k \vec{v} \qquad \text{for some } k \in \mathbb{Z}. 
+\end{equation*}
+</div>
+<p data-braille="continuation">This is because the two points \(A'\) and \(B'\) must be related by a translation generated by \(\vec{v}\text{,}\) and \(\vec{v}\) was chosen to have minimal length.</p>
+<p id="p-519">Now we can relate the length of \(\vec{v'}\) to the length of \(\vec{v}\) and the angle \(2\pi/n\text{.}\) The four points \(A,B,A',B'\) form a trapezium, with angles \(2 \pi/n\) and \(\pi - 2 \pi/n\text{.}\) By basic geometry, we get:</p>
+<div class="displaymath">
+\begin{equation*}
+|\vec{v'}| = |\vec{v}|+ 2 |\vec{v}|\cos\left(\pi - \frac{2 \pi}{n}\right) = |\vec{v}| \left( 1 - 2 \cos \frac{2\pi}{n} \right).
+\end{equation*}
+</div>
+<p data-braille="continuation">Since we must have \(\vec{v'} = k \vec{v}\) for some \(k \in \mathbb{Z}\text{,}\) and hence \(|\vec{v'}| = |k| |vec{v}|\text{,}\) we get the constraint:</p>
+<div class="displaymath">
+\begin{equation*}
+|k| = 1 - 2 \cos \frac{2\pi}{n},
+\end{equation*}
+</div>
+<p data-braille="continuation">that is, \(1 - 2 \cos \frac{2 \pi}{n}\) must be a non-negative integer. Since \(|\cos \alpha| \geq 1\) for any angle \(\alpha\text{,}\) the only possible values of \(|k|\) are \(|k|=0,1,2,3\text{.}\) Solving for \(n\) for each cases, we get, respectively, \(n = 6,4,3,2\text{.}\) Those are the only possible rotational symmetries of a crystal, which concludes the proof.</p></article></div>
+<article class="hiddenproof" id="proof-33"><a data-knowl="" class="id-ref original" data-refid="hk-proof-33"><h6 class="heading"><span class="title">Representation theoretic proof.</span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-33"><article class="hiddenproof"><p id="p-520">Let us now give a representation theoretic, or matrix based, proof. A rotation by an angle \(2 \pi/n\) about an axis can be seen as a linear operator acting on the two-dimensional vector space perpendicular to the axis of rotation. After choosing a basis for this vector space, such a rotation can be written in terms of a \(2 \times 2\) rotation matrix. In the language of group theory, this gives a two-dimensional representation of the cyclic rotation group \(\mathbb{Z}_n\text{.}\) On general grounds, we know how to write such a rotation matrix with respect to an orthonormal basis for \(\mathbb{R}^2\text{:}\)</p>
+<div class="displaymath">
+\begin{equation*}
+\begin{pmatrix} \cos \frac{2\pi}{n} \amp \sin \frac{2 \pi}{n} \\ - \sin \frac{2 \pi}{n} \amp \cos \frac{2 \pi}{n} \end{pmatrix}. 
+\end{equation*}
+</div>
+<p data-braille="continuation">This matrix expression for the linear operator is only valid with respect to an orthonormal basis, but its trace (that is, the character of the representation), which is equal to \(2 \cos (2 \pi/n)\text{,}\) is invariant under changes of basis, as we know (that is, the characters are the same for equivalent representations related by similarity transformations). So in a different choice of basis, the \(2 \times 2\) rotation matrix may look different, but its trace will always be equal to \(2 \cos( 2 \pi / n)\text{.}\)</p>
+<p id="p-521">Now, in a lattice, it is appropriate to write down how rotations act with respect to the basis given by the primitive translation vectors \(\vec{v_i}\text{.}\) Those are in general not orthogonal, nor of length one, so the precise matrix representation may look ugly. However, if a rotation by an angle \(2 \pi/n\) is a symmetry of the lattice, then we know that it must map each translation vector into an integer linear combination of the other translation vectors. In other words, with respect to this lattice basis, the rotation matrix corresponding to rotation by an angle \(2 \pi/n\) must have integer entries. In particular, its trace must be integer. But since we know that the trace is invariant under changes of basis, its trace must also be equal to \(2 \cos(2 \pi / n)\text{.}\) Therefore we conclude that \(2 \cos(2 \pi /n ) = k\) for some \(k \in \mathbb{Z}\text{.}\) The only possibilities are \(k = -2,-1,0,1,2\text{,}\) which correspond to, respectively, \(n=2,3,4,6,1\text{,}\) with the last choice corresponding to the identity matrix (i.e. no rotational symmetry). These are the only possible rotational symmetries that are consistent with translational symmetries of a crystal.</p></article></div>
+<p id="p-522">This is a highly non-trivial result, and is perhaps unexpected. Why can't we build a lattice that is invariant under five-fold rotations? Or seven-fold rotations? This is related to the fact that we cannot combine objects with a five-fold or seven-fold apparent symmetry in such a way that they completely fill the plane. See for instance <a class="external" href="http://www.xtal.iqfr.csic.es/Cristalografia/parte_03_1_1-en.html" target="_blank">this webpage</a> for pretty pictures.</p>
+<p id="p-523">Using the crystallographic restriction theorem, we can enumerate the possible crystallographic point groups in low dimensions.</p>
+<ul class="disc">
+<li id="li-82">In two dimensions, we had two infinite families of point groups: the cyclic rotations groups (\(\mathbb{Z}_n\)) and the dihedral groups (\(D_n\)). Since crystals can only be invariant under rotations by an angle \(2 \pi/n\) with \(n \in \{1,2,3,4,6\}\text{,}\) we see that the only crystallographic point groups are the five cyclic rotation groups \(\mathbb{Z}_n\) and five dihedral groups \(D_n\) with \(n \in \{1,2,3,4,6\}\text{,}\) for a total of 10 crystallographic point groups in two dimensions.</li>
+<li id="li-83">In three dimensions, we started with 7 infinite families and 7 additional point groups. Looking at the rotations that are elements of these point groups, one can conclude that there are only 32 crystallographic point groups in three dimensions.</li>
+</ul>
+<p id="p-524">To summarize, the possible symmetries of crystals are highly constrained! This is neat, and is a nice, direct, application of group theory to physics and chemistry. Crystallography is all about group and representation theory!</p>
+<p id="p-525">To end this section, note that the crystallographic restriction theorem is not the end of the story. The story continues with <a class="external" href="https://en.wikipedia.org/wiki/Aperiodic_tiling" target="_blank">aperiodic tilings</a> and <a class="external" href="https://en.wikipedia.org/wiki/Quasicrystal" target="_blank">quasicrystals</a>. It is truly fascinating (and has led to a Nobel prize). Have a look at these Wikipedia pages and further resources if you are interested!</p></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

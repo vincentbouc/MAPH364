@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Groups</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="chapter-group.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-group.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-subgroup.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="chapter-group.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-group.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-subgroup.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group" class="active">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-group"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">1.1</span> <span class="title">Groups</span>
+</h2>
+<a href="section-group.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-1"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-1"><p id="p-9">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-5">Recall the definition of a group.</li>
+<li id="li-6">Recognize various groups that occur frequently in physics and mathematics.</li>
+<li id="li-7">Show in particular examples that the group axioms are satisfied.</li>
+<li id="li-8">Distinguish between discrete, finite and continuous groups.</li>
+<li id="li-9">Determine whether a group is abelian.</li>
+</ul></article><section class="subsection" id="subsection-1"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.1.1</span> <span class="title">Definition</span>
+</h3>
+<p id="p-10">In physics, we think of symmetries in terms of transformations of a system (think of rotations), that we can compose with each other. What we want to do here is capture the abstract properties that are shared by all such symmetry transformations. This is what the abstract concept of a group does. Basically, a group is a set with a binary operation (composition) that satisfies a bunch of axioms.</p>
+<article class="definition definition-like" id="definition-groups"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.1.1</span><span class="period">.</span><span class="space"> </span><span class="title">Group.</span>
+</h6>
+<p id="p-11">A <dfn class="terminology">group</dfn> is a set \(G\) with a binary operation \(\cdot\text{,}\) which we call composition or multiplication, that satisfies the following axioms:</p>
+<ul class="disc">
+<li id="li-10">
+<em class="emphasis">Closure</em>: For all \(a, b \in G\text{,}\) \(a \cdot b \in G\text{.}\)</li>
+<li id="li-11">
+<em class="emphasis">Associativity</em>: For all \(a,b,c \in G\text{,}\) \((a \cdot b) \cdot c = a \cdot (b \cdot c)\text{.}\)</li>
+<li id="li-12">
+<em class="emphasis">Identity</em>: There exists a group element \(e \in G\text{,}\) known as the identity, such that \(e \cdot a = a \cdot e = a\) for all \(a \in G\text{.}\)</li>
+<li id="li-13">
+<em class="emphasis">Inverses</em>: For all \(a \in G\text{,}\) there exists an element \(a^{-1} \in G\) such that \(a \cdot a^{-1} = a^{-1} \cdot a = e\text{.}\)</li>
+</ul></article><p id="p-12">It is easy to show a few elementary properties of groups:</p>
+<ol class="decimal">
+<li id="li-14">The identity element of a group is always unique.</li>
+<li id="li-15">For each element \(a \in G\text{,}\) there is a unique inverse \(a^{-1} \in G\text{.}\)</li>
+<li id="li-16">In a group, \(a \cdot b = a \cdot c\) implies \(b = c\text{,}\) and \(b \cdot a = c \cdot a\) implies \(b= c\text{,}\) as expected.</li>
+</ol>
+<article class="exercise exercise-like" id="exercise-1"><a data-knowl="" class="id-ref original" data-refid="hk-exercise-1"><h6 class="heading">
+<span class="type">Checkpoint</span><span class="space"> </span><span class="codenumber">1.1.2</span><span class="period">.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-exercise-1"><article class="exercise exercise-like"><p id="p-13">Prove these three properties.</p></article></div>
+<p id="p-14">We can further categorize groups according to some of their properties:</p>
+<article class="definition definition-like" id="definition-2"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.1.3</span><span class="period">.</span><span class="space"> </span><span class="title">Abelian groups.</span>
+</h6>
+<p id="p-15">If \(a \cdot b = b \cdot a\) for all \(a,b \in G\text{,}\) i.e. composition is commutative, then we say that \(G\) is <dfn class="terminology">abelian</dfn>. We say that it is <dfn class="terminology">non-abelian</dfn> otherwise.</p></article><article class="definition definition-like" id="definition-3"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.1.4</span><span class="period">.</span><span class="space"> </span><span class="title">Finite groups.</span>
+</h6>
+<p id="p-16">If \(G\) has a finite number of elements, we say that the group is <dfn class="terminology">finite</dfn>. We call \(|G|\) the <dfn class="terminology">order</dfn> of \(G\text{.}\)</p></article><article class="definition definition-like" id="definition-4"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.1.5</span><span class="period">.</span><span class="space"> </span><span class="title">Continuous and discrete groups.</span>
+</h6>
+<p id="p-17">If we write \(G = \{ g_\alpha \}\text{,}\) then the index \(\alpha\) can be either discrete or continuous. Note that a discrete group can well be infinite.</p></article></section><section class="subsection" id="subsection-2"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.1.2</span> <span class="title">Examples</span>
+</h3>
+<p id="p-18">You already know many examples of groups. Let us look at a few of them:</p>
+<article class="example example-like" id="example-1"><a data-knowl="" class="id-ref original" data-refid="hk-example-1"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.6</span><span class="period">.</span><span class="space"> </span><span class="title">Rotations.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-1"><article class="example example-like"><p id="p-19">Rotations in two-dimensional space form a group, denoted by \(SO(2)\text{,}\) which is an abelian continuous group. Rotations in three-dimensional space also form a group, which is denoted by \(SO(3)\text{,}\) which happens to be non-abelian. Similarly, rotations in \(n\) dimensions form the non-abelian group \(SO(n)\text{.}\)</p></article></div>
+<article class="example example-like" id="example-2"><a data-knowl="" class="id-ref original" data-refid="hk-example-2"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.7</span><span class="period">.</span><span class="space"> </span><span class="title">\(\mathbb{R}\) and \(\mathbb{Z}\) under addition.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-2"><article class="example example-like"><p id="p-20">The set \(\mathbb{R}\) with the operation of addition forms an abelian continuous group. If we restrict to the subset of integers \(\mathbb{Z}\text{,}\) we still get an infinite abelian group, but it is now discrete.</p></article></div>
+<article class="example example-like" id="example-3"><a data-knowl="" class="id-ref original" data-refid="hk-example-3"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.8</span><span class="period">.</span><span class="space"> </span><span class="title">The trivial group.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-3"><article class="example example-like"><p id="p-21">The group with only one element \(\{1\}\) forms a group under multiplication, but it is a rather boring one. It is called the <dfn class="terminology">trivial group</dfn>.</p></article></div>
+<article class="example example-like" id="example-cyclic-roots"><a data-knowl="" class="id-ref original" data-refid="hk-example-cyclic-roots"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.9</span><span class="period">.</span><span class="space"> </span><span class="title">The cyclic group \(\mathbb{Z}_N\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-cyclic-roots"><article class="example example-like"><p id="p-22">The two square roots of 1, \(\{1,-1 \}\text{,}\) form the group \(\mathbb{Z}_2\) under multiplication, which is an abelian discrete group of order 2. More generally, the \(N\)'th roots of unity, \(\{ e^{2 \pi i k /N } \}_{k=0,\ldots,N-1}\) form the group \(\mathbb{Z}_N\) under multiplication, which is an abelian discrete group of order \(N\text{.}\)</p></article></div>
+<article class="example example-like" id="example-5"><a data-knowl="" class="id-ref original" data-refid="hk-example-5"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.10</span><span class="period">.</span><span class="space"> </span><span class="title">The unitary group \(U(1)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-5"><article class="example example-like"><p id="p-23">Complex numbers of norm 1, namely \(e^{i \theta}\) with \(\theta \in [0, 2 \pi)\text{,}\) form an abelian continuous group under multiplication called \(U(1)\text{.}\)</p></article></div>
+<article class="example example-like" id="example-6"><a data-knowl="" class="id-ref original" data-refid="hk-example-6"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.11</span><span class="period">.</span><span class="space"> </span><span class="title">Addition of integers mod \(N\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-6"><article class="example example-like"><p id="p-24">Addition of integers mod \(N\) generates an abelian discrete group of order \(N\text{.}\) The elements of the set are \(\{0,1,\ldots,N-1\}\text{,}\) with the operation of addition mod \(N\text{.}\) This has  in fact the same abstract group structure as \(\mathbb{Z}_N\) defined above.</p></article></div>
+<article class="example example-like" id="example-7"><a data-knowl="" class="id-ref original" data-refid="hk-example-7"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.12</span><span class="period">.</span><span class="space"> </span><span class="title">The symmetric group \(S_n\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-7"><article class="example example-like"><p id="p-25">The set of invertible mappings \(f: S \to S\) of a finite set S with n elements forms a group, which is denoted \(S_n\) and called <dfn class="terminology">symmetric group</dfn> (or permutation group). The elements of the group \(S_n\) are permutations of n objects. There are \(n!\) such distinct permutations, so \(S_n\) has order \(n!\text{,}\) and is non-abelian for \(n \geq 3\text{.}\)</p></article></div>
+<article class="example example-like" id="example-8"><a data-knowl="" class="id-ref original" data-refid="hk-example-8"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.13</span><span class="period">.</span><span class="space"> </span><span class="title">The general linear groups \(GL(n,\mathbb{R})\) and \(GL(n,\mathbb{C})\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-8"><article class="example example-like"><p id="p-26">The set of invertible linear maps \(f: V \to V\) of a vector space \(V\) forms a continuous group, known as the <dfn class="terminology">general linear group of \(V\)</dfn> and denoted by \(GL(V)\text{.}\) If \(V = \mathbb{R}^n\text{,}\) we write \(GL(n,\mathbb{R})\text{;}\) if \(V = \mathbb{C}^n\text{,}\) we write \(GL(n,\mathbb{C})\text{.}\) We can also think of those as the sets of invertible \(n \times n\) matrices with the operation of matrix multiplication (with either real or complex entries).</p></article></div>
+<article class="example example-like" id="example-9"><a data-knowl="" class="id-ref original" data-refid="hk-example-9"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.14</span><span class="period">.</span><span class="space"> </span><span class="title">The special linear groups \(SL(n,\mathbb{R})\) and \(SL(n,\mathbb{C})\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-9"><article class="example example-like"><p id="p-27">The set of \(n \times n\) matrices with unit determinant under matrix multiplication also forms a continuous group, since \(\det (A B) = \det (A) \det (B)\text{.}\) This is called the <dfn class="terminology">special linear group</dfn> \(SL(n, \mathbb{R})\) for matrices with real entries, and \(SL(n, \mathbb{C})\) for matrices with complex entries.</p></article></div>
+<article class="example example-like" id="example-10"><a data-knowl="" class="id-ref original" data-refid="hk-example-10"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">1.1.15</span><span class="period">.</span><span class="space"> </span><span class="title">The Lorentz and Poincare groups.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-10"><article class="example example-like"><p id="p-28">Lorentz transformations in Minkowski space form a continuous group. If we also include translations, we obtain the Poincare group.</p></article></div></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:53-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Lie groups</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="chapter-Lie-groups.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-Lie-groups.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-rotations.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="chapter-Lie-groups.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-Lie-groups.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-rotations.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups" class="active">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-Lie-groups"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">4.1</span> <span class="title">Lie groups</span>
+</h2>
+<a href="section-Lie-groups.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-28"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-43"><p id="p-598">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-94">Recall the definition of Lie groups and matrix Lie groups.</li>
+<li id="li-95">Relate the interpretation of Lie groups as groups of matrices, groups of continuous transformations of a target space, and in terms of the manifold structure of their parameter spaces.</li>
+<li id="li-96">Identify the fundamental representation of a matrix Lie group.</li>
+</ul></article><section class="introduction" id="introduction-44"><p id="p-599">In the first few sections we discussed at length finite groups and their representations. But in the beginning we also introduced examples of infinite and continuous groups. In this section we go back to the study of continuous groups, and focus on those that also satisfy a differentiability criterion, known as Lie groups. But in fact, all examples of continuous groups that we have seen previously are also examples of Lie groups.</p></section><section class="subsection" id="subsection-56"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">4.1.1</span> <span class="title">Continuous (topological) groups and Lie groups: abstract definition</span>
+</h3>
+<p id="p-600">Let us go back to discrete groups for a moment. What is a discrete group? It is a discrete set \(G\text{,}\) with a binary operation (that we call group multiplication) satisfying a bunch of axioms. In particular, the binary operation closes, so we can think of it as a mapping \(\alpha: G \times G \to G\text{,}\) given by \(\alpha: (a,b) \mapsto a b\text{,}\) where \(a,b \in G\) and on the right-hand-side we mean group multiplication of \(a\) and \(b\text{.}\) We can also define another mapping \(\beta: G \to G\text{,}\) which maps elements to their inverses: \(\beta: g \mapsto g^{-1}\) for \(g \in G \text{.}\) So we encode the structure of a group in terms of the mappings \(\alpha\) and \(\beta\text{.}\)</p>
+<p id="p-601">Now, what is a continuous group? The idea is to replace the discrete set \(G\) by a continuous space \(M\) of a certain dimension, which we call the <dfn class="terminology">dimension</dfn> of the continuous group. More precisely, to define a continuous group we need to define the notion of continuity. The precise statement is that we add to the set \(M\) the extra structure of a topology (i.e. a notion of open sets, or “proximity”), so that it becomes a topological space. Then, we require that the mappings \(\alpha\) and \(\beta\) be continuous with respect to this topology. This defines the concept of a <dfn class="terminology">topological group</dfn>, which is what we really mean by “continuous group”.</p>
+<p id="p-602">The idea of Lie groups is to impose the extra structure of differentiability. To define what it means to be “differentiable”, we introduce an extra structure on the set \(M\text{:}\) we require that \(M\) be a smooth (i.e. \(C^\infty\)) manifold. Then, we require that the mappings \(\alpha: M \times M \to M\) and \(\beta: M \to M\) be smooth maps.</p>
+<article class="definition definition-like" id="definition-42"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">4.1.1</span><span class="period">.</span><span class="space"> </span><span class="title">Lie groups.</span>
+</h6>
+<p id="p-603">A <dfn class="terminology">Lie group</dfn> is a real smooth (\(C^\infty\)) manifold \(M\) that is also a group, in which the group operations of multiplication \(\alpha: M \times M \to M\) and inversion \(\beta: M \to M\) are smooth maps.</p></article><p id="p-604">This is a nice, abstract definition, but it requires an understanding of manifolds and differential geometry. Fortunately, as we will see in practice we will not need to know much about differential geometry, as the Lie groups that we will work with will all be realized as groups of matrices that depend continuously on a set of parameters. But let us not get ahead of ourselves: let us first work through a few simple examples.</p>
+<article class="example example-like" id="example-Lie-1d"><a data-knowl="" class="id-ref original" data-refid="hk-example-Lie-1d"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.2</span><span class="period">.</span><span class="space"> </span><span class="title">A one-dimensional Lie group.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-Lie-1d"><article class="example example-like"><p id="p-605">Consider the set \(\mathbb{R}^*\text{,}\) with binary operation given by multiplication. It is easy to see that it satisfies the axioms of a group. Moreover, \(\mathbb{R}^*\) is a smooth manifold, and the group operations of multiplication and inversion are given by the mappings \(\alpha: (a,b) \mapsto a b\) and \(\beta: a \to \frac{1}{a}\text{,}\) for \(a,b \in \mathbb{R}^*\text{,}\) which are smooth maps. Thus \(\mathbb{R}^*\) is a one-dimensional Lie group.</p></article></div>
+<article class="example example-like" id="example-Lie-S1"><a data-knowl="" class="id-ref original" data-refid="hk-example-Lie-S1"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.3</span><span class="period">.</span><span class="space"> </span><span class="title">The circle group.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-Lie-S1"><article class="example example-like"><p id="p-606">Consider the one-dimensional circle \(S^1\text{,}\) which can be parameterized by an angle \(\theta \in [0,2 \pi)\text{.}\) This is a group under the operation given by addition of angles. Again, \(S^1\) is a smooth manifold, and the group operations, given by \(\alpha: (\theta_1, \theta_2) \mapsto \theta_1 + \theta_2 \text{ (mod }2 \pi \text{)}\) and \(\beta: \theta_1 \mapsto  - \theta_1 \text{ (mod }2 \pi \text{)}\) are smooth maps. Thus \(S^1\) is a one-dimensional Lie group.</p></article></div>
+<article class="example example-like" id="example-Lie-affine-1d"><a data-knowl="" class="id-ref original" data-refid="hk-example-Lie-affine-1d"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.4</span><span class="period">.</span><span class="space"> </span><span class="title">The affine group of one dimension.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-Lie-affine-1d"><article class="example example-like"><p id="p-607">Let us now consider the set of matrices of the form</p>
+<div class="displaymath">
+\begin{equation*}
+T = \begin{pmatrix} a \amp b \\ 0 \amp 1 \end{pmatrix},
+\end{equation*}
+</div>
+<p data-braille="continuation">with \(a \in \mathbb{R}_{&gt;0}\) and \(b \in \mathbb{R}\text{.}\) This set forms a group under matrix multiplication. Its underlying manifold is given by \(\mathbb{R}_{&gt;0} \times \mathbb{R}\text{,}\) which is a smooth manifold. Using matrix multiplication, we see that</p>
+<div class="displaymath">
+\begin{equation*}
+T_1 T_2 =  \begin{pmatrix} a_1 \amp b_1 \\ 0 \amp 1 \end{pmatrix} \begin{pmatrix} a_2 \amp b_2 \\ 0 \amp 1 \end{pmatrix} = \begin{pmatrix} a_1 a_2 \amp a_1 b_2 + b_1 \\ 0 \amp 1 \end{pmatrix},
+\end{equation*}
+</div>
+<p data-braille="continuation">and hence the group operation on \(\mathbb{R}_{&gt;0} \times \mathbb{R}\) can be written as:</p>
+<div class="displaymath">
+\begin{equation*}
+\alpha: ( (a_1, b_1), (a_2, b_2) ) \mapsto (a_1 a_2, a_1 b_2 + b_1),
+\end{equation*}
+</div>
+<p data-braille="continuation">which is smooth. As for inverses, given a matrix</p>
+<div class="displaymath">
+\begin{equation*}
+T =  \begin{pmatrix} a \amp b \\ 0 \amp 1 \end{pmatrix}, 
+\end{equation*}
+</div>
+<p data-braille="continuation">its inverse is</p>
+<div class="displaymath">
+\begin{equation*}
+T =  \begin{pmatrix} \frac{1}{a} \amp - \frac{b}{a} \\ 0 \amp 1 \end{pmatrix}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus the group inversion on \(\mathbb{R}_{&gt;0} \times \mathbb{R}\) can be written as:</p>
+<div class="displaymath">
+\begin{equation*}
+\beta: (a, b) \mapsto \left( \frac{1}{a}, - \frac{b}{a} \right),
+\end{equation*}
+</div>
+<p data-braille="continuation">which is also differentiable since \(a \in \mathbb{R}_{&gt;0}\text{.}\) Therefore, this is a two-dimensional Lie group.</p></article></div>
+<p id="p-608">Now that we have endowed our groups with the extra structure of a topology, we can define what it means for a group to be compact.</p>
+<article class="definition definition-like" id="definition-43"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">4.1.5</span><span class="period">.</span><span class="space"> </span><span class="title">Compact groups.</span>
+</h6>
+<p id="p-609">We say that a topological group is <dfn class="terminology">compact</dfn> if its topology is compact.</p></article><p id="p-610">Of the three examples that we saw above, only the circle group \(S^1\) is compact.</p></section><section class="subsection" id="subsection-matrix-Lie"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">4.1.2</span> <span class="title">Matrix Lie groups</span>
+</h3>
+<a href="section-Lie-groups.html#subsection-matrix-Lie" class="permalink">¶</a><p id="p-611">The abstract definition of Lie groups as groups that are also smooth manifolds is nice, but in practice it is a bit too abstract for our purposes. All the Lie groups that we will study in this class have very explicit realizations as matrix groups. To study those, we need to introduce the mother of all Lie groups: the general linear group, which we have already encountered many times.</p>
+<article class="example example-like" id="example-Lie-GL"><a data-knowl="" class="id-ref original" data-refid="hk-example-Lie-GL"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.6</span><span class="period">.</span><span class="space"> </span><span class="title">\(GL(n,\mathbb{R})\) and \(GL(n,\mathbb{C})\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-Lie-GL"><article class="example example-like"><p id="p-612">Consider the group \(GL(n,\mathbb{R})\) of real \(n \times n\) invertible matrices. Real invertible matrices have \(n^2\) real independent entries. One can show that this is a Lie group of dimension \(n^2\text{.}\) The details of the proof are beyond the scope of this class, but let us briefly sketch the argument. Let \(M_n(\mathbb{R})\) be the set of \(n \times n\) matrices. Then the subset of real invertible matrices \(GL(n,\mathbb{R})\) is obtained by requiring that the determinant is non-zero. But since the determinant is a polynomial map, one can show that the subset \(GL(n,\mathbb{R})\) forms an open set in \(M_n(\mathbb{R})\) (with respect to the Zarisky topology). Using this, one can conclude that \(GL(n,\mathbb{R})\) is a Lie group of dimension \(n^2\text{.}\)</p>
+<p id="p-613">Using a similar line of reasoning, one can show that \(GL(n,\mathbb{C})\) is also a Lie group, with real dimension \(2 n^2\) (since complex invertible matrices have \(n^2\) independent complex entries, that is, \(2 n^2\) independent real parameters).</p></article></div>
+<p id="p-614">With this example, we can construct many Lie groups, because of the following crucial theorem, known as the “closed subgroup theorem”:</p>
+<article class="theorem theorem-like" id="theorem-closed-subgroup"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">4.1.7</span><span class="period">.</span><span class="space"> </span><span class="title">The closed subgroup theorem.</span>
+</h6>
+<p id="p-615">If \(H\) is a closed subgroup of a Lie group \(G\text{,}\) then \(H\) is also a Lie group (with the smooth structure agreeing with the embedding). In particular, all closed subgroups of \(GL(n,\mathbb{R})\) and \(GL(n,\mathbb{C})\) are Lie groups. Those are known as <dfn class="terminology">matrix Lie groups</dfn>.</p></article><p id="p-616">We will not prove this theorem here, as it is beyond the scope of this class. But the key is that it implies that all our favourite continuous groups are Lie groups.</p>
+<article class="example example-like" id="example-Lie-sln"><a data-knowl="" class="id-ref original" data-refid="hk-example-Lie-sln"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.8</span><span class="period">.</span><span class="space"> </span><span class="title">\(SL(n,\mathbb{R})\) and \(SL(n,\mathbb{C})\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-Lie-sln"><article class="example example-like"><p id="p-617">The group \(SL(n,\mathbb{R})\) of real matrices with determinant one is a closed subgroup of \(GL(n,\mathbb{R})\text{,}\) and hence a Lie group. Imposing that the determinant is equal to one removes one degree of freedom, and hence the dimension of \(SL(n,\mathbb{R})\) is \(n^2-1\text{.}\)</p>
+<p id="p-618">Similarly, the group \(SL(n,\mathbb{C})\) of complex-valued matrices with determinant one is a closed subgroup of \(GL(n,\mathbb{C})\text{,}\) and hence a Lie group. Again, imposing that the determinant is equal to one fixes one constraint, but in this case it reduces the number of complex degrees of freedom by one, and hence the number of real degrees of freedom by two. So the real dimension of \(SL(n,\mathbb{C})\) is \(2 (n^2-1)\text{.}\)</p>
+<p id="p-619">Note that \(SL(n,\mathbb{R})\) and \(SL(n,\mathbb{C})\) are non-compact.</p></article></div>
+<article class="example example-like" id="example-Lie-on"><a data-knowl="" class="id-ref original" data-refid="hk-example-Lie-on"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.9</span><span class="period">.</span><span class="space"> </span><span class="title">\(O(n)\) and \(SO(n)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-Lie-on"><article class="example example-like"><p id="p-620">The group \(O(n)\) of real orthogonal matrices is a closed subgroup of \(GL(n,\mathbb{R})\text{,}\) and hence a Lie group. The number of independent real parameters in an \(n \times n\) orthogonal matrix can be calculated to be \(\frac{1}{2} n (n-1)\text{,}\) which is the dimension of the Lie group.</p>
+<p id="p-621">The group \(SO(n)\) of special orthogonal matrices (with determinant one) is also a  closed subgroup of \(GL(n,\mathbb{R})\text{,}\) and hence a Lie group. In this case, imposing that the determinant of an orthogonal matrix \(A\) is equal to one is a discrete condition, as any orthogonal matrix must satisfy \(\det A = \pm 1\) to start with. Thus it does not reduce the number of degrees of freedom, and hence the dimension of \(SO(n)\) is also \(\frac{1}{2} n(n-1)\text{.}\)</p>
+<p id="p-622">The orthogonal groups \(O(n)\) and special orthogonal groups \(SO(n)\) are compact Lie groups.</p></article></div>
+<article class="example example-like" id="example-unitary-lie"><a data-knowl="" class="id-ref original" data-refid="hk-example-unitary-lie"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.10</span><span class="period">.</span><span class="space"> </span><span class="title">\(U(n)\) and \(SU(n)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-unitary-lie"><article class="example example-like"><p id="p-623">The group \(U(n)\) of unitary matrices is a closed subgroup of \(GL(n,\mathbb{C})\text{,}\) and hence a Lie group. The number of real independent parameters in an \(n \times n\) unitary matrix can be calculated to be \(n^2\text{,}\) which is the dimension of \(U(n)\text{.}\)</p>
+<p id="p-624">The special unitary group \(SU(n)\) is also a closed subgroup of \(GL(n,\mathbb{C})\text{,}\) and hence a Lie group. Imposing the condition that the determinant is equal to one reduces the number of real degrees of freedom by one. Indeed, any unitary matrix \(A\) has \(|\det A|^2 = 1\text{,}\) which means that its determinant can be written as \(\det A = e^{i \theta}\) for some real number \(\theta\text{.}\) Imposing that \(\det A =1 \) fixes this real parameter \(\theta\text{.}\) As a result, the real dimension of \(SU(n)\) is \(n^2 - 1\text{.}\)</p>
+<p id="p-625">Just as for orthogonal groups, both \(U(n)\) and \(SU(n)\) are compact Lie groups.</p></article></div>
+<p id="p-626">In this course we will focus on matrix Lie groups, such as the orthogonal and unitary groups, which are realized as closed subgroups of the general linear groups. This is why we will rarely need to go back to the formal abstract definition of Lie groups.</p></section><section class="subsection" id="subsection-Lie-transformations"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">4.1.3</span> <span class="title">Lie groups as groups of transformations of a target space</span>
+</h3>
+<a href="section-Lie-groups.html#subsection-Lie-transformations" class="permalink">¶</a><p id="p-627">We first introduced Lie groups abstractly, as groups that are also smooth manifolds. We then studied an important class of Lie groups, known as matrix Lie groups, that are realized as closed subgroups of the general linear groups. But concretely, we often think of Lie groups in a third way, as groups of transformations of a target space. For instance, we often think of \(SO(n)\) as the group of rotations in \(\mathbb{R}^n\text{.}\) Let us make these statements a little more precise.</p>
+<p id="p-628">Suppose that we are interested in a group of continuous transformations of some space, which we call the <dfn class="terminology">target space</dfn> \(T\text{:}\)</p>
+<div class="displaymath">
+\begin{equation*}
+L: T \to T.
+\end{equation*}
+</div>
+<p data-braille="continuation">If the target space has dimension \(d\text{,}\) and we use coordinates \(x_1,\ldots,x_d\) on \(T\text{,}\) we can write these transformations as:</p>
+<div class="displaymath">
+\begin{equation*}
+x_i' = g_i(x_1,\ldots,x_d; a_1, \ldots, a_n), \qquad i=1,\ldots,d,
+\end{equation*}
+</div>
+<p data-braille="continuation">where the \(a_1,\ldots,a_n\) are parameters for the continuous transformations. From this point of view, the abstract continuous group is the <dfn class="terminology">parameter space</dfn> of the transformations, which is parameterized by the \(a_1, \ldots, a_n\text{.}\) In other words, to each choice of real numbers \(a_1, \ldots, a_n\) in a certain set \(M\text{,}\) we assign a corresponding continuous transformation of the target space as above.</p>
+<p id="p-629">From the point of view of transformations, the group operation consists in composition of transformations. How does this relate to the group operation on parameter space? Given two transformations of the target space, corresponding to two points in parameter space, composing the transformations gives a new transformation of the target space, which is assigned to a new point in parameter space. Thus, from the point of view of the parameter space, composing transformation of the target space gives a mapping \(\alpha: M \times M \to M \) on parameter space, which specifies the group operation. If \(M\) is a smooth manifold, we recover the structure of Lie group.</p>
+<article class="remark remark-like" id="remark-14"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">4.1.11</span><span class="period">.</span>
+</h6>
+<p id="p-630">It is important however to distinguish between the dimension of the target space (\(d\)), and the dimension of the Lie group, which is the number of parameters \(n\) on which the transformations depend. In other words, the dimension of the Lie group is the dimension of the parameter space \(M\text{,}\) which is the underlying smooth manifold of the Lie group.</p></article><p id="p-631">All the Lie groups that we have encountered above can be understood as groups of transformations.</p>
+<article class="example example-like" id="example-71"><a data-knowl="" class="id-ref original" data-refid="hk-example-71"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.12</span><span class="period">.</span><span class="space"> </span><span class="title">Rescalings in one dimension.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-71"><article class="example example-like"><p id="p-632">Let \(x \in \mathbb{R}\text{,}\) and consider the group of rescalings</p>
+<div class="displaymath">
+\begin{equation*}
+x' = a x
+\end{equation*}
+</div>
+<p data-braille="continuation">parameterized by a non-zero real number \(a \in \mathbb{R}^*\text{.}\) These transformations form an abelian group, with the operation being composition. The parameter space is \(\mathbb{R}^*\text{.}\) Composing two transformations with parameters \(a\) and \(b\text{,}\) we get:</p>
+<div class="displaymath">
+\begin{equation*}
+x'' = a x' = a b x,
+\end{equation*}
+</div>
+<p data-braille="continuation">and hence the group operation on parameter space is the mapping \(\alpha: \mathbb{R}^* \times \mathbb{R}^* \to \mathbb{R}^*\) given by</p>
+<div class="displaymath">
+\begin{equation*}
+\alpha: (a,b) \mapsto a b.
+\end{equation*}
+</div>
+<p data-braille="continuation">The underlying parameter space is thus the group \(\mathbb{R}^*\) with operation given by multiplication, which is a one-dimensional Lie group. It is <a class="xref" data-knowl="./knowl/example-Lie-1d.html" title="Example 4.1.2: A one-dimensional Lie group">Example 4.1.2</a>.</p></article></div>
+<article class="example example-like" id="example-72"><a data-knowl="" class="id-ref original" data-refid="hk-example-72"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.13</span><span class="period">.</span><span class="space"> </span><span class="title">Affine transformations in one dimension.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-72"><article class="example example-like"><p id="p-633">As a variation of the previous example, we consider the group of transformations:</p>
+<div class="displaymath">
+\begin{equation*}
+x' = a_1 x + b_1,
+\end{equation*}
+</div>
+<p data-braille="continuation">with \(a_1 \in \mathbb{R}_{&gt;0}\) and \(b_1 \in \mathbb{R}\text{.}\) These transformations form a non-abelian group. Its parameter space is two-dimensional, and given by \(M=\mathbb{R}_{&gt;0} \times \mathbb{R}\text{.}\) Composing two transformations with parameters \((a_1,b_1)\) and \((a_2, b_2)\text{,}\) we get:</p>
+<div class="displaymath">
+\begin{equation*}
+x'' = a_1 x' + b_1 = a_1 (a_2 x + b_2) + b_1 = a_1 a_2 x + (a_1 b_2 + b_1).
+\end{equation*}
+</div>
+<p data-braille="continuation">So the group operation corresponds to the mapping \(\alpha: M \times M \to M\) on parameter space given by:</p>
+<div class="displaymath">
+\begin{equation}
+\alpha: ((a_1, b_1), (a_2, b_2)) \mapsto (a_1 a_2, a_1 b_2 + b_1).\label{equation-mapping-2d}\tag{4.1.1}
+\end{equation}
+</div>
+<p data-braille="continuation">This is nothing else than the group operation on the two-dimensional Lie group constructed in <a class="xref" data-knowl="./knowl/example-Lie-affine-1d.html" title="Example 4.1.4: The affine group of one dimension">Example 4.1.4</a>.</p></article></div>
+<p id="p-634">We also introduced matrix Lie groups above as groups of matrices. But it is also customary to think of them as groups of transformations of target space.</p>
+<article class="example example-like" id="example-73"><a data-knowl="" class="id-ref original" data-refid="hk-example-73"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.14</span><span class="period">.</span><span class="space"> </span><span class="title">General linear transformations.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-73"><article class="example example-like"><p id="p-635">Let the target space be an \(n\)-dimensional real vector space \(V\text{.}\) The linear invertible transformations \(L: V \to V\) form the general linear group \(GL(V)\text{,}\) which we have already studied. If \(V = \mathbb{R}^n\text{,}\) then we get the general linear group \(GL(n,\mathbb{R})\text{.}\) Note that, while the dimension of the target space is \(n\text{,}\) the dimension of the Lie group (which is the dimension of the parameter space for \(n \times n\) real invertible matrices) is \(n^2\text{.}\)</p>
+<p id="p-636">If we choose the complex vector space \(V = \mathbb{C}^n\) for target space, then we get the group \(GL(n,\mathbb{C})\text{.}\) The real dimension of the target space here is \(2 n\text{,}\) while the dimension of the Lie group is \(2 n^2\text{.}\)</p></article></div>
+<article class="remark remark-like" id="remark-15"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">4.1.15</span><span class="period">.</span>
+</h6>
+<p id="p-637">When we think of Lie groups as groups of transformations, or as groups of matrices, the underlying manifold structure of the parameter space many not be obvious. We will see that in the following examples.</p></article><article class="example example-like" id="example-74"><a data-knowl="" class="id-ref original" data-refid="hk-example-74"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.16</span><span class="period">.</span><span class="space"> </span><span class="title">Orthogonal transformations and rotations in \(\mathbb{R}^n\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-74"><article class="example example-like"><p id="p-638">One can restrict to general linear transformations in \(\mathbb{R}^n\) that preserve length and angles. Those are given by orthogonal transformations, and form the Lie group \(O(n)\text{,}\) studied in <a class="xref" data-knowl="./knowl/example-Lie-on.html" title="Example 4.1.9: \(O(n)\) and \(SO(n)\)">Example 4.1.9</a>. One can also think of orthogonal transformations as symmetries of a real \(n\)-dimensional sphere, since they preserve its defining equation</p>
+<div class="displaymath">
+\begin{equation*}
+x_1^2 + x_2^2+ \ldots + x_{n+1}^2 = R^2.
+\end{equation*}
+</div>
+<p data-braille="continuation">Note that while the dimension of the target space is \(n\text{,}\) the dimension of the Lie group \(O(n)\) is \(\frac{1}{2} n (n-1)\text{,}\) as orthogonal \(n \times n\) matrices depend on \(\frac{1}{2}n (n-1)\) real independent parameters.</p>
+<p id="p-639">We can also further restrict to special orthogonal transformations, which form the group \(SO(n)\text{.}\) These consists in all elements of \(O(n)\) that are continuously connected to the identity. Geometrically, it can be understood as the group of rotations in \(\mathbb{R}^n\text{.}\)</p>
+<p id="p-640">We note that the underlying manifold structure of \(SO(n)\) (that is, of its parameter space) is not obvious to see in general. But for \(SO(2)\) it is clear.  Rotations in two dimensions are parameterized in terms of a single angle \(\theta \in [0,2 \pi)\text{.}\) Thus the parameter space is the circle \(S^1\text{,}\) with the group operation given by addition of angles. We recover the one-dimensional Lie group of <a class="xref" data-knowl="./knowl/example-Lie-S1.html" title="Example 4.1.3: The circle group">Example 4.1.3</a>! So instead of thinking of \(SO(2)\) as the group of \(2 \times 2\) special orthogonal matrices, or as the group of rotations in \(\mathbb{R}^2\text{,}\) we can also think of it as the circle \(S^1\) with group operation given by addition of angles. This also makes it clear that it is a compact group, since the circle is compact.</p>
+<p id="p-641">For \(SO(3)\text{,}\) things are already more complicated. Rotations in \(\mathbb{R}^3\) are parameterized by three angles. So its parameter space is three-dimensional, which is indeed the dimension of the Lie group. But if you remember how to parameterize rotations in three dimensions with angles, it is not so straightforward. It turns out that the manifold structure of the parameter space here is \(\mathbb{R} \mathbb{P}^3\text{,}\) the real projective three-dimensional space. This example already higlights the fact that finding the manifold structure of the underlying parameter space of a matrix Lie group is not in general straightforward.</p></article></div>
+<article class="example example-like" id="example-75"><a data-knowl="" class="id-ref original" data-refid="hk-example-75"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">4.1.17</span><span class="period">.</span><span class="space"> </span><span class="title">Unitary transformations in \(\mathbb{C}^n\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-75"><article class="example example-like"><p id="p-642">The unitary group \(U(n)\text{,}\) studied in <a class="xref" data-knowl="./knowl/example-unitary-lie.html" title="Example 4.1.10: \(U(n)\) and \(SU(n)\)">Example 4.1.10</a> can be realized as the group of transformations in \(\mathbb{C}^n\) that preserve the inner product. One could also think \(U(n)\) as the group of symmetries of a “complex \(n\)-dimensional sphere”.</p>
+<p id="p-643">As for the the orthogonal group, the underlying manifold structure of \(U(n)\) and \(SU(n)\) is not so obvious to see. But for \(SU(2)\) we can find the parameter space directly.  Any \(2 \times 2\) special unitary matrix \(A\) can be parametrized as:</p>
+<div class="displaymath">
+\begin{equation*}
+A = \begin{pmatrix} \alpha \amp - \beta^* \\ \beta \amp \alpha^* \end{pmatrix}
+\end{equation*}
+</div>
+<p data-braille="continuation">for \(\alpha, \beta \in \mathbb{C}\) such that \(|\alpha|^2 + |\beta|^2 = 1\text{.}\) Writing \(\alpha = a + i b\) and \(\beta = c + i d\text{,}\) the equation \(|\alpha|^2 + |\beta|^2 = 1\) becomes</p>
+<div class="displaymath">
+\begin{equation*}
+a^2 + b^2 + c^2 + d^2 = 1,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is the equation of a three-sphere \(S^3\) in \(\mathbb{R}^4\text{.}\) Thus, the parameter space (or underlying manifold structure) of \(SU(2)\) is the three-sphere \(S^3\text{,}\) which is a compact manifold.</p></article></div>
+<article class="remark remark-like" id="remark-16"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">4.1.18</span><span class="period">.</span>
+</h6>
+<p id="p-644">When we think of Lie groups as groups of transformations, or equivalently as subgroups of \(GL(n,\mathbb{C})\text{,}\) formally what we are doing is constructing a representation of the underlying abstract group. Indeed, to every group element (i.e. points in parameter space), we assign a unique matrix (or a transformation of the target space). So we are building an explicit group homomorphism between the parameter space and \(GL(n,\mathbb{C})\text{.}\) We call this representation the <dfn class="terminology">fundamental</dfn> (or <dfn class="terminology">defining</dfn>) representation of the matrix Lie group.</p>
+<p id="p-645">For instance, the interpretation of \(SO(2)\) as \(2 \times 2\) special orthogonal matrices is the fundamental representation of the abstract Lie group, which is isomorphic to the circle \(S^1\text{.}\) Similarly, the interpretation of \(SU(2)\) as \(2 \times 2\) special unitary matrices is the fundamental representation of the abstract Lie group, which is isomorphic to the three-sphere \(S^3\text{.}\)</p></article></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

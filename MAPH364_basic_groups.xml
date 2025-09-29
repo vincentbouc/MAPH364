@@ -1,0 +1,1271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="chapter-group">
+	<title>Basic concepts of group theory</title>
+    		
+	<section xml:id="section-group">
+    	<title>Groups</title>
+		
+    	<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+    			<li>Recall the definition of a group.</li>
+				<li>Recognize various groups that occur frequently in physics and mathematics.</li>
+				<li>Show in particular examples that the group axioms are satisfied.</li>
+				<li>Distinguish between discrete, finite and continuous groups.</li>
+				<li>Determine whether a group is abelian.</li>
+   			</ul>
+    	</objectives>
+    			
+    	<subsection>
+    		<title>Definition</title>
+    		<p>In physics, we think of symmetries in terms of transformations of a system (think of rotations), that we can compose with each other. What we want to do here is capture the abstract properties that are shared by all such symmetry transformations. This is what the abstract concept of a group does. Basically, a group is a set with a binary operation (composition) that satisfies a bunch of axioms.</p>
+    			
+    		<definition xml:id="definition-groups">
+				<title>Group</title>
+    			<statement>
+                    <p>A <term>group</term> is a set <m>G</m> with a binary operation <m>\cdot</m>, which we call composition or multiplication, that satisfies the following axioms:
+                        <ul>
+                        	<li> <em>Closure</em>: For all <m>a, b \in G</m>, <m>a \cdot b \in G</m>.</li>
+                            <li><em>Associativity</em>: For all <m>a,b,c \in G</m>, <m>(a \cdot b) \cdot c = a \cdot (b \cdot c)</m>.</li>
+                            <li><em>Identity</em>: There exists a group element <m>e \in G</m>, known as the identity, such that <m>e \cdot a = a \cdot e = a</m> for all <m>a \in G</m>.</li>
+                            <li><em>Inverses</em>: For all <m>a \in G</m>, there exists an element <m>a^{-1} \in G</m> such that <m>a \cdot a^{-1} = a^{-1} \cdot a = e</m>.</li>
+                        </ul>
+                    </p>
+    			</statement>
+    		</definition>
+    			
+    		<p>It is easy to show a few elementary properties of groups:
+    			<ol>
+    				<li>The identity element of a group is always unique.</li>
+    				<li>For each element <m>a \in G</m>, there is a unique inverse <m>a^{-1} \in G</m>.</li>
+    				<li>In a group, <m>a \cdot b = a \cdot c</m> implies <m>b = c</m>, and <m>b \cdot a = c \cdot a</m> implies <m>b= c</m>, as expected.</li>
+    			</ol>
+    		</p>
+            
+            <exercise><p>Prove these three properties.</p></exercise>
+    			
+    		<p>We can further categorize groups according to some of their properties:</p>
+			<definition>
+				<title>Abelian groups</title>
+				<p>If <m>a \cdot b = b \cdot a</m> for all <m>a,b \in G</m>, i.e. composition is commutative, then we say that <m>G</m> is <term>abelian</term>. We say that it is <term>non-abelian</term> otherwise.</p>
+			</definition>
+			
+			<definition>
+				<title>Finite groups</title>
+				<p>If <m>G</m> has a finite number of elements, we say that the group is <term>finite</term>. We call <m>|G|</m> the <term>order</term> of <m>G</m>.</p>
+			</definition>
+			
+			<definition>
+				<title>Continuous and discrete groups</title>
+				<p>If we write <m>G = \{ g_\alpha \}</m>, then the index <m>\alpha</m> can be either discrete or continuous. Note that a discrete group can well be infinite.</p>
+			</definition>
+				
+				
+		</subsection>
+				
+        <subsection>
+			<title>Examples</title>
+			<p>You already know many examples of groups. Let us look at a few of them:</p>
+			<example>
+				<title>Rotations</title>
+				<p>Rotations in two-dimensional space form a group, denoted by <m>SO(2)</m>, which is an abelian continuous group. Rotations in three-dimensional space also form a group, which is denoted by <m>SO(3)</m>, which happens to be non-abelian. Similarly, rotations in <m>n</m> dimensions form the non-abelian group <m>SO(n)</m>.</p>
+			</example>
+			
+			<example>
+				<title><m>\mathbb{R}</m> and <m>\mathbb{Z}</m> under addition</title>
+				<p>The set <m>\mathbb{R}</m> with the operation of addition forms an abelian continuous group. If we restrict to the subset of integers <m>\mathbb{Z}</m>, we still get an infinite abelian group, but it is now discrete.</p>
+			</example>
+			
+			<example>
+				<title>The trivial group</title>
+				<p>The group with only one element <m>\{1\}</m> forms a group under multiplication, but it is a rather boring one. It is called the <term>trivial group</term>.</p>
+			</example>
+			
+			<example xml:id="example-cyclic-roots">
+				<title>The cyclic group <m>\mathbb{Z}_N</m></title>
+				<p>The two square roots of 1, <m>\{1,-1 \}</m>, form the group <m>\mathbb{Z}_2</m> under multiplication, which is an abelian discrete group of order 2. More generally, the <m>N</m>'th roots of unity, <m>\{ e^{2 \pi i k /N } \}_{k=0,\ldots,N-1}</m> form the group <m>\mathbb{Z}_N</m> under multiplication, which is an abelian discrete group of order <m>N</m>.</p>
+			</example>
+			
+			<example>
+				<title>The unitary group <m>U(1)</m></title>
+				<p>Complex numbers of norm 1, namely <m>e^{i \theta}</m> with <m>\theta \in [0, 2 \pi)</m>, form an abelian continuous group under multiplication called <m>U(1)</m>.</p>
+			</example>
+			
+			<example>
+				<title>Addition of integers mod <m>N</m></title>
+				<p>Addition of integers mod <m>N</m> generates an abelian discrete group of order <m>N</m>. The elements of the set are <m>\{0,1,\ldots,N-1\}</m>, with the operation of addition mod <m>N</m>. This has  in fact the same abstract group structure as <m>\mathbb{Z}_N</m> defined above.</p>
+			</example>
+			
+			<example>
+				<title>The symmetric group <m>S_n</m></title>
+				<p>The set of invertible mappings <m>f: S \to S</m> of a finite set S with n elements forms a group, which is denoted <m>S_n</m> and called <term>symmetric group</term> (or permutation group). The elements of the group <m>S_n</m> are permutations of n objects. There are <m>n!</m> such distinct permutations, so <m>S_n</m> has order <m>n!</m>, and is non-abelian for <m>n \geq 3</m>.</p>
+			</example>
+			
+			<example>
+				<title>The general linear groups <m>GL(n,\mathbb{R})</m> and <m>GL(n,\mathbb{C})</m></title>
+				<p>The set of invertible linear maps <m>f: V \to V</m> of a vector space <m>V</m> forms a continuous group, known as the <term>general linear group of <m>V</m></term> and denoted by <m>GL(V)</m>. If <m>V = \mathbb{R}^n</m>, we write <m>GL(n,\mathbb{R})</m>; if <m>V = \mathbb{C}^n</m>, we write <m>GL(n,\mathbb{C})</m>. We can also think of those as the sets of invertible <m>n \times n</m> matrices with the operation of matrix multiplication (with either real or complex entries).</p>
+			</example>
+			
+			<example>
+				<title>The special linear groups <m>SL(n,\mathbb{R})</m> and <m>SL(n,\mathbb{C})</m></title>
+				<p>The set of <m>n \times n</m> matrices with unit determinant under matrix multiplication also forms a continuous group, since <m>\det (A B) = \det (A) \det (B)</m>. This is called the <term>special linear group</term> <m>SL(n, \mathbb{R})</m> for matrices with real entries, and <m>SL(n, \mathbb{C})</m> for matrices with complex entries.</p>
+			</example>
+			
+			<example>
+				<title>The Lorentz and Poincare groups</title>
+				<p>Lorentz transformations in Minkowski space form a continuous group. If we also include translations, we obtain the Poincare group.</p>
+			</example>
+			
+		</subsection>	
+    </section>
+    		
+    <section xml:id="section-subgroup">
+    	<title>Subgroups</title>
+		
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Determine whether a subset of a group is a subgroup.</li>
+				<li>Construct the orthogonal and unitary groups as subgroups of the general linear groups.</li>
+				<li>Determine the centre of a group.</li>
+				<li>Determine the cyclic subgroup generated by an element of a group.</li>
+   			</ul>
+    	</objectives>
+		
+    	<subsection>
+    		<title>Definition</title>
+    		<p>The notion of a subgroup is rather obvious. But these are important in physics, for instance in the context of symmetry breaking. Suppose that a physical system is symmetric under a certain group of transformation. Then one could think of adding a perturbation to the system, for instance an extra term in the Lagrangian or Hamiltonian, that lowers the symmetry group to a subgroup of symmetries. This is captured by the concept of a subgroup.</p>
+
+			<p>The idea of subgroups is just like subspaces for vector spaces, which consist of subspaces that are vector spaces in their own right.</p>
+				
+			<definition>
+				<title>Subgroups</title>
+				<statement>
+					<p>A subset <m>H</m> of a group <m>G</m> is a <term>subgroup</term> if it is a group in its own right. We write <m>H \subset G</m>.</p>
+				</statement>
+			</definition>
+				
+			<p>Since <m>H</m> is a group in its own right, it follows that any subgroup of <m>G</m> contains the identity element <m>e \in G</m>. According to the definition, the group <m>G</m> is a subgroup of itself. Also, for any <m>G</m>, the subset <m>\{e\}</m> containing only the identity element is a subgroup, known as the <em>trivial subgroup</em>. Those two subgroups are rather boring; we call them <em>improper</em>. We are interested in studying <em>proper</em> subgroups.</p>
+				
+		</subsection>
+				
+		<subsection>
+			<title>Examples</title>
+			<p>Some examples of subgroups:</p>
+			
+			<example>
+				<title>Rotations in 3D around a fixed axis</title>
+				<p>Consider only rotations in three dimensions around a fixed axis. This gives a subgroup <m>SO(2) \subset SO(3)</m>.</p>
+			</example>
+			
+			<example>
+				<title>Permutations that leave some objects fixed</title>
+				<p>Consider only permutations of <m>n</m> objects that leave <m>n-m</m> objects fixed. This gives a subgroup <m>S_m \subset S_n</m>, with <m>m \lt n</m>. </p>
+			</example>
+			
+			<example>
+				<title>The alternating group <m>A_n</m></title>
+				<p>We have not defined the parity of a permutation yet, but if we consider the subgroup of permutations that are even, we get the so-called <term>alternating subgroup</term> <m>A_n \subset S_n</m>.</p>
+			</example>
+			
+			<example>
+				<title>Cyclic subgroup in <m>\mathbb{Z}_n</m></title>
+				<p>Consider the cyclic group <m>\mathbb{Z}_n</m>, represented as the <m>n</m>'th roots of unity under multiplication. Let <m>m</m> be an integer that divides <m>n</m>. Then there are a subset of <m>n</m>'th roots of unity that are also <m>m</m>'th roots of unity; those form the subgroup <m>\mathbb{Z}_m \subset \mathbb{Z}_n</m>. For instance, if we write <m>\mathbb{Z}_4 = \{1, -i, -1, i\}</m>, then we have a subgroup <m>\mathbb{Z}_2 =\{1,-1 \} \subset \mathbb{Z}_4</m>.</p>
+			</example>
+			
+			<example>
+				<title>Integers and reals</title>
+				<p>The real numbers <m>\mathbb{R}</m> form a group under addition. If we restrict to the integers <m>\mathbb{Z}</m>, then we get a subgroup <m>\mathbb{Z} \subset \mathbb{R}</m> under addition.</p>
+			</example>
+			
+			<example>
+				<title>The subgroup <m>m \mathbb{Z}</m></title>
+				<p>The set of all multiples of a positive integer <m>m</m>, denoted by <m>m \mathbb{Z}</m>, is a subgroup of <m>\mathbb{Z}</m> with respect to addition. In fact, all subgroups of <m>\mathbb{Z}</m> are of this form.</p>
+			</example>
+			
+			
+			<p>We can in fact construct many subgroups of <m>GL(n,\mathbb{R})</m> and <m>GL(n,\mathbb{C})</m>. Recall that we can think of <m>GL(n,\mathbb{R})</m> and <m>GL(n,\mathbb{C})</m> either as groups of real and complex invertible matrices (respectively), or as groups of invertible linear transformations on <m>\mathbb{R}^n</m> and <m>\mathbb{C}^n</m>. We can construct subgroups by restricting to matrices of special types, or by looking at linear transformations that preserve special structures on <m>\mathbb{R}^n</m> or <m>\mathbb{C}^n</m>.</p>
+
+			<example>
+				<title>The special linear groups</title>
+				<p>Since <m>SL(n, \mathbb{R})</m> and <m>SL(n,\mathbb{C})</m> consist of <m>n \times n</m> matrices with determinant 1, they form subgroups of <m>GL(,n\mathbb{R})</m> and <m>GL(n,\mathbb{C})</m> respectively.</p>
+			</example>
+			
+			<example>
+				<title>The orthogonal group <m>O(n)</m></title>
+				<p>We can start with <m>GL(n,\mathbb{R})</m>, and consider the subset of orthogonal matrices, which we denote by <m>O(n)</m>. Recall that a matrix <m>M \in GL(n,\mathbb{R})</m> is orthogonal if <m>M^T M = I</m>.</p>
+				<p>The subset <m>O(n)</m> is a subgroup of <m>GL(n,\mathbb{R})</m>, which we now check. First, the identity <m>I \in O(n)</m>. Second, if <m>A,B \in O(n)</m>, then <m>A B \in O(n)</m>, since <m>(A B)^T A B = B^T A^T A B = B^T B = I</m>. Therefore the subset <m>O(n)</m> is closed under matrix multiplication. Finally, if <m>A \in O(n)</m>, then its inverse <m>A^{-1}</m> is also orthogonal, and hence in <m>O(n)</m>. Indeed, since <m>A^{-1} = A^T</m>, we have <m>(A^{-1})^T A^{-1} = (A^T)^T A^T = A A^T = I</m>.</p>
+
+				<p>Orthogonal matrices also have a special interpretation in terms of linear transformations of <m>\mathbb{R}^n</m>. We want to look at linear transformations that preserve special structures on <m>\mathbb{R}^n</m>. In this case, we are interested in preserving the Euclidean scalar product on <m>\mathbb{R}^n</m>. Recall that given two column vectors <m>u, v \in \mathbb{R}^n</m>, the Euclidean scalar product is given by <me>u^T v = u_1 v_1 + u_2 v_2 + \ldots + u_n v_n .</me>
+					If we apply a linear transformation <m>M: \mathbb{R}^n \to \mathbb{R}^n</m>, to get new vectors <m>u' = M u</m> and <m>v' = M v</m>, then
+					<me> (u')^T v' = (M u)^T (M v) = u^T M^T M v.</me>
+						Thus <m>(u')^T v' = u^T v </m> for all <m>u,v \in \mathbb{R}^n</m> if and only if <m>M^T M = I</m>. In other words, <m>M</m> is orthogonal, i.e. in <m>O(n)</m>. Therefore, <m>O(n)</m> can be thought of as the subgroup of invertible linear transformations of <m>\mathbb{R}^n</m> that preserve the Euclidean scalar product.</p>
+
+			<p>These transformations preserve length and angle. Indeed, the length square of a vector <m>u</m> is <m>|u|^2 = u^T u</m>, thus if <m>u' = M u</m> with <m>M</m> orthogonal, then <m>|u'|^2 = |u|^2</m>, and the length is preserved. But then, since <m>u^T v = |u| |v| \cos \theta</m> with <m>\theta</m> the angle between the vectors <m>u</m> and <m>v</m>, it follows from <m>(u')^T v' = u^T v</m> and the fact that <m>|u'| = |u|</m> and <m>|v'| = |v|</m> that <m>\theta'= \theta</m>, i.e. the angle between the vectors is also preserved.</p>
+			<p>But what transformations preserve length and angle? Rotations and reflections! So <m>O(n)</m> is the group generated by rotations and reflections in <m>n</m> dimensions.</p>
+			</example>
+			
+			<example>
+				<title>The special orthogonal group <m>SO(n)</m></title>
+				<p>Consider <m>n \times n</m> orthogonal matrices <m>M</m>. Then <m>M^T M = I</m>, and <m>\det(M^T M) = \det(M)^2 = \det(I) = 1</m>, and hence <m>\det(M) = \pm 1</m>. It is easy to convince yourself that rotations correspond to the subgroup of transformations with <m>\det(M) = 1</m> (which is the component of <m>O(n)</m> that is connected to the identity). We call this subgroup the <term>special orthogonal group</term> <m>SO(n) \subset GL(n,\mathbb{R})</m>. This is the group of rotations in <m>n</m> dimensions.</p>
+			</example>
+
+			<exercise>
+				<p>Check that <m>SO(n)</m> is a subgroup of <m>O(n)</m>.</p>
+			</exercise>
+
+
+	<example>
+				<title>The unitary group <m>U(n)</m> and special unitary group <m>SU(n)</m></title>
+				<p>We can do a similar construction for <m>GL(n,\mathbb{C})</m>. Thinking of it as the group of <m>n \times n</m> invertible matrices with complex entries, we can first restrict to the subset of unitary matrices, namely matrices <m>M \in GL(n,\mathbb{C})</m> such that <m>M^\dagger M = I</m>. Here we defined the <term>adjoint</term> (or Hermitian conjugate) of a matrix <m>M</m> as <m>M^\dagger = (M^*)^T</m>, where <m>M^*</m> denotes the matrix <m>M</m> with the entries complex conjugated. Following the exact same steps as in the orthgonal case for real matrices, one can show that the subset of unitary matrices is a subgroup, which we call the <term>unitary group</term> <m>U(n) \subset GL(n,\mathbb{C})</m>. As for orthogonal matrices, <m>(\det M)^2 = 1</m>, and if we restrict to matrices with <m>\det M = 1</m>, we get the <term>special unitary group</term> <m>SU(n) \subset GL(n,\mathbb{C})</m>.</p>
+
+				<p>We can also think of unitary matrices as linear transformations of <m>\mathbb{C}^n</m>. What kind of transformations are those? They are the transformations that preserve the standard inner product on <m>\mathbb{C}^n</m>. Recall that given two vectors <m>u,v \in \mathbb{C}^n</m>, we define the inner product as
+				<me>(u^*)^T v = u_1^* v_1 + u_2^* v_2 + \ldots + u_n^* v_n.</me>
+					Thus, just as for orthogonal transformations, it is easy to see that unitary transformations preserve the inner product on <m>\mathbb{C}^n</m>. So the unitary subgroup <m>U(n) \subset GL(n,\mathbb{C})</m> can be understood as the subgroup of invertible linear transformations on <m>\mathbb{C}^n</m> that preserve the standard inner product.
+			</p>
+			</example>
+			
+			<example>
+				<title>The Lorentz group and its generalizations</title>
+				<p>Recall that the orthogonal group <m>O(n)</m> can be thought of as the subgroup of invertible linear transformations of <m>\mathbb{R}^n</m> that preserve the Euclidean scalar product. But instead of looking at the Euclidean notion of distance on <m>\mathbb{R}^n</m>, we could have started with a different scalar product. For instance, we could take <m>\mathbb{R}^4</m> to be Minkowski space, that is, equipped with the Minkowski scalar product: 
+				<me>u \cdot v = - u_0 v_0 + u_1 v_1 + u_2 v_2 + u_3 v_3.</me> 
+					Note the different sign for the first term, which corresponds to the time direction in Minkowski space. We can look at the subset of linear transformations of <m>\mathbb{R}^4</m> that leave this notion of scalar product invariant. It forms a subgroup, which is denoted by <m>O(1,3) \subset GL(4,\mathbb{R})</m>. This is nothing but the <term>Lorentz group</term> of special relativity! Indeed, one can check that elements of <m>O(1,3)</m> are Lorentz transformations. So one can think of Lorentz transformations as "rotations in Minkowski space".</p>
+				<p>(More precisely, <m>O(1,3)</m> is obtained by composing Lorentz transformations with parity and time reversal transformations, just as <m>O(n)</m> is obtained by composing reflections with rotations. Lorentz transformations correspond to the component of <m>O(1,3)</m> connected to the identity.) </p>
+				
+				<p>In general, if we start with <m>\mathbb{R}^n</m> with a scalar product of the form
+				<me>u \cdot v = - u_1 v_1 - \ldots - u_p v_p + u_{p+1} v_{p+1} + \ldots + u_n v_n,</me>
+				the subset of linear transformations that preserve this inner product is denoted by <m>O(p,n-p)</m>, and is a subgroup of <m>GL(n,\mathbb{R})</m>.</p>
+			</example>
+			
+			<example>
+				<title>The symplectic group <m>Sp(2n,\mathbb{R})</m></title>
+				<p>Another interesting subgroup that plays an important role in physics is the symplectic group. Let <m>x, y \in \mathbb{R}^{2n}</m>, and <m>J</m> be the <m>2n \times 2n</m> symplectic matrix <m>J = \begin{pmatrix} 0 \amp I \\ - I \amp 0 \end{pmatrix}</m>, where <m>I</m> is the <m>n \times n</m> identity matrix. The subset of <m>GL(2n, \mathbb{R})</m> that leave the <q>antisymmetric bilinear form</q> <m>x^T J y</m> invariant is a subgroup of <m>GL(2n, \mathbb{R})</m>, which is called the <term>sympletric group</term> and is denoted by <m>Sp(2n, \mathbb{R})</m>. It is for instance fundamental in the more geometrical treatment of Hamiltonian mechanics.</p>
+			</example>
+			
+			<p>Many of those groups will play a fundamental in physics. In particular, we will see that <m>SO(3)</m> and <m>SU(2)</m> are intimately related, and so are <m>SO(1,3)</m> and <m>SL(2,\mathbb{C})</m>.</p>
+			
+		</subsection>
+		
+		<subsection>
+			<title>A few universal subgroups</title>
+			
+			<p>There are a few particular subgroups that are rather universal. In some way, what we are doing now parallels what we you did in linear algebra for vector spaces. We want to define the analog of the span of a subset, and the commutator of two elements, but in the context of abstract groups.</p>
+			
+			<definition>
+				<title>Subgroup generated by a subset of a group</title>
+				<p>Let <m>S</m> be a subset of finite group <m>G</m>. The <term>subgroup generated by <m>S</m></term>, denoted by <m>\langle S \rangle</m>, is the union of <m>S</m> and all inverses and products of the elements in <m>S</m></p>
+				
+				<p>In particular, if <m>S</m> consists of a single element <m>S = \{a\}</m> with <m>a \in G</m>, then we write <m>\langle a \rangle</m> for the subgroup generated by <m>a</m>, which consists in the collection of integer powers of <m>a</m>. Note that because <m>G</m> is finite, we know that at some point <m>a^k = e</m> for some integer <m>k</m>. <m>\langle a \rangle</m> is called the <term>cyclic subgroup generated by <m>a</m></term>.</p>
+			</definition>
+
+			<p>In fact, based on this, we can define the notion of cyclic groups.</p>
+
+			<definition>
+				<title>Cyclic group</title>
+				<p>A <term>cyclic group</term> is a group generated by a single element. In other  words, it is equal to one of its cyclic subgroups <m>G = \langle g \rangle </m> for some element <m>g \in G</m>, called a generator of <m>G</m>.</p>
+			</definition>
+			
+			<p>Given a particular element of a group, we can also look at all elements that commute with it.</p>
+			
+			<definition>
+				<title>Centralizer and the centre of a group</title>
+				<p>Let <m>a \in G</m>. The set of elements of <m>G</m> that commuate with <m>a</m>, denoted by <m>C_G(a)</m>, is called the <term>centralizer of <m>a</m> in <m>G</m></term>. The set of elements of <m>G</m> that commute with all elements of <m>G</m> is called the <term>centre of <m>G</m></term>, and denoted by <m>Z(G)</m>. </p>
+			</definition>
+			
+			<p>It is easy to to show that both <m>C_G(a)</m> and <m>Z(G)</m> are subgroups of <m>G</m>. Moreover, <m>Z(G)</m> is abelian by definition, and, clearly, <m>G</m> is abelian if and only if <m>Z(G) = G</m>, since all its elements commute with each other.</p>
+			
+			<remark>
+				<p>The definitions that we are making look very similar to the analogous definitions for vector places, but with <m>0</m> replaced by the identity element <m>e</m>. Indeed, the definitions that we are proposing reduce to the previous propositions for vector spaces when the group operation is considered to be vector space addition. In this case, the identity element for addition in a vector space is the zero vector, so <m>e</m> would be replaced by <m>0</m>, as needed.</p>
+			</remark>
+			
+			<p>We can also define the <q>commutator</q> of two elements of a group <m>G</m>. But we need to keep in mind that we only have one operation to work with, namely group multiplication. The commutator should somehow measure how non-abelian a group <m>G</m> is.</p>
+			
+			<definition>
+				<title>The commutator subgroup of a group</title>
+				<p>Let <m>a,b \in G</m>. The <term>commutator</term> <m>[a,b]</m> of <m>a</m> and <m>b</m> is defined by
+				<me>[a,b] = a^{-1} \cdot b^{-1} \cdot a \cdot b.</me>
+				If <m>a</m> and <m>b</m> commute, then <m>[a,b]=e</m>, thus we can think of the commutator as measuring how far from being abelian a group is. The subgroup generated by all commutators of elements <m>G</m> is called the <term>commutator subgroup</term> of <m>G</m>. 
+				</p>
+			</definition>
+			
+			<p>If <m>G</m> is abelian, then <m>[a,b]=e</m> for all <m>a,b \in G</m>. The implication goes in the other direction as well. Thus a group <m>G</m> is abelian if and only if its commutator subgroup is the trivial subgroup <m> \{e\} \subset G</m>.</p>
+		</subsection>  		
+    </section>
+	
+	<section xml:id="section-direct-product">
+		<title>Direct product</title>
+		
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Calculate the direct product of two groups.</li>
+				<li>Determine when a group is the direct product of two of its subgroups.</li>
+   			</ul>
+		</objectives>
+		
+		<p>We can also take products of groups to construct bigger groups. The natural operation is called direct product. This is analogous to the notion of direct sums of vector subspaces, where vectors are written as sums of vectors of different subspaces, such that the only common vector in the distinct subspaces is the zero vector.</p>
+		
+		<p>Here we will first take the point of view where we study when a group is a direct product of two of its subgroups. We will then see how we can use the Cartesian product of two sets to naturally construct direct products of groups.</p>
+		
+		<definition>
+			<title>The direct product</title>
+			<p>A group <m>G</m> is said to be the <term>direct product</term> of its subgroups <m>H_1</m> and <m>H_2</m>, which is denoted by <m>G = H_1 \times H_2</m>, if the following conditions are satisfied:
+			<ol>
+				<li>All elements of <m>H_1</m> commute with all elements of <m>H_2</m>;</li>
+				<li>The group identity is the only common element to <m>H_1</m> and <m>H_2</m>;</li>
+				<li>Every <m>g \in G</m> can be written as <m>g = h_1 h_2</m> for some <m>h_! \in H_1</m> and <m>h_2 \in H_2</m>.</li>
+			</ol>
+			</p>
+		</definition>
+		
+		<p>We can use this definition to construct bigger groups by taking direct products of groups:</p>
+		
+		<proposition>
+			<p>Let <m>G</m> and <m>H</m> be groups. The Cartesian product <m>G \times H</m> can be given a group structure by defining the operation
+			<me>(g,h) \star (g',h') = (g g', h h')</me>
+			for all <m>g, g' \in G</m> and <m>h, h' \in H</m>. The resulting group is the direct product of the subgroups <m>(G,e)</m> and <m>(e,H)</m>, regarded as subgroups of <m>G \times H</m>.
+			</p>
+		</proposition>
+		
+		<exercise>
+			<p>Prove this proposition.</p>
+		</exercise>
+		
+		<example xml:id="example-klein">
+			<title>The Klein four-group, aka <m>\mathbb{Z}_2 \times \mathbb{Z}_2</m></title>
+			<p>An example of a direct product is the group <m>\mathbb{Z}_2 \times \mathbb{Z}_2</m> (also called the <q>Klein four-group</q>). Using the construction above, one can think of this group as consisting of the four elements <m>(1,1), (1,-1), (-1,1), (-1,-1)</m>, with the operation being component-wise multiplication. Note that this group is different from the cyclic group of order 4 <m>\mathbb{Z}_4</m>; for instance, in <m>\mathbb{Z}_4 = \{1,-i,-1,i \}</m> only two elements (<m>1</m> and <m>-1</m>) square to the identity, while in <m>\mathbb{Z}_2 \times \mathbb{Z}_2</m> all four elements square to the identity.
+			</p>
+		</example>
+		
+		<p>This notion of direct product is what is needed to make sense, for instance, of the gauge group of the Standard Model in particle physics, which is given by <m>SU(3) \times SU(2) \times U(1)</m>.</p>
+		
+	</section>
+	
+	<section xml:id="section-multiplication-table">
+		<title>Multiplication table</title>
+		
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Construct the multiplication table of a finite group.</li>
+   			</ul>
+		</objectives>
+		
+		<subsection>
+			<title>The idea</title>
+			
+			<p>So far we studied various examples of groups by giving explicit realizations of them. But in the end groups can be understood entirely abstractly, without referring to a particular realization of it. In this section we will focus on finite groups.</p>
+		
+			<p>To specify a finite group all that we need to know is the number of elements in the set, and the result of multiplying these elements together. This is neatly encoded in the form of a <term>multiplication table</term>. Suppose that <m>G</m> is a finite group of order <m>n</m>. Then its multiplication table will be a square <m>n \times n</m> array with rows and columns labelled by elements of the group, and entries corresponding to the products of these elements:</p>
+			<table>
+				<caption>An example of a multiplication table</caption>
+				<tabular left="minor" top="minor">
+					<row bottom="minor">
+						<cell right="minor"></cell>
+						<cell><m>\cdots</m></cell>
+						<cell><m>g_j</m></cell>
+						<cell right="minor"><m>\cdots</m></cell>
+					</row>
+					<row>
+						<cell right="minor"><m>\vdots</m></cell>
+						<cell><m>\ddots</m></cell>
+						<cell></cell>
+						<cell right="minor"></cell>
+					</row>
+					<row>
+						<cell right="minor"><m>g_i</m></cell>
+						<cell><m></m></cell>
+						<cell><m>g_i g_j</m></cell>
+						<cell right="minor"></cell>
+					</row>
+					<row bottom="minor">
+						<cell right="minor"><m>\vdots</m></cell>
+						<cell></cell>
+						<cell></cell>
+						<cell right="minor"><m>\ddots</m></cell>
+					</row>
+				</tabular>
+			</table>
+		</subsection>
+		
+		<subsection>
+			<title>The rearrangement theorem</title>
+			
+			<p>Before we construct multiplication tables, an interesting fact to note is that each element of a group can only appear once and only once in each row, and same for each column. This is sometimes formally stated as the <q>rearrangement theorem</q>:</p>
+		
+		<theorem xml:id="theorem-rearrangement">
+			<title>Rearrangement theorem</title>
+			<p>Let <m>G = \{g_1, \ldots, g_n\}</m> be a finite group, and pick an element <m>g_k \in G</m>. Then
+			<me>g_k G = \{g_k g_1, \ldots, g_k g_n \}</me>
+			contains each element of the group once and only once.</p>
+		</theorem>
+		
+		<proof>
+			<p>
+			Suppose that two elements of <m>g_k G</m> are equal: <m> g_k g_i = g_k g_j</m> for <m>i \neq j</m>. Then multiply by <m>g_k^{-1}</m> on the left to get <m>g_i = g_j</m>. This is a contradiction, since <m>i \neq j</m>. Thus all elements of <m>g_k G</m> must be distinct. Since <m>|g_k G| = n = |G|</m>, it follows that all elements of <m>G</m> must appear once and only once in <m>g_k G</m>. Thus the sets <m>G</m> and <m>g_k G</m> are identical up to reordering of elements, hence the name of the theorem.
+			</p>
+		</proof>
+		</subsection>
+		
+		<subsection>
+			<title>Groups of order 2 and 3</title>
+			
+			<p>With this under our belt let us start by constructing the multiplication table for a group of order two. Let us write <m>G = \{e, a\}</m>, where <m>e</m> is the identity element. We know that <m>e^2 = e</m>, <m>e a = a</m> and <m>a e = a</m>. Since each element can appear once and only once in each row and column of the multiplication table, it follows that we must have <m>a^2 = e</m>, to get:</p>
+			<table xml:id="table-group2">
+				<caption>The multiplication table for the group of order 2</caption>
+				<tabular left="minor" top="minor">
+					<row bottom="minor">
+						<cell right="minor"></cell>
+						<cell><m>e</m></cell>
+						<cell right="minor"><m>a</m></cell>
+					</row>
+					<row>
+						<cell right="minor"><m>e</m></cell>
+						<cell><m>e</m></cell>
+						<cell right="minor"><m>a</m></cell>
+					</row>
+					<row bottom="minor">
+						<cell right="minor"><m>a</m></cell>
+						<cell><m>a</m></cell>
+						<cell right="minor"><m>e</m></cell>
+					</row>
+				</tabular>
+			</table>			
+			
+			<p>Let us now move to groups with three elements <m>G = \{e,a,b\}</m>. We know by definition of the identity that</p>
+			<table>
+				<caption>Constructing the multiplication table for the group of order 3</caption>
+				<tabular left="minor" top="minor">
+					<row bottom="minor">
+						<cell right="minor"></cell>
+						<cell><m>e</m></cell>
+						<cell><m>a</m></cell>
+						<cell right="minor"><m>b</m></cell>
+					</row>
+					<row>
+						<cell right="minor"><m>e</m></cell>
+						<cell><m>e</m></cell>
+						<cell><m>a</m></cell>
+						<cell right="minor"><m>b</m></cell>
+					</row>
+					<row>
+						<cell right="minor"><m>a</m></cell>
+						<cell><m>a</m></cell>
+						<cell></cell>
+						<cell right="minor"></cell>
+					</row>
+					<row bottom="minor">
+						<cell right="minor"><m>b</m></cell>
+						<cell><m>b</m></cell>
+						<cell></cell>
+						<cell right="minor"></cell>
+					</row>
+				</tabular>
+			</table>
+			<p>			Further, the product <m>a b</m> cannot be equal to <m>a</m> (resp. <m>b</m>), since otherwise we could multiply by <m>a^{-1}</m> (resp. <m>b^{-1}</m>) on the left to conclude that <m>b=e</m> (resp. <m>a=e</m>). Thus we must have <m>a b = e</m>. We then complete the table using the requirement that each element appears once and only once in each row and column (this is like sudoku! :-) ), to conclude that</p>
+			<table xml:id="table-group3">
+				<caption>Multiplication table for the group of order 3</caption>
+				<tabular left="minor" top="minor">
+					<row bottom="minor">
+						<cell right="minor"></cell>
+						<cell><m>e</m></cell>
+						<cell><m>a</m></cell>
+						<cell right="minor"><m>b</m></cell>
+					</row>
+					<row>
+						<cell right="minor"><m>e</m></cell>
+						<cell><m>e</m></cell>
+						<cell><m>a</m></cell>
+						<cell right="minor"><m>b</m></cell>
+					</row>
+					<row>
+						<cell right="minor"><m>a</m></cell>
+						<cell><m>a</m></cell>
+						<cell><m>b</m></cell>
+						<cell right="minor"><m>e</m></cell>
+					</row>
+					<row bottom="minor">
+						<cell right="minor"><m>b</m></cell>
+						<cell><m>b</m></cell>
+						<cell><m>e</m></cell>
+						<cell right="minor"><m>a</m></cell>
+					</row>
+				</tabular>
+			</table>
+			
+			<p>Again, this is the unique possibility. Hence there is a unique abstract group with three elements. Further, it is abelian, since the table is symmetric about its diagonal.</p>
+			
+			<p>Going to higher order however we lose uniqueness. For groups with four elements, there are two distinct multiplication tables (corresponding to the groups <m>\mathbb{Z}_4</m> and <m>\mathbb{Z}_2 \times \mathbb{Z}_2</m>, see <xref ref="example-klein" />). And for higher order groups there are many possibilities. I will not construct multiplication tables for groups of higher order, but if you like this kind of thing feel free to do it yourself as an exercise. Try for instance the symmetric group <m>S_3</m>, which has order <m>3! = 6</m>. Lots of fun!</p>
+		</subsection>		
+	</section>
+	
+	<section xml:id="section-presentation">
+		<title>Presentation</title>
+		
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Describe a group in terms of its presentation.</li>
+				<li>Recall the general properties of the modular group.</li>
+   			</ul>
+		</objectives>
+		
+		<p>If you have constructed the multiplication table for <m>S_3</m> as an exercise, you have probably come to the realization that writing down multiplication tables becomes quite annoying rather quickly for higher order groups. There has to be a better way of encoding the abstract group structure of finite groups without having to write down the multiplication table each time. One such way is to write down the <q>presentation</q> of a group. </p>
+		
+		<p>The idea is to specify a set of <term>generators</term> <m>S</m> of the group, which is a subset of elements of the group from which all other elements can be obtained by group multiplication, and the essential <term>relations</term> <m>R</m> that the generators satisfy. We write the <term>presentation</term> as <m>\langle S | R \rangle</m>. Without getting into too much detail, let me simply give a few examples of presentations. </p>
+		
+		<example>
+			<title><m>\mathbb{Z}_2</m>, <m>\mathbb{Z}_n</m> and <m>\mathbb{Z}_2 \times \mathbb{Z}_2</m></title>
+			
+			<p>As a basic example, consider the group <m>\mathbb{Z}_2</m> of two elements. Its presentation would be given as:
+			<me>\langle a | a^2 = e \rangle.</me>
+			Similarly, the cyclic group with <m>n</m> elements <m>\mathbb{Z}_n</m> would be written as:
+			<me>\langle a | a^n = e \rangle.</me>
+			The direct product <m>\mathbb{Z}_2 \times \mathbb{Z}_2</m> would be written as:
+			<me>\langle a, b | a^2 = b^2 = e, a b = b a \rangle.</me>
+			</p>
+		</example>
+		
+		<example>
+			<title>The modular group</title>
+			
+			<p>As a more interesting example, let us look at the so-called modular group, which is important in various areas of physics, such as string theory and conformal field theory. Consider <m>2 \times 2</m> matrices <m>M = \begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix}</m> with integer entries and such that <m>\det M = 1</m>. This group is denoted by <m>SL(2, \mathbb{Z})</m>, the special linear group of <m>2 \times 2</m> matrices with integer entries. If we also impose the identification <m>M = - M</m> in <m>SL(2, \mathbb{Z})</m> we end up with the group <m>PSL(2,\mathbb{Z})</m>, the projective special linear group of <m>2 \times 2</m> matrices with integer entries, which is also known as the <term>modular group</term>. This group is important because it is the group of linear fractional transformations of the upper half of the complex plane, where it acts as:
+			<men xml:id="equation-modular">z \mapsto \frac{a z + b}{c z + d},</men>
+			for <m>z \in \mathbb{C}</m> with <m>\Im(z) \gt 0</m>.
+			</p>
+			
+			<p>This group looks rather complicated, but in fact one can show that all such <m>2 \times 2</m> matrices can be obtained by repeatedly multiplying together two matrices:
+			<me>S = \begin{pmatrix} 0 \amp 1 \\ -1 \amp 0 \end{pmatrix}, \qquad T = \begin{pmatrix} 1 \amp 1 \\ 0 \amp 1 \end{pmatrix}.</me>
+			In terms of fractional linear transformations, what that means is that the general transformation <xref ref="equation-modular" /> can be obtained by repeatedly composing the two transformations:
+			<me>S: z \mapsto - \frac{1}{z}, \qquad T: z \mapsto z + 1.</me>
+			Moreover, it is clear that <m>S^2 = I</m>, where <m>I</m> is the identity matrix (the identity element in the group), and one can check easily that <m>(S T)^3 = I</m> as well. Thus we can write the presentation of <m>PSL(2,\mathbb{Z})</m> as:
+			<me>\langle S, T | S^2 = I, (S T)^3 = I \rangle.</me>
+			</p>
+		</example>
+	</section>
+	
+	<section xml:id="section-cosets">
+		<title>Cosets</title>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Determine the cosets of a subgroup of a finite group.</li>
+				<li>State and prove Lagrange's theorem.</li>
+				<li>Use Lagrange's theorem to rule out when a subset cannot be a subgroup of a group.</li>
+   			</ul>
+		</objectives>
+		
+		<subsection>
+			<title>Definition</title>
+			
+			<p>Now that we understand subgroups, we can talk about cosets. In fact we have already seen the idea of a coset when we stated the rearrangement theorem, but now instead of taking the whole group <m>G</m>, we will consider subgroups <m>H \subset G</m>. </p>
+		
+			<definition>
+				<title>Cosets</title>
+				<p>Let <m>H = \{e, h_1, \ldots, h_r \}</m> be a subgroup of <m>G</m>, and pick an element <m>g \in G</m>. Then the set:
+				<me>H g = \{ e g, h_1 g, \ldots, h_r g\}</me>
+				is a <term>right coset</term> of <m>H</m>. Similarly, the set
+				<me>g H = \{g e, g h_1, \ldots, g h_r \}</me>
+				is a <term>left coset</term> of <m>H</m>. Cosets are generally not subgroups of <m>G</m>; they will be only if <m>g \in H \subset G</m>.
+				</p>
+			</definition>
+			
+			<example>
+				<title>The cosets of <m>\mathbb{Z}_2 \subset \mathbb{Z}_4</m></title>
+				
+				<p>Consider the group <m>\mathbb{Z}_4</m> represented as <m>G =\{1,-i,-1,i\}</m> under multiplication. Consider the subgroup <m>H=\{1,-1\}</m>. Then the left cosets are:
+				<md>
+					<mrow>1 \cdot H \amp = \{1, -1\}, \qquad \amp i \cdot H \amp = \{i, -i\},</mrow>
+					<mrow>-1 \cdot H \amp = \{-1, 1\}, \qquad \amp -i \cdot H \amp = \{-i, i\}.</mrow>
+				</md>
+				So there are really two distinct cosets, given by <m>H</m> itself and the set <m>\{i, -i\}</m>. Since the group is abelian, the left cosets are the same as the right cosets. In general however left cosets and right cosets are not the same. We also notice that all elements of <m>G</m> appear exactly once in the distinct cosets; as we will see, this is a general result. 
+				</p>
+			</example>
+			
+			<p>Cosets will turn out to be very useful in physics. Often we need to deal with the fact that many different mathematical quantities give the same physical observable. For instance, the electromagnetic potential is not uniquely fixed; add to it the gradient of any function, and you get the same electric and magnetic fields. Similarly, in quantum mechanics, any two states in a Hilbert space that only differ by a phase give the same physical system. The way to deal with this kind of redundancy mathematically is to define equivalence classes of objects that give the same physics. It turns out that cosets are perfectly suited for that; under suitable conditions, we can see the cosets as being equivalence classes, hence from a physics point of view what we are often really interested in are the cosets of a given group, rather than the group itself.</p>
+			
+			<p>Thus what we would like to see is whether we can upgrade the cosets to groups. It is clear from the definition that cosets of a subgroup <m>H \subset G</m> are generally not subgroups of <m>G</m> themselves. However, what we can do is look at the <q>set of cosets</q> all together; these in fact form a group, which will be called the quotient group. This will be the group of equivalence classes formed by the cosets, which is often the relevant group of objects that we are interested in physically. But we are jumping ahead of ourselves; we will come back to quotient groups shortly.</p>
+		</subsection>
+		
+		<subsection>
+			<title>Cosets and Lagrange's theorem</title>
+					
+			<p>Going back to cosets, the cool thing about them is that, given a subgroup, there is some sort of decomposition of a group into cosets of the subgroup, as you can see in the example above. This is because of the following simple Lemma:</p>
+			
+			<lemma>
+				<p>Two cosets of a subgroups are either identical as sets or have no common elements.</p>
+			</lemma>
+			
+			<p>This lemma will be important to make sense of cosets as equivalence classes, since two elements cannot be in two distinct but not identical equivalence classes.</p>
+			
+			<proof>
+				<p>Let <m>H = \{e, h_1, \ldots, h_r\}</m> be a subgroup of <m>G</m>. Clearly, two cosets either have no common elements or have at least one common element. Let us show that if they have a common element, then they are identical.</p>
+				
+				<p>Suppose that the left cosets generated by <m>g_i</m> and <m>g_j</m>, <m>i \neq j</m>, have a common element, say <m>g_i h_m = g_j h_n</m> for some <m>m</m> and <m>n</m>. Then <m>g_j^{-1} g_i = h_n h_m^{-1}</m>, therefore <m>g_j^{-1} g_i \in H</m>. It thus follows that the left coset <m>g_j^{-1} g_i H</m> is in fact equal to <m>H</m> itself as a set, since multiplying by an element of <m>H</m> on the left is only rearranging terms (this is the statement of the <xref ref="theorem-rearrangement">Rearrangement Theorem</xref> for the subgroup <m>H</m>). Therefore <m>g_j^{-1} g_i H = H</m> as sets, and multiplying by <m>g_j</m> on the left, we get <m>g_i H = g_j H</m>, that is, the two cosets are identical as sets.</p>
+				
+				<p>We conclude that left cosets are either identical as sets or contain not common elements. The same proof goes through for right cosets.</p>
+			</proof>
+			
+			<p>This lemma allows us to prove an important theorem about subgroups of finite groups, known as Lagrange's theorem:</p>
+			
+			<theorem>
+				<title>Lagrange's theorem</title>
+				<p>The order of a subgroup <m>H \subset G</m> of a finite group <m>G</m> divides the order of <m>G</m>, that is, <m>|H|</m> divides <m>|G|</m>.</p>
+			</theorem>
+			
+			<proof>
+				<p>First, since the identity element <m>e</m> is in the subgroup <m>H</m>, and to construct the cosets of <m>H</m> we multiply by all elements of <m>G</m>, we see that all elements of <m>G</m> must appear in at least one coset of <m>H</m>. But since two cosets are either identical as sets or have no common elements, it follows that all elements of <m>G</m> must appear in exactly one distinct coset.</p>
+
+				<p>Furthermore, one can prove that all cosets have the same number of elements, which is equal to the order of the subgroup <m>|H|</m>. Consider a coset <m>g H </m> for some <m>g \in G</m>. Suppose that two elements of the coset are identical, <m>g h_i = g h_j</m> for some <m>h_i \neq h_j</m>. Multiplying by <m>g^{-1}</m> on the left, we get <m>h_i = h_j</m>, which is a contradiction. Therefore all elements of <m>g H</m> must be distinct, and hence the number of elements in <m>g H</m> is the same as the number of elements in <m>H</m>.</p>
+
+				<p>Putting this together, we conclude that the distinct cosets are partitioning the group <m>G</m> into non-intersecting bins of size equal to <m>|H|</m>. It follows that the number of distinct cosets times <m>|H|</m> must be equal to <m>|G|</m>, that is, <m>|H|</m> divides <m>|G|</m>.</p>
+			</proof>
+			
+			<definition>
+				<title>The index of a subgroup</title>
+				<p>The number of distinct cosets of a subgroup <m>H \subset G</m> is called the <term>index</term> of the subgroup.</p>
+			</definition>
+			
+			<p>Lagrange's theorem is in fact quite powerful to rule out when a subset cannot be a subgroup of a finite group. For instance, Lagrange's theorem implies the following corollaries:</p>
+
+			<corollary>
+				<title>More than half implies abelian</title>
+				<p>If more than half of the elements of a finite group commute with each other, then the group is abelian.</p>
+			</corollary>
+
+			<proof>
+				<p>We know that the centre of a group is a subgroup. Thus, by Lagrange's theorem, we know that if the order of the centre of the group is larger than half of the order of the group, then the centre must be the whole group, i.e. the group is abelian.</p>
+			</proof>
+
+			<corollary>
+				<title>Groups of prime order</title>
+				<p>All finite groups whose order are prime numbers are cyclic, and have no proper subgroups.</p> 
+			</corollary>
+
+			<proof>
+				<p>By Lagrange's theorem, if a group <m>G</m> has order given by a prime number, then its only subgroups must have either order one (the trivial subgroup) or the same order as the group itself (the group itself). Thus it cannot have proper subgroups. Moreover, if you pick any element <m>g \in G</m>, then it generates a cyclic subgroup <m>\langle g \rangle \subseteq G</m>. But since <m>G</m> has no proper subgroups, then <m>\langle g \rangle</m> is either the trivial subgroup if <m>g</m> is the identity element, or it is the whole group <m>G</m> for any other element <m>g \in G</m>. That is, <m>G</m> is a cyclic group, as it is equal to its  non-trivial cyclic subgroups.</p>
+			</proof>
+
+	</subsection>	
+	</section>
+	
+	<section xml:id="section-conjugacy">
+		<title>Conjugacy classes</title>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Determine the conjugacy classes of a finite group.</li>
+   			</ul>
+		</objectives>
+		
+		<subsection>
+			<title>Definition</title>
+			
+			<p>We have already discussed briefly the idea of equivalence classes. Given a group <m>G</m>, the idea is to define an equivalence relation, which we generally denote by <m>\equiv</m>, between elements of the group, which is reflexive (<m>a \equiv a</m>), symmetric (if <m>a \equiv b</m> then <m>b \equiv a</m>) and transitive (if <m>a \equiv b</m> and <m>b \equiv c</m> then <m>a \equiv c</m>). Once we have an equivalence relation, we can define equivalence classes, which are subsets of elements of the group that are equivalent according to <m>\equiv</m>.</p>
+		
+			<p>There is a particularly interesting equivalence relation, known as conjugation, that partitions any finite group into equivalence classes, known as conjugacy classes. </p>
+			
+			<definition>
+				<title>Conjugacy classes</title>
+				<p>We say that two elements <m>a,b \in G</m> are <term>conjugate</term> if there exists an element <m>g \in G</m> such that <m>a = g b g^{-1}</m>. This is an example of an equivalence relation. Then we can form equivalence classes, that is, classes of elements of <m>G</m> that are conjugate to each other. The set of all elements conjugate to one another is called a <term>conjugacy class</term>.</p>
+			</definition>
+			
+			<p>Conjugacy classes are composed of elements that somehow behave in a similar way. What <q>similar</q> means here depends on the context. As we will see, for the symmetric group <m>S_n</m>, conjugacy classes will be comprised of permutations that have the same cycle structure. In the group of three-dimensional rotations <m>SO(3)</m>, we can characterize rotations by specifying an axis of rotation and an angle of rotation. Then one can show that all rotations that have the same angle belong to the same conjugacy class.</p>
+			
+			<p>As we will see, conjugacy classes are very useful in the study of groups, especially in representation theory.</p>
+		</subsection>
+		
+		<subsection>
+			<title>Properties of conjugacy classes</title>
+			
+			<p>It is clear that conjugacy classes are disjoint, since an element cannot be in two different conjugacy classes. So we can partition a group <m>G</m> into its conjugacy classes.</p>
+		
+			<p>It is also interesting to note that all elements in a given conjugacy class have the same order.</p>
+			
+			<definition>
+				<title>Order of an element of a group</title>
+				<p>We define the <term>order of an element <m>a \in G</m></term>  to be the smallest integer <m>n</m> such that <m>a^n = e</m>.</p>
+			</definition>
+			
+			<p>With this definition we can prove the following lemma:</p>
+			
+			<lemma>
+				<p>All elements of a given conjugacy class have the same order.</p>
+			</lemma>
+			
+			<proof>
+				<p>Suppose that <m>a \in G</m> has order <m>n</m>. If <m>b</m> is conjugate to <m>a</m>, that is <m>b = g a g^{-1}</m> for some <m>g \in G</m>, then
+				<me>b^n = (g a g^{-1} )^n = (g a g^{-1}) (g a g^{-1}) \cdots (g a g^{-1}) = g a^n g^{-1}  = g e g^{-1} = e. </me>
+				It follows that <m>b^n = e</m>, and hence the order of <m>b</m> is <m>\leq n</m>.</p>
+				
+				<p>To finish the proof, we need to argue that there cannot be an integer <m>m \lt n</m> such that <m>b^m= e</m>, so that the order of <m>b</m> is precisely <m>n</m>. Suppose that there is such a <m>m \lt n</m>. Then
+				<me>b^m = g a^m g^{-1} = e.</me>
+				Multiplying by <m>g^{-1}</m> on the left and <m>g</m> on the right, we get that <m>a^m = e</m>. But <m>n</m> must be the smallest integer such that <m>a^n = e</m>, therefore this is a contradiction. It follows that the order of <m>b</m> is equal to <m>n</m>.
+				</p>
+			</proof>
+			
+			<p>We can also prove the following interesting result:</p>
+			
+			<lemma>
+				<p>Each element in the centre of a group <m>G</m> constitutes a conjugacy class by itself. And hence the identity is always a conjugacy class by itself, and for an Abelian group <m>G</m>, each element forms its own distinct class.</p>
+			</lemma>
+			
+			<proof>
+				<p>Let <m>h \in Z(G)</m> be an element of the centre of <m>G</m>. Then for all <m>g \in G</m>, we have <m>h g = g h</m>, and hence for all <m>g \in G</m>, <m>g h g^{-1} = h</m>, therefore the only element conjugate to <m>h</m> is <m>h</m> itself.</p>
+				<p>The two corollaries follow directly, since the identity is always an element of the centre of a group, and if <m>G</m> is abelian, then <m>Z(G) = G</m>.
+				</p>
+			</proof>
+		</subsection>
+	</section>
+	
+	<section xml:id="section-symmetric-group">
+		<title>The symmetric group <m>S_n</m></title>
+
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Sketch the proof of Cayley's theorem.</li>
+				<li>Use standard notations (permutations, cycles) to describe elements of the symmetry group <m>S_n</m>.</li>
+				<li>Calculate the parity of a permutation.</li>
+				<li>Describe conjugacy classes in <m>S_n</m> in terms of cycle structures and integer partitions.</li>
+   			</ul>
+		</objectives>
+		
+		<introduction>
+			<p>Many of the concepts that we just studied abstractly become alive when we study the symmetric group <m>S_n</m>, which is the group of permutations of <m>n</m> elements. Everything becomes clear and explicit, since we kind of all known intuitively how permutations work.</p>
+		</introduction>
+		
+		<subsection xml:id="subsection-cayleys-theorem">
+			<title>Cayley's theorem</title>
+			
+			<p>But in fact studying the symmetric group <m>S_n</m> is fundamental, because of what is known as <term>Cayley's theorem</term>, which basically states that any finite group <m>G</m> of order <m>n</m> is isomorphic (that is, identical as abstract group) to a subgroup of the symmetric group <m>S_n</m>. More precisely, the statement of Cayley's theorem is that <m>G</m> is a subgroup of the group of permutations of the elements of <m>G</m>, which is <m>S_n</m> since <m>G</m> has order <m>n</m>. So from this point of view, studying symmetric groups and their subgroups basically means studying all finite groups. </p>
+			
+			<p>Cayley's theorem is quite deep, since it says that we can realize any abstract finite group as a subgroup of a permutation group. In other words, it connects abstract group theory to the very concrete world of permutations. Isn't it cool? As we will see, Cayley's theorem gives an example of a nice representation which exists for all finite groups, and is called the <term>regular representation</term>.</p>
+			
+			<p>Why is Cayley's theorem true? Without going through a formal proof, let us see how it goes. Consider the multiplication table of a finite group <m>G = \{g_1, \ldots, g_n \}</m>. The <m>i</m>'th row of the table is given by the elements <m>\{ g_i g_1, \ldots, g_i g_n \}</m>. By the Rearrangement Theorem <xref ref="theorem-rearrangement" />, this is the same set of elements as <m>G</m>, but in a different order. Thus we can assign to the <m>i</m>'th row an element of the permutation group of <m>n</m> elements, that is an element of <m>S_n</m>, which acts as <m>\{ g_1, \ldots, g_n \} \mapsto \{g_i g_1, \ldots, g_i g_n\}</m>. As a result, to every element <m>g_i \in G</m> we can assign a permutation <m>s_i \in S_n</m>; we have constructed a map from <m>G</m> to a subgroup of <m>S_n</m>, and one can show that this map is a group isomorphism. This is the essence of Cayley's theorem.</p>
+			
+			<example>
+				<title><m>\mathbb{Z}_3</m> as a subgroup of <m>S_3</m></title>
+				<p>As an example, consider the group of three elements <m>G = \mathbb{Z}_3</m> with multiplication table <xref ref="table-group3" />. We see that the map assigns to the element <m>e \in G</m> the identity permutation <m>e \in S_3</m>; to <m>a \in G</m> it assigns the cyclic permutation <m>1 \mapsto 2, 2 \mapsto 3, 3 \mapsto 1</m> in <m>S_3</m>; and to <m>b \in G</m> it assigns the cyclic permutation <m>1 \mapsto 3, 2 \mapsto 1, 3 \mapsto 2</m>. Thus we have identified <m>G = \mathbb{Z}_3</m> with the alternating subgroup <m>A_3 \subset S_3</m> consisting of even permutations.</p>
+			</example>
+		</subsection>
+		
+		<subsection>
+			<title>Notation</title>
+			
+			<p>Now let us study the symmetric group <m>S_n</m> in more detail. First we introduce standard notation. An element of <m>S_n</m> corresponds to a permutation of <m>n</m> elements. It is customary to denote it by its action on the <m>n</m> elements <m>\{1, \ldots, n \}</m>. For instance, the cyclic rotation of the <m>n</m> elements, which takes 1 to 2, 2 to 3, etc., would be denoted by
+			<me>\pi = \begin{pmatrix}
+				1 \amp 2 \amp \cdots \amp n-1 \amp n \\
+				2 \amp 3 \amp \cdots \amp n \amp 1
+				\end{pmatrix}.</me>
+			Generically, a permutation <m>\pi</m> that takes <m>1</m> to <m>\pi(1)</m>, <m>2</m> to <m>\pi(2)</m>, and so on, would be denoted by
+			<me>\pi = \begin{pmatrix}
+				1 \amp 2 \amp \cdots \amp n-1 \amp n \\
+				\pi(1) \amp \pi(2) \amp \cdots \amp \pi(n-1) \amp \pi(n)
+				\end{pmatrix}.</me>
+			</p>
+			
+			<example><title>The symmetric group <m>S_3</m></title>
+			<p>As an example, consider <m>S_3</m>. It has <m>3! = 6</m> elements; the identity permutation (<m>\pi_1</m>), three permutations corresponding to a single exchange of two elements (<m>\pi_2,\pi_3,\pi_4</m>), and two permutations that permute the three elements (<m>\pi_5, \pi_6</m>). In the notation introduced above, the six elements are
+			<md>
+				<mrow>e = \pi_1 = \begin{pmatrix} 1 \amp 2 \amp 3\\1 \amp 2 \amp 3 \end{pmatrix}, \qquad \pi_2 = \begin{pmatrix} 1 \amp 2 \amp 3\\2 \amp 1 \amp 3 \end{pmatrix},\qquad \pi_3 = \begin{pmatrix} 1 \amp 2 \amp 3\\3 \amp 2 \amp 1 \end{pmatrix},</mrow>
+				<mrow>\pi_4 = \begin{pmatrix} 1 \amp 2 \amp 3\\1 \amp 3 \amp 2 \end{pmatrix},  \qquad \pi_5 = \begin{pmatrix} 1 \amp 2 \amp 3\\3 \amp 1 \amp 2 \end{pmatrix},  \qquad \pi_6 =  \begin{pmatrix} 1 \amp 2 \amp 3\\2 \amp 3 \amp 1 \end{pmatrix}.</mrow>
+			</md>
+			To construct the multiplication table for <m>S_3</m>, we need to multiply elements in <m>S_3</m>, where by multiplication here we mean composition of permutations. For instance, the composition <m>\pi_4 \circ \pi_5</m> can be constructed as follows. Start with <m>\pi_5</m>; it takes <m>1 \mapsto 3, 2 \mapsto 1, 3 \mapsto 2</m>. Then, combining with the action of <m>\pi_4</m>, we get <m>1 \mapsto 3 \mapsto 2</m>, <m>2 \mapsto 1 \mapsto 1</m>, and <m>3 \mapsto 2 \mapsto 3</m>, which is <m>\pi_2</m>. Therefore, <m>\pi_4 \circ \pi_5 = \pi_2</m>. 
+			</p>
+			
+			<p>In fact, we see explicitly that <m>S_3</m> is non-Abelian. Consider <m>\pi_5 \circ \pi_4</m>. We obtain <m>1 \mapsto 1 \mapsto 3</m>, <m>2 \mapsto 3 \mapsto 2</m> and <m>3 \mapsto 2 \mapsto 1</m>, which is <m>\pi_3</m>. Therefore <m>\pi_5 \circ \pi_4 = \pi_3</m>, hence <m>\pi_4 \circ \pi_5 \neq \pi_5 \circ \pi_4</m>.</p>
+			</example>
+		</subsection>
+		
+		<subsection>
+			<title>Cycles</title>
+			
+			<p>Since we are dealing with permutations of set of <m>n</m> elements, it is clear that after applying a given permutation a certain number of times, we will come back to the initial elements. In other words, consider for instance the element <m>1</m>. A given permutation <m>\pi</m> will take <m>1 \to \pi(1)</m>. Applying it again, we will get <m>1 \to \pi(1) \to \pi(\pi(1))</m>. After a number of application, say <m>r</m>, we will necessarily get back <m>\pi^r(1) = 1</m>. The numbers <m>1, \pi(1), \pi^2(1), \ldots, \pi^{r-1}(1)</m>, that are reached from <m>1</m> by <m>\pi</m> form what we call a <q>cycle</q>. More precisely:</p>
+			
+			<definition>
+				<title>Cycle</title>
+				<p>Let <m>\pi \in S_n</m>, <m>i \in \{1, \ldots, n\}</m> and let <m>r</m> be the smallest positive integer such that <m>\pi^r(i) = i</m>. Then the set of <m>r</m> distinct elements <m>\{\pi^k(i) \}_{k=0}^{r-1}</m> is called a <term>cycle</term> of <m>\pi</m> of length <m>r</m>, or an <term><m>r</m>-cycle generated by <m>i</m></term>. We denote a given cycle by <m>(i~ \pi(i)~ \ldots~ \pi^{r-1}(i) )</m>.</p>
+				<p>
+				It is clear that a given permutation <m>\pi</m> breaks up the set of <m>n</m> elements <m>\{1,\ldots,n\}</m> into disjoint cycles. We can then denote the permutation <m>\pi</m> by the cycle decomposition of <m>\{1,\ldots,n\}</m> that it implies.</p>
+			</definition>
+			
+			<example>
+				<title>The cycle structure of permutations in <m>S_3</m></title>
+				<p>Consider the permutation <m>\pi_5</m> for <m>S_3</m> as in the previous example. Start with <m>1</m>. Then <m>\pi_5(1) = 3</m>, <m>\pi_5^2(1) = \pi_5(3) = 2</m>, and <m>\pi_5^3(1) = \pi_5(2) = 1</m>. Thus <m>\pi_5</m> decomposes <m>\{1,2,3\}</m> into a single cycle of length <m>3</m>. In cycle notation, we write <m> \pi_5 = (132)</m>. We could have written <m>\pi_5 = (321)</m> or <m>\pi_5 = (213)</m> as well; those are the same permutations. In this notation the numbers defining the cycles can be moved around cyclically without changing anything.  Similarly, <m>\pi_6</m>, which is the other permutation that exchanges the three elements, has cycle decomposition <m>\pi_6 = (123)</m>.</p>
+				
+				<p>Consider instead the permutation <m>\pi_2</m>. Start with <m>1</m>. Then <m>\pi_2(1) = 2</m>, and <m>\pi_2^2(1) = \pi_2(2) = 1</m>. Thus <m>1</m> generates a <m>2</m>-cycle given by <m>(12)</m>. There is another cycle however. Start with <m>3</m>. Then <m>\pi_2(3)=3</m>, hence <m>3</m> generates a <m>1</m>-cycle given by <m>(3)</m>. Therefore, the set of three elements is broken up into two cycles by <m>\pi_2</m>, that is <m>\pi_2 = (12)(3)</m>. Similarly, we get <m>\pi_3= (13)(2)</m>, <m>\pi_4 = (1)(23)</m>, and <m>\pi_1=(1)(2)(3)</m>.</p>
+			</example>
+			
+				<p>With the notion of cycles we can define permutations that are <q>cyclic</q>:</p>
+				<definition>
+					<title>Cyclic permutations</title>
+					<p>If <m>\pi \in S_n</m> has a cycle of length <m>r</m> and all other cycles of <m>\pi</m> have only one element, then <m>\pi</m> is called a <term>cyclic permutation of length <m>r</m></term>.</p>
+				</definition>
+
+				<example>
+					<title>Cyclic permutations in <m>S_3</m></title>
+					<p>In the example of <m>S_3</m>, we then have that <m>\pi_5</m> and <m>\pi_6</m> are cyclic permutations of length <m>3</m>, while <m>\pi_2,\pi_3,\pi_4</m> are cyclic permutations of length <m>2</m>. Thus in <m>S_3</m> all permutations are cyclic. But for instance in <m>S_4</m>, we have the permutation <m>\pi = (12)(34)</m>, which is not cyclic.</p>
+				</example>
+
+				<p>A particularly useful type of cyclic permutation is of length two:</p>
+				<definition>
+					<title>Transposition</title>
+					<p>A cyclic permutation of length <m>2</m> (i.e. a permutation that only exchanges two elements) is called a <term>transposition</term>.</p>
+				</definition>
+
+				<example>
+					<title>Transpositions in <m>S_3</m></title>
+					<p>To come back to <m>S_3</m>, there are three transpositions, namely <m>\pi_2, \pi_3</m> and <m>\pi_4</m>.</p>
+				</example>
+
+				<p>Now that we understand cycles, we can easily compute composition of permutations. Given two permutations <m>\pi_1</m> and <m>\pi_2</m>, the composition <m>\pi_1 \circ \pi_2</m> can be computed easily by <q>multiplying cycles</q>.</p>
+
+				<p>This is easier understood in terms of an example. Consider the product of cycles <m>(15)(234)(253)</m> in <m>S_5</m>. To find the corresponding permutation, we consider each element of <m>\{1,\ldots,5 \}</m>, and, starting from the far right of the product of cycles, we keep track of what the element becomes under the action of the cycles. In our case, consider first <m>1</m>. The first two cycles on the right leave it invariant, while the last cycle sends its to <m>5</m>. Thus <m>1 \to 5</m>. Consider <m>2</m>. The first cycle sends it to <m>5</m>, the second cycle then leaves <m>5</m> invariant, and then the last cycle sends it to <m>1</m>. Thus <m>2 \to 1</m>. Consider <m>3</m>. Then we get <m>3 \to 2 \to 3 \to 3</m>. Consider <m>4</m>. We get <m>4 \to 4 \to 2 \to 2</m>. Finally, for <m>5</m> we get <m>5 \to 3 \to 4 \to 4</m>. The corresponding permutation is then:
+				<me>
+				\pi = \begin{pmatrix}
+				1 \amp 2 \amp 3 \amp 4 \amp 5\\
+				5 \amp 1 \amp 3 \amp 2 \amp 4
+				\end{pmatrix}.
+				</me>
+				(A consistency check here is that each number <m>1</m> to <m>5</m> only appear once in the final result of the permutation, which must be the case.) Equivalently, we can write the resulting permutation in terms of its cycle structure, which is <m>\pi=(1542)(3)</m>. Hence we get that
+				<me>
+				(15)(234)(253)=(1542)(3).
+				</me>			
+				This is how we multiply cycles.</p>
+
+				<example>
+					<title>Multiplication of cycles vs composition of permutations</title>
+					<p>Let us just show in an example that multiplication of cycles and composition of permutations are equivalent. Consider <m>\pi_1 = (123)(45)</m> and <m>\pi_2 = (1)(2)(345)</m> in <m>S_5</m>. Suppose that we want to compute the composition <m>\pi_1 \circ \pi_2</m>. The resulting permutation is easily calculated to be
+					<me>
+					\pi_1 \circ \pi_2=\begin{pmatrix}
+					1 \amp 2 \amp 3 \amp 4 \amp 5\\
+					2 \amp3 \amp 5 \amp 4 \amp 1
+					\end{pmatrix}.
+					</me>
+					We claim that this is equivalent to the product of cycles <m>(123)(45)(1)(2)(345)</m>. When we consider products of cycles, we can remove cycles of length <m>1</m>, since they do not do anything in the product. So we want to compute <m>(123)(45)(345)</m>. Under this product, we have <m>1 \to 1 \to 1 \to 2</m>, <m>2 \to 2 \to 2 \to 3</m>, <m>3 \to 4 \to 5 \to 5</m>, <m>4 \to 5 \to 4 \to 4</m>, <m> 5 \to 3 \to 3 \to 1</m>, which is indeed the permutation above. In fact, a few minutes of thought will make it clear that the way we defined products of cycles is precisely equivalent to composition of the corresponding permutations.</p>
+				</example>
+
+				<p>A very interesting result for the symmetric group is that any permutation can in fact be written as the product of a number of transpositions. This is just saying that every permutation can be done in steps, where in each step we only exchange two objects. Let's see how it goes. We start by studying how a cycle can be written as a product of transpositions:</p>
+				
+				<proposition xml:id="proposition-cycle-decomposition">
+					<title>Decomposition of cycles into products of transpositions</title>
+					<p>An <m>r</m>-cycle <m>(i_1 i_2 \ldots i_r)</m> can be decomposed into the product of <m>r-1</m> transpositions:
+					<me>
+					(i_1 i_2 \ldots i_r) = (i_1 i_r)(i_1 i_{r-1}) \cdots (i_1 i_3) (i_1 i_2).
+					</me>
+					Note however that the decomposition is not unique; in particular, since the square of any transposition is the identity, we could insert the square of any transposition in the product on the RHS without changing the end result.</p>
+				</proposition>
+
+				<proof>
+					<p>The proof simply involves multiplying the transpositions on the RHS. Start with <m>i_1</m>. Under the product of transpositions, we get <m>i_1 \to i_2 \to \ldots \to i_2</m>. Consider <m>i_2</m>: we get <m>i_2 \to i_1 \to i_3 \to \ldots \to i_3</m>. Iterating, we get that <m>i_k \to i_{k+1}</m> for all <m>k=1,\ldots,r-1</m>, and <m>i_r \to i_1</m>. Thus the resulting permutation is the cyclic permutation of length <m>r</m> that has cycle structure <m>(i_1 i_2 \ldots i_r)</m>.</p>
+				</proof>
+
+				<definition>
+					<title>Parity</title>
+					<p>We define the <term>parity</term> of the cycle as being <term>even</term> if the number of transpositions in the decomposition is even, and <term>odd</term> if the number if transpositions is odd. Note that even though the decomposition is not unique, the parity of the decomposition is uniquely defined.</p>
+				</definition>
+
+				<p>We can then apply these results to permutations themselves, not just to individual cycles. We obtain:</p>
+				<proposition>
+					<title>Decomposition of permutations into products of transpositions</title>
+					<p>Any permutation can be decomposed as a product of transpositions (and length <m>1</m> cycles). The parity (even or odd, according to whether the decomposition has an even or odd number of transpositions) of the permutation is unique.</p>
+				</proposition>
+
+				<p>In fact, the parity of a permutation can be determined directly from its cycle structure, without having to work out its decomposition into transpositions, since each <m>r</m>-cycle can always be decomposed into the product of <m>r-1</m> transpositions.</p>
+
+				<example>
+					<title>Decomposition of a permutation in <m>S_6</m></title>			
+					<p>As an example, consider the permutation <m>\pi=(145)(23)(6)</m> in <m>S_6</m>. Looking at the cycle structure, the <m>3</m>-cycle is even (can be decomposed into two transpositions), the <m>2</m>-cycle is of course odd (it is a transposition itself), and the <m>1</m>-cycle does not contribute to the parity. Thus <m>\pi</m> is odd, since <m>2+1=3</m>. In fact, a decomposition is easy to find following <xref ref="proposition-cycle-decomposition"/>. We get:
+					<me>
+					\pi = (15)(14)(23)(6).
+					</me>
+					Of course, this decomposition is not unique (for instance <m>(15)(14)(24)(24)(23)(6)</m> would also work), but its parity is uniquely defined.</p>
+				</example>
+
+				<definition xml:id="definition-alternating-group">
+					<title>The alternating group</title>
+					<p>The set of even permutations of <m>n</m> elements is denoted by <m>A_n</m> and is called the <term>alternating group</term>.</p>
+				</definition>
+
+				<p>Clearly, <m>A_n</m> is a subgroup of <m>S_n</m>, since the product of two even permutations is even, it contains the identity, and the inverse of an even permutation is also even.</p>
+
+			
+		</subsection>
+		
+		<subsection>
+			<title>Conjugacy classes</title>
+			
+			<p>Now let us study conjugacy classes of <m>S_n</m>. Recall that conjugacy classes are defined as being subsets of elements that are conjugate to each other, where two elements <m>x,y \in G</m> are conjugate if <m>y = g x g^{-1}</m> for some <m>g \in G</m>.</p>
+
+			<p>The main result for <m>S_n</m> is the following theorem:</p>
+			<theorem xml:id="theorem-conj-cycle">
+				<title>Conjugacy classes and cycle structure</title>
+				<p>Two permutations in <m>S_n</m> are conjugate if and only if they have the same cycle structure, meaning that they have the same number of cycles of equal length.</p>
+			</theorem>
+
+			<p>To clarify the notation, if we go back to <m>S_3</m>, then the three permuations <m>(12)(3)</m>, <m>(13)(2)</m> and <m>(1)(23)</m> have the same cycle structure, hence are conjugate. The two permutations <m>(123)</m> and <m>(132)</m> are then also conjugate, and the identity permutation <m>(1)(2)(3)</m> is of course only conjugate to itself. Thus there are three conjugacy classes in <m>S_3</m>.</p>
+
+			<proof>	
+				<p>We will only show that conjugate permutations have the same cycle structure, and leave the other direction as an exercise. Consider two permutations <m>\pi, \sigma \in S_n</m>. We want to check whether <m>\sigma \circ \pi \circ \sigma^{-1}</m> has the same cycle structure as <m>\pi</m>. If <m>\pi</m> and <m>\sigma</m> are given by the permutations:
+				<me>
+					\pi = \begin{pmatrix}
+					1 \amp 2 \amp \ldots \amp n \\
+					\pi(1) \amp \pi(2) \amp \ldots \amp \pi(n)
+					\end{pmatrix}, \qquad \sigma =  \begin{pmatrix}
+					1 \amp 2 \amp \ldots \amp n \\
+					\sigma(1) \amp \sigma(2) \amp \ldots \amp \sigma(n)
+					\end{pmatrix},
+				</me>
+				then it follows that
+				<me>
+					\sigma \circ \pi \circ \sigma^{-1} = \begin{pmatrix}
+					\sigma(1) \amp \sigma(2) \amp \ldots \amp \sigma(n) \\
+					\sigma(\pi(1)) \amp \sigma(\pi(2)) \amp \ldots \amp \sigma(\pi(n)),
+					\end{pmatrix},
+				</me>
+				since <m>\sigma^{-1}</m> takes the element <m>\sigma(i)</m> and sends it to <m>i</m>. Thus we can see the permutation <m>\sigma \circ \pi \circ \sigma^{-1}</m> as applying <m>\sigma</m> to the symbols in the cycle decomposition of <m>\pi</m>. The result will generally be different from <m>\pi</m>, but its cycle structure will necessarily be the same.</p>
+
+				<p>The argument may become clearer with a simple example. Consider <m>\pi=(123)(4) \in S_4</m>, and <m>\sigma = (12)(34) \in S_4</m>. The corresponding permutations are
+				<me>
+					\pi = \begin{pmatrix}
+					1 \amp 2 \amp 3 \amp 4 \\
+					2 \amp 3 \amp 1 \amp 4
+					\end{pmatrix}, \qquad \sigma = \begin{pmatrix} 1 \amp 2 \amp 3 \amp 4 \\ 2 \amp 1 \amp 4 \amp 3 \end{pmatrix}.
+				</me>
+				The conjugate permutation is then
+				<me>
+					\sigma \circ \pi \circ \sigma^{-1} = \begin{pmatrix} 2 \amp 1 \amp 4 \amp 3 \\ 1 \amp 4 \amp 2 \amp 3 \end{pmatrix},
+				</me>
+				which has cycle structure <m>\sigma \circ \pi \circ \sigma^{-1} = (2 1 4)(3)</m>. It is indeed the same cycle structure as <m>\pi</m>. In fact, it could have been obtained directly by simply applying <m>\sigma</m> to the symbols in the cycle decomposition <m>\pi = (123)(4)</m>, which gives directly <m>\sigma \circ \pi \circ \sigma^{-1} = (2 1 4)(3)</m>.</p>
+			</proof>
+
+			<p>It follows from <xref ref="theorem-conj-cycle"/> that all one has to do to find the conjugacy classes in <m>S_n</m> is to construct the possible cycle structures. This in turn is equivalent to partitioning the set <m>\{1,\ldots,n \}</m> into disjoint subsets of various lengths. What we now show is that this problem can be reformulated into the problem of finding integer partitions of the positive integer <m>n</m>.</p>
+
+			<p>Consider a permutation <m>\pi \in S_n</m> and its cycle decomposition. Let <m>\nu_k</m> be the number of <m>k</m>-cycles in its decomposition. We introduce a new notation which gives the cycle structure of the permutation (i.e. the number of cycles of each length): we write <m>(1^{\nu_1}, 2^{\nu_2}, \ldots, n^{\nu_n})</m> to denote that the cycle decomposition of <m>\pi</m> has <m>\nu_1</m> cycles of length <m>1</m>, <m>\nu_2</m> cycles of length <m>2</m>, and so on.</p>
+
+			<p>The total number of elements in the cycle decomposition must of course be <m>n</m>. This means that the sum <m>\sum_{k=1}^n k \nu_k = n</m>. We can rewrite this sum as:
+			<me>
+				(\nu_1 + \nu_2 + \ldots + \nu_n) + (\nu_2 + \nu_3 + \ldots + \nu_n) + (\nu_3 + \ldots + \nu_n ) + \ldots + (\nu_n) = n.
+			</me>
+			We then introduce the notation <m>\lambda_j := \sum_{k=j}^n \nu_k</m>, so that the sum above becomes
+			<me>
+				\lambda_1 + \lambda_2 + \lambda_3 + \ldots + \lambda_n = n.
+			</me>
+			It is also clear that <m>\lambda_1 \geq \lambda_2 \geq \ldots \geq \lambda_n \geq 0</m>, since <m>\lambda_1 - \lambda_2 = \nu_1</m>, <m>\lambda_2 - \lambda_3 = \nu_2</m>, and so on, and the <m>\nu_i</m> are by definition non-negative integers.</p>
+
+			<p>The result of this combinatorial analysis is that the cycle structure of permutations in <m>S_n</m> are in one-to-one correspondence with decreasing sequences of non-negative integers <m>\lambda_1 \geq \lambda_2 \geq \ldots \geq \lambda_n</m> such that <m>\sum_{k=1}^n \lambda_k = n</m>. Such a decreasing sequence of non-negative integers is called a <term>partition of <m>n</m></term> (we usually omit the <m>\lambda_k</m>'s that are zero).</p>
+
+			<p>To be precise, we only showed how the <m>\lambda_k</m>'s can be constructed out of the cycle structure, that is out of the <m>\nu_i</m>'s. But it works the other way around as well. Given a partition of <m>n</m>, that is a sequence of <m>\lambda_k</m>, then we define <m>\nu_k = \lambda_k - \lambda_{k+1}</m>, with <m>\nu_n = \lambda_n</m>. <m>\nu_k</m> then gives us the number of cycles of length <m>k</m> in the cycle structure associated to the partition.</p>
+
+			<example>
+				<title>Conjugacy classes in <m>S_4</m> and partitions</title>
+				<p>This construction will become clearer with an example. Let us construct the conjugacy classes in <m>S_4</m>, corresponding to the different cycle structures in <m>S_4</m>. This corresponds to different partitions of <m>4</m>. The five distinct partitions of <m>4</m> are easily found to be <m>4</m>, <m>3+1</m>, <m>2+2</m>, <m>2+1+1</m> and <m>1+1+1+1</m>. What this tells us directly is that there are five distinct conjugacy classes in <m>S_4</m>.</p>
+
+				<p>For fun, let us find out what kind of cycle structures these partitions correspond to. Consider first the partition <m>4</m>, which means <m>\lambda_1 = 4</m>, <m>\lambda_2 = \lambda_3 = \lambda_4 = 0</m>. To get the cycle structure, we compute <m>\nu_1 = \lambda_1 - \lambda_2 = 4</m>, <m>\nu_2 = \nu_3 = \nu_4 = 0</m>. Thus the corresponding cycle structure consists in <m>4</m> cycles of length <m>1</m>. There is in fact a unique permutation of <m>S_4</m> with this cycle structure, which is the identity permutation <m>\pi = (1)(2)(3)(4)</m>.</p>
+
+				<p>Consider the partition <m>3+1</m>. We get <m>\nu_1 = 2</m>, <m>\nu_2 = 1</m>, <m>\nu_3=\nu_4=0</m>. So the cycle structure consists in <m>2</m> cycles of length <m>1</m>, and one cycle of length <m>2</m>. The corresponding permutations are transpositions, and there are <m>6</m> of them in <m>S_4</m>.</p>
+
+				<p>Consider the partition <m>2+2</m>. We get <m>\nu_1 = 0</m>, <m>\nu_2 = 2</m>, <m>\nu_3=\nu_4=0</m>. The cycle structure is two cycles of length <m>2</m>. There are <m>3</m> such permutations in <m>S_4</m>.</p>
+
+				<p>Consider <m>2+1+1</m>. We get <m>\nu_1=1</m>, <m>\nu_2=0</m>, <m>\nu_3=1</m> and <m>\nu_4=0</m>. The cycle structure is one cycle of length <m>3</m> and one cycle of length <m>1</m>, which corresponds to cyclic permutations of length <m>3</m>. There are <m>8</m> such permutations in <m>S_4</m>.</p>
+
+				<p>Finally, <m>1+1+1+1</m>, which gives <m>\nu_1 = \nu_2 = \nu_3 = 0</m>, <m>\nu_4=1</m>. The cycle structure is a single cycle of length <m>4</m>, corresponding to a cyclic permutation of length <m>4</m>. There are <m>6</m> such permutations in <m>S_4</m>.</p>
+
+				<p>The result is that there are five conjugacy classes in <m>S_4</m>, corresponding to five possible cycle structures, corresponding to the five partitions of <m>4</m>. Counting the number of elements in each conjugacy classes, we end up with <m>1 + 6 + 3 + 8 + 6 = 24 = 4!</m>, which is indeed the order of <m>S_4</m>.</p>
+			</example>
+
+			<p>For those of you who like combinatorics, it is also fun to count in general the number of permutations of <m>S_n</m> of a given cycle structure. We will leave that as an exercise, but the result is the following. Consider a cycle structure <m>(1^{\nu_1}, 2^{\nu_2}, \ldots, n^{\nu_n})</m> with <m>\sum_k k \nu_k = n</m>. The number of permutation in <m>S_n</m> with this cycle structure is precisely:
+			<me>
+				\frac{n!}{\prod_{j=1}^n j^{\nu_j} \nu_j !}.
+			</me>
+			Let us check that this formula is consistent with what we wrote above in <m>S_4</m>. Consider for instance the cycle structure given by one cycle of length <m>3</m> and one cycle of length <m>1</m>. The number of permutations with that cycle structure is <m>\frac{4!}{3 \cdot 1! \cdot 1 \cdot 1!} = 8</m>, as written above. Similarly, the number of permutations with one cycle of length <m>2</m> and two cycles of length <m>1</m> is <m>\frac{4!}{2 \cdot 1! \cdot 1^2 \cdot 2!} = 6</m>, and so on and so forth.</p>
+			
+			<remark>
+				<p>Note that partitions of an integer <m>n</m> can be encoded diagrammatically into <term>Young diagrams</term>. A Young diagram is a finite collection of boxes arranged in left-justified rows, with the rows <q>weakly decreasing</q> (i.e., such that each row has the same or shorter length than the row right above it). It is then clear that Young diagrams with <m>n</m> boxes contain precisely the same information as integer partitions of <m>n</m>, with the integers in the partition given by the length of the rows of the Young diagram. Young diagrams are useful for studying representations of the symmetric group, in which case they are upgraded to <term>Young tableaux</term>.</p>
+			</remark>
+
+		</subsection>
+		
+	</section>
+	
+	<section xml:id="section-normal">
+		<title>Normal subgroups</title>
+		
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Prove whether a given subgroup is normal or not.</li>
+				<li>Recall the definition of simple groups.</li>
+   			</ul>
+		</objectives>
+		
+			<p>Let us go back to the idea of cosets. We know that the cosets are not subgroups of <m>G</m>, except for the one that includes the identity element. What we want to do now is define a group structure on the <q>set of cosets</q>. That is, the elements of the new group will be the cosets themselves.</p>
+			
+			<p>To get a group structure, given two cosets, we want to be able to <q>multiply them</q>.</p>
+			
+			<definition xml:id="definition-product-subsets">
+				<title>Product of subsets</title>
+				<p>Given any two subsets <m>S_1</m> and <m>S_2</m> of <m>G</m>, we define the product of <m>S_1</m> and <m>S_2</m> as being the subset
+			<me>S_1 S_2 = \{ s_1 s_2 ~|~s_1 \in S_1 \text{ and } s_2 \in S_2 \}.</me>
+			That is, we multiply each element of <m>S_1</m> with each element of <m>S_2</m>.</p>
+			</definition>
+					
+			<p>Now we want to give the set of cosets a group structure under this operation of multiplication of cosets. It turns out that this is only possible if the left cosets of <m>H</m> are equal to its right cosets. Or, equivalently, if all elements conjugate to elements of <m>H</m> are also in <m>H</m>. So we give such subgroups a special name:</p>
+			
+			<definition xml:id="definition-normal-group">
+				<title>Normal subgroups</title>
+				<p>A subgroup <m>H</m> of <m>G</m> is called <term>normal</term> if <m>H g = g H</m> for all <m>g \in G</m>. Equivalently, it is normal if <m>g H g^{-1} = H</m> (as sets) for all <m>g \in G</m>. Such subgroups are also called <term>self-conjugate</term>, since given any element <m>h \in H</m>, all its conjugate elements are also in <m>H</m>.</p>
+			</definition>
+
+				<p>In fact, a subgroup is normal if and only if for all <m>h \in H</m>, all the elements conjugate to <m>h</m> are also in <m>H</m>. That is, <m>g H g^{-1} \subseteq H</m> for all <m>g \in G</m>. This may seem like a slighly weaker condition than <m>g H g^{-1} = H</m> for all <m>g \in G</m>, but in fact the latter is implied by the former for any group, as one can prove. Therefore, to prove that a subgroup is normal, it is sufficient to show that all elements conjugate to elements of <m>H</m> are also in <m>H</m>, which is often taken as the definition of a normal subgroup.</p>
+
+				<exercise>
+					<p>Prove that <m>g H g^{-1} \subseteq H</m> for all <m>g \in G</m> implies that <m>g H g^{-1} = H</m> for all <m>g \in G</m>.</p>
+				</exercise>
+
+				<lemma>
+					<title>A normal subgroup is the union of conjugacy classes</title>
+					<p>A subgroup <m>H \subseteq G</m> is normal if and only if it is the union of conjugacy classes.</p>
+				</lemma>
+
+				<proof>
+					<p>This is also rather clear. Suppose <m>H</m> is normal. Pick a <m>h \in H</m>. Then, for any <m>g \in G</m>, <m>g h g^{-1} \in H</m>, and hence the conjugacy class of <m>h</m> is included in <m>H</m>. Since this must true for all <m>h \in H</m>, we conclude that <m>H</m> is the union of the conjugacy classes of elements in <m>H</m>.</p>
+					<p>Conversely, if <m>H</m> is the union of conjugacy classes, then we know that the elements conjugate to any element in <m>H</m> are also in <m>H</m>, and hence <m>H</m> is normal.</p>
+				</proof>
+
+				<p>This gives another way of proving that a subgroup is normal: it will be if and only if it "does not break conjugacy classes", i.e. is the union of conjugacy classes.</p>
+
+			<p>Before we study examples of normal subgroups, let us introduce one more piece of jargon:</p>
+			
+			<definition xml:id="definition-simple-group">
+				<title>Simple groups</title>
+				<p>A group that does not have proper normal subgroups is called <term>simple</term>.</p>
+			</definition>
+			
+			<p>Simple, isn't it? All right, let us now look at some examples!</p>
+			
+			<example>
+				<title>The alternating group is a normal subgroup of the symmetric group</title>
+				<p>Let us show explicitly that the alternating group <m>A_3</m> is a normal subgroup of <m>S_3</m>. Recall from <xref ref="definition-alternating-group" /> that <m>A_3</m> consists of the even permutations <m>\pi_1 = (1)(2)(3), \pi_5 = (132)</m> and <m>\pi_6 = (1 2 3)</m>. To show that it is normal, one could show that all left and right cosets agree. But let us avoid such lengthy calculations and simply argue that the elements of <m>g H g^{-1}</m> must be in <m>H</m> for all <m>g \in G</m>. So what we need to show is that all permutations in <m>g H g^{-1}</m> are even, in which case they are in <m>H = A_3</m>. Assume that <m>h \in H</m> is even. If <m>g</m> is even, then <m>g h g^{-1}</m> is certainly even. If <m>g</m> is odd, then <m>g^{-1}</m> is also odd, and hence <m>g h g^{-1}</m> is even. Therefore <m>H</m> is a normal subgroup. In fact, this argument works for all alternating subgroups <m>A_n \subset S_n</m>, which are all normal.</p>
+			</example>
+			
+			<example>
+				<title>Subgroups of abelian groups are always normal</title>
+				<p>All subgroups of abelian groups are necessarily normal, since <m>g h g^{-1} = g g^{-1} h = h</m> for all <m>g \in G</m> and <m>h \in H</m>. Equivalently, each element in an Abelian group constitutes a conjugacy class by itself, and hence all subgroups are unions of conjugacy classes. Thus all subgroups are normal. As an example, the group <m>H = \{1,-1\}</m> under multiplication is a normal subgroup of <m>G = \{1,i,-1,-i \}</m>.</p>
+			</example>
+			
+			<example>
+				<title>The centre of a group is normal</title>
+				<p>The centre <m>Z(G)</m> of a group <m>G</m> is always normal. Indeed, for all <m>g \in G</m> and <m>h \in Z(G)</m>, we have <m>g h g^{-1} = g g^{-1} h = h</m>, since <m>h</m> must commute with all elements of <m>G</m>. Equivalently, each element in the centre of a group constitutes a conjugacy class by itself, and hence the centre of a group is always a union of conjugacy classes. Therefore it is normal.</p>
+			</example>
+			
+			<example>
+				<title>Normal subgroups of a direct product</title>
+				<p>Given a direct product <m>G_1 \times G_2</m>, the subgroups <m>(e, G_2)</m> and <m>(G_1,e)</m> are normal. Indeed, it is easy to check that these subgroups are self-conjugate.</p>
+			</example>
+			
+			<example>
+				<title>A normal subgroup of the Rubik's cube group</title>
+				<p>Another interesting example of a normal subgroup is the subgroup <m>C_0</m> of the <m>3 \times 3</m> Rubik's cube group consisting of all moves that leave the position of every block fixed but can change the orientation of the blocks. Why is it normal? Well, if you first do an arbitrary move, than do a move in <m>C_0</m> which only changes the orientiation of the blocks, and then undo the first move, you will end up with all the block in their original position, but with their orientation potentially changed. In other words, you will end up with an element of <m>C_0</m>. Therefore we conclude that <m>C_0</m> is a self-conjugate subgroup.</p>
+			</example>
+					
+
+		
+	</section>
+	
+	<section xml:id="section-quotient">
+		<title>Quotient groups</title>
+		
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Given a normal subgroup <m>H</m> of a group <m>G</m>, construct the quotient group <m>G/H</m>.</li>
+   			</ul>
+		</objectives>
+		
+		<p>By definition, for normal subgroups left and right cosets agree, so we can talk about cosets without specifying left or right. Given a normal subgroup <m>H \subset G</m>, we can then define a group structure on the set of cosets. This is called the quotient group:</p>
+		
+		<theorem>
+			<title>Quotient groups</title>
+			<p>If <m>H</m> is a normal subgroup of <m>G</m>, then the collection of all distinct cosets of <m>H</m>, denoted by <m>G/H</m>, is a group (with the operation being product of subsets defined in <xref ref="definition-product-subsets"/>), called the <term>quotient group of <m>G</m> by <m>H</m></term>. The order of the quotient group is the number of distinct cosets, which is given by <m>|G/H| = |G| / |H|</m>, also called the <term>index</term> of the subgroup <m>H \subset G</m>.</p>
+		</theorem>
+		
+		<proof>
+			<p>Consider the collection of all distinct cosets of <m>H</m> in <m>G</m>, which we denote by <m>G/H</m>. We want to give it a group structure. We define group multiplication as being the multiplication of sets defined in <xref ref="definition-product-subsets"/>. Let us first show that the multiplication of two cosets yield another coset. Consider the left cosets <m>a H</m> and <m>b H</m> for <m>a,b \in G</m>. Elements of <m>(aH) ( b H)</m> have the form <m>a h_1 b h_2 = a (h_1 b) h_2</m> for <m>h_1, h_2 \in H</m>. Since <m>H</m> is normal, we know that there exists a <m>h_3 \in N</m> such that <m>h_1 b = b h_3</m>. Thus we can write <m>a h_1 b h_2 = (a b) h_3 h_2</m>, which is an element of the coset <m>(a b) H</m>. Hence multiplication of sets defines a group operation <m>(a H) (b H) = a b H</m>.</p>
+			
+			<p>Then we can prove that this operation defines a group structure. The identity element is the coset <m>e H = H</m>. For any <m>g \in G</m>, the inverse of <m>g H</m> is the coset <m>g^{-1} H</m>, since <m>(g H) (g^{-1} H) = g g^{-1} H = H</m>. Associativity is also clear: 
+			<me>( (a H) (b H) ) (c H) = (a b H) (c H) = a b c H = (a H) (b c H) = (a H) ( (b H) (c H) ).</me>
+			</p>
+		</proof>
+		
+		<remark>
+			<p>The reason for this construction to be called a quotient group comes from division of integers. Suppose you consider <m>12/4 = 3</m>. You can understand this calculation of the quotient as taking 12 objects, and dividing them into disjoint classes of 4 objects; the result is 3 disjoint classes. Here we are doing the same thing, but instead of only talking about the number of things in a set, we have a group structure, so we start with a group, partition the set into subsets, and equip the resulting partition with the structure of a group.</p>
+		</remark>
+		
+		<example>
+			<title>Trivial examples</title>
+			<p>Note that the quotient group <m>G/G</m> is clearly isomorphic to the trivial group (since it has only one element, which is the identity); and <m>G/\langle e \rangle</m> is isomorphic to <m>G</m>, since the cosets of the subgroup <m>\langle e \rangle</m> are just the elements of <m>G</m> themselves.</p>
+		</example>
+		
+		<example>
+			<title>The parity quotient group for permutations</title>
+			<p>Consider the normal subgroup <m>A_3 \subset S_3</m>. Using the notation of <xref ref="definition-alternating-group"/>, there are two cosets, consisting of the even permutations <m>E= \{ \pi_1, \pi_5, \pi_6 \}</m> and the odd permutations <m>O = \{ \pi_2, \pi_3, \pi_4 \}</m>, so the order of the quotient group is 2. We know that there is only one abstract group of order 2, with multiplication table given in <xref ref="table-group2"/>, and using the group operation on cosets we can check that indeed, <m>E \cdot E = O \cdot O = E</m>, <m>E \cdot O = O \cdot E = O</m>, since composing two even permutations or two odd permutations gives and even permutation, while composing and odd and an even permutation gives an odd permutation.</p>
+		</example>
+		
+		<example>
+			<title>Finite cyclic groups as quotients</title>
+			<p>A fundamental example of quotient groups consists in the construction of finite cyclic groups as quotients. Start with the integers <m>\mathbb{Z}</m> under addition. Let <m>H = m \mathbb{Z} </m> be the subgroup of multiples of the positive integer <m>m</m>. Since <m>\mathbb{Z}</m> is abelian, <m>m \mathbb{Z} </m> is necessarily normal. We then construct the quotient group <m>\mathbb{Z} /m \mathbb{Z}</m>. What do elements of <m>\mathbb{Z} / m \mathbb{Z}</m> look like? Consider any integer <m>k \in \mathbb{Z}</m>. Recalling that the group operation here is addition, the coset <m>k \mathbb{Z}</m> generated by the integer <m>k</m> is <m>k + m \mathbb{Z}</m>, that is <m>k</m> plus mutiples of <m>m</m>. Since any two <m>k_1</m> and <m>k_2</m> that differ by a mutiple of <m>m</m> generate the same coset, we see that there are exactly <m>m</m> disjoint cosets <m>k + m \mathbb{Z}</m>, generated by <m>k \in \{0,1,\ldots,m-1 \}</m>. It follows that the quotient <m>\mathbb{Z} / m \mathbb{Z}</m> is a finite group of order <m>m</m>. Product of cosets (in the sense of <xref ref="definition-product-subsets" />)
+			<me>(k_1 + m \mathbb{Z}) \cdot (k_2 + \mathbb{Z}) = k_1 + k_2 + m \mathbb{Z} = k + m \mathbb{Z},</me>
+			where <m>k = k_1 + k_2~ (\text{mod } m)</m>.</p>
+			
+			<p>The group <m>\mathbb{Z} / m \mathbb{Z}</m> is often denoted by <m>\mathbb{Z}_m</m>, and we can write its elements simply as <m>\{0,1,\ldots,m-1 \}</m>, each of which representing the corresponding coset, with the understanding that the group operation on <m>\mathbb{Z}_m</m> is addition modulo <m>m</m>. This group if of course finite of order <m>m</m> and cyclic; it is generated by 1 (the other elements are just the <q>powers of 1</q>, with power here meaning repeated application of the operation of addition, i.e. <m>2 = 1+1</m>, <m>3=1+1+1</m>, etc.). In fact, it can be shown that every cyclic group of order <m>m</m> is isomorphic to <m>\mathbb{Z}_m</m>, so it is of crucial importance. This is also why we can use the same notation <m>\mathbb{Z}_m</m> as we used for the group of roots of unity; those are the same abstract groups.</p>
+		</example>
+		
+		<example xml:id="example-so2-quotient">
+			<title><m>SO(2)</m> as a quotient group</title>
+			<p>Another interesting example is constructed similarly. Start with the real numbers <m>\mathbb{R}</m>, and consider the normal subgroup consisting of integers <m>\mathbb{Z}</m>. The cosets have the form <m>a + \mathbb{Z}</m> for <m>a \in \mathbb{R}</m>. It is clear that two <m>a_1</m> and <m>a_2</m> that are related by the addition of an integer generate the same cosets, hence the cosets are indexed by <m>a \in [0,1)</m>. The quotient group <m>\mathbb{R} / \mathbb{Z}</m> is the group of these cosets, with operation given by adding the cosets <m>a_1 + a_2 + \mathbb{Z}</m>, with <m>a_1 + a_2</m> being understood as addition such that if the result is greater than one, than we substract one so that the result is always between 0 and 1. </p>
+			
+			<p>Let us now argue that <m>\mathbb{R} / \mathbb{Z}</m> is isomorphic to the group of complex numbers of absolute value 1 under multiplication, also called <m>U(1)</m>. Consider the mapping <m>f: \mathbb{R} / \mathbb{Z} \to U(1)</m> given by <m>f(a + \mathbb{Z}) = \mathrm{e}^{2 \pi i a} </m>. Under this mapping, the group operation on cosets (addition of numbers) is mapped to multiplication of complex numbers. We have not defined group homomorphisms and isomorphisms yet (we will revisit this example in <xref ref="example-so2-isomorphism"/>), but this mapping is an isomorphism, as it is a bijection, and it preserves the group structure. Thus we can think of <m>\mathbb{R} / \mathbb{Z}</m> and <m>U(1)</m> as being the same abstract group. Further, from the point of view of complex numbers of absolute value 1, we can understand <m>2 \pi a</m> as an angle, and we see that <m>U(1)</m> is isomorphic to the group of rotations in the complex plane (<m>SO(2)</m>). The group operation on <m>U(1)</m>, multiplication of exponentials, is then mapped to composition of rotations in <m>SO(2)</m>. All in all, we obtain that the quotient group <m>\mathbb{R} / \mathbb{Z}</m> is the same abstract group as the group of two-dimensional rotations <m>SO(2)</m>!</p>
+		</example>
+		
+		
+	</section>
+	
+	<section xml:id="section-homomorphism">
+		<title> Homomorphisms and isomorphisms</title>
+		
+		<objectives>
+			<introduction><p>You should be able to:</p></introduction>
+    		<ul>
+				<li>Show when a given mapping between groups is a group homomorphism, isomorphism and automorphism.</li>
+				<li>Find the kernel of a group homomorphism.</li>
+				<li>Use the first isomorphism theorem to show that a given subgroup is normal.</li>
+   			</ul>
+		</objectives>
+		
+		<introduction>
+			<p>Let us define what we mean more precisely when we say that two groups are <q>the same</q> as abstract groups. We want to define the notion of isomorphisms for groups. But to start we define homomorphisms. In a few words, those are maps between groups that preserve the group structure. Isomorphisms are then defined as homomorphisms that are bijective.</p>
+		</introduction>
+		
+		<subsection>
+			<title>Definitions and examples</title>
+			
+			<definition>
+				<title>Group homomorphism</title>
+				<p>Let <m>(G,\star)</m> and <m>(H,\cdot)</m> be groups, with corresponding group operations denoted by <m>*</m> and <m>\cdot</m> respectively. A <term> group homomorphism</term> <m>f: G \to H</m> is a map that preserves the group structure, that is
+				<me>f(a \star b) = f(a) \cdot f(b) \qquad \text{for all } a,b \in G.</me>
+				</p>
+			</definition>
+			
+			<p>In other words, a group homomorphism is a map between sets that is consistent with their group structures.</p> 
+
+			<example>
+				<title>Trivial homomorphism</title>
+				<p>The most simple example of a homomorphism is called the <term>trivial homomorphism</term>. Take any group <m>(G,\star)</m>, and let <m>H</m> be the group consisting of a single element <m>\{e\}</m>. Then the trivial homomorphism is given by the mapping <m>f(a) = e</m> for all <m>a \in G</m>, which trivially preserves the group structure. For any <m>G</m> with order <m>>1</m>, it is of course not an isomorphism, since the mapping is not one-to-one (all elements of <m>G</m> are mapped into <m>e \in H</m>).</p>
+			</example>
+
+			<p>While a group homomorphism is a mapping between groups that is consistent with their group structures, in general it may <q>lose information</q>, if many group elements are mapped to the same group element. This is clear by looking at the trivial group homomorphism, which maps all groups to the trivial group with a single element. So we want to define a group isomorphism as an homomorphism that <q>preserves all information about the group.</q></p>
+			
+			<definition xml:id="definition-homomorphism">
+				<title>Group isomorphism and automorphism</title>
+				<p>An <term>isomorphism</term> is a group homomorphism that is bijective. We say that two groups are <term>isomorphic</term>, denoted by <m>G \simeq H</m>, if there is an isomorphism <m>f:G \to H</m>. An isomorphism of a group into itself is called an <term>automorphism</term>.</p>
+			</definition>			
+
+			
+			<example>
+				<title>The exponential map</title>
+				<p>An interesting example of an isomorphism is given by the exponential map, <m>\exp: (\mathbb{R},+ ) \to (\mathbb{R}_{>0}, \cdot)</m>. The notation <m>(\mathbb{R},+ )</m> denotes the group of real numbers under addition, while <m>(\mathbb{R}_{>0}, \cdot)</m> denotes the group of positive real numbers under multiplication. The mapping <m>\exp</m> takes any real number and outputs its exponential, which is a positive real number. This mapping preserves the group structure  (the operation in the first group is addition, while in the second group it is multiplication). What this means is that the exponential of the sum of two real numbers should be equal to the product of the exponential of these real numbers. Indeed:
+				<me>\exp(a+b) = \exp(a) \cdot \exp(b) \qquad \text{for all } a,b \in \mathbb{R}.</me>
+					Thus <m>\exp</m> is a group homomorphism. Moreover, from standard properties of the real exponential it is easy to see that the homomorphism is bijective, thus it is an isomorphism.</p>
+			</example>
+
+			<example xml:id="example-so2-isomorphism">
+				<title><m>\mathbb{R}/\mathbb{Z}</m> and <m>U(1)</m></title>
+
+				<p>A similar example was studied in the previous section (see <xref ref="example-so2-quotient"/>). We considered the quotient group <m>\mathbb{R} / \mathbb{Z}</m>, and define a mapping <m>f: \mathbb{R} / \mathbb{Z} \to U(1)</m> by <m>f(a+\mathbb{Z}) = \mathrm{e}^{2 \pi i a}</m>. As in the previous example, it follows from properties of the exponential that this mapping preserves the group structure (being coset multiplication in <m>\mathbb{R} /  \mathbb{Z}</m> and multiplication of exponentials in <m>U(1)</m>), and hence it is a group homomorphism. Moreover, one can see that it is bijective, therefore it is a group isomorphism. This is what we meant when we said that the two groups were <q>the same as abstract groups</q>.</p>
+				</example>
+		</subsection>
+		
+		<subsection>
+			<title>First isomorphism theorem</title>
+			
+			<p>Given an homomorphism <m>f:G \to H</m>, we can define its kernel as being the subset of elements of <m>G</m> that are mapped to the identity element in <m>H</m>. It is straightforward to show that it is a subgroup of <m>G</m>:</p>
+			
+			<definition><title>The kernel of an homomorphism</title>
+			<p>Let <m>G</m> and <m>H</m> be groups, and <m>f:G \to H</m> a homomorphism. The <term>kernel</term> of <m>f</m> is
+			<me>\ker(f) = \{ g \in G | f(g) = e \in H \}.</me>
+			One can show that <m>\ker(f)</m> is a subgroup of <m>G</m>.</p>
+			</definition>
+			
+			<exercise><p>Prove that <m>\ker(f)</m> is a subgroup of <m>G</m>.</p></exercise>
+			
+			<p>In fact, one of the important theorems in group theory is known as the <term>first isomorphism theorem</term> (also sometimes called the fundamental theorem of homomorphisms). It is quite fundamental, as it relates the structure of the kernel and image of any group homomorphism. The statement of the theorem goes as follows:</p>
+			
+			<theorem><title>First isomorphism theorem</title>
+			<p>Let <m>f: G \to H</m> be a group homomorphism. Then <m>\ker(f)</m> is a normal subgroup of <m>G</m>, and the image <m>f(G)</m> is isomorphic to the quotient group <m>G/\ker(f)</m>.</p>
+		</theorem>
+
+				<proof>
+				<p>We know that <m>\ker(f)</m> is a subgroup of <m>G</m>. Let us show that it is normal. Let <m>x \in \ker(f)</m>, and pick any <m>g \in G</m>. We want to show that <m>g x g^{-1} \in \ker(f)</m>. Since <m>f:G \to H</m> is a group homomorphism, we have:
+				<me>f( g x g^{-1} ) = f(g) f(x) f(g^{-1}) = f(g) e_H f(g^{-1}) = f(g) f(g^{-1}) = f( g g^{-1}) = f( e_G)= e_H,</me>
+				where <m>e_H</m> (resp. <m>e_G</m>) denotes the identity element in <m>H</m> (resp. in <m>G</m>). Thus we conclude that <m>g x g^{-1}</m> is in the kernel of <m>f</m>, and hence <m>\ker(f)</m> is normal.</p>
+				
+				<p>The isomorphism <m>\phi</m> between <m>G/\ker(f)</m>and <m>f(G)</m> is simply given by sending the coset <m>g \ker(f)</m> generated by <m>g \in G</m> to the image <m>f(g) \in f(G)</m> of <m>g</m> under the group homomorphism. <m>\phi</m> is of course surjective, and it is a good exercise to show that it is also one-to-one, hence and isomorphism. </p>
+			</proof>
+
+			<p>This theorem is quite deep. In particular, it implies the following result:</p>
+
+			<corollary xml:id="corollary-normal-kernel">
+				<title>Normal subgroups are kernels of group homomorphisms</title>
+				<p>Any normal subgroup <m>N \subset G</m> can be realized as the kernel of a group homomorphism.</p>
+			</corollary>
+
+			<proof>
+				<p>Given any group <m>G</m> and normal subgroup <m>N \subset G</m>, there is a natural group homomorphism <m>\pi: G \to G/N</m>, which sends each element of <m>G</m> to the coset to which it belongs. This homomorphism is surjective, but not one-to-one (unless <m>N</m> is trivial). The kernel of <m>\pi</m> consists of all elements of <m>G</m> that are mapped to the identity coset of <m>N</m> in <m>G</m>, which is just a copy of <m>N</m> itself. Thus one can identify <m>\ker(\pi) = N</m>. </p>
+			</proof>
+		
+			
+			<p>The first isomorphism theorem (and the direct corollary above, which is also referred to as first isomorphism theorem) is useful for many reasons. In particular, it can be used to show that a given subgroup is normal, by realizing it as the kernel of a group homomorphism. It can also be used to construct quotient groups as images of group homomorphisms.</p>
+			
+			<example><title>The determinant homomorphism</title>
+			<p>Consider the general linear group <m>GL(n,\mathbb{C})</m> and define the mapping <m>\det : GL(n,\mathbb{C}) \to \mathbb{C}^*</m> by taking the determinant of the matrices (zero is not in the image since <m>GL(n,\mathbb{C})</m> contains invertible matrices). The image <m>\mathbb{C}^*</m> here is the group of non-zero complex numbers under multiplication. First, let us argue that <m>\det</m> is a group homomorphism. That is, we must show that it respects the group structure (in the first group the operation is matrix multiplication, in the second group it is product of complex numbers). For any two matrices <m>A, B \in GL(n,\mathbb{C})</m>, <m>\det ( A B) = \det(A) \det(B)</m>, therefore <m>\det</m> is a group homomorphism.</p>
+			
+			<p>Since the identity element in the multiplicative group <m>\mathbb{C}^*</m> is <m>1</m>, the kernel of <m>\det</m> is given by the subgroup of <m>GL(n,\mathbb{C})</m> consisting of matrices with unit determinant, that is <m>SL(n, \mathbb{C})</m>. The first isomorphism theorem then implies that <m>SL(n,\mathbb{C})</m> is a normal subgroup of <m>GL(n,\mathbb{C})</m>. </p>
+			</example>
+			
+			<p>We have seen another example of group homomorphism when we discussed parity of permutations in <m>S_n</m> and the definition of the alternating group <m>A_n</m>. In this case the first isomorphism theorem can be used to show directly that <m>A_n</m> is always a normal subgroup of <m>S_n</m>.</p>
+			
+			<example><title>The parity homomorphism for <m>S_n</m></title>
+				<p>Consider the group <m>H=\{1,-1\}</m> under multiplication. Consider the mapping <m>\epsilon : S_n \to H</m> that assigns <m>1</m> to even permutations and <m>-1</m> to odd permutations. Let us first show that <m>\epsilon</m> is a group homomorphism. </p>
+	
+				<p>For any permutations <m>\pi_1, \pi_2 \in S_n</m>, we need to show that <m>\epsilon(\pi_1 \circ \pi_2) = \epsilon(\pi_1) \epsilon(\pi_2)</m>. What this means is that we must show that the composition of two even or odd permutations is even, while the composition of an even and an odd permutation is odd. But this is clear by definition of parity. If <m>r_1</m> (resp. <m>r_2</m>) is the number of transpositions in the decomposition of <m>\pi_1</m> (resp. <m>\pi_2</m>), then the number of transpositions in the decomposition of <m>\pi_1 \circ \pi_2</m> is <m>r_1 + r_2</m>, and thus if <m>r_1</m> and <m>r_2</m> are both even or odd, then <m>r_1 + r_2</m> is even, while if <m>r_1</m> is even and <m>r_2</m> odd, or vice-versa, then <m>r_1+r_2</m> is odd.</p>
+
+				<p>Then <m>\epsilon</m> is a group homomorphism, and its kernel is the alternating group <m>A_n</m> consisting of even permutations. It thus follows from the first isomorphism theorem that <m>A_n</m> is a normal subgroup of <m>S_n</m>, and that the quotient group <m>S_n / A_n</m> is isomorphic to <m>H</m>.</p>
+			
+			</example>
+			
+		</subsection>		
+	</section>
+	
+	<section xml:id="section-fun-stuff-groups">
+		<title>Fun stuff</title>
+		
+		<p>Let me end this section on finite groups with three interesting problems to think about.</p>
+		
+		<ol>
+			<li><p>Can you prove that the binomial coefficient
+				<me>\begin{pmatrix} m+n \\ m \end{pmatrix} = \frac{(m+n)!}{m! n!}</me>
+				is always an integer for any positive integers <m>m,n \in \mathbb{Z}</m> using group theory?</p></li>
+			
+			<li><p>The set of sensible orientations of a rectangular mattress on a bed forms a group. What group is it? What strategy can you take to rotate periodically your mattress between all its orientations?</p></li>
+			
+			<li><p>For more fun stuff have a look at the Futurama theorem... It's really fun! See for instance <url href="https://en.wikipedia.org/wiki/The_Prisoner_of_Benda">https://en.wikipedia.org/wiki/The_Prisoner_of_Benda</url> and <url href="https://theinfosphere.org/Futurama_theorem">https://theinfosphere.org/Futurama_theorem</url>, as well as <url href="https://arxiv.org/abs/1608.04809">https://arxiv.org/abs/1608.04809</url> for an interesting generalization.</p></li>
+		</ol>
+	
+	</section>
+    	
+</chapter>

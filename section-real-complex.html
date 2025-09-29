@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Real, pseudoreal and complex representations</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-regular.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="chapter-applications.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-regular.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a class="next-button button toolbar-item" href="chapter-applications.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex" class="active">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-real-complex"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">2.12</span> <span class="title">Real, pseudoreal and complex representations</span>
+</h2>
+<a href="section-real-complex.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-23"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-31"><p id="p-461">You should be able to:</p></div>
+<ul class="disc"><li id="li-73">Determine whether a given representation is real, pseudoreal or complex.</li></ul></article><section class="introduction" id="introduction-32"><p id="p-462">In this course we focus on group representations on complex vector spaces. However, sometimes such a representation may be real, just like complex numbers may be real. So a natural question is: given a representation on a complex vector space, can we determine easily when a representation is real or not?</p>
+<p id="p-463">First, how do we know whether a complex number \(z\) is actually real? Well, it is easy, you look at it, and see whether its imaginary part is zero! More precisely, the statement is that \(z\) is real if and only if \(z = z^*\text{,}\) that is, \(z\) is equal to is complex conjugate, which means that its imaginary part vanishes.</p>
+<p id="p-464">We can do the same thing with matrices. We say that a matrix \(M\) is real if and only if \(M^*\text{.}\) Note that this is really the complex conjugate, not the complex conjugate transpose. So this means that all the matrix entries are real numbers.</p>
+<p id="p-465">Now what about representations? When is a representation real? This is of great interest in physics; for instance, once one understands particles in terms of representations, then anti-particles transform in the complex conjugate representations. So understanding the relation between a representation and is complex conjugate is crucial.</p></section><section class="subsection" id="subsection-41"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">2.12.1</span> <span class="title">Real, pseudoreal and complex</span>
+</h3>
+<p id="p-466">Let \(T : G \to GL(V)\) be a representation of a group \(G\) on a complex vector space \(V\text{.}\) Let us first define the complex conjugate representation.</p>
+<article class="lemma theorem-like" id="lemma-10"><h6 class="heading">
+<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">2.12.1</span><span class="period">.</span><span class="space"> </span><span class="title">Complex conjugate representation.</span>
+</h6>
+<p id="p-467">Let \(T : G \to GL(V)\) be a representation of a group \(G\) on a complex vector space \(V\text{.}\) Then \(T^*\text{,}\) which is obtained by taking the complex conjugate matrices \(T(g)^*\text{,}\) is also a representation \(T^*:G \to GL(V)\text{,}\) and is called the <dfn class="terminology">complex conjugate representation</dfn>. Note that its characters are \(\chi^{(T^*)}_i = (\chi_i^{(T)})^*\text{.}\)</p></article><article class="hiddenproof" id="proof-29"><a data-knowl="" class="id-ref original" data-refid="hk-proof-29"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-29"><article class="hiddenproof"><p id="p-468">If \(T\) is a group homomorphism, then \(T(g h) = T(g)T(h)\) for any \(g,h \in G\text{.}\) Taking the complex conjugate of the matrices, \(T^*(g h) = T(g)^* T(h)^*\text{,}\) and hence \(T^*\) is also a group homomorphism.</p></article></div>
+<p id="p-469">We would like to say that a representation is real if the entries of the corresponding matrices are real numbers. Or, more precisely, the matrices should be equivalent (by a similarity transformation) to matrices with only real numbers. We would also like to translate this condition into the statement that a real representation is equivalent to its complex conjugate. But this is subtle; real representations are indeed equivalent to their complex conjugate, but the converse is not true. Let us be a little more careful.</p>
+<article class="definition definition-like" id="definition-38"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">2.12.2</span><span class="period">.</span><span class="space"> </span><span class="title">Complex representations.</span>
+</h6>
+<p id="p-470">We say that \(T\) is <dfn class="terminology">complex</dfn> if it is not equivalent to its complex conjugate representation \(T^*\text{.}\) We say that it is <dfn class="terminology">non-complex</dfn> otherwise. That is, \(T\) is non-complex if there exists a matrix \(S\) such that for all \(g \in G\text{,}\)</p>
+<div class="displaymath">
+\begin{equation*}
+T^*(g) = S T(g) S^{-1}.
+\end{equation*}
+</div></article><article class="remark remark-like" id="remark-11"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">2.12.3</span><span class="period">.</span>
+</h6>
+<p id="p-471">In terms of characters, it follows that if the characters \(\chi_i^{(T)}\) are complex, i.e. not equal to their complex conjugate, then \(T\) is complex. The converse is not true however; if the characters are real, then we cannot conclude that \(T\) and \(T^*\) are equivalent.</p></article><p id="p-472">We now show that we can divide non-complex representations further, when we focus on irreducible representations. We first need a lemma that tells us there are only two types of possible similarity transformations between an irreducible representation and its complex conjugate.</p>
+<article class="lemma theorem-like" id="lemma-11"><h6 class="heading">
+<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">2.12.4</span><span class="period">.</span><span class="space"> </span><span class="title">Symmetric or anti-symmetric.</span>
+</h6>
+<p id="p-473">Let \(T : G \to GL(V)\) be a non-complex unitary irreducible representation of a group \(G\) on a complex vector space \(V\text{.}\) Thus \(T\) is equivalent to \(T^*\text{:}\)</p>
+<div class="displaymath">
+\begin{equation*}
+T^*(g) = S T(g) S^{-1},
+\end{equation*}
+</div>
+<p data-braille="continuation">for some matrix \(S\text{.}\) Then \(S\) is either a symmetric matrix or an anti-symmetric matrix.</p></article><article class="hiddenproof" id="proof-30"><a data-knowl="" class="id-ref original" data-refid="hk-proof-30"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-30"><article class="hiddenproof"><p id="p-474">We start with \(T^*(g) = S T(g) S^{-1}\text{.}\) We take the transpose, to get:</p>
+<div class="displaymath">
+\begin{equation*}
+T^\dagger(g) = (S^{-1})^T T(g)^T S^T.
+\end{equation*}
+</div>
+<p data-braille="continuation">Since \(T\) is unitary, the left-hand-side is equal to \(T(g)^{-1} = T(g^{-1})\text{.}\) Thus we get:</p>
+<div class="displaymath">
+\begin{equation*}
+T(g^{-1}) = (S^{-1})^T T(g)^T S^T,
+\end{equation*}
+</div>
+<p data-braille="continuation">which shows that \(T(g)\) and \(T(g^{-1})\) are related. Now this equality is true for any \(g \in G\text{,}\) so we can write it for \(g^{-1}\) instead of \(g\text{.}\) We get:</p>
+<div class="displaymath">
+\begin{equation*}
+T(g) = (S^{-1})^T T(g^{-1})^T S^T.
+\end{equation*}
+</div>
+<p data-braille="continuation">But \(T(g^{-1})^T = S T(g) S^{-1},\) and hence, substituting back,</p>
+<div class="displaymath">
+\begin{align*}
+T(g) =\amp (S^{-1})^T \left(S T(g) S^{-1} \right) S^T\\
+=\amp \left(S^{-1} S^T \right)^{-1} T(g) \left(S^{-1} S^T \right).
+\end{align*}
+</div>
+<p data-braille="continuation">What this means is that \(S^{-1} S^T\) commutes with all matrices \(T(g)\) of an irreducible representation. By Schur's lemma <a class="xref" data-knowl="./knowl/lemma-schur-second.html" title="Lemma 2.5.2: Schur's second lemma">Lemma 2.5.2</a>, we know that \(S^{-1} S^T = \lambda I\) for some \(\lambda \in \mathbb{C}\text{.}\) Thus \(S^T = \lambda S\text{.}\) This means that</p>
+<div class="displaymath">
+\begin{equation*}
+S = (S^T)^T = (\lambda S)^T = \lambda S^T = \lambda^2 S,
+\end{equation*}
+</div>
+<p data-braille="continuation">and hence \(\lambda^2 = 1\text{.}\) It follows that \(S = \pm S\text{,}\) that is, it is either symmetric or anti-symmetric.</p></article></div>
+<article class="definition definition-like" id="definition-39"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">2.12.5</span><span class="period">.</span><span class="space"> </span><span class="title">Real and pseudoreal representations.</span>
+</h6>
+<p id="p-475">Let \(T : G \to GL(V)\) be a non-complex unitary irreducible representation of a group \(G\) on a complex vector space \(V\text{.}\) Thus \(T\) is equivalent to \(T^*\text{:}\)</p>
+<div class="displaymath">
+\begin{equation*}
+T^*(g) = S T(g) S^{-1},
+\end{equation*}
+</div>
+<p data-braille="continuation">for some matrix \(S\text{.}\) We say that \(T\) is <dfn class="terminology">real</dfn> if \(S\) is symmetric, and <dfn class="terminology">pseudoreal</dfn> if \(S\) is anti-symmetric.</p></article><p id="p-476">Now if a representation is given by matrices \(T(g)\) that only have real entries, then it is certainly real according to our definition, since \(S\) can be taken to be the identity matrix. But is it true that all real representations are equivalent to representations with matrices that only have real entries? This is what we show next.</p>
+<article class="lemma theorem-like" id="lemma-12"><h6 class="heading">
+<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">2.12.6</span><span class="period">.</span><span class="space"> </span><span class="title">Real is real.</span>
+</h6>
+<p id="p-477">A real irreducible unitary representation \(T\) is equivalent to a representation whose matrices only have real entries.</p></article><article class="hiddenproof" id="proof-31"><a data-knowl="" class="id-ref original" data-refid="hk-proof-31"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-31"><article class="hiddenproof"><p id="p-478">First, we notice that the similarity transformation \(S\) can be taken to be unitary. Indeed, since \(T^*(g) = S T(g) S^{-1}\)</p>
+<div class="displaymath">
+\begin{equation*}
+S T(g) = T^*(g) S = \left(T(g^{-1}) \right)^T S,
+\end{equation*}
+</div>
+<p data-braille="continuation">and so \(S = T(g)^T S T(g)\text{.}\) We can then calculate:</p>
+<div class="displaymath">
+\begin{align*}
+S^\dagger S =\amp T(g)^\dagger S^\dagger T(g)^* T(g)^T S T(g)\\
+=\amp T(g)^\dagger S^\dagger S T(g),
+\end{align*}
+</div>
+<p data-braille="continuation">since \(T\) is unitary. Thus \(T(g) S^\dagger S = S^\dagger S T(g)\text{.}\) It follows that \(S^\dagger S\) commutes with all \(T(g)\text{,}\) and hence by Schur's lemma <a class="xref" data-knowl="./knowl/lemma-schur-second.html" title="Lemma 2.5.2: Schur's second lemma">Lemma 2.5.2</a>, we know that \(S^\dagger S = \lambda I\) for some \(\lambda \in \mathbb{C}\text{.}\)</p>
+<p id="p-479">But the similarity transformation \(S\) is defined only up to overall rescaling (and it is non-zero), so we can choose an appropriate rescaling so that \(S^\dagger S = I\text{,}\) that is, it is unitary.</p>
+<p id="p-480">Now that we know that \(S\) is unitary, we can prove the lemma. We assume that the representation is real, so that \(S\) is a symmetric unitary matrix. One can show that any symmetric unitary matrix \(S\) can be written as \(S = W^2\) for some unitary symmetric matrix \(W\) (proof left as exercise). Thus \(T^*(g) = S T(g) S^{-1}\) becomes \(T^*(g) = W^2 T(g) (W^{-1})^2\text{.}\) We multiply by \(W^{-1}\) on the left and \(W\) on the right to get:</p>
+<div class="displaymath">
+\begin{equation*}
+W^{-1} T^*(g) W = W T(g) W^{-1}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Using the fact that \(W\) is unitary symmetric, we have \(W^{-1} = W^\dagger = W^*\text{,}\) and \(W = (W^{-1})^*\text{.}\) So we can write:</p>
+<div class="displaymath">
+\begin{equation*}
+W T(g) W^{-1} = W^{-1} T^*(g) W = W^* T^*(g) (W^{-1})^* = \left( W T(g) W^{-1} \right)^*.
+\end{equation*}
+</div>
+<p data-braille="continuation">It thus follows that \(W T(g) W^{-1}\) has only real entries, thus \(T\) is equivalent to a representation with only real entries.</p></article></div></section><section class="subsection" id="subsection-42"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">2.12.2</span> <span class="title">The Frobenius-Schur indicator</span>
+</h3>
+<p id="p-481">We have now defined when an irreducible representation on a complex vector space is real, pseudoreal, or complex. We understand that a real representation is equivalent to a representation whose matrices only have real entries. But in general, the representation may not be given in this form. How do we determine whether an irreducible representation is real, pseudoreal or complex?</p>
+<p id="p-482">Fortunately there is a neat criterion, known as the Frobenius-Schur indicator, which uses our beloved characters. Here goes!</p>
+<article class="theorem theorem-like" id="theorem-frobenius-schur"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">2.12.7</span><span class="period">.</span><span class="space"> </span><span class="title">The Frobenius-Schur indicator.</span>
+</h6>
+<p id="p-483">Let \(T\) be an irreducible unitary representation of a finite group \(G\text{,}\) and define the Frobenius-Schur indicator as \(\frac{1}{|G|} \sum_{g \in G} \chi(g^2)\text{.}\) Then</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{1}{|G|} \sum_{g \in G} \chi(g^2) = \begin{cases} 1 \amp \text{if $T$ is real} \\
+-1 \amp \text{if $T$ is pseudoreal,} \\
+0 \amp \text{if $T$ is complex.}
+\end{cases}
+\end{equation*}
+</div></article><p id="p-484">We will leave the proof as an exercise.</p>
+<article class="exercise exercise-like" id="exercise-8"><a data-knowl="" class="id-ref original" data-refid="hk-exercise-8"><h6 class="heading">
+<span class="type">Checkpoint</span><span class="space"> </span><span class="codenumber">2.12.8</span><span class="period">.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-exercise-8"><article class="exercise exercise-like"><p id="p-485">Prove <a class="xref" data-knowl="./knowl/theorem-frobenius-schur.html" title="Theorem 2.12.7: The Frobenius-Schur indicator">Theorem 2.12.7</a>.</p></article></div>
+<p id="p-486">So to determine whether an irreducible representation is real, pseudoreal or complex, we simply need to evaluate the Frobenius-Schur indicator. We also note here that if \(g\) and \(h\) are in the same conjugacy class, than \(g^2\) and \(h^2\) also are; thus the Frobenius-Schur indicator is also a class function, and could be written as a sum over conjugacy classes.</p>
+<article class="remark remark-like" id="remark-12"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">2.12.9</span><span class="period">.</span>
+</h6>
+<p id="p-487">The classification between real, pseudoreal and complex irreducible representations also hold for compact groups. Moreover, those can be distinguished using the Frobenius-Schur indicator as above, but with the sum replaced by an integral over the compact group.</p></article><article class="example example-like" id="example-57"><a data-knowl="" class="id-ref original" data-refid="hk-example-57"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">2.12.10</span><span class="period">.</span><span class="space"> </span><span class="title">Irreducible representations of \(S_3\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-57"><article class="example example-like"><p id="p-488">As an example, let us look at the irreducible representations of \(S_3\text{,}\) as studied in <a href="section-example-S3.html" class="internal" title="Section 2.10: An example: \(S_3\)">Section 2.10</a>. To evaluate the Frobenius-Schur indicator we will need the square of the group elements. We note that the square of the identity is still the identity. As for the transpositions (conjugacy class \(C_2\)), their square is the identity. For the cyclic permutations (conjugacy class \(C_3\)), we calculate. Take for instance \((123)\text{.}\) The square is \((123)(123) = (132)\text{,}\) and hence it is still a cyclic permutation of length three. Thus the square of elements in the conjugacy class \(C_3\) are still in \(C_3\text{.}\)</p>
+<p id="p-489">Let us now determine whether the irreducible representations are real, pseudoreal or complex. First, the two one-dimensional representations are manifestly real, since they map all group elements to real numbers. Let us, for fun, evaluate the Frobenius-Schur indicator for these two representations.</p>
+<p id="p-490">For the trivial representation, we get:</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(1)}(g^2) = \frac{1}{6} \left((1)(1) + (3)(1) + (2)(1)  \right)= 1,
+\end{equation*}
+</div>
+<p data-braille="continuation">and hence the representation is real, as expected (this is obviously always the case for the trivial representation).</p>
+<p id="p-491">For the non-trivial one-dimensional representation \(T^{(2)}\) (using the notation in <a href="section-example-S3.html" class="internal" title="Section 2.10: An example: \(S_3\)">Section 2.10</a>). The sum is:</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(2)}(g^2) = \frac{1}{6} \left( (1)(1) + (3)(1) +(2)(1) \right) = 1,
+\end{equation*}
+</div>
+<p data-braille="continuation">and hence this representation is also real, as expected.</p>
+<p id="p-492">Finally, we look at the two-dimensional representation. We get:</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(2)}(g^2) = \frac{1}{6} \left((1)(2) + (3)(2) + (2)(-1)\right) = 1,
+\end{equation*}
+</div>
+<p data-braille="continuation">and thus this representation is also real! This is interesting, because depending on how you think about these \(2 \times 2\) matrices, they may be written as matrices with complex entries. But in fact in <a class="xref" data-knowl="./knowl/example-other-sn.html" title="Example 2.1.6: Other representations for \(S_n\)">Example 2.1.6</a> we had already seen one way to write these matrices with real entries, and thus the representation must be real indeed.</p></article></div>
+<article class="example example-like" id="example-58"><a data-knowl="" class="id-ref original" data-refid="hk-example-58"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">2.12.11</span><span class="period">.</span><span class="space"> </span><span class="title">The two-dimensional representation of the quaternion group.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-58"><article class="example example-like"><p id="p-493">Let us now look at the two-dimensional representation of the quaternion group given in <a class="xref" data-knowl="./knowl/example-quaternion.html" title="Example 2.1.7: Two-dimensional representation of the quaternion group">Example 2.1.7</a>. First, we should check that it is irreducible. Using the criterion for irreducibility <a class="xref" data-knowl="./knowl/theorem-reducibility-criterion.html" title="Theorem 2.9.1: Criterion for reducibility">Theorem 2.9.1</a>, and calculating the traces of the matrices, we get:</p>
+<div class="displaymath">
+\begin{equation*}
+(2)^2+(-2)^2+(0)+(0)+(0)+(0)+(0)+(0)= 8,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is the order of the quaternion group. Thus it is irreducible. It is the only irreducible representation of dimension greater than one for the quaternion group.</p>
+<p id="p-494">Let us determine whether it is real, pseudoreal or complex. First, we note that for the quaternion group, \(i^2 = (-i)^2 = j^2 = (-j)^2 = k^2 = (-k)^2 = -1,\) and of course \(1^2 = (-1)^2 = 1\text{.}\) Thus the Frobenius-Schur indicator evaluates to:</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{1}{8} \left( (2) + (2) +(-2)+(-2)+(-2)+(-2)+(-2)+(-2) \right)=  - 1.
+\end{equation*}
+</div>
+<p data-braille="continuation">We thus conclude that this representation is pseudoreal. That is, it is equivalent to its complex conjugate, but the similarity transformation involves an anti-symmetric matrix. This is an example where all the characters of the representation are real, but the representation is not, it is pseudoreal instead. In particular, the \(2 \times 2\) matrices cannot be brought into matrices with only real entries by a similarity transformation.</p></article></div>
+<article class="example example-like" id="example-59"><a data-knowl="" class="id-ref original" data-refid="hk-example-59"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">2.12.12</span><span class="period">.</span><span class="space"> </span><span class="title">The cyclic group \(\mathbb{Z}_n\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-59"><article class="example example-like"><p id="p-495">As a last example, let us look at the one-dimensional representation for the cyclic group \(\mathbb{Z}_4\) given by the complex numbers \(\{1,-i,-1,i\}.\) We calculate the square of the elements. We get that \(1^2 = (-1)^2 = 1,\) and \((-i)^2 = i^2 = -1\text{.}\) Thus the Frobenius-Schur indicator is:</p>
+<div class="displaymath">
+\begin{equation*}
+\frac{1}{4} \left(1 + (-1) + 1 + (-1) \right) = 0,
+\end{equation*}
+</div>
+<p data-braille="continuation">and hence the representation is complex, as expected.</p></article></div></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

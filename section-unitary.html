@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Unitary representations</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-properties-representation.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-semisimple.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-properties-representation.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-semisimple.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary" class="active">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-unitary"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">2.3</span> <span class="title">Unitary representations</span>
+</h2>
+<a href="section-unitary.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-14"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-17"><p id="p-312">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-53">Determine whether an explicitly given representation is unitary.</li>
+<li id="li-54">Recall and state the unitarity theorem for finite groups.</li>
+</ul></article><p id="p-313">One type of representations is particularly important in physics: unitary representations. Those are widely used in quantum mechanics. So studying unitary representations in general allows physicists to learn lots of interesting things about quantum systems. You can look at <a class="external" href="http://www.math.columbia.edu/~woit/lga-qcc.pdf" target="_blank">these slides by Peter Woit</a> if you want to know more about this, but we will come back to this later on in this course.</p>
+<p id="p-314">Mathematically, unitary representations are also generally easier to handle than general representations: they satisfy nice properties not shared by general representations. It turns out that for finite groups, all representations are equivalent to unitary representations. This is not so simple for infinite groups though.</p>
+<section class="subsection" id="subsection-26"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">2.3.1</span> <span class="title">Review of linear algebra</span>
+</h3>
+<p id="p-315">Let us start by reviewing a bit of linear algebra.</p>
+<article class="definition definition-like" id="definition-33"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">2.3.1</span><span class="period">.</span><span class="space"> </span><span class="title">Adjoint of a matrix.</span>
+</h6>
+<p id="p-316">Let \(A \in GL(n,\mathbb{C})\) be an \(n \times n\) matrix with complex-valued entries. We write \(A^*\) for its complex conjugate, obtained by complex conjugating the entries. We write \(A^\dagger = (A^*)^T\) for the transpose of the complex conjugated matrix. \(A^\dagger\) is called the <dfn class="terminology">adjoint</dfn> (or Hermitian conjugate).</p></article><article class="remark remark-like" id="remark-5"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">2.3.2</span><span class="period">.</span>
+</h6>
+<p id="p-317">Note that in the literature, particularly in the mathematics literature, the notation \(A^*\) is often use to denote the adjoint \(A^\dagger\text{.}\)</p></article><article class="definition definition-like" id="definition-34"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">2.3.3</span><span class="period">.</span><span class="space"> </span><span class="title">Hermitian matrices.</span>
+</h6>
+<p id="p-318">A matrix \(A \in GL(n,\mathbb{C})\) is <dfn class="terminology">Hermitian</dfn> if \(A = A^\dagger\text{.}\)</p></article><p id="p-319">Hermitian matrices are also all over the place in quantum mechanics, since observables are generally understood in terms of Hermitian operators on the Hilbert space of states. The eigenvalues of these operators correspond to the possible values of the particular observable variables represented by the operators. This interpretation makes sense because of the following fundamental result in linear algebra:</p>
+<article class="theorem theorem-like" id="theorem-7"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">2.3.4</span><span class="period">.</span><span class="space"> </span><span class="title">Eigenvalues of Hermitian matrices.</span>
+</h6>
+<p id="p-320">All eigenvalues of a Hermitian matrix \(A \in GL(n,\mathbb{C})\) are real, and \(A\) has \(n\) linearly independent eigenvectors that can all be chosen to be orthogonal.</p></article><p id="p-321">Another type of complex-valued matrices is important:</p>
+<article class="definition definition-like" id="definition-35"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">2.3.5</span><span class="period">.</span><span class="space"> </span><span class="title">Unitary matrices.</span>
+</h6>
+<p id="p-322">We say that a matrix \(A \in GL(n,\mathbb{C})\) is <dfn class="terminology">unitary</dfn> if \(A A^\dagger = I\text{,}\) that is, \(A^\dagger = A^{-1}\text{.}\)</p></article><p id="p-323">Unitary matrices preserve the inner product on a complex vector space, just like orthogonal matrices preserve the scalar product on real vector spaces. Given two vectors \(u,v \in \mathbb{C}^n\text{,}\) the standard inner product is defined as \(\langle u,v \rangle= u^\dagger v\text{.}\) Then a unitary transformation \(A\) preserves the inner product, since</p>
+<div class="displaymath">
+\begin{equation*}
+\langle A u, A v \rangle = u^\dagger A^\dagger A v = u^\dagger v = \langle u, v \rangle.
+\end{equation*}
+</div>
+<p data-braille="continuation">This is why unitary operators are important in quantum mechanics: they can be used to do changes of bases while preserving orthogonality between basis vectors according to the inner product. They behave just like rotations but in a complex vector space.</p>
+<p id="p-324">Another nice property of unitary matrices concerns their eigenvalues. While eigenvalues of Hermitian matrices are real, eigenvalues of unitary matrices are generally complex, but of a very particular form: they must lie on the unit circle. In other words, they must have modulus 1. This means that they can be written as \(e^{i \theta}\) for some angle \(\theta \in [0,2 \pi)\text{.}\)</p>
+<p id="p-325">It also turns out that unitary and Hermitian matrices are closely related. Indeed, the theorem about eigenvalues of Hermitian matrices above relies on the fundamental statement that any Hermitian matrix can be diagonalized by an appropriate unitary transformation. That is, for any Hermitian matrix \(H\text{,}\) there exists a unitary matrix \(U\) such that</p>
+<div class="displaymath">
+\begin{equation*}
+D = U^\dagger H U
+\end{equation*}
+</div>
+<p data-braille="continuation">is a diagonal matrix.</p>
+<article class="exercise exercise-like" id="exercise-7"><a data-knowl="" class="id-ref original" data-refid="hk-exercise-7"><h6 class="heading">
+<span class="type">Checkpoint</span><span class="space"> </span><span class="codenumber">2.3.6</span><span class="period">.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-exercise-7"><article class="exercise exercise-like"><p id="p-326">Prove that any Hermitian matrix can be diagonalized by an appropriate unitary transformation.</p></article></div></section><section class="subsection" id="subsection-27"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">2.3.2</span> <span class="title">The unitarity theorem</span>
+</h3>
+<p id="p-327">Let us now go back to representations.</p>
+<article class="definition definition-like" id="definition-36"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">2.3.7</span><span class="period">.</span><span class="space"> </span><span class="title">Unitary representation.</span>
+</h6>
+<p id="p-328">If all matrices \(T(g)\) of a representation of a group \(G\) are unitary, we say that the representation is <dfn class="terminology">unitary</dfn>.</p></article><p id="p-329">Unitary representations may seem like very special and constrained. Which raises a question: how common are unitary representations?</p>
+<p id="p-330">Let us consider first one-dimensional representations of a finite group \(G\text{.}\) To any element \(g \in G\text{,}\) a one-dimensional representation \(T\) associates a complex number \(T(g) = r e^{i \theta}\text{.}\) (This is the polar form of a non-zero complex number, where \(r&gt;0\) is the modulus, and \(\theta \in [0,2 \pi) \text{.}\)) Since \(G\) is finite, we know that \(g\) has finite order, and hence there must exist an integer \(n\) such that \(g^n = e\text{.}\) That is, \(T(g^n) = r^n e^{i n \theta} = T(e) = 1\text{.}\) This is only possible if \(r = 1\text{.}\) In other words, what this means is that \(T(g)\) has modulus one, and hence is a one-dimensional unitary matrix, since \(T^\dagger(g) T(g) = r^2 = 1\text{.}\) Therefore, all one-dimensional representations of finite groups are unitary. Note that it was key in the argument that the group is finite.</p>
+<p id="p-331">Does there exist a similar statement for higher-dimensional representations of finite groups? This is the content of the important unitarity theorem, the main result that we prove in this section:</p>
+<article class="theorem theorem-like" id="theorem-unitarity"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">2.3.8</span><span class="period">.</span><span class="space"> </span><span class="title">Unitarity theorem.</span>
+</h6>
+<p id="p-332">Any finite-dimensional representation of a finite group \(G\) is equivalent to a unitary representation. In other words, it can be brought into unitary form by a similarity transformation.</p></article><article class="hiddenproof" id="proof-14"><a data-knowl="" class="id-ref original" data-refid="hk-proof-14"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-14"><article class="hiddenproof"><p id="p-333">Let \(G\) be a finite group, and \(T: G \to GL(V)\) be an \(n\)-dimensional representation. The proof is constructive: for any such \(T\text{,}\) we will construct an equivalent representation that is explicitly unitary.</p>
+<p id="p-334">To this end, let us first introduce the \(n \times n\) matrix:</p>
+<div class="displaymath">
+\begin{equation*}
+H = \sum_{g \in G} T^\dagger(g) T(g).
+\end{equation*}
+</div>
+<p data-braille="continuation">This matrix is interesting. For instance, it satisfies the following invariance property. For any \(g' \in G\text{,}\)</p>
+<div class="displaymath">
+\begin{align}
+T^\dagger(g') H T(g') =\amp \sum_{g \in G} T^\dagger (g') T^\dagger(g) T(g) T(g')\notag\\
+=\amp \sum_{g \in G} ( T(g) T(g') )^\dagger T(g) T(g') \notag\\
+=\amp \sum_{g \in G} T(g g')^\dagger T(g g')\notag\\
+=\amp H.\label{equation-invariance-unitarity}\tag{2.3.1}
+\end{align}
+</div>
+<p data-braille="continuation">The last line follows because of the <a class="xref" data-knowl="./knowl/theorem-rearrangement.html" title="Theorem 1.4.2: Rearrangement theorem">Rearrangement theorem 1.4.2</a>, since multiplying the group elements \(g \in G\) by a fixed element \(g'\) only rearranges the terms in the sum. This invariance property will be useful later on.</p>
+<p id="p-335">Now notice that \(H\) is Hermitian, since \(H^\dagger = H\text{.}\) Thus we know that it has real eigenvalues, and that is can be diagonalized by a unitary matrix. Hence we can write \(D = U^\dagger H U\text{,}\) where \(D\) is a diagonal matrix with real entries and \(U\) is unitary. Further, we now show that \(D\) has real positive entries. We have:</p>
+<div class="displaymath">
+\begin{gather*}
+D = U^\dagger H U\\
+= \sum_{g \in G} U^\dagger T^\dagger(g) T(g) U\\
+= \sum_{g \in G} A^\dagger(g) A(g),
+\end{gather*}
+</div>
+<p data-braille="continuation">where we defined \(A(g) = T(g) U\text{.}\) Now consider the \(j\)'th diagonal entry \(D_{jj}\text{.}\) It is given by summing over \(g \in G\) the contributions given by \(A_j^\dagger(g)A_j(g)\text{,}\) where \(A_j(g)\) denotes the \(j\)'th column vector in \(A(g)\text{.}\) Since for each \(g\in G\) and each \(j\text{,}\) \(A_j(g)\) is a non-zero vector, then \(A_j^\dagger(g) A_j(g) &gt; 0\text{,}\) and hence \(D_{jj}&gt;0\text{.}\)</p>
+<p id="p-336">We then define the diagonal matrix \(D^{1/2}\) whose entries are the square roots of the entries of \(D\text{,}\) and \(D^{-1/2}\) as the inverse of \(D^{1/2}\text{.}\) We now form the matrices \(B(g) = D^{1/2} U^\dagger T(g) U D^{-1/2}\text{,}\) and their adjoints \(B^\dagger(g) = D^{-1/2} U^\dagger T^\dagger(g) U D^{1/2}\text{.}\) Why are we constructing these matrices? Note that, since \(U\) is unitary, and hence \(U^\dagger = U^{-1}\text{,}\) the transformation \(B(g) = D^{1/2} U^\dagger T(g) U D^{-1/2}\) is a similarity transformation. Thus the representations furnished by the matrices \(B(g)\) and the \(T(g)\) are equivalent. Our goal is to show that the new representation \(B(g)\) is explicitly unitary, which would prove the theorem, namely that any representation of a finite group is equivalent to a unitary representation.</p>
+<p id="p-337">So let us show that the matrices \(B(g)\) are unitary. We have:</p>
+<div class="displaymath">
+\begin{align*}
+B^\dagger (g)  B(g) =\amp D^{-1/2} U^\dagger T^\dagger(g) U D^{1/2} D^{1/2} U^\dagger T(g) U D^{-1/2}\\
+=\amp D^{-1/2} U^\dagger T^\dagger(g) U D U^\dagger T(g) U D^{-1/2}\\
+=\amp D^{-1/2} U^\dagger T^\dagger(g) H T(g) U D^{-1/2}\\
+=\amp D^{-1/2} U^\dagger H U D^{-1/2}\\
+=\amp D^{-1/2} D D^{-1/2}\\
+=\amp I,
+\end{align*}
+</div>
+<p data-braille="continuation">where we used the invariance property <a class="xref" data-knowl="./knowl/equation-invariance-unitarity.html" title="Equation 2.3.1">(2.3.1)</a>. Thus for any finite-dimensional representation \(T\) of a finite group \(G\text{,}\) we have constructed a new, equivalent unitary representation \(B\text{,}\) given by the set of unitary matrices \(B(g) = D^{1/2} U^\dagger T(g) U D^{-1/2}\text{.}\) We have thus proved that all finite-dimensional representations of finite groups are equivalent to unitary representations.</p></article></div>
+<article class="remark remark-like" id="remark-finite-unitarity"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">2.3.9</span><span class="period">.</span>
+</h6>
+<p id="p-338">Note here that the requirement of having a finite group \(G\) was crucial in the proof. Otherwise, the expression</p>
+<div class="displaymath">
+\begin{equation*}
+H = \sum_{g \in G} T^\dagger(g) T(g)
+\end{equation*}
+</div>
+<p data-braille="continuation">doesn't even make sense, since the sum would be over an infinite-dimensional set (or a continuous space if the group is continuous).</p></article><article class="remark remark-like" id="remark-7"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">2.3.10</span><span class="period">.</span>
+</h6>
+<p id="p-339">In view of <a class="xref" data-knowl="./knowl/remark-finite-unitarity.html" title="Remark 2.3.9">Remark 2.3.9</a>, we may ask:  is the unitarity theorem still true for infinite groups, either discrete or continuous? Consider for example the infinite continuous group \((\mathbb{R},+)\text{,}\) and the two-dimensional representation:</p>
+<div class="displaymath">
+\begin{equation*}
+T(u) = \begin{pmatrix} 1 \amp 0 \\ u \amp 1 \end{pmatrix}, \qquad u \in \mathbb{R}
+\end{equation*}
+</div>
+<p data-braille="continuation">that we encountered in <a class="xref" data-knowl="./knowl/example-representation-r.html" title="Example 2.1.9: Representations of \((\mathbb{R}, +)\)">Example 2.1.9</a>. We have:</p>
+<div class="displaymath">
+\begin{align*}
+T^\dagger (u) T(u) =\amp \begin{pmatrix} 1 \amp u \\ 0 \amp 1 \end{pmatrix} \begin{pmatrix} 1 \amp 0 \\ u \amp 1 \end{pmatrix}\\
+=\amp \begin{pmatrix} 1 + u^2 \amp u \\ u \amp 1 \end{pmatrix},
+\end{align*}
+</div>
+<p data-braille="continuation">which is not the identity for non-zero \(u \in \mathbb{R}\text{.}\) So this is not a unitary transformation, and one can show that it cannot be brought into a unitary transformation by a similarity transformation. In fact, the same representation restricted to \(u \in \mathbb{Z}\) is also not unitary for the infinite but discrete group \((\mathbb{Z}, +)\text{.}\)</p>
+<p id="p-340">So for what kind of groups, beyond finite groups, is the unitarity theorem true? The general result is that the theorem holds if the group is <dfn class="terminology">compact</dfn>. To define compact groups, we first need to define the concept of topological groups. Topological groups are groups \(G\) that are given the extra structure of a topology on \(G\text{,}\) such that the group's binary operation and function mapping elements to their inverses are continuous with respect to this topology. Then, a compact group is a topological group such that its topology is compact.</p>
+<p id="p-341">In the end, they key point is that because of the existence of this compact topology on \(G\text{,}\) for compact groups we can “replace” the sum over elements of the group by an appropriate integral over the continuous group with respect to some measure (the Haar measure), and the resulting integral then converges. Using this the proof above goes through with minor modifications, and the unitarity theorem holds for compact groups.  Examples of compact groups include \(SO(n)\) and \(SU(n)\text{,}\) which appear frequently in physics. Note however that the Lorentz group is not compact.</p>
+<p id="p-342">Note that not only the unitarity theorem holds for compact groups, but <a class="xref" data-knowl="./knowl/theorem-finite-representations.html" title="Theorem 2.2.4: Irreducible representations of a finite group">Theorem 2.2.4</a> also applies to compact groups: <em class="emphasis">all irreducible representations of compact groups are finite-dimensional.</em></p></article></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

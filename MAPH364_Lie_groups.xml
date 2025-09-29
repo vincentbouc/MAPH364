@@ -1,0 +1,980 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<chapter xml:id="chapter-Lie-groups">
+	<title>Lie groups and Lie algebras</title>
+	
+	<introduction>
+		<p>In this section we introduce Lie groups and Lie algebras.</p>
+	</introduction>
+
+    <section xml:id="section-Lie-groups">
+        <title>Lie groups</title>
+        
+        <objectives>
+		<introduction><p>You should be able to:</p></introduction>
+		<ul>
+			<li>Recall the definition of Lie groups and matrix Lie groups.</li>
+			<li>Relate the interpretation of Lie groups as groups of matrices, groups of continuous transformations of a target space, and in terms of the manifold structure of their parameter spaces.</li>
+			<li>Identify the fundamental representation of a matrix Lie group.</li>
+		</ul>
+        </objectives>
+        
+        <introduction>
+		<p>In the first few sections we discussed at length finite groups and their representations. But in the beginning we also introduced examples of infinite and continuous groups. In this section we go back to the study of continuous groups, and focus on those that also satisfy a differentiability criterion, known as Lie groups. But in fact, all examples of continuous groups that we have seen previously are also examples of Lie groups.</p>
+        </introduction>
+		
+		<subsection>
+			<title>Continuous (topological) groups and Lie groups: abstract definition</title>
+			
+			<p>Let us go back to discrete groups for a moment. What is a discrete group? It is a discrete set <m>G</m>, with a binary operation (that we call group multiplication) satisfying a bunch of axioms. In particular, the binary operation closes, so we can think of it as a mapping <m>\alpha: G \times G \to G</m>, given by <m>\alpha: (a,b) \mapsto a b</m>, where <m>a,b \in G</m> and on the right-hand-side we mean group multiplication of <m>a</m> and <m>b</m>. We can also define another mapping <m>\beta: G \to G</m>, which maps elements to their inverses: <m>\beta: g \mapsto g^{-1}</m> for <m>g \in G </m>. So we encode the structure of a group in terms of the mappings <m>\alpha</m> and <m>\beta</m>.</p>
+			
+			<p>Now, what is a continuous group? The idea is to replace the discrete set <m>G</m> by a continuous space <m>M</m> of a certain dimension, which we call the <term>dimension</term> of the continuous group. More precisely, to define a continuous group we need to define the notion of continuity. The precise statement is that we add to the set <m>M</m> the extra structure of a topology (i.e. a notion of open sets, or <q>proximity</q>), so that it becomes a topological space. Then, we require that the mappings <m>\alpha</m> and <m>\beta</m> be continuous with respect to this topology. This defines the concept of a <term>topological group</term>, which is what we really mean by <q>continuous group</q>.</p>
+
+			<p>The idea of Lie groups is to impose the extra structure of differentiability. To define what it means to be <q>differentiable</q>, we introduce an extra structure on the set <m>M</m>: we require that <m>M</m> be a smooth (i.e. <m>C^\infty</m>) manifold. Then, we require that the mappings <m>\alpha: M \times M \to M</m> and <m>\beta: M \to M</m> be smooth maps.</p>
+
+			<definition>
+				<title>Lie groups</title>
+				<p>A <term>Lie group</term> is a real smooth (<m>C^\infty</m>) manifold <m>M</m> that is also a group, in which the group operations of multiplication <m>\alpha: M \times M \to M</m> and inversion <m>\beta: M \to M</m> are smooth maps.</p>
+			</definition>
+
+			<p>This is a nice, abstract definition, but it requires an understanding of manifolds and differential geometry. Fortunately, as we will see in practice we will not need to know much about differential geometry, as the Lie groups that we will work with will all be realized as groups of matrices that depend continuously on a set of parameters. But let us not get ahead of ourselves: let us first work through a few simple examples.</p>
+
+			<example xml:id="example-Lie-1d">
+				<title>A one-dimensional Lie group</title>
+
+				<p>Consider the set <m>\mathbb{R}^*</m>, with binary operation given by multiplication. It is easy to see that it satisfies the axioms of a group. Moreover, <m>\mathbb{R}^*</m> is a smooth manifold, and the group operations of multiplication and inversion are given by the mappings <m>\alpha: (a,b) \mapsto a b</m> and <m>\beta: a \to \frac{1}{a}</m>, for <m>a,b \in \mathbb{R}^*</m>, which are smooth maps. Thus <m>\mathbb{R}^*</m> is a one-dimensional Lie group.</p>
+			</example>
+
+
+			<example xml:id="example-Lie-S1">
+				<title>The circle group</title>
+				<p>Consider the one-dimensional circle <m>S^1</m>, which can be parameterized by an angle <m>\theta \in [0,2 \pi)</m>. This is a group under the operation given by addition of angles. Again, <m>S^1</m> is a smooth manifold, and the group operations, given by <m>\alpha: (\theta_1, \theta_2) \mapsto \theta_1 + \theta_2 \text{ (mod }2 \pi \text{)}</m> and <m>\beta: \theta_1 \mapsto  - \theta_1 \text{ (mod }2 \pi \text{)}</m> are smooth maps. Thus <m>S^1</m> is a one-dimensional Lie group.</p>
+			</example>
+
+			<example xml:id="example-Lie-affine-1d">
+				<title>The affine group of one dimension</title>
+				<p>Let us now consider the set of matrices of the form
+				<me>
+					T = \begin{pmatrix} a \amp b \\ 0 \amp 1 \end{pmatrix},
+				</me>
+					with <m>a \in \mathbb{R}_{>0}</m> and <m>b \in \mathbb{R}</m>. This set forms a group under matrix multiplication. Its underlying manifold is given by <m>\mathbb{R}_{>0} \times \mathbb{R}</m>, which is a smooth manifold. Using matrix multiplication, we see that
+					<me>
+						T_1 T_2 =  \begin{pmatrix} a_1 \amp b_1 \\ 0 \amp 1 \end{pmatrix} \begin{pmatrix} a_2 \amp b_2 \\ 0 \amp 1 \end{pmatrix} = \begin{pmatrix} a_1 a_2 \amp a_1 b_2 + b_1 \\ 0 \amp 1 \end{pmatrix},
+					</me>
+						and hence the group operation on <m>\mathbb{R}_{>0} \times \mathbb{R}</m> can be written as:
+						<me>\alpha: ( (a_1, b_1), (a_2, b_2) ) \mapsto (a_1 a_2, a_1 b_2 + b_1),</me>
+							which is smooth. As for inverses, given a matrix
+						<me>
+T =  \begin{pmatrix} a \amp b \\ 0 \amp 1 \end{pmatrix}, 
+						</me>
+							its inverse is
+						<me>
+							T =  \begin{pmatrix} \frac{1}{a} \amp - \frac{b}{a} \\ 0 \amp 1 \end{pmatrix}.
+
+						</me>
+							Thus the group inversion on <m>\mathbb{R}_{>0} \times \mathbb{R}</m> can be written as:
+
+						<me>\beta: (a, b) \mapsto \left( \frac{1}{a}, - \frac{b}{a} \right),</me>
+						which is also differentiable since <m>a \in \mathbb{R}_{>0}</m>. Therefore, this is a two-dimensional Lie group.</p>
+				</example>
+
+				<p>Now that we have endowed our groups with the extra structure of a topology, we can define what it means for a group to be compact.</p>
+
+				<definition>
+					<title>Compact groups</title>
+					<p>We say that a topological group is <term>compact</term> if its topology is compact.</p>
+				</definition>
+
+				<p>Of the three examples that we saw above, only the circle group <m>S^1</m> is compact.</p>
+
+		</subsection>
+
+		<subsection xml:id="subsection-matrix-Lie">
+			<title>Matrix Lie groups</title>
+
+			<p>The abstract definition of Lie groups as groups that are also smooth manifolds is nice, but in practice it is a bit too abstract for our purposes. All the Lie groups that we will study in this class have very explicit realizations as matrix groups. To study those, we need to introduce the mother of all Lie groups: the general linear group, which we have already encountered many times.</p>
+
+				<example xml:id="example-Lie-GL">
+					<title><m>GL(n,\mathbb{R})</m> and <m>GL(n,\mathbb{C})</m></title>
+
+					<p>Consider the group <m>GL(n,\mathbb{R})</m> of real <m>n \times n</m> invertible matrices. Real invertible matrices have <m>n^2</m> real independent entries. One can show that this is a Lie group of dimension <m>n^2</m>. The details of the proof are beyond the scope of this class, but let us briefly sketch the argument. Let <m>M_n(\mathbb{R})</m> be the set of <m>n \times n</m> matrices. Then the subset of real invertible matrices <m>GL(n,\mathbb{R})</m> is obtained by requiring that the determinant is non-zero. But since the determinant is a polynomial map, one can show that the subset <m>GL(n,\mathbb{R})</m> forms an open set in <m>M_n(\mathbb{R})</m> (with respect to the Zarisky topology). Using this, one can conclude that <m>GL(n,\mathbb{R})</m> is a Lie group of dimension <m>n^2</m>.</p>
+
+					<p>Using a similar line of reasoning, one can show that <m>GL(n,\mathbb{C})</m> is also a Lie group, with real dimension <m>2 n^2</m> (since complex invertible matrices have <m>n^2</m> independent complex entries, that is, <m>2 n^2</m> independent real parameters).</p>
+				</example>
+
+				<p>With this example, we can construct many Lie groups, because of the following crucial theorem, known as the <q>closed subgroup theorem</q>:</p>
+
+				<theorem xml:id="theorem-closed-subgroup">
+					<title>The closed subgroup theorem</title>
+					<p>If <m>H</m> is a closed subgroup of a Lie group <m>G</m>, then <m>H</m> is also a Lie group (with the smooth structure agreeing with the embedding). In particular, all closed subgroups of <m>GL(n,\mathbb{R})</m> and <m>GL(n,\mathbb{C})</m> are Lie groups. Those are known as <term>matrix Lie groups</term>.</p>
+				</theorem>
+
+				<p>We will not prove this theorem here, as it is beyond the scope of this class. But the key is that it implies that all our favourite continuous groups are Lie groups.</p>
+
+				<example xml:id="example-Lie-sln">
+					<title><m>SL(n,\mathbb{R})</m> and <m>SL(n,\mathbb{C})</m></title>
+					<p>The group <m>SL(n,\mathbb{R})</m> of real matrices with determinant one is a closed subgroup of <m>GL(n,\mathbb{R})</m>, and hence a Lie group. Imposing that the determinant is equal to one removes one degree of freedom, and hence the dimension of <m>SL(n,\mathbb{R})</m> is <m>n^2-1</m>.</p>
+
+					<p>Similarly, the group <m>SL(n,\mathbb{C})</m> of complex-valued matrices with determinant one is a closed subgroup of <m>GL(n,\mathbb{C})</m>, and hence a Lie group. Again, imposing that the determinant is equal to one fixes one constraint, but in this case it reduces the number of complex degrees of freedom by one, and hence the number of real degrees of freedom by two. So the real dimension of <m>SL(n,\mathbb{C})</m> is <m>2 (n^2-1)</m>.</p>
+
+					<p>Note that <m>SL(n,\mathbb{R})</m> and <m>SL(n,\mathbb{C})</m> are non-compact.</p>
+				</example>
+
+				<example xml:id="example-Lie-on">
+					<title><m>O(n)</m> and <m>SO(n)</m></title>
+					<p>The group <m>O(n)</m> of real orthogonal matrices is a closed subgroup of <m>GL(n,\mathbb{R})</m>, and hence a Lie group. The number of independent real parameters in an <m>n \times n</m> orthogonal matrix can be calculated to be <m>\frac{1}{2} n (n-1)</m>, which is the dimension of the Lie group.</p>
+
+					<p>The group <m>SO(n)</m> of special orthogonal matrices (with determinant one) is also a  closed subgroup of <m>GL(n,\mathbb{R})</m>, and hence a Lie group. In this case, imposing that the determinant of an orthogonal matrix <m>A</m> is equal to one is a discrete condition, as any orthogonal matrix must satisfy <m>\det A = \pm 1</m> to start with. Thus it does not reduce the number of degrees of freedom, and hence the dimension of <m>SO(n)</m> is also <m>\frac{1}{2} n(n-1)</m>.</p>
+
+					<p>The orthogonal groups <m>O(n)</m> and special orthogonal groups <m>SO(n)</m> are compact Lie groups.</p>
+				</example>
+				
+				<example xml:id="example-unitary-lie">
+					<title><m>U(n)</m> and <m>SU(n)</m></title>
+					<p>The group <m>U(n)</m> of unitary matrices is a closed subgroup of <m>GL(n,\mathbb{C})</m>, and hence a Lie group. The number of real independent parameters in an <m>n \times n</m> unitary matrix can be calculated to be <m>n^2</m>, which is the dimension of <m>U(n)</m>.</p>
+
+					<p>The special unitary group <m>SU(n)</m> is also a closed subgroup of <m>GL(n,\mathbb{C})</m>, and hence a Lie group. Imposing the condition that the determinant is equal to one reduces the number of real degrees of freedom by one. Indeed, any unitary matrix <m>A</m> has <m>|\det A|^2 = 1</m>, which means that its determinant can be written as <m>\det A = e^{i \theta}</m> for some real number <m>\theta</m>. Imposing that <m>\det A =1 </m> fixes this real parameter <m>\theta</m>. As a result, the real dimension of <m>SU(n)</m> is <m>n^2 - 1</m>.</p>
+
+					<p>Just as for orthogonal groups, both <m>U(n)</m> and <m>SU(n)</m> are compact Lie groups.</p>
+				</example>
+
+
+				<p>In this course we will focus on matrix Lie groups, such as the orthogonal and unitary groups, which are realized as closed subgroups of the general linear groups. This is why we will rarely need to go back to the formal abstract definition of Lie groups.</p>
+
+			</subsection>
+			<subsection xml:id="subsection-Lie-transformations">
+				<title>Lie groups as groups of transformations of a target space</title>
+
+				<p>We first introduced Lie groups abstractly, as groups that are also smooth manifolds. We then studied an important class of Lie groups, known as matrix Lie groups, that are realized as closed subgroups of the general linear groups. But concretely, we often think of Lie groups in a third way, as groups of transformations of a target space. For instance, we often think of <m>SO(n)</m> as the group of rotations in <m>\mathbb{R}^n</m>. Let us make these statements a little more precise.</p>
+
+		
+				<p>Suppose that we are interested in a group of continuous transformations of some space, which we call the <term>target space</term> <m>T</m>:
+				<me>L: T \to T.</me>
+				If the target space has dimension <m>d</m>, and we use coordinates <m>x_1,\ldots,x_d</m> on <m>T</m>, we can write these transformations as:
+				<me>
+					x_i' = g_i(x_1,\ldots,x_d; a_1, \ldots, a_n), \qquad i=1,\ldots,d,
+				</me>
+					where the <m>a_1,\ldots,a_n</m> are parameters for the continuous transformations. From this point of view, the abstract continuous group is the <term>parameter space</term> of the transformations, which is parameterized by the <m>a_1, \ldots, a_n</m>. In other words, to each choice of real numbers <m>a_1, \ldots, a_n</m> in a certain set <m>M</m>, we assign a corresponding continuous transformation of the target space as above.</p>
+
+				<p>From the point of view of transformations, the group operation consists in composition of transformations. How does this relate to the group operation on parameter space? Given two transformations of the target space, corresponding to two points in parameter space, composing the transformations gives a new transformation of the target space, which is assigned to a new point in parameter space. Thus, from the point of view of the parameter space, composing transformation of the target space gives a mapping <m>\alpha: M \times M \to M </m> on parameter space, which specifies the group operation. If <m>M</m> is a smooth manifold, we recover the structure of Lie group.</p>
+
+				<remark>
+					<p>It is important however to distinguish between the dimension of the target space (<m>d</m>), and the dimension of the Lie group, which is the number of parameters <m>n</m> on which the transformations depend. In other words, the dimension of the Lie group is the dimension of the parameter space <m>M</m>, which is the underlying smooth manifold of the Lie group.</p>
+				</remark>
+
+				<p>All the Lie groups that we have encountered above can be understood as groups of transformations.</p>
+
+				<example>
+					<title>Rescalings in one dimension</title>
+
+					<p>Let <m>x \in \mathbb{R}</m>, and consider the group of rescalings
+					<me>
+						x' = a x
+					</me>
+						parameterized by a non-zero real number <m>a \in \mathbb{R}^*</m>. These transformations form an abelian group, with the operation being composition. The parameter space is <m>\mathbb{R}^*</m>. Composing two transformations with parameters <m>a</m> and <m>b</m>, we get:
+						<me>
+x'' = a x' = a b x,
+						</me>
+							and hence the group operation on parameter space is the mapping <m>\alpha: \mathbb{R}^* \times \mathbb{R}^* \to \mathbb{R}^*</m> given by
+							<me>
+\alpha: (a,b) \mapsto a b.
+							</me>
+								The underlying parameter space is thus the group <m>\mathbb{R}^*</m> with operation given by multiplication, which is a one-dimensional Lie group. It is <xref ref="example-Lie-1d"/>.</p>
+
+					</example>
+
+					<example>
+						<title>Affine transformations in one dimension</title>
+						<p>As a variation of the previous example, we consider the group of transformations:
+				<me>
+					x' = a_1 x + b_1,
+				</me>
+					with <m>a_1 \in \mathbb{R}_{>0}</m> and <m>b_1 \in \mathbb{R}</m>. These transformations form a non-abelian group. Its parameter space is two-dimensional, and given by <m>M=\mathbb{R}_{>0} \times \mathbb{R}</m>. Composing two transformations with parameters <m>(a_1,b_1)</m> and <m>(a_2, b_2)</m>, we get:
+				<me>
+					x'' = a_1 x' + b_1 = a_1 (a_2 x + b_2) + b_1 = a_1 a_2 x + (a_1 b_2 + b_1).
+				</me>
+					So the group operation corresponds to the mapping <m>\alpha: M \times M \to M</m> on parameter space given by:
+					<men xml:id="equation-mapping-2d">
+						\alpha: ((a_1, b_1), (a_2, b_2)) \mapsto (a_1 a_2, a_1 b_2 + b_1).
+					</men>
+						This is nothing else than the group operation on the two-dimensional Lie group constructed in <xref ref="example-Lie-affine-1d"/>.
+				</p>
+			</example>
+
+			<p>We also introduced matrix Lie groups above as groups of matrices. But it is also customary to think of them as groups of transformations of target space.</p>
+
+			<example>
+				<title>General linear transformations</title>
+				<p>Let the target space be an <m>n</m>-dimensional real vector space <m>V</m>. The linear invertible transformations <m>L: V \to V</m> form the general linear group <m>GL(V)</m>, which we have already studied. If <m>V = \mathbb{R}^n</m>, then we get the general linear group <m>GL(n,\mathbb{R})</m>. Note that, while the dimension of the target space is <m>n</m>, the dimension of the Lie group (which is the dimension of the parameter space for <m>n \times n</m> real invertible matrices) is <m>n^2</m>.</p>
+
+				<p>If we choose the complex vector space <m>V = \mathbb{C}^n</m> for target space, then we get the group <m>GL(n,\mathbb{C})</m>. The real dimension of the target space here is <m>2 n</m>, while the dimension of the Lie group is <m>2 n^2</m>.</p>
+			</example>
+
+			<remark>
+				<p>When we think of Lie groups as groups of transformations, or as groups of matrices, the underlying manifold structure of the parameter space many not be obvious. We will see that in the following examples.</p>
+			</remark>
+
+			<example>
+				<title>Orthogonal transformations and rotations in <m>\mathbb{R}^n</m></title>
+				<p>One can restrict to general linear transformations in <m>\mathbb{R}^n</m> that preserve length and angles. Those are given by orthogonal transformations, and form the Lie group <m>O(n)</m>, studied in <xref ref="example-Lie-on" />. One can also think of orthogonal transformations as symmetries of a real <m>n</m>-dimensional sphere, since they preserve its defining equation
+				<me>x_1^2 + x_2^2+ \ldots + x_{n+1}^2 = R^2.</me>
+					Note that while the dimension of the target space is <m>n</m>, the dimension of the Lie group <m>O(n)</m> is <m>\frac{1}{2} n (n-1)</m>, as orthogonal <m>n \times n</m> matrices depend on <m>\frac{1}{2}n (n-1)</m> real independent parameters.</p>
+
+				<p>We can also further restrict to special orthogonal transformations, which form the group <m>SO(n)</m>. These consists in all elements of <m>O(n)</m> that are continuously connected to the identity. Geometrically, it can be understood as the group of rotations in <m>\mathbb{R}^n</m>.</p>
+
+				<p>We note that the underlying manifold structure of <m>SO(n)</m> (that is, of its parameter space) is not obvious to see in general. But for <m>SO(2)</m> it is clear.  Rotations in two dimensions are parameterized in terms of a single angle <m>\theta \in [0,2 \pi)</m>. Thus the parameter space is the circle <m>S^1</m>, with the group operation given by addition of angles. We recover the one-dimensional Lie group of <xref ref="example-Lie-S1"/>! So instead of thinking of <m>SO(2)</m> as the group of <m>2 \times 2</m> special orthogonal matrices, or as the group of rotations in <m>\mathbb{R}^2</m>, we can also think of it as the circle <m>S^1</m> with group operation given by addition of angles. This also makes it clear that it is a compact group, since the circle is compact.</p>
+
+				<p>For <m>SO(3)</m>, things are already more complicated. Rotations in <m>\mathbb{R}^3</m> are parameterized by three angles. So its parameter space is three-dimensional, which is indeed the dimension of the Lie group. But if you remember how to parameterize rotations in three dimensions with angles, it is not so straightforward. It turns out that the manifold structure of the parameter space here is <m>\mathbb{R} \mathbb{P}^3</m>, the real projective three-dimensional space. This example already higlights the fact that finding the manifold structure of the underlying parameter space of a matrix Lie group is not in general straightforward.</p>
+			</example>
+
+			<example>
+				<title>Unitary transformations in <m>\mathbb{C}^n</m></title>
+				<p>The unitary group <m>U(n)</m>, studied in <xref ref="example-unitary-lie"/> can be realized as the group of transformations in <m>\mathbb{C}^n</m> that preserve the inner product. One could also think <m>U(n)</m> as the group of symmetries of a <q>complex <m>n</m>-dimensional sphere</q>.</p>
+
+				<p>As for the the orthogonal group, the underlying manifold structure of <m>U(n)</m> and <m>SU(n)</m> is not so obvious to see. But for <m>SU(2)</m> we can find the parameter space directly.  Any <m>2 \times 2</m> special unitary matrix <m>A</m> can be parametrized as:
+				<me>A = \begin{pmatrix} \alpha \amp - \beta^* \\ \beta \amp \alpha^* \end{pmatrix}</me>
+				for <m>\alpha, \beta \in \mathbb{C}</m> such that <m>|\alpha|^2 + |\beta|^2 = 1</m>. Writing <m>\alpha = a + i b</m> and <m>\beta = c + i d</m>, the equation <m>|\alpha|^2 + |\beta|^2 = 1</m> becomes
+				<me>a^2 + b^2 + c^2 + d^2 = 1,</me>
+					which is the equation of a three-sphere <m>S^3</m> in <m>\mathbb{R}^4</m>. Thus, the parameter space (or underlying manifold structure) of <m>SU(2)</m> is the three-sphere <m>S^3</m>, which is a compact manifold.</p>
+			</example>
+
+			<remark>
+				<p>When we think of Lie groups as groups of transformations, or equivalently as subgroups of <m>GL(n,\mathbb{C})</m>, formally what we are doing is constructing a representation of the underlying abstract group. Indeed, to every group element (i.e. points in parameter space), we assign a unique matrix (or a transformation of the target space). So we are building an explicit group homomorphism between the parameter space and <m>GL(n,\mathbb{C})</m>. We call this representation the <term>fundamental</term> (or <term>defining</term>) representation of the matrix Lie group.</p>
+
+				<p>For instance, the interpretation of <m>SO(2)</m> as <m>2 \times 2</m> special orthogonal matrices is the fundamental representation of the abstract Lie group, which is isomorphic to the circle <m>S^1</m>. Similarly, the interpretation of <m>SU(2)</m> as <m>2 \times 2</m> special unitary matrices is the fundamental representation of the abstract Lie group, which is isomorphic to the three-sphere <m>S^3</m>.</p>
+			</remark>
+
+			<!--
+			<p>We have already seen examples of continuous groups, such as the general linear group, orthogonal group, unitary group, etc. Pretty much all of the continuous and Lie groups that we will encounter in this class are realized in terms of matrices; that is, as subgroups of the general linear groups <m>GL(n,\mathbb{R})</m> or <m>GL(n,\mathbb{C})</m>. Formally, these matrices give a representation of the abstract group. We call this representation the <term>fundamental</term> (or <term>defining</term>) representation.</p>
+			
+			<p>If we think of a group in terms of the matrices of its defining representation, say rotation matrices for <m>SO(n)</m>, then the geometry of the underlying continuous space <m>M</m> may not be so obvious. So let me try to make this a little more explicit.</p>
+			
+			<p>If we are given a continuous group in terms of its defining matrix representation (think of rotation matrices), then we can think of the group elements in terms of matrices <m>g(\alpha_1, \ldots, \alpha_n)</m>, parameterized by <m>n</m> real numbers <m>\alpha_1,\ldots,\alpha_n</m>. The space of parameters on which the group elements depend is in fact the underlying continuous space <m>M</m> of the continuous group. Indeed, to each point in parameter space <m>M</m> we associate a unique matrix. If we think of the abstract group as being <m>M</m> itself, then what we are doing is associating a matrix to every group element (point in <m>M</m>), which is indeed what a representation does. In particular, the number of real parameters on which the matrices depend is the dimension of the continuous group.</p>
+			
+			<p>What about the group operation? If we think of the group in terms of its defining matrix representation, then the group operation is matrix multiplication. How do we extract the corresponding group operation on <m>M</m>?</p>
+			
+			<p>The group structure says that <m>g(a) g(b) = g(c)</m> for some <m>a,b,c \in M</m>. The requirement that the group is continuous can be understood as the requirement that <m>c</m> must be a continuous function of the parameters <m>a,b</m>:
+			<me>
+				c = f(a,b),
+			</me>
+			for some continuous function <m>f</m>. Thus, we have constructed a binary operation <m>f: M \times M \to M</m> on parameter space, which defines the group structure. It gives the <q>multiplication table for continuous groups </q> (which is of course not a table since the group is a continuous space). More precisely, the group structure can be encoded in this function as follows:
+			<ul>
+				<li>Associativity <m>g(a) (g(b) g(c) ) = (g(a) g(b) ) g(c)</m> implies that <m>f(a, f(b,c)) = f(f(a,b),c)</m>;</li>
+				<li>The existence of an identity element <m>g(a_0)</m> for some point <m>a_0 \in M</m>, which is such that <m>g(a)g(a_0) = g(a_0) g(a) = g(a)</m> for all <m>a \in M</m>, implies that <m>f(a,a_0) = f(a_0,a) = a</m>;</li>
+				<li>The existence of inverses, which says that for all <m>a \in M</m>, there is a point <m>b \in M</m> such that <m>g(a) g(b) = g(b) g(a) = g(a_0)</m>, implies that <m>f(a,b) = f(b,a) = a_0</m>.</li>
+			</ul>
+			So from the defining representation of a continuous group, we can recover the abstract nature of the group in terms of the parameter space <m>M</m> and the continuous mapping <m>f : M \times M \to M</m>, which specifies the group multiplication law.
+			</p>
+			
+			<p>To end this section let us simply mention that we say that a continuous group is <term>compact</term> if the underlying continuous space <m>M</m> is compact.</p>
+	
+		</subsection>
+		
+		<subsection>
+			<title>Lie groups</title>
+			
+			<p>The idea of a Lie group is to require that the underlying space <m>M</m> is a differentiable manifold, and that the mapping <m>f: M \times M \to M</m> is a smooth mapping. Concretely, we can think of this as imposing the extra condition that the function <m>f: M \times M \to M</m> on parameter space is analytic in both variables.</p>
+			
+			<definition>
+				<title>Lie group (I)</title>
+				<p>A <term>Lie group</term> is a real diffesmooth (<m>C^\infty</m>) manifold <m>M</m> that is also a group, in which the group operations of multiplication <m>f: M \times M \to M</m> and inversion <m>g: M \to M</m> are smooth maps.</p>
+			</definition>
+			
+			<p>This is a nice abstract definition, but let us try to be a little more concrete, and provide a definition that does not require a background in differential geometry.</p>
+			
+			<definition>
+				<title>Lie group (II)</title>
+				<p>Let <m>G</m> be a continuous group, whose group elements are understood as depending on <m>n</m> real continuous parameters. We call <m>M</m> the parameter space. The group multiplication law can be specified in terms of a continuous function <m>f: M \times M \to M</m>. We say that it is a <term>Lie group</term> if <m>f</m> is analytic in both variables (that is, it is infinitely differentiable, and its Taylor series converges everywhere in its domain).</p>
+			</definition>
+			
+			<p>Let us now study a number of examples of Lie groups, which should help clarify the definition.</p>
+			
+			<example>
+				<title>A one-dimensional Lie group</title>
+				
+				<p>Let <m>x \in \mathbb{R}</m>, and consider the group of transformations
+				<me>
+					x' = a x
+				</me>
+				parameterized by a non-zero real number <m>a \in \mathbb{R}</m>. These transformations form an abelian group, as is easily checked. The parameter space is <m>\mathbb{R}^*</m>, which is one-dimensional. Composing two transformations, we get:
+				<me>
+					x'' = a x' = a b x,
+				</me>
+				and hence <m>c = f(a,b) = a b</m>. Thus the function <m>f: \mathbb{R}^* \times \mathbb{R}^* \to \mathbb{R}^*</m> that encodes the group law is certainly analytic. Therefore, this is a one-dimensional abelian Lie group. It is in fact nothing else than the group <m>\mathbb{R}^*</m> with group operation given by multiplication.
+				</p>
+			</example>
+			
+			<example>
+				<title>A two-dimensional example</title>
+				<p>Consider the following variation on the previous example. Consider the group of transformations:
+				<me>
+					x' = a_1 x + a_2,
+				</me>
+				with <m>a_1 \in \mathbb{R}^*</m> and <m>a_2 \in \mathbb{R}</m>. These transformations form a non-abelian group. Its parameter space is two-dimensional, and given by <m>\mathbb{R}^* \times \mathbb{R}</m>. Composing transformations, we get:
+				<me>
+					x'' = a_1 x' + a_2 = a_1 (b_1 x + b_2) + a_2 = a_1 b_1 x + (a_1 b_2 + a_2).
+				</me>
+				So the continuous function <m>f: M \times M \to M</m> can be written as
+				<men xml:id="equation-mapping-2d">
+					f((a_1, a_2), (b_1, b_2)) = (a_1 b_1, a_1 b_2 + a_2),
+				</men>
+				which is analytic. Thus it is a two-dimensional non-abelian Lie group, which is given by <m>M=\mathbb{R}^* \times \mathbb{R}</m> with group operation given by the mapping <m>f : M \times M \to M</m> in <xref ref="equation-mapping-2d" />.
+				</p>
+			</example>
+				
+				<p>In general, we often think of continuous groups in terms of continuous transformations of some space, which we call the <term>target space</term> <m>T</m>:
+				<me>L: T \to T.</me>
+				If the target space has dimension <m>d</m>, and we use coordinates <m>x_1,\ldots,x_d</m> on <m>T</m>, we can write these transformations as:
+				<me>
+					x_i' = g_i(x_1,\ldots,x_d; a_1, \ldots, a_n), \qquad i=1,\ldots,d,
+				</me>
+				where the <m>a_1,\ldots,a_n</m> are parameters for the continuous transformations. The dimension of the target space (<m>d</m>) should not be confused with the dimension of the continuous group, which is the number of parameters <m>n</m> in the transformations. Such continuous groups are always Lie groups if the functions <m>g_i</m> for <m>i=1,\ldots,d</m> are analytic functions of the parameters <m>a_1,\ldots,a_n</m>. 
+				</p>
+			
+			<example>
+				<title>The general linear group</title>
+				
+				<p>An important class of transformations is the group of invertible linear transformations. Let the target space be an <m>n</m>-dimensional vector space <m>V</m>. Pick a basis for <m>V</m>, and consider linear transformations
+				<me>x' = A x,</me>
+				with <m>x,x' \in V</m>. We impose that the transformations are invertible, that is <m>\det A \neq 0</m>. The matrices <m>A</m> form a group under matrix multiplication (or composition of linear transformations), which we have already studied,  the <term>general linear group</term> <m>GL(V)</m>. As usual we write <m>GL(n,\mathbb{R})</m> if <m>V = \mathbb{R}^n</m> and <m>GL(n,\mathbb{C})</m> if <m>V = \mathbb{C}^n</m>. This is an example of a Lie group, since the functions defining the linear transformations are analytic. The dimension of <m>GL(n,\mathbb{R})</m> is <m>n^2</m>, since an <m>n \times n</m> real invertible matrix has <m>n^2</m> independent real entries. 
+				</p>
+				
+				<p>As usual, we can impose the condition that <m>\det A = 1</m> to get the special linear group <m>SL(V)</m>. It is also a Lie group. The dimension of <m>SL(n,\mathbb{R})</m> is <m>n^2-1</m>, since imposing the condition on the determinant removes one degree of freedom.</p>
+			</example>
+			
+			<p>Almost all examples of continuous groups that we will work on are closed subgroups of <m>GL(n,\mathbb{R})</m> or <m>GL(n,\mathbb{C})</m>. It turns out that all such subgroups are Lie groups (known as matrix Lie groups). The main Lie groups that we will study are in the following two classes.</p>
+			
+			<example>
+				<title>Orthogonal group</title>
+				
+				<p>The <term>orthogonal group</term> <m>O(n)</m> consists in general linear transformations of <m>\mathbb{R}^n</m> that preserve lengths and angle. In other words, it preserves the scalar product of vectors in <m>\mathbb{R}^n</m>. The group <m>O(n)</m> consists in orthogonal <m>n \times n</m> real matrices <m>A</m>, that is, such that <m>A^T A = I</m>. One can also think of <m>O(n)</m> as the group of symmetries of a real <m>n</m>-dimensional sphere, since it preserves its defining equation
+				<me>x_1^2 + x_2^2 + \ldots + x_n^2 = R^2.</me>
+				The dimension of the Lie group <m>O(n)</m> is <m>\frac{1}{2}n(n-1)</m>, which is the number of independent real parameters in an <m>n \times n</m> orthogonal matrix.
+				</p>
+				
+				<p>The <term>special orthogonal group</term> <m>SO(n)</m> is obtained by imposing the further condition that <m>\det A = 1</m>. It consists of all elements of <m>O(n)</m> that are continuously connected to the identity. Geometrically, it can be understood as the group of rotations in <m>n</m> dimensions. Its dimension is also <m>\frac{1}{2}n(n-1)</m>, since imposing <m>\det A =1</m> is a discrete condition (any orthogonal matrix <m>A</m> satisfies <m>\det A = \pm 1</m>).</p>
+				
+				<p>The underlying manifold structure (or parameter space) is not so obvious to see in general. But for <m>SO(2)</m> it is clear. Rotations in two dimensions are parameterized in terms of a single angle <m>\theta \in [0,2 \pi)</m>. Thus the parameter space is the circle <m>S^1</m>. The group operation is given by addition of angles. So instead of thinking of <m>SO(2)</m> in terms of its defining representation in terms of <m>2 \times 2</m> rotation matrices, one can think of it as the circle <m>S^1</m> with group operation given by addition of angles. This also makes it clear that it is a compact group, since the circle is compact. In, fact the same is true in higher dimensions: <m>SO(n)</m> (as well as <m>O(n)</m>) are compact Lie groups.</p>
+			</example>
+			
+			<example xml:id="example-unitary-lie">
+				<title>Unitary group</title>
+				
+				<p>Unitary groups are constructed in a similar way but starting with <m>\mathbb{C}^n</m>. The <term>unitary group</term> <m>U(n)</m> consists in general linear transformations of <m>\mathbb{C}^n</m> that preserve the inner product. It consists in <m>n \times n</m> complex unitary matrices <m>A</m>, that is, such that <m>A^\dagger A = I</m>. One could think of <m>U(n)</m> as the group of symmetries of a <q>complex <m>n</m>-dimensional sphere</q>. The dimension of <m>U(n)</m> is the number of real independent parameters in an <m>n \times n</m> complex unitary matrix. This can be calculated to be <m>n^2</m>, thus the dimension of <m>U(n)</m> is <m>n^2</m>.
+				</p>
+				
+				<p>The <term>special unitary group</term> <m>SU(n)</m> consists of complex unitary matrices <m>A</m> with the further condition that <m>\det A = 1</m>. Here, imposing the determinant condition reduces the dimension of the group by one, so the dimension of <m>SU(n)</m> is <m>n^2 - 1</m>.</p>
+				
+				<p>The underlying manifold structure of <m>SU(n)</m> is not so obvious to see. But for <m>SU(2)</m> we can find the parameter space directly. Any <m>2 \times 2</m> special unitary matrix <m>A</m> can be parametrized as:
+				<me>A = \begin{pmatrix} \alpha \amp - \beta^* \\ \beta \amp \alpha^* \end{pmatrix}</me>
+				for <m>\alpha, \beta \in \mathbb{C}</m> such that <m>|\alpha|^2 + |\beta|^2 = 1</m>. Writing <m>\alpha = a + i b</m> and <m>\beta = c + i d</m>, the equation <m>|\alpha|^2 + |\beta|^2 = 1</m> becomes
+				<me>a^2 + b^2 + c^2 + d^2 = 1,</me>
+				which is the equation of a three-sphere <m>S^3</m> in <m>\mathbb{R}^4</m>. Thus, the parameter space (or underlying manifold structure) of <m>SU(2)</m> is the three-sphere <m>S^3</m>, which is a compat manifold. This is in fact true in general: the groups <m>SU(n)</m> (as well as <m>U(n)</m>) are also compact.
+				</p>
+				</example>
+
+			<-->
+		</subsection>
+   
+	</section>
+
+   <section xml:id="section-rotations">
+        <title>Rotations in two and three dimensions</title>
+        
+        <objectives>
+		<introduction><p>You should be able to:</p></introduction>
+    	<ul>
+			<li>Calculate the generators of two and three dimensional rotations.</li>
+    		<li>Recover finite rotations by exponentiating the generators.</li>
+		</ul>
+        </objectives>
+		
+		<introduction>
+			<p>The very cool thing about Lie groups is that almost all of their structures is encoded in their linearization. This is the key insight of Lie. In calculus, you can approximate an analytic function <m>f(x)</m> by looking at its linearization (or tangent line) at a point, say <m>x=0</m>. In fact, if the function is analytic, Taylor tells you that you can completely reconstruct the function locally if you know all its derivatives at <m>x=0</m>. But you need to know all derivatives. A similar statement holds in more than one dimensions; you can approximate a manifold at a point by looking at its tangent space. But this is only a linearization of the space.</p>
+			
+			<p>For Lie groups the situation is different. It turns out that you only need to know the linearization of a group near the origin to recover the whole group locally! This is because of the group structure. If you know the first derivative of the group elements (thought of as matrices) at the origin, you can recover the group elements through exponentiation. So we can study the structure of Lie groups by looking at their linearizations at the origin, which are called <term>Lie algebras</term>. In other words, the Lie algebra of a Lie group can be thought of as the linearization, or tangent space, of the group manifold at the origin.</p>
+			
+			<p>To introduce the concept of Lie algebras, we will first study rotations in two and three dimensions, and then define the formal idea that applies to all Lie groups.</p>
+		</introduction>
+		
+		<subsection>
+			<title>Rotations in two dimensions</title>
+				
+				<p>Let us start by looking at the Lie group <m>SO(2)</m> of rotations in two dimensions. Those are given by <m>2 \times 2</m> special orthogonal matrices. We know that we can write any such rotation as a matrix
+				<me>
+					\begin{pmatrix} \cos \theta \amp \sin \theta \\ - \sin \theta \amp \cos \theta \end{pmatrix},
+				</me>
+				in terms of an angle of rotation <m>\theta \in [0,2 \pi )</m>. The deep idea of Lie is that we can recover all rotations by doing a rotation by a very small angle many many times. Doesn't sound very deep, but it is. :-) More precisely, we think of infinitesimal rotations. If we take the angle <m>\theta</m> to be small, we can approximate <m>\cos \theta \cong 1 + \mathcal{O}(\theta)^2</m> and <m>\sin \theta \cong \theta + \mathcal{O}(\theta)^3</m>. Keeping only terms of first order in <m>\theta</m>, we can thus approximate the rotation matrix as
+				<me>
+					\begin{pmatrix} \cos \theta \amp \sin \theta \\ - \sin \theta \amp \cos \theta \end{pmatrix} \cong \begin{pmatrix} 1 \amp  \theta \\ -  \theta \amp 1 \end{pmatrix}  = I + \theta \begin{pmatrix} 0 \amp 1 \\ -1 \amp 0 \end{pmatrix}.
+ 				</me>
+				Conversely, we can do a similar linear approximation for special orthogonal matrices. If <m>A</m> is a <m>2 \times 2</m> special orthogonal matrix <m>A</m> which is very close to the identity matrix, we can write <m>A \cong I + M</m> for some <q>infinitesimal</q> <m>M</m>. The condition that <m>A^T A = I</m> implies that
+				<me>
+					(I+M^T) (I+M) \cong I + M + M^T = I,
+				</me>
+				where we kept only terms of first order in <m>M</m>. Thus <m>M = - M^T</m>, that is, <m>M</m> is an antisymmetric matrix. But in two dimensions any real antisymmetric matrix is a multiple of <m>X=\begin{pmatrix} 0 \amp 1 \\ -1 \amp 0 \end{pmatrix}</m>, thus we can write
+				<me>
+					A \cong I + \theta X
+				</me>
+				for some real parameter <m>\theta</m> as before. So we have recovered the same first order expansion as for rotations. We call <m>X</m> the <term>generator</term> of the Lie group (more precisely, it is a matrix representation of the generator of the Lie group). 
+				</p>
+				
+				<exercise>
+					<p>Starting from orthogonal matrices, we recovered the first order expansion of rotations. But this should only work for special orthogonal matrices. It looks like we never imposed the condition that <m>\det A = 1</m>. Why?</p>
+				</exercise>
+				
+				<p>The key insight of Lie is that we can now recover finite rotations from the knowledge of the generator <m>X</m> alone. Let <m>R(\theta)</m> be a rotation by a finite angle <m>\theta</m>. Pick a large integer <m>N</m>. We can recover <m>R(\theta)</m> by doing <m>R(\theta/N)</m> <m>N</m> times. In the limit as <m>N \to \infty</m>, <m>R(\theta/N)</m> becomes an infinitesimal rotation. Thus we get:
+				<me>
+					R(\theta) = \lim_{N \to \infty} R(\theta/N)^N = \lim_{N \to \infty} \left( I + \frac{\theta}{N} X \right)^N.
+				</me>
+				If we naively use the relation <m>e^x = \lim_{N \to \infty} (1+ \frac{x}{N})^N</m> for matrices, we would conclude that
+				<me>
+					R(\theta) = e^{\theta X}.
+				</me>
+				In other words, we can recover finite rotations by exponentiating the infinitesimal generator! That is cool. This is due to the group structure, which says that we can recover rotations by successively repeating rotations of smaller angles.
+				</p>
+				
+				<p>Let us be a little more precise and prove this explicitly, which makes the relation with the group structure more explicit.</p>
+				
+				<lemma>
+					<title>The generator of two-dimensional rotations</title>
+					<p>Let
+					<me>X = \begin{pmatrix} 0 \amp 1 \\ -1 \amp 0 \end{pmatrix}.</me>
+					We define the exponential of a matrix <m>A</m> through the series:
+					<me>
+						e^{A} = \sum_{n=0}^\infty \frac{1}{n!} A^n.
+					</me>
+					Then any two-dimensional rotation <m>R(\theta)</m> can be written in terms of the generator <m>X</m> via <term>exponentiation</term>:
+					<me>
+						R(\theta) = e^{\theta X}.
+					</me>
+					</p>
+				</lemma>
+				
+				<proof>
+					<p>Let us start with a two-dimensional rotation <m>R(\theta)</m>. Since it is a Lie group, we can Taylor expand near the identity:
+					<men xml:id="equation-rotation2d-taylor">
+						R(\theta) = I + \frac{d R}{d \theta} \Big|_{\theta = 0} \theta + \frac{1}{2} \frac{d^2 R}{d \theta^2} \Big|_{\theta = 0} \theta^2 + \ldots
+					</men>
+					(By derivative of a matrix here we mean derivative of its entries.)
+					Let us now identity the derivatives of the rotation matrix. Rotations form a Lie group. The group structure is given by composition of rotations, which can be written as the requirement that
+					<me>R(\theta_1+\theta_2) = R(\theta_1) R(\theta_2).</me>
+					Taking the derivative on both sides with respect to <m>\theta_1</m>, and then setting <m>\theta_1 = 0</m>, we get
+					<men xml:id="equation-rotation2d">
+						\frac{d R(\theta_1+\theta_2)}{d \theta_1}  \Big|_{\theta_1 = 0} = R(\theta_2) \frac{d R(\theta_1)}{d \theta_1} \Big|_{\theta_1 = 0}.
+					</men>
+					We can calculate the left-hand-side of <xref ref="equation-rotation2d" /> via the chain rule:
+					<me>
+						\left( \frac{d R(\theta_1+\theta_2) }{d (\theta_1+\theta_2)} \frac{d (\theta_1+\theta_2)}{d \theta_1} \right) \Big|_{\theta_1 = 0} = \frac{d R(\theta_2)}{d \theta_2}.
+					</me>
+					For the right-hand-side of <xref ref="equation-rotation2d" />, we define the matrix
+					<me>
+						X := \frac{d R(\theta_1)}{d \theta_1} \Big|_{\theta_1 = 0} = \begin{pmatrix} 0 \amp 1 \\ -1 \amp 0 \end{pmatrix}.
+					</me>
+					Thus <xref ref="equation-rotation2d" /> becomes
+					<men xml:id="equation-rotation2d-firstder">
+						\frac{d R(\theta)}{d \theta} = X R(\theta).
+					</men>
+					In particular,
+					<me>\frac{d R(\theta)}{d \theta}\Big|_{\theta = 0} = X.</me>
+					In fact, taking repeated derivatives of <xref ref="equation-rotation2d-firstder" />, we get:
+					<me>
+						\frac{d^n R(\theta)}{d \theta^n} = X \frac{d^{n-1} R(\theta)}{d \theta^{n-1}}.
+					</me>
+					Evaluating at <m>\theta=0</m>, we get, by induction on <m>n</m>,
+					<me>\frac{d^n R(\theta)}{d \theta^n}\Big|_{\theta = 0} = X^n.</me>
+					Thus all derivatives of the rotation matrix at the origin are determined by the generator <m>X</m>! As is clear from the proof, this follows because of the group structure of rotations.</p>
+					
+					<p>Plugging this back into <xref ref="equation-rotation2d-taylor"/>, with <m>X^0 := I</m>, we get
+					<me>
+						R(\theta) = \sum_{n=0}^\infty \frac{1}{n!} {\theta^n X^n} = e^{\theta X}, 
+					</me>
+					which concludes the proof.</p>
+				</proof>
+				
+				<p>The cool thing here is that all two-dimensional rotations can be recovered by exponentiating the infinitesimal generator <m>X</m>. So instead of studying the Lie group <m>SO(2)</m> directly, we could instead study the properties of the generator <m>X</m>. This is our first example of a Lie algebra. We say that <m>X</m> is an element of the <term>Lie algebra</term> <m>\mathfrak{so}(2)</m>: we use the weird font to distinguish the Lie algebra from the Lie group. The algebra is rather trivial however here, since it has only one generator. Our next example will be less trivial.</p>
+		</subsection>
+		
+		<subsection>
+			<title>Rotations in three dimensions</title>
+			
+			<p>Let us now consider the Lie group <m>SO(3)</m> consisting of three-dimensional rotations. We think of those as <m>3 \times 3</m> special orthgonal matrices <m>A</m>. We do an infinitesimal expansion <m>A \cong I + M</m> for an infinitesimal <m>M</m>. Then the orthogonality condition becomes
+			<me>
+				A^T A = (I + M^T)(I + M) \cong I + M^T + M = I.
+			</me>
+			Therefore, as for two-dimensional rotations, we conclude that <m>M</m> is a real antisymmetric <m>3 \times 3</m> matrix. In fact, it is customary in physics to introduce a factor of <m>i</m> in our linearization, and define instead <m>A \cong I + i L</m>. Then what we have shown is that <m>(i L)^T = - i L</m>. Since <m>(i L)^T</m> is a real matrix, then it is equal to its complex conjugate <m>-i L^\dagger</m>. Thus the condition that <m>(i L)^T = - i L</m> can be rewritten as <m>L^\dagger = L</m>, that is, <m>L</m> is a purely imaginary Hermitian <m>3 \times 3</m> matrix.</p>
+			
+			<p>Any <m>3 \times 3</m> purely imaginary Hermitian matrix can be written as a linear combination of three matrices:
+			<men xml:id="equation-so3-gen">
+				L_1 = -i \begin{pmatrix} 0 \amp 0 \amp 0\\ 0 \amp 0 \amp 1 \\ 0 \amp -1 \amp 0 \end{pmatrix},\qquad
+				L_2 = -i \begin{pmatrix} 0 \amp 0 \amp -1\\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix},\qquad
+				L_3 = -i \begin{pmatrix} 0 \amp 1 \amp 0\\ -1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}.
+			</men>
+			Those are the infinitesimal generators of the Lie group <m>SO(3)</m>. We can write an arbitrary infinitesimal rotation as <m>i \theta_1 L_1 + i \theta_2 L_2 + i \theta_3 L_3</m> for three real parameters <m>\theta_1, \theta_2, \theta_3</m> (we thus see that <m>SO(3)</m> is a three-dimensional Lie group). Following the same argument as for rotations in two dimensions, we can also conclude that we can write an arbitrary finite rotation in three dimensions (i.e. an element of the Lie group <m>SO(3)</m>) by exponentiation:
+			<me>
+				R(\theta) = e^{i \sum_{i=1}^3 \theta_i L_i}.
+			</me>
+			The algebra generated by the generators <m>L_1, L_2, L_3</m> is the Lie algebra <m>\mathfrak{so}(3)</m>. Now that we have more than one generator, this is more interesting. How do we define the abstract properties of this algebra? (Instead of writing down an explicit representation in terms of three-dimensional matrices.) For this, we need one more element: the notion of a binary operation on the algebra, which, in matrix form, will be given by the commutator. Let us see how this comes about. 
+			</p>
+		</subsection>
+		
+		<subsection>
+			<title>Commutation and the commutator</title>
+			
+			<p>What we have seen so far is that for rotations in two and three dimensions, we can reconstruct the group elements by exponentiating the infinitesimal generators. This is in fact a general statement for all Lie groups, as we will see in the next section. In the context of three-dimensional rotations, we found an explicit representation for the generators in terms of <m>3 \times 3</m> matrices. But just as when we defined abstract groups, we would like to obtain an abstract definition of the algebra of generators of a Lie group. For this, there is one element missing. In general, rotations do not commute. How can we see that from the point of view of the infinitesimal generators?</p>
+			
+			<p>Let <m>R \cong I + M</m> and <m>R' \cong I + M'</m> be infinitesimal rotations. Then
+			<me>
+				R R' R^{-1} \cong (I+M) (I+M') (I-M) = I + M' + (M M'-M' M),
+			</me>
+			where we neglected terms of higher order. If we define the <term>commutator</term> <m>[M,M']</m> as
+			<me>
+				[M,M'] := M M' - M' M,
+			</me>
+			then non-commutativity of <m>R</m> and <m>R'</m> is encapsulated in the statement of whether the commutator of their infinitesimal generators vanishes or not.
+			</p>
+			
+			<p>Thus, to encode the group structure of a Lie group in terms of the abstract notion of the algebra of its infinitesimal generators, we need to specify the commutation relations between the generators. This will give an abstract definition of a Lie algebra, from which a Lie group can be obtained by exponentiation.</p>
+			
+			<p>For three-dimensional rotations, looking at the representation of the generators <m>L_1, L_2, L_3</m> in terms of <m>3 \times 3</m> matrices that we found, it is easy to compute that
+			<me>[L_1, L_2] = i L_3, \qquad [L_2, L_3] = i L_1, \qquad [L_3, L_1] = i L_2.</me>
+			</p>
+			
+			<exercise><p>Check that the generators of three-dimensional rotations <m>L_1,L_2,L_3</m> satisfy these commutation relations.</p></exercise>
+			
+			<p>
+			This can be encoded neatly using the Levi-Civita symbol <m>\epsilon_{ijk}</m>, which is defined as:
+			<me>
+				\epsilon_{ijk} = \begin{cases} 1 \amp \text{if $(i,j,k)$ is an even permutation of $(1,2,3)$};\\
+				-1 \amp \text{if $(i,j,k)$ is an odd permutation of $(1,2,3)$};\\
+				0 \amp \text{if two indices are repeated.}\end{cases}
+			</me>
+			Then:
+			<men xml:id="equation-commutation-so3">[L_i, L_j] = i \sum_{k=1}^3 \epsilon_{ijk} L_k. </men>
+			As we can see, the commutator closes, since the right-hand-side is a linear combination of the generators. Thus it provides a bilinear operation <m>L \times L \to L</m> on the vector space <m>L</m> spanned by <m>L_1, L_2, L_3</m>. This is generally true, as we will see. For any Lie algebra, we are given a bilinear operation, which we write as a commutator, such that
+			<me>
+				[L_i, L_j] = \sum_{k} c_{ijk} L_k.
+			</me>
+			We call the <m>c_{ijk}</m> the <term>structure constants</term> of the Lie algebra.</p>
+			
+			<p>Abstractly, we can define the Lie algebra <m>\mathfrak{so}(3)</m> as being the three-dimensional vector space <m>V</m> of real linear combinations of the generators <m>L_1,L_2,L_3</m>, with a bilinear operation <m>[\cdot, \cdot]: V \times V \to V</m> specified by <xref ref="equation-commutation-so3"/>.
+			</p>
+		</subsection>
+		
+		<subsection xml:id="subsection-differential-rep">
+			<title>Differential representation</title>
+			
+			<p>So far we have worked exclusively with matrix representations of the rotation groups. In fact, we defined the rotation groups in terms of their fundamental, or defining, representations, as subgroups of <m>GL(n,\mathbb{R})</m>.</p>
+			
+			<p>But there are other types of representations that are very useful. Let us focus on three-dimensional rotations as an example. We can represent the infinitesimal generators of rotations as differential operators acting on functions <m>f(x,y,z)</m> on <m>\mathbb{R}^3</m>. To do that, what we need to do is find differential operators that satisfy the commutation relations <xref ref="equation-commutation-so3"/>. It is not too difficult to check that the following differential representation works:
+			<men xml:id="equation-differential-rep">
+				L_1 = - i \left( y \frac{\partial}{\partial z} - z \frac{\partial}{\partial y} \right),\qquad
+				L_2 = - i \left( z \frac{\partial}{\partial x} - x \frac{\partial}{\partial z} \right),\qquad	
+				L_3 = - i \left( x \frac{\partial}{\partial y} - y \frac{\partial}{\partial x} \right).				
+			</men>
+			</p>
+			
+			<exercise><p>Check that the differential operators <m>L_1,L_2,L_3</m> satisfy the commutation relations <xref ref="equation-commutation-so3"/>.</p></exercise>
+			
+			<p>You may recognize those operators as the angular momentum operators in quantum mechanics (up to a factor of <m>\hbar</m>). This is not a coincidence! The angular momentum operators in quantum mechanics are a representation of the infinitesimal generators of the group of rotations in three dimensions. In fact, the possibility of going back and forth between differential representations and matrix representations of the Lie algebra is the essence of the duality between the Schrodinger and Heisenberg pictures of quantum mechanics.</p>
+		</subsection>
+		
+   </section>
+   
+   <section xml:id="section-lie-algebras">
+	<title>Lie algebras</title>
+	
+	    <objectives>
+		<introduction><p>You should be able to:</p></introduction>
+    	<ul>
+			<li>Recall the definition of Lie algebras.</li>
+    		<li>Calculate the Lie algebra corresponding to a given Lie group.</li>
+            <li>Reconstruct the group elements from the Lie algebra generators by exponentiation.</li>
+		</ul>
+        </objectives>
+		 
+		 <introduction>
+			<p>In this section we generalize the discussion about two-dimensional and three-dimensional rotations to more general Lie groups. We will try to come up with an abstract definition for the algebra of generators of a Lie group.</p>
+			
+			
+			<p>We will proceed in three steps. First, we will study how to extract the Lie algebra corresponding to a given matrix Lie group. Second, we will define the abstract notion of a Lie algebra. Third, we will show how we can recover the group structure corresponding to a Lie algebra through exponentiation.</p>
+		 </introduction>
+		
+		<subsection xml:id="subsection-lie-from-group">
+			<title>The Lie algebra of a Lie group</title>
+			
+			<p>Let us first describe how, given a matrix Lie group, one can extract the corresponding Lie algebra. The discussion here is very similar to what was done for two-dimensional and three-dimensional rotations in <xref ref="section-rotations"/>.</p>
+			
+			<p>Geometrically, the Lie algebra is the linearization of the Lie group at the origin. In other words, we replace the group manifold locally near the origin by its tangent space. Since we are working with matrix Lie groups, we can calculate this linearization explicitly by expanding the matrices of the fundamental representation near the identity, and keeping only terms of first order. Let us be a little more precise.</p>
+			
+			<p>We start with a matrix Lie group. That is, we start with its defining representation, so we can think of the group elements as matrices <m>A</m> that depend on <m>n</m> real parameters. We want to construct the associated Lie algebra. We proceed in three steps.</p>			
+			<ol>
+				<li>We expand the group elements near the identity, to first order:
+				<me>A = I + i L.</me>
+				We determine the properties of the matrices <m>L</m> by imposing the appropriate condition on <m>A</m>. For instance, for <m>SO(n)</m>, imposing that <m>A</m> is a real orthogonal matrix constrains <m>L</m> to be a purely imaginary Hermitian matrix.
+ 				</li>
+				<li>We find a basis <m>L_1,\ldots,L_n</m> for the <m>n</m>-dimensional vector space of matrices <m>L</m> satisfying the appropriate constraint. We call the <m>L_i</m> the infinitesimal generators of the Lie group. We write <m>L</m> as a linear combination of the <m>L_i</m>:
+				<me>
+					L = \sum_{i=1}^n \theta_i L_i.
+				</me>
+				</li>
+				<li>For any two group elements <m>A, A'</m> with first order expansions <m>A =I + i L</m>, <m>A' = I + i L'</m>, the commutator of matrices <m>[L,L']</m> encodes whether the group elements commute. Since <m>L</m> and <m>L'</m> are linear combinations of the generators <m>L_i</m>, to know all such commutators we only need to calculate the commutators of the generators <m>L_i</m>. Because of the group structure we know that the commutator closes, that is, the commutator of two generators will be itself a linear combination of the generators. So we can write:
+				<men xml:id="equation-structure-constants">[L_i, L_j ] = \sum_{k=1}^d c_{ijk} L_k</men>
+				for some structure constants <m>c_{ijk}</m>. We calculate these structure constants from the form of the generators of the group.
+				</li>
+			</ol>
+			
+			<p>This determines the Lie algebra associated to a Lie group. It is the vector space <m>V</m> of real linear combinations of the generators <m>L_i</m>, with a binary operation <m>[\cdot, \cdot]: V \times V \to V </m> specified by <xref ref="equation-structure-constants "/>.</p>
+			
+			<remark>
+				<p>Note that in this approach, it is crucial that we start with a matrix representation of the group. This allows us to do an expansion near the identity matrix, and to determine the bracket <m>[\cdot, \cdot]</m> by evaluating the commutator of the matrices corresponding to the infinitesimal generators. But in the end, we end up with an algebra that can be defined abstractly in terms of the generators and the relation <xref ref="equation-structure-constants" />. It does not depend on the matrix representation anymore. And in fact, had we started with a different matrix representation of the Lie group, we would have obtained a different matrix representation of the generators <m>L_i</m>, but the resulting algebra would have been the same, with the same relation <xref ref="equation-structure-constants" />.</p>
+			</remark>
+		</subsection>
+		
+		<subsection>
+			<title>Abstract definition of a Lie algebra</title>
+			
+			<p>In the previous section we have seen how we can determine the linearization of a matrix Lie group at the origin (that is, the associated Lie algebra). We obtained a vector space spanned by the infinitesimal generators of the Lie group, equipped with a bracket operation. We calculated the Lie algebra associated to a Lie group using a specific representation of the group (usually the defining representation). But the end result is an algebraic structure that can be defined entirely abstractly. Let us now define the abstract concept of a Lie algebra.</p>
+			
+			<definition>
+				<title>Lie algebra</title>
+				<p>A <term>Lie algebra</term> is a vector space <m>\mathfrak{g}</m> over some field <m>F</m> (generally taken to be the real numbers in this class), together with a binary operation <m>[\cdot, \cdot] : \mathfrak{g} \times \mathfrak{g} \to \mathfrak{g}</m>, called the <term>Lie bracket</term>, that satisfies the following axioms:
+				<ol>
+					<li>Bilinearity:
+					<md>
+						<mrow>[a x+b y, z] = a [x,z] + b [y,z],</mrow>
+						<mrow>[z, ax + by] = a [z,x] + b[z,y],</mrow>
+					</md>
+					for all <m>a,b \in F</m> and all <m>x,y,z \in \mathfrak{g}</m>.</li>
+					<li>Antisymmetry:
+					<me>[x,y] = - [y,x],</me>
+					for all <m>x,y \in \mathfrak{g}.</m></li>
+					<li>The Jacobi identity:
+					<me>[x,[y,z]] + [z,[x,y]] + [y,[z,x]] = 0,</me>
+					for all <m>x,y,z \in \mathfrak{g}.</m></li>
+				</ol>
+				</p>
+			</definition>
+			
+			<p>This is the abstract definition of a Lie algebra. Concretely, in this course the Lie algebras that we will study will be obtained as linearizations of matrix Lie groups. That is, they will be constructed as in <xref ref="subsection-lie-from-group" />, starting from a matrix representation of a Lie group. Then the vector space <m>\mathfrak{g}</m> is constructed as real linear combinations of the infinitesimal generators of the group, and the Lie bracket is realized explicitly as a commutator of the matrix representation for these generators. We know that the Lie bracket closes, that is, for any two <m>x,y \in \mathfrak{g}</m>, <m>[x,y] \in \mathfrak{g}</m>, as required for a Lie algebra.</p>
+			
+			<p>In this context, the three axioms in the definition of Lie algebras are clear. The commutator of matrices is certainly bilinear and antisymmetric, by definition. As for the Jacobi identity, one can check that given any three matrices <m>A,B,C</m>, the commutator <m>[A,B] = A B - B A</m> satisfies the Jacobi identity <m>[A,[B,C]] + [B,[C,A]] + [C,[A,B]] = 0</m>.</p>
+			
+			<exercise>
+				<p>Check that for any three matrices <m>A,B,C</m>, the commutator <m>[A,B] = A B - B A</m> satisfies the Jacobi identity <m>[A,[B,C]] + [B,[C,A]] + [C,[A,B]] = 0</m>.</p>
+			</exercise>
+			
+			<p>Thus the procedure of <xref ref="subsection-lie-from-group" /> always produces a Lie algebra. The structure of the algebra is encoded in the structure constants as in <xref ref="equation-structure-constants" />.</p>
+		</subsection>
+	
+		<subsection>
+			<title>Recovering a Lie group from a Lie algebra</title>
+			
+			<p>Now suppose that you are given a Lie algebra <m>\mathfrak{g}</m>. How can you reconstruct the group structure from the Lie algebra?</p>
+			
+			<p>The procedure is simple: exponentiation. Start with the vector space <m>\mathfrak{g}</m>. We assume that there is a matrix representation for the Lie algebra, so that we can represent elements of the vector spaces in terms of matrices. Then:
+			<ol>
+				<li>We pick a basis <m>L_i</m>, <m>i=1,\ldots,n</m> for <m>\mathfrak{g}</m>. Using the matrix representation we can think of the elements <m>L_i</m> as matrices. A general element of <m>\mathfrak{g}</m> can be written as a linear combination <m>\sum_{i=1}^n t_i L_i</m>.</li>
+				<li>We construct a matrix representation for the Lie group by exponentiation:
+				<me>g(\vec{t}) = e^{i \sum_{i=1}^n t_i L_i}. </me>
+				The matrices <m>L_i</m> form a representation of the infinitesimal generators of the Lie group.
+				</li>
+			</ol>
+			</p>
+			
+			<p>The claim is that the matrices <m>g(\vec{t})</m> thus constructed form a group under matrix multiplication. Associativity is clear. We need to check that the identity matrix is in there; that inverses exist; and the matrix multiplication closes.</p>
+			
+			<p>Exponentiation maps the origin of the vector space <m>\vec{0} \in \mathfrak{g}</m> to the matrix
+			<me>g(\vec{0}) = e^{0} = I, </me>
+			which is the identity matrix. So this is good.</p>
+			
+			<p>As for inverses, for any <m>\sum_i t_i L_i \in \mathfrak{g}</m>, <m>-\sum_i t_i L_i</m> is also in <m>\mathfrak{g}</m>, and by exponentiation those are mapped to
+			<me>g(\vec{t}) g(- \vec{t}) = e^{i \sum_{i=1}^n t_i L_i}e^{ - i \sum_{i=1}^n t_i L_i} = I.</me>
+			This follows because for any matrix <m>A</m>, we have <m>e^A e^{-A} = I</m>, which can be checked by expanding the Taylor series for the exponential.
+			</p>
+			
+			<p>The tricky statement is whether the group multiplication closes. In other words, we need to show that given any two <m>\sum_i t_i L_i</m> and <m>\sum_i s_i L_i</m> in <m>\mathfrak{g}</m>, then there exists a <m>\sum_i u_i L_i \in \mathfrak{g}</m> such that
+			<me>g(\vec{t}) g(\vec{s}) = g(\vec{u}).</me>
+			In other words, for any two <m>A,B \in \mathfrak{g}</m>, we want to find a <m>C \in \mathfrak{g}</m> such that
+			<me>e^A e^B = e^C.</me>
+			</p>
+
+			<p>To show such a thing, we would like to construct <m>C</m> explicitly from <m>A</m> and <m>B</m>. For <m>C</m> to be in <m>\mathfrak{g}</m>, this means that we should be able to write it as a linear combination of <m>A, B</m> and commutators of those.</p>
+			
+			<p>First, if <m>A</m> and <m>B</m> commute, then it straightforward to show that
+			<me>e^A e^B = e^{A+B}.</me>
+			Thus, in this case, the statement is certainly true since <m>C = A +B</m>, and exponentiation produces a (abelian) group.</p>
+			
+			<exercise><p>Prove that <m>e^A e^B = e^{A+B}</m> for any two commuting matrices <m>A</m> and <m>B</m>.</p></exercise>
+			
+			<p>However, <m>e^A e^B</m> is not equal to <m>e^{A+B}</m> anymore when <m>A</m> and <m>B</m> do not commute. If we define <m>C</m> by <m>e^C = e^A e^B</m>, expand the formal series on both sides of the equality, and determine <m>C</m> order by order in <m>A</m> and <m>B</m>, we obtain the expansion:
+			<me>C = A + B + \frac{1}{2}[A,B] + \frac{1}{12} [A, [A,B]] + \ldots,</me>
+			where <m>\ldots</m> stands for an infinite formal series of terms that are expressed as linear combinations of commutators of <m>A</m> and <m>B</m>.
+			This is essentially the <url xref="https://en.wikipedia.org/wiki/Baker%E2%80%93Campbell%E2%80%93Hausdorff_formula">Baker-Campbell-Haussdorff formula</url>. The key point here is that <m>C</m> is a formal series of terms in <m>\mathfrak{g}</m>. And if <m>A</m> and <m>B</m> are close enough to the identity (this can be stated formally), then the formal series converges to a Lie algebra element <m>C \in \mathfrak{g}</m>. Thus exponentiation constructs a group, at least locally near the identity.</p>
+			
+			<p>To summarize, from a Lie algebra, one can recover the local behaviour of a Lie group through exponentiation. Nice!</p>
+		</subsection>
+	</section>
+	
+	<section xml:id="section-su2">
+		<title><m>SU(2)</m></title>
+		
+		<objectives>
+		<introduction><p>You should be able to:</p></introduction>
+    	<ul>
+			<li>Determine the Lie algebra <m>\mathfrak{su}(2)</m>.</li>
+			<li>Explain the statement that <m>SU(2)</m> is a double cover of <m>SO(3)</m>.</li>
+		</ul>
+        </objectives>
+		
+		<introduction>	
+			
+			<p>In this course we will mostly focus on the two most important Lie groups in physics, namely <m>SO(3)</m> and <m>SU(2)</m>. We have already calculated the Lie algebra <m>\mathfrak{so}(3)</m> associated to the Lie group <m>SO(3)</m> in <xref ref="section-rotations"/>. We obtained that <m>\mathfrak{so}(3)</m> is the three-dimensional vector spanned by elements <m>L_1, L_2, L_3</m> with the bracket
+			<me>[L_i, L_j] = i \sum_{k=1}^3 \epsilon_{ijk} L_k .</me>
+			</p>
+			
+		</introduction>
+		<subsection>
+			<title>The Lie algebra <m>\mathfrak{su}(2)</m></title>
+
+			
+			<p>Let us now study the Lie algebra <m>\mathfrak{su}(2)</m> associated to the special unitary group <m>SU(2)</m>. The fundamental representation of <m>SU(2)</m> consists in <m>2 \times 2</m> unitary matrices <m>U</m> with determinant one:
+			<me>U^\dagger U = I, \qquad \det U = 1.</me>
+			To obtain the Lie algebra, we do a first order expansion <m>U = I + i L.</m> To first order, the unitarity condition becomes
+			<me>U^\dagger U \cong (I + i L)^\dagger (I + i L) \cong I - i L^\dagger + i L = I.</me>
+			Therefore <m>L^\dagger = L,</m> which says that <m>L</m> is a Hermitian matrix. We also need to impose the condition that <m>\det U = 1</m>. We can write a general <m>2 \times 2</m> complex-valued matrix as
+			<me>L = \begin{pmatrix} a \amp b \\ c \amp d \end{pmatrix},</me>
+			for <m>a,b,c,d \in \mathbb{C}</m>. Then
+			<me>\det U \cong \det(I+ i L) = \det \begin{pmatrix} 1+a \amp b \\ c \amp 1+d \end{pmatrix} = (1+a)(1+d) - b c.</me>
+			Since we keep only terms of first order in <m>L</m>, we can ignore any terms that are order two in the complex numbers <m>a,b,c,d</m>. Thus, to first order, we have
+			<me>\det U \cong 1 + a + d. </me>
+			For this to be equal to one we must have <m>a=-d</m>, that is, the matrix <m>L</m> is traceless (has vanishing trace).
+			</p>
+			
+			<p>The conclusion is that <m>L</m> must be a <m>2 \times 2</m> traceless Hermitian matrix. Any such matrix can be written as
+			<me>L = \begin{pmatrix} t_1 \amp t_2 + i t_3 \\ t_2 - i t_3 \amp - t_1 \end{pmatrix}</me>
+			for some real numbers <m>t_1, t_2, t_3 \in \mathbb{R}</m>. Indeed, since the matrix is Hermitian, the diagonal terms must be real, and since it is traceless they must add up to zero. The off-diagonal terms must be complex conjugate since the matrix is Hermitian.
+			</p>
+			
+			<p>It thus follows that the Lie algebra <m>\mathfrak{su}(2)</m> is three-dimensional. A natural basis for the vector space consists of the matrices:
+			<men xml:id="equation-pauli">
+				T_1 = \frac{1}{2} \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix},\qquad
+				T_2 = \frac{1}{2} \begin{pmatrix} 0 \amp -i \\ i \amp 0 \end{pmatrix},\qquad
+				T_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.
+			</men>
+			Those are known as <term>Pauli matrices</term>. By calculating the commutators, one finds:
+			<me>
+				[T_1,T_2] = i T_3, \qquad [T_2, T_3] = i T_1, \qquad [T_3, T_1] = i T_2.
+			</me>
+			In other words,
+			<me>[T_i, T_j] = i \sum_{k=1}^3 \epsilon_{ijk} T_k.</me>
+			</p>
+			
+			<p>What? This is the same abstract algebra as <m>\mathfrak{so}(3)</m>! Indeed, it turns out that the Lie algebras <m>\mathfrak{so}(3)</m> and <m>\mathfrak{su}(2)</m> are isomorphic. Really, they are the same. This is absolutely fundamental, and, as we will see, is the reason for the appearance of fermions (particles with half-integer spin) in non-relativistic physics.</p>
+			
+			<p>This does not mean however that the Lie groups <m>SO(3)</m> and <m>SU(2)</m> are isomorphic: in fact they are not. But they are certainly closely related. More precisely, there exists a two-to-one group homomorphism from <m>SU(2)</m> to <m>SO(3)</m>. We say that <m>SU(2)</m> is a <q>double covering</q> of <m>SO(3)</m>.</p>
+			
+		</subsection>
+		
+		<subsection>
+			<title><m>SU(2)</m> vs <m>SO(3)</m></title>
+			
+			<p>We have seen in the previous section that the Lie algebras <m>\mathfrak{su}(2)</m> and <m>\mathfrak{so}(3)</m> are isomorphic. What does this mean for the Lie groups <m>SU(2)</m> and <m>SO(3)</m>?</p>
+			
+			<p>The fact that their Lie algebras are the same means that the two groups are <q>locally isomorphic</q>, which is a rather striking statement. What this means is that, using exponentiation of the Lie algebra, we would recover the same group structure locally near the identity. This does not mean however that the two groups are globally isomorphic: in fact they are not.</p>
+			
+			<p>But they are certainly closely related. The precise statement is that there exists a group homomorphism from <m>SU(2)</m> to <m>SO(3)</m> that is two-to-one. This is what we show next. We say that <m>SU(2)</m> is a <q>double covering</q> of <m>SO(3)</m>.</p>
+			
+			<p>Let us now construct the group homomorphism <m>f: SU(2) \to SO(3)</m>.</p>
+			
+			<theorem>
+				<title><m>SU(2)</m> covers <m>SO(3)</m></title>
+				<p>
+				There exists a two-to-one group homomorphism <m>f: SU(2) \to SO(3)</m>, which means that the Lie groups <m>SU(2)</m> and <m>SO(3)</m>, which share the same Lie algebras <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m>, are only locally isomorphic.
+				</p>
+			</theorem>
+			
+			<p>We provide a formal proof of this statement using the adjoint representation of the Lie group <m>SU(2)</m> below. But before we do that, let us write down an informal argument, which may be more enlightening.</p>
+			
+			<p>Both <m>SU(2)</m> and <m>SO(3)</m> share the same Lie algebra. For <m>SU(2)</m>, we obtained the Lie algebra by constructing the generators of <m>SU(2)</m>, which is given by the vector space spanned by the Pauli matrices <xref ref="equation-pauli" />, which we reproduce here for convenience:
+			<me>
+				T_1 = \frac{1}{2} \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix},\qquad
+				T_2 = \frac{1}{2} \begin{pmatrix} 0 \amp -i \\ i \amp 0 \end{pmatrix},\qquad
+				T_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.
+			</me>
+			For <m>SO(3)</m>, we obtained the algebra by looking at the generators of rotations in three dimensions <xref ref="equation-so3-gen" />, which we also reproduce here:
+			<me>
+				L_1 = -i \begin{pmatrix} 0 \amp 0 \amp 0\\ 0 \amp 0 \amp 1 \\ 0 \amp -1 \amp 0 \end{pmatrix},\qquad
+				L_2 = -i \begin{pmatrix} 0 \amp 0 \amp -1\\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix},\qquad
+				L_3 = -i \begin{pmatrix} 0 \amp 1 \amp 0\\ -1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}.
+			</me>
+			One can show that all special unitary matrices in <m>SU(2)</m> can be obtained by exponentiation, and similarly for special orthogonal matrices in <m>SO(3)</m> (this is because <m>SU(2)</m> and <m>SO(3)</m> are compact and connected). Thus we can write an arbitrary <m>U \in SU(2)</m> as
+			<me>
+				U(\theta_1, \theta_2, \theta_3) = \exp\left(i \sum_{k=1}^3 \theta_k T_k \right),
+			</me>
+			and an arbitrary <m>R \in SO(3)</m> as
+			<me>
+				R(\theta_1, \theta_2, \theta_3) = \exp\left(i \sum_{k=1}^3 \theta_k L_k \right).
+ 			</me>
+			The mapping <m>f: SU(2) \to SO(3)</m> is then given by <m>U(\theta_1, \theta_2, \theta_3) \mapsto R(\theta_1, \theta_2, \theta_3)</m>.
+			</p>
+			
+			<p>How do we see that the mapping is two-to-one? Let us argue that it is two-to-one by looking at the special case with <m>\theta_1=\theta_2=0</m>, but the argument is general (although a bit more tedious) and can be written explicitly for any choice of parameters.</p>
+			
+			<p>We know that <m>R(0,0,\theta) = R(0,0,\theta+ 2 \pi)</m>, since <m>R(0,0,\theta)</m> corrrespond to a rotation in three dimensions by angle <m>\theta</m> about an axis, hence rotating further by <m>2 \pi</m> does not do anything. On the other hand, since <m>T_3</m> is diagonal, we can write
+			<me>U(0,0,\theta) = \exp \left(i \theta T_3 \right) = \begin{pmatrix} e^{i \frac{\theta}{2}} \amp 0 \\ 0 \amp e^{- i \frac{\theta}{2}} \end{pmatrix}.</me>
+			Thus,
+			<me>U(0,0,\theta+2\pi) = \begin{pmatrix} e^{i \frac{\theta}{2} + i \pi} \amp 0 \\ 0 \amp e^{- i \frac{\theta}{2} - i \pi} \end{pmatrix} = - U(0,0,\theta).</me>
+			So shifting <m>\theta</m> by <m>2 \pi</m> does not send the unitary matrix <m>U(0,0,\theta)</m> to itself; rather it sends it to minus itself. Shifting by <m>4 \pi</m> would bring back <m>U(0,0,\theta)</m> to itself.
+			</p>
+			
+			<p>As a result, we see that both <m>U(0,0,\theta)</m> and <m>U(0,0,\theta+2\pi) = - U(0,0,\theta)</m> are mapped to the same rotation matrix <m>R(0,0,\theta)</m>, and hence the mapping is two-to-one. The point here is that rotations have period <m>2 \pi</m>, while unitary matrices as written in terms of Pauli matrices have period <m>4 \pi</m>. This is why <m>SU(2)</m> covers <m>SO(3)</m> twice.</p>
+			
+			<p>Let us now write down a formal proof of the theorem.</p>
+			
+			<proof>
+				<p>We will construct the group homomorphism explicitly. In fact, it will be given by the adjoint representation of the group <m>SU(2)</m>, so let us construct this explicitly.</p>
+				
+				<p>The adjoint representation of a Lie group <m>G</m> is given by a representation of the group elements of <m>G</m> as linear operators acting on the Lie algebra <m>\mathfrak{g}</m> of <m>G</m>. Since the Lie algebra <m>\mathfrak{g}</m> is a <m>n</m>-dimensional vector space, where <m>n</m> is the dimension of the Lie group, the adjoint representation maps the group elements to <m>n \times n</m>matrices acting on <m>\mathfrak{g}</m>. So it gives a representation <m>T: G \to GL(\mathfrak{g})</m> of the same dimension as the dimension of the Lie group <m>G</m>. In the case of <m>G=SU(2)</m>, which has dimension <m>3</m>, the adjoint representation is three-dimensional, and represents the group of elements of <m>SU(2)</m> as <m>3 \times 3</m> matrices in <m>GL(\mathfrak{su}(2) )</m>. As we will show, it turns out that the image of the adjoint representation is <m>SO(3) \subset GL(\mathfrak{su}(2) )</m>, and hence it provides the group homomorphism <m>SU(2) \to SO(3)</m> that we are looking for.</p>
+				
+				<p>Let us now construct the adjoint representation explicitly. We start with an element <m>X \in \mathfrak{su}(2)</m>, which we think of as a <m>2 \times 2</m> traceless Hermitian matrix. We take an element <m>U \in SU(2)</m>, which is a <m>2 \times 2</m> special unitary matrix. Then we define:
+				<me>Ad_U(X) = U X U^\dagger,</me>
+				which is basically a similarity transformation of <m>X</m> by <m>U</m>.</p>
+				
+				<p>Let us now show that <m>Ad_U(X) \in \mathfrak{su}(2)</m>, i.e. <m>Ad_U(X)</m> is traceless Hermitian. The tracelessness property follows since
+				<me>\Tr Ad_U(X) = \Tr (U X U^\dagger) = \Tr (X U^\dagger U) = \Tr X = 0,</me>
+				by the cyclic property of traces. As for being Hermitian, we find:
+				<me>(Ad_U(X))^\dagger = (U X U^\dagger)^\dagger = U X^\dagger U^\dagger = U X U^\dagger = Ad_U(X),</me>
+				since <m>X = X^\dagger</m>. Therefore, <m>Ad_U(X)</m> is Hermitian and traceless. In other words, we have a mapping <m>Ad_U : \mathfrak{su}(2) \to \mathfrak{su}(2)</m>, which takes <m>X \mapsto Ad_U(X) = U X U^\dagger</m>. That is, <m>Ad_U \in GL(\mathfrak{su}(2) )</m>.
+				</p>
+				
+				<p>We can now define the adjoint representation of <m>SU(2)</m>. It is given by the group homomorphism <m>Ad: SU(2) \to GL(\mathfrak{su}(2))</m>, with <m>U \mapsto Ad_U</m>. In other words, it takes a special unitary matrix <m>U \in SU(2)</m>, and maps it to the linear operator <m>Ad_U</m> on <m>\mathfrak{su}(2)</m>. Since <m>\mathfrak{su}(2)</m> is a three-dimensional vector space, this gives a three-dimensional representation of <m>SU(2)</m>. Note that it is straightforward to show that <m>Ad</m> is a group homomorphism, since <m>Ad: U_1 U_2 \mapsto Ad_{U_1 U_2} = Ad_{U_1} \circ Ad_{U_2}</m> by definition of <m>Ad_U</m>.</p>
+				
+				<p>The image of <m>Ad</m> is in <m>GL(\mathfrak{su(2)})</m>. We can write any <m>2 \times 2</m> Hermitian traceless matrix <m>X</m> as a real linear combination of the Pauli matrices <xref ref="equation-pauli"/>:
+				<me>X = x_1 T_1 + x_2 T_2 + x_3 T_3.</me>
+				Thus we can identify <m>\mathfrak{su}(2) \cong \mathbb{R}^3</m>, where we map an Hermitian traceless matrix <m>X</m> to the vector of coefficients <m>\vec{x}</m> in the basis for <m>\mathfrak{su}(2)</m> given by Pauli matrices. With this identification we can see <m>Ad: SU(2) \to GL(3,\mathbb{R})</m>. But in fact, the image is in <m>SO(3) \subset GL(3,\mathbb{R})</m>, as we now show. 
+				</p>
+				
+				<p>We notice that for any Hermitian matrix <m>X = x_1 T_1 + x_2 T_2 + x_3 T_3</m>, the determinant is calculated as:
+				<me>4 \det X =  (x_3)(-x_3) - (x_1-i x_2)(x_1 + i x_2) = - |\vec{x}|^2. </me>
+				So we can identify the determinant of <m>X \in \mathfrak{su}(2)</m> with the length of the vector <m>\vec{x} \in \mathbb{R}^3.</m>
+				Since the determinant is preserved by similarity transformations, it follows that
+				<me>\det X = \det U X U^\dagger = \det Ad_U(X).</me>
+				This means that the vectors in <m>\mathbb{R}^3</m> corresponding to <m>X</m> and <m>Ad_U(X)</m> have the same length. In other words, <m>Ad_U</m> is a linear operator on <m>\mathbb{R}^3</m> that preserves the length of vectors: it is an orthogonal transformation in <m>O(3) \subset GL(3,\mathbb{R})</m>. Thus <m>Ad : SU(2) \to O(3) \subset GL(3,\mathbb{R})</m>. But in fact, we know even more. From <xref ref="example-unitary-lie" />, we know that the underlying manifold structure of <m>SU(2)</m> is <m>S^3</m>. In particular, it is connected (in fact, it is also simply connected). Therefore, the image of the continuous mapping <m>Ad: SU(2) \to O(3)</m> must be connected to the identity in <m>O(3)</m>, which means that it must be a subgroup of <m>SO(3) \subset O(3)</m>. Thus <m>Ad: SU(2) \to SO(3).</m>				
+				</p>
+				
+				<p>What remains to be shown is that the group homomorphism <m>Ad: SU(2) \to SO(3)</m> is surjective, and that it is two-to-one.</p>
+				
+				<p>We will leave the proof that <m>Ad: SU(2) \to SO(3)</m> is surjective as an exercise. (Note that there are many ways that this can be done.)</p>
+				
+				<p>To show that <m>Ad: SU(2) \to SO(3)</m> is two-to-one, pick any unitary matrix <m>U_1</m>, and set <m>U_2 := - U_1</m>. Then
+				<me>Ad(U_1) = Ad_{U_1} = Ad_{U_2} = Ad(U_2),</me>
+				since for any Hermitian matrix <m>X</m>,
+				<me>Ad_{U_1}(X) = U_1 X U_1^\dagger = (-U_1) X (-U_1)^\dagger = U_2 X U_2^\dagger = Ad_{U_2}(X).</me>
+				Thus the mapping <m>Ad: SU(2) \to SO(3)</m> is two-to-one.</p>
+				
+				<p>Equivalently, we could show that the kernel is non-trivial. The kernel of <m>Ad</m> corresponds to <m>2 \times 2</m> unitary matrices <m>U</m> that are mapped to <m>Ad_U</m> being the identity element of <m>SO(3)</m>. There are two such matrices,
+				<me>\begin{pmatrix} 1 \amp 0 \\ 0 \amp 1 \end{pmatrix}, \qquad \begin{pmatrix} -1 \amp 0 \\ 0 \amp -1 \end{pmatrix},</me>
+				since in both cases <m>Ad_U(X) = X</m>, i.e. <m>Ad_U</m> is the identity in <m>SO(3)</m>.
+				Thus <m>\ker(f) \cong \mathbb{Z}_2</m>, where <m>\mathbb{Z}_2</m> is realized as <m>\pm 1</m> times the identity matrix. Since the kernel has two elements, this means that <m>Ad: SU(2) \to SO(3)</m> is two-to-one.
+				</p>
+				
+<!--				
+				<p>We start with a <m>2 \times 2</m> Hermitian traceless matrix <m>X</m>. We know that we can write <m>X</m> as a real linear combination of the Pauli matrices <xref ref="equation-pauli"/>:
+				<me>X = x_1 T_1 + x_2 T_2 + x_3 T_3.</me>
+				Thus we can encode a <m>2 \times 2</m> Hermitian traceless matrix <m>X</m> in terms of the vector of coefficients <m>\vec{x} := (x_1, x_2, x_3)</m> in the basis given by Pauli matrices. To construct the group homomorphism <m>f:SU(2) \to SO(3)</m>, we will associate to every element of <m>SU(2)</m> a rotation of the vector <m>\vec{x}</m>, which is an element of <m>SO(3)</m>.
+				</p>
+				
+				<p>
+					First, we note that
+					<me>4 \det X =  (x_3)(-x_3) - (x_1-i x_2)(x_1 + i x_2) = - |\vec{x}|^2. </me>
+					The determinant is invariant under similarity transformations, and hence two <m>2 \times 2</m> Hermitian traceless matrices that are related by a similarity transformation correspond to vectors of coefficients in the basis given by Pauli matrices that have the same length.
+				</p>
+				
+			<p>Let us now consider a similarity transformation of <m>X</m> by a special unitary matrix <m>U</m> (i.e. such that <m>U^{-1} = U^\dagger</m> and <m>\det U = 1</m>):
+				<me>X' = U X U^\dagger.</me>
+				First, we check that <m>X'</m> is still Hermitian and traceless. The tracelessness property follows since
+				<me>\Tr X' = \Tr (U X U^\dagger) = \Tr (X U^\dagger U) = \Tr X = 0,</me>
+				by the cyclic property of traces. As for being Hermitian, we find:
+				<me>(X')^\dagger = (U X U^\dagger)^\dagger = U X^\dagger U^\dagger = U X U^\dagger = X',</me>
+				since <m>X = X^\dagger</m>. Therefore, <m>X'</m> is Hermitian and traceless.
+				</p>
+				
+				<p>Since <m>X'</m> is Hermitian and traceless, it can be written as a linear combination of Pauli matrices, with vector of coefficients <m>\vec{x}' = (x_1', x_2', x_3')</m>. Now the determinant is preserved by similarity transformations, and hence <m>\det X' = \det X</m>. This means that <m>|\vec{x}'| = |\vec{x}|</m>. Moreover, since rescaling <m>X</m> by a constant (which amounts to rescaling <m>\vec{x}</m> by constant) rescales <m>X'</m> (and thus <m>\vec{x}'</m>) by the same constant, we conclude that <m>\vec{x}</m> and <m>\vec{x}'</m> are linearly related, and have the same length. In other words, they are related by an orthogonal transformation in <m>O(3)</m>.</p>
+				
+				<p>Thus, we have associated to every unitary matrices <m>U \in SU(2)</m> an orthogonal transformation in <m>O(3)</m> that takes <m>\vec{x}</m> to <m>\vec{x}'</m>. So we have found a mapping <m>f: SU(2) \to O(3)</m>.</p>
+				
+				<p>First, we show that the image is contained in <m>SO(3) \subset O(3)</m>. This follows from the properties of <m>SU(2)</m>. From <xref ref="example-unitary-Lie" />, we know that the underlying manifold structure of <m>SU(2)</m> is <m>S^3</m>. In particular, it is connected (in fact, it is also simply connected). Therefore, the image of the continuous mapping <m>f: SU(2) \to O(3)</m> must be connected to the identity in <m>O(3)</m>, which means that it must be a subgroup of <m>SO(3) \subset O(3)</m>.</p>
+				
+				<p>We now show that <m>f: SU(2) \to SO(3)</m> is a group homomorphism. Consider two unitary matrices <m>U_1, U_2 \in SU(2)</m>, that are mapped to the rotations <m>R_1</m> and <m>R_2</m>. We want to show that <m>U_1 U_2</m> is mapped to the rotation <m>R_1 \circ R_2</m>. We perform the similarity transformation
+				<me>X'' = (U_1 U_2) X (U_1 U_2)^\dagger = U_1 U_2 X U_2^\dagger U_1^\dagger.</me>				
+				The result is a rotation <m>R</m> that sends <m>\vec{x} \mapsto \vec{x}''</m>. But this is just the same as first doing a similarity transformation <m>X' = U_2^\dagger X U_2</m>, and then a similarity transformation <m>X'' = U_1^\dagger X' U_1</m>, which would correspond to composing the rotations <m>R_2</m> that sends <m>\vec{x} \mapsto \vec{x}'</m> with <m>R_1</m> that sends <m>\vec{x}' \mapsto \vec{x}''</m>. Thus <m>R = R_1 \circ R_2</m>, and hence the mapping is a group homomorphism.</p>
+				
+				<p>Next we show that the mapping is surjective. To show that the mapping is surjective, and covers the whole group <m>SO(3)</m>, we proceed as follows. To any rotation <m>R \in SO(3)</m> corresponds a mapping <m>\vec{x} \mapsto \vec{x}'</m> that preserves length, and hence a pair of <m>2 \times 2</m> Hermitian traceless matrices <m>X</m> and <m>X'</m> that have the same determinant. To show that the mapping is surjective, we need to show that these are related by as similarity transformation with a unitary matrix. But since <m>X</m> and <m>X'</m> have the same trace and determinant, they have the same eigenvalues, and hence must be related by a similarity transformation <m>X' = A^{-1} X A</m>. For <m>X'</m> to be Hermitian, assuming that <m>X</m> is, we must have <m>A^\dagger = A^{-1}</m>, that is <m>A</m> is unitary. Therefore the mapping <m>f: SU(2) \to SO(3)</m> is surjective.</p>
+				
+
+					
+				<p>The last step is to show that <m>f: SU(2) \to SO(3)</m> is two-to-one. This is easy to see. Pick any unitary matrix <m>U_1</m>, and set <m>U_2 := - U_1</m>. Then the corresponding rotations <m>R_1</m> and <m>R_2</m> are described by the transformations <m>X_1 = U_1 X U_1^\dagger</m> and <m>X_2 = U_2 X U_2^\dagger = (-U_1) X (-U_1)^\dagger =  X_1</m>. And hence <m>R_1 = R_2</m>. Thus <m>f(U_1) = f(U_2)</m>, and the mapping is two-to-one.</p>
+				
+				<p>Equivalently, we could show that the kernel is non-trivial. The kernel corresponds to <m>2 \times 2</m> unitary matrices that are mapped to the identity element of <m>SO(3)</m>. There are two such matrices,
+				<me>\begin{pmatrix} 1 \amp 0 \\ 0 \amp 1 \end{pmatrix}, \qquad \begin{pmatrix} -1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.</me>
+				Thus <m>\ker(f) \cong \mathbb{Z}_2</m>, where <m>\mathbb{Z}_2</m> is realized as <m>\pm 1</m> times the identity matrix. Since the kernel has two elements, this means that the group homomorphism is two-to-one.
+				</p>
+				
+				-->
+
+			</proof>
+			
+			<remark>
+				<p>We have shown that there is a two-to-one group homomorphism <m>Ad : SU(2) \to SO(3)</m>. The kernel is <m>\mathbb{Z}_2</m>, realized as <m>\pm 1</m> times the identity matrix in <m>SU(2)</m>. Thus, by the first isomorphism theorem, we can write
+				<me>SO(3) \cong SU(2) / \mathbb{Z}_2.</me>
+				The groups however are said to be <q>locally isomorphic</q>, since they have isomorphic Lie algebras. Equivalently, this can be seen since if <m>U \in SU(2)</m> is near the identity, then <m>-U \in SU(2)</m> is not. And hence in a neighborhoud of the identity the map is a local isomorphism.</p>
+			</remark>
+
+			
+		</subsection>
+			
+		</section>	
+
+		
+		<section xml:id="section-general-remarks">
+			<title>General remarks</title>
+
+				
+				<p>The presentation of Lie groups and Lie algebras in this course is necessarily unsystematic, and does not do justice to this beautiful area of mathematics. But let us conclude this section with a few general remarks about Lie groups and Lie algebras.</p>
+				
+				<remark>
+					<p><em>To every Lie group is associated a unique Lie algebra.</em> The Lie algebra is uniquely determined as being the tangent space of the Lie group at the origin, or, in the language of matrix Lie groups, as being the algebra of the infinitesimal generators of the group.</p>
+				</remark>
+				
+				<remark>
+					<p><em>Two Lie groups that have isomorphic Lie algebras are not necessarily isomorphic.</em> Different Lie groups may share the same Lie algebras, such as <m>SO(3)</m> and <m>SU(2)</m>. However, Lie groups that have the same Lie algebras are locally isomorphic near the identity. Globally, they are generally related by surjective group homomorphisms, i.e. covering maps. For instance, <m>SU(2)</m> covers <m>SO(3)</m> twice, as we have seen. The <q>largest</q> of the groups associated to a Lie algebra is called the <term>universal covering group</term>. It is simply connected (i.e. it consists of one piece and has no <q>holes</q> in it, that is, its fundamental group is trivial). In the case of <m>SO(3)</m>, its universal covering is <m>SU(2)</m>, which is simply connected (since it is diffeomorphic to <m>S^3</m>, see <xref ref="example-unitary-lie" />).</p>
+				</remark>
+				
+				<remark>
+					<p>While different Lie groups may share the same Lie algebra, there is nonetheless a uniqueness result that is crucial. Lie's third theorem states that <em>every finite-dimensional real Lie algebra is the Lie algebra of some simply connected Lie group.</em> Moreover, if two Lie groups are simply connected and have isomorphic Lie algebras, then the groups themselves are isomorphic. What this means is that <em>to every finite-dimensional real Lie algebra one can associate a unique Lie group that is simply connected.</em> <m>SU(2)</m> plays this role for the Lie algebras <m>\mathfrak{so}(3) \cong \mathfrak{su}(2)</m>.</p>
+				</remark>
+				
+					<p>Our goal for the remaining of this class is to study representation theory of Lie groups such as <m>SO(3)</m> and <m>SU(2)</m>. More precisely, from physics we are particularly interested in representation theory of <m>SO(3)</m>, which corresponds to non-relativistic particles.</p> 
+					
+					<p>Representation theory of Lie algebras is generally easier than representation theory of Lie groups, because Lie algebras are linear. We have already seen that given a representation of a Lie algebra, one can reconstruct a representation of a Lie group using exponentiation. So the goal is to study representation theory of Lie groups by studying representation theory of Lie algebras. However, one has to be careful, since different Lie groups may share the same Lie algebra. If we start with a representation of a Lie algebra, and define a representation via exponentiation, how do we know what Lie group we are talking about?</p>
+					
+					<p>The main result here is that <em>every representation of a simply connected Lie group comes from a representation of its corresponding Lie algebra.</em> So by starting with representations of the Lie algebra, what we are constructing is all representations of the unique simply connected Lie group associated to the algebra (the universal covering). The simply connected property is crucial.</p>
+					
+					<p>For instance, representation theory of the Lie algebra <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m> constructs all representations of the universal covering <m>SU(2)</m>. However, some of those will not be honest representations of the non-simply connected <m>SO(3) \cong SU(2)/\mathbb{Z}_2</m>.
+					As we will see, they are so-called <q>projective</q>, or <q>spin</q>, representations. Those are mappings that preserve group multiplication but only up to a constant. So from the point of view of <m>SO(3)</m>, representation theory of the Lie algebra <m>\mathfrak{so}(3)</m> constructs not only the honest representations of <m>SO(3)</m>, but also some spin representations.</p>
+					
+					<p>Fortunately, in quantum mechanics it is sufficient to preserve only group operation up to a constant (since wave-functions are only defined up to phase), so we actually do care about spin representations, and should include them. Indeed, as we will see, the odd-dimensional representations (corresponding in physics to particles with integer spin) coming from <m>\mathfrak{so}(3)</m> are honest representations of <m>SO(3)</m>, while the even-dimensional ones (corresponding in physics to particles with half-integer spin) are spin representations of <m>SO(3)</m> (they are however true representations of the simply connected <m>SU(2)</m>).</p>
+					
+					<p>Let us now move on to representation theory!</p>
+
+
+			
+			
+
+
+   </section>
+
+    	
+</chapter>
+

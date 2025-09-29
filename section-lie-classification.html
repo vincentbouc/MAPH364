@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:54-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Classification of simple Lie algebras</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-poincare.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><span id="nextbutton" class="next-button button toolbar-item disabled">Next</span></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-poincare.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><span class="next-button button toolbar-item disabled">Next</span>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification" class="active">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-lie-classification"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">5.9</span> <span class="title">Classification of simple Lie algebras</span>
+</h2>
+<a href="section-lie-classification.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-40"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-70"><p id="p-969">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-142">Sketch the main ideas behind the classification of simple Lie algebras.</li>
+<li id="li-143">State the result of the classification of simple Lie algebras.</li>
+</ul></article><section class="introduction" id="introduction-71"><p id="p-970">In this section we will sketch the main ideas behind one of the most fundamental result in Lie theory, the classification of simple Lie algebras.</p></section><section class="subsection" id="subsection-93"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.9.1</span> <span class="title">Simple Lie algebras</span>
+</h3>
+<p id="p-971">Recall the definition of simple groups (see <a class="xref" data-knowl="./knowl/definition-simple-group.html" title="Definition 1.9.5: Simple groups">Definition 1.9.5</a>): a group is simple if it has no non-trivial (or proper) normal subgroups. It turns out that there is a similar concept of a simple Lie algebra, which we now define.</p>
+<article class="definition definition-like" id="definition-48"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.1</span><span class="period">.</span><span class="space"> </span><span class="title">Lie subalgebra.</span>
+</h6>
+<p id="p-972">Let \(\mathfrak{g}\) be a Lie algebra. A <dfn class="terminology">Lie subalgebra</dfn> is a subspace \(\mathfrak{h} \subset \mathfrak{g}\) that is closed under the bracket. That is, for all \(X,Y \in \mathfrak{h}\text{,}\) \([X,Y] \in \mathfrak{h}\text{.}\)</p></article><article class="definition definition-like" id="definition-49"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.2</span><span class="period">.</span><span class="space"> </span><span class="title">Invariant Lie subalgebra.</span>
+</h6>
+<p id="p-973">A Lie subalgebra \(\mathfrak{h} \subset \mathfrak{g}\) is <dfn class="terminology">invariant</dfn> if for all \(X \in \mathfrak{h}\) and all \(Y \in \mathfrak{g}\text{,}\) \([X,Y] \in \mathfrak{h}\text{.}\) In mathematical terminology, this is also called an <dfn class="terminology">ideal</dfn> in the Lie algebra \(\mathfrak{g}\text{.}\)</p></article><p id="p-974">The notion of invariant subalgebras is closely connected to the notion of normal subgroups. Indeed, the definition is pretty much the same, with the operation of conjugation for groups replaced by the bracket operation for algebras. Concretely, one can show that invariant Lie subalgebras give rise to normal subgroups of Lie groups by exponentiation.</p>
+<article class="definition definition-like" id="definition-50"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.3</span><span class="period">.</span><span class="space"> </span><span class="title">Simple Lie algebra.</span>
+</h6>
+<p id="p-975">A Lie algebra is <dfn class="terminology">simple</dfn> if it has no non-trivial invariant Lie subalgebras. It is <dfn class="terminology">semisimple</dfn> if it is a direct sum of simple Lie algebras.</p></article><p id="p-976">This is the algebra counterpart to the notion of simple groups. It turns out that simple Lie algebras are very nice, and in fact can be fully classified. This is what we now turn to.</p></section><section class="subsection" id="subsection-94"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.9.2</span> <span class="title">Construction of the classification</span>
+</h3>
+<p id="p-977">To classify simple Lie algebras one needs to introduce a number of concepts that we have not discussed yet. We will be very brief here and only sketch the construction. The starting point is a generalization of the highest weight construction of irreducible representations of \(\mathfrak{su}(2)\) to general Lie algebras. It turns out that the adjoint representation plays a special role in this construction, and in fact knowing the adjoint representation is sufficient to recover the whole Lie algebra (as expected, since the adjoint is determined by the structure constants). In the end, we use an explicit description of the adjoint representation in terms of weights to classify all simple Lie algebras.</p>
+<p id="p-978">Let us start by introducing a few concepts. Recall that the starting point of the highest weight construction for \(\mathfrak{su}(2)\) was to diagonalize one of the generators of the Lie algebra. In general, we want to simultaneously diagonalize as many generators as possible. For this to be possible, these generators must commute. We are led to the following definition:</p>
+<article class="definition definition-like" id="definition-51"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.4</span><span class="period">.</span><span class="space"> </span><span class="title">Cartan subalgebra.</span>
+</h6>
+<p id="p-979">Let \(\mathfrak{g}\) be a Lie algebra. The <dfn class="terminology">Cartan subalgebra</dfn> \(\mathfrak{h} \subset \mathfrak{g}\) is the Abelian subalgebra spanned by the largest set of commuting Hermitian generators \(H_i\text{,}\) \(i=1,\ldots,m\text{.}\) We call \(m\) the <dfn class="terminology">rank</dfn> of the Lie algebra \(\mathfrak{g}\text{.}\)</p></article><p id="p-980">Note that by definition, the generators \(H_i\) of the Cartan subalgebra satisfy</p>
+<div class="displaymath">
+\begin{equation*}
+H_i = H_i^\dagger, \qquad [H_i, H_j] = 0.
+\end{equation*}
+</div>
+<article class="remark remark-like" id="remark-30"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.9.5</span><span class="period">.</span>
+</h6>
+<p id="p-981">One should not confuse the dimension of a Lie algebra \(\mathfrak{g}\) with its rank. The dimension of \(\mathfrak{g}\) is the dimension of the vector space, while the rank of \(\mathfrak{g}\) is the dimension of its Cartan subalgebra. For instance, \(\mathfrak{su}(2)\) has dimension \(3\text{,}\) while its rank is \(1\text{,}\) since it has only one Cartan generator (see <a href="section-highest-weight.html" class="internal" title="Section 5.3: The highest weight construction for \(\mathfrak{su}(2)\)">Section 5.3</a>).</p></article><article class="example example-like" id="example-81"><a data-knowl="" class="id-ref original" data-refid="hk-example-81"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.6</span><span class="period">.</span><span class="space"> </span><span class="title">Cartan subalgebra of \(\mathfrak{su}(3)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-81"><article class="example example-like"><p id="p-982">Let us first extract the Lie algebra \(\mathfrak{su}(3)\text{.}\) In general, it is straightforward to show that the Lie algebra \(\mathfrak{su}(N)\) is the algebra of \(N \times N\) traceless Hermitian matrices, with bracket given by the standard matrix commutator (more precisely, this defines the fundamental representation of \(\mathfrak{su}(N)\)).</p>
+<p id="p-983">In the case of \(\mathfrak{su}(3)\text{,}\) the dimension of the space of traceless \(3 \times 3\) Hermitian matrices is \(3^2-1 = 8\text{.}\) We can write down an explicit basis for \(3 \times 3\) traceless Hermitian matrices. This is given by the so-called <dfn class="terminology">Gell-Mann matrices</dfn>:</p>
+<div class="displaymath">
+\begin{align}
+\lambda_1 =\amp \begin{pmatrix} 0 \amp 1 \amp 0 \\ 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}, \amp \lambda_2 =\amp \begin{pmatrix} 0 \amp -i \amp 0 \\ i \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix},\amp \lambda_3 =\amp \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp -1 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix},\tag{5.9.1}\\
+\lambda_4 =\amp \begin{pmatrix} 0 \amp 0 \amp 1 \\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix},\amp \lambda_5 =\amp \begin{pmatrix} 0 \amp 0 \amp -i \\ 0 \amp 0 \amp 0 \\ i \amp 0 \amp 0 \end{pmatrix}, \amp \amp\tag{5.9.2}\\
+\lambda_6 =\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 1 \\ 0 \amp 1 \amp 0 \end{pmatrix},\amp \lambda_7=\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp -i \\ 0 \amp i \amp 0 \end{pmatrix}, \amp \lambda_8 =\amp \frac{1}{\sqrt{3}} \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp -2 \end{pmatrix}.\label{equation-gell-mann}\tag{5.9.3}
+\end{align}
+</div>
+<p data-braille="continuation">It is conventional to define the generators of \(\mathfrak{su}(3)\) in terms of the Gell-Mann matrices as \(L_i = \frac{1}{2} \lambda_i\text{.}\) The commutation relations then give</p>
+<div class="displaymath">
+\begin{equation*}
+[L_i, L_j] = i \sum_{k=1}^8 c_{ijk} L_k,
+\end{equation*}
+</div>
+<p data-braille="continuation">with the non-vanishing structure constants given by (with other non-vanishing ones related by symmetry):</p>
+<div class="displaymath">
+\begin{align*}
+c_{123} =\amp 1,\\
+c_{147} =\amp - c_{156} = c_{246} = c_{257} = c_{345} = - c_{367} = \frac{1}{2},\\
+c_{458} =\amp c_{678} = \frac{\sqrt{3}}{2}.
+\end{align*}
+</div>
+<p id="p-984">Looking at the Gell-Mann matrices, we see that there are two diagonal generators with real eigenvalues: \(L_3\) and \(L_8\text{.}\) We conclude that these generate the Cartan subalgebra of \(\mathfrak{su}(3)\text{.}\) Thus, while the dimension of \(\mathfrak{su}(3)\) is \(8\text{,}\) its rank is \(2\text{.}\) In general, the dimension of \(\mathfrak{su}(N)\) is \(N^2-1\) while its rank is \(N-1\text{.}\)</p></article></div>
+<p id="p-985">We want to continue mimicking the highest weight construction for \(\mathfrak{su}(2)\text{.}\) We construct representations of \(\mathfrak{g}\) by constructing the vector space on which they act. We take a basis for that vector space consisting of eigenvectors of the simultaneously diagonalizable Cartan generators. To each such basis vector \(|\alpha \rangle\) is associated a vector \(\alpha = (\alpha_1, \ldots, \alpha_m) \in \mathbb{R}^m\) of eigenvalues of this basis vector under the action of the Cartan generators \(H_1, \ldots, H_m\text{.}\) That is,</p>
+<div class="displaymath">
+\begin{equation*}
+H_i |\alpha \rangle = \alpha_i | \alpha \rangle.
+\end{equation*}
+</div>
+<article class="definition definition-like" id="definition-52"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.7</span><span class="period">.</span><span class="space"> </span><span class="title">Weight vector.</span>
+</h6>
+<p id="p-986">The <dfn class="terminology">weight vectors</dfn> of a representation \(\Gamma\) of a Lie algebra \(\mathfrak{g}\) are the vectors of eigenvalues of the eigenvectors of the Cartan generators. These vectors live in \(\mathbb{R}^m\text{,}\) where \(m\) is the rank of \(\mathfrak{g}\text{.}\) We call \(\mathbb{R}^m\) the <dfn class="terminology">weight space</dfn> of \(\mathfrak{g}\text{.}\)</p></article><article class="remark remark-like" id="remark-31"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.9.8</span><span class="period">.</span>
+</h6>
+<p id="p-987">Note that the weight space is the same for all representations of a Lie algebra \(\mathfrak{g}\text{,}\) but the weight vectors change. In fact, one can think of a representation as being determined by a set of weights in weight space.</p>
+<p id="p-988">This is indeed the natural generalization of the highest weight construction for \(\mathfrak{su}(2)\text{.}\) In this case, there was only one Cartan generator, so the weight space was one-dimensional, i.e. it was just \(\mathbb{R}\text{.}\) The weight vectors of a representation were given by the half-integers \(-j, -j+1, \ldots, j-1, j \in \mathbb{R}\text{,}\) for some non-negative half-integer \(j\text{.}\)</p></article><article class="example example-like" id="example-82"><a data-knowl="" class="id-ref original" data-refid="hk-example-82"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.9</span><span class="period">.</span><span class="space"> </span><span class="title">The weights of the fundamental representation of \(\mathfrak{su}(3)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-82"><article class="example example-like"><p id="p-989">Going back to \(\mathfrak{su}(3)\text{,}\) with generators given by the Gell-Mann matrices (see <a class="xref" data-knowl="./knowl/equation-gell-mann.html" title="Equation 5.9.3">(5.9.3)</a>, we can extract the weights of the representation by calculating the eigenvalues of the Cartan generators for the basis vectors \(e_1= \begin{pmatrix}1 \\ 0 \\ 0 \end{pmatrix}\text{,}\) \(e_2=\begin{pmatrix}0 \\ 1 \\ 0 \end{pmatrix}\text{,}\) \(e_3=\begin{pmatrix}0 \\ 0 \\ 1 \end{pmatrix}\) on which the representation acts. We get</p>
+<div class="displaymath">
+\begin{align*}
+T_3 e_1 =\amp \frac{1}{2} e_1, \qquad T_8 e_1 = \frac{1}{2 \sqrt{3}} e_1,\\
+T_3 e_2 =\amp - \frac{1}{2} e_2, \qquad T_8 e_2 =\frac{1}{2 \sqrt{3}} e_2,\\
+T_3 e_3 =\amp 0, \qquad T_8 e_3 = - \frac{1}{\sqrt{3}}.
+\end{align*}
+</div>
+<p data-braille="continuation">So the weight vectors of the fundamental representation are \((\frac{1}{2},\frac{1}{2 \sqrt{3}}) \text{,}\) \((-\frac{1}{2},\frac{1}{2 \sqrt{3}})\) and \((0, -\frac{1}{\sqrt{3}})\text{,}\) which live in the weight space \(\mathbb{R}^2\text{.}\)</p></article></div>
+<p id="p-990">It turns out that the adjoint representation plays a very special role.</p>
+<article class="definition definition-like" id="definition-53"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.10</span><span class="period">.</span><span class="space"> </span><span class="title">Root.</span>
+</h6>
+<p id="p-991">The <dfn class="terminology">roots</dfn> of a Lie algebra \(\mathfrak{g}\) are the non-zero weights of its adjoint representation.</p></article><p id="p-992">The roots play an important role in the highest weight construction of representations. First, one can show that if \(\alpha\) is a root, then \(- \alpha\) is also a root. So roots come in pairs \(\pm \alpha\text{.}\) It turns out that the generators of the Lie algebra that are not generators of the Cartan subalgebra can also be grouped in pairs \(E_{\pm \alpha}\text{,}\) which play the role of raising and lowering operators. Indeed, one can show that if \(|\mu \rangle\) is an eigenvector of the Cartan generators \(H_i\text{,}\) \(i=1,\ldots,m\) with eigenvalue \(\mu = (\mu_1, \ldots, \mu_m)\text{,}\) then</p>
+<div class="displaymath">
+\begin{equation*}
+H_i E_{\pm \alpha} |mu \rangle = (\mu_i \pm \alpha_i) E_{\pm \alpha} |\mu \rangle.
+\end{equation*}
+</div>
+<p data-braille="continuation">In other words, \(E_{\pm \alpha} |\mu \rangle\) is also an eigenvector of the Cartan generators, but with eigenvalues raised or lowered by the value of the corresponding root \(\alpha\text{.}\) In this way, we can define the notion of highest weight vector, and construct representations using the raising and lowering operators associated to the roots of the Lie algebra.</p>
+<p id="p-993">In fact we can also use the result above to determine the roots. If we can rearrange the remaining generators of the Lie algebra into pairs of raising and lowering operators \(E_{\pm \alpha}\text{,}\) when we can determine the roots by evaluating \([H_i, E_{\pm \alpha} ] = \pm \alpha_i E_{\pm \alpha}.\) The \(\alpha_i\) give the components of the root vector associated to this pair of lowering and raising operators. Note that to calculate these commutators, we can use whatever representation we want. So in this way, if we can identity the pairs of raising and lowering operators, we can obtain the roots without ever writing down the adjoint representation, for instance by calculating commutators using the simpler fundamental representation.</p>
+<article class="example example-like" id="example-roots-su3"><a data-knowl="" class="id-ref original" data-refid="hk-example-roots-su3"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.11</span><span class="period">.</span><span class="space"> </span><span class="title">Roots of \(\mathfrak{su}(3)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-roots-su3"><article class="example example-like"><p id="p-994">One way to find the roots of \(\mathfrak{su}(3)\) is to write down the \(8\times 8\) matrices corresponding to the Cartan generators \(T_3\) and \(T_8\) in the adjoint representation, and extract their eigenvalues. Or, we can use our knowledge of the Gell-Mann matrices <a class="xref" data-knowl="./knowl/equation-gell-mann.html" title="Equation 5.9.3">(5.9.3)</a> and deduce the three pairs of raising and lowering operators. Indeed, \((T_1, T_2)\text{,}\) \((T_4, T_5)\) and \((T_6, T_7)\) form pair of Pauli matrices embedded in \(3 \times 3\) matrices. So the pairs of raising and lowering operators for \(\mathfrak{su}(3)\) should be:</p>
+<div class="displaymath">
+\begin{align*}
+E_{\pm \alpha^{(1)}} =\amp \frac{1}{\sqrt{2}} (T_1 \pm i T_2),\\
+E_{\pm \alpha^{(2)}} =\amp \frac{1}{\sqrt{2}} (T_4 \pm i T_5),\\
+E_{\pm \alpha^{(3)}} =\amp \frac{1}{\sqrt{2}} (T_6 \pm i T_7).
+\end{align*}
+</div>
+<p data-braille="continuation">Then we can calculate the commutators to determine the roots \(\alpha^{(1)}, \alpha^{(2)},\alpha^{(3)}\text{.}\)</p>
+<p id="p-995">First, for \(\alpha^{(1)}\text{,}\) the commutator with \(T_3\) is just the same as for \(\mathfrak{su}(2)\text{,}\) so we get:</p>
+<div class="displaymath">
+\begin{equation*}
+[T_3, E_{\pm \alpha^{(1)}}] = \pm E_{\pm \alpha^{(1)}},
+\end{equation*}
+</div>
+<p data-braille="continuation">which means that \(\alpha^{(1)}_1 = 1\text{.}\) Furthermore, \(T_8\) commutes with \(T_1\) and \(T_2\text{,}\) and hence</p>
+<div class="displaymath">
+\begin{equation*}
+[T_8, E_{\pm \alpha^{(1)}}] = 0,
+\end{equation*}
+</div>
+<p data-braille="continuation">that is \(\alpha^{(1)}_2 = 0.\) Thus the first two roots are \(\pm (1,0)\text{.}\)</p>
+<p id="p-996">For \(\alpha^{(2)}\) and \(\alpha^{(3)}\) we can calculate the commutator explicitly using the fundamental representation (Gell-Mann matrices). We get:</p>
+<div class="displaymath">
+\begin{align*}
+[T_3, E_{\pm \alpha^{(2)}}] =\amp \pm \frac{1}{2} E_{\pm \alpha^{(2)}}, \qquad  [T_8, E_{\pm \alpha^{(2)}}] = \pm \frac{\sqrt{3}}{2} E_{\pm \alpha^{(2)}},\\
+[T_3, E_{\pm \alpha^{(3)}}] =\amp \pm \frac{1}{2} E_{\pm \alpha^{(3)}}, \qquad  [T_8, E_{\pm \alpha^{(3)}}] = \mp \frac{\sqrt{3}}{2} E_{\pm \alpha^{(3)}}.
+\end{align*}
+</div>
+<p data-braille="continuation">Thus the remaining four roots are \(\pm (\frac{1}{2}, \frac{\sqrt{3}}{2})\) and \(\pm (\frac{1}{2}, - \frac{\sqrt{3}}{2})\text{.}\) The resulting root system is shown in <a class="xref" data-knowl="./knowl/figure-roots-su3.html" title="Figure 5.9.12">Figure 5.9.12</a>.</p>
+<figure class="figure figure-like" id="figure-roots-su3"><div class="image-box" style="width: 40%; margin-left: 30%; margin-right: 30%;"><img src="figures/rootsu3.png" style="width: 100%; height: auto;" alt=""></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">5.9.12<span class="period">.</span></span><span class="space"> </span>The root system for \(\mathfrak{su}(3)\) (taken from <a class="external" href="https://en.wikipedia.org/wiki/Root_system" target="_blank">wikipedia</a>).</figcaption></figure></article></div>
+<p id="p-997">But our goal here is not to construct representations, but to classify simple Lie algebras. It turns out that the roots are key for this as well. Indeed, the roots tell us not only something about the adjoint representation, but in fact they can be used to reconstruct the whole algebra itself. This is perhaps expected, since the adjoint representation is defined in terms of the structure constants, and hence should package the information content of the Lie algebra itself.</p>
+<p id="p-998">To see how this goes we need a few more definitions.</p>
+<article class="definition definition-like" id="definition-54"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.13</span><span class="period">.</span><span class="space"> </span><span class="title">Positive and simple root.</span>
+</h6>
+<p id="p-999">A <dfn class="terminology">positive weight</dfn> is a weight of a representation such that the first non-zero component is positive. A <dfn class="terminology">positive root</dfn> is a positive weight for the adjoint representation. A <dfn class="terminology">simple root</dfn> is a positive root that cannot be written as a linear combination of other positive roots with all coefficients being positive.</p></article><p id="p-1000">One can show that knowing the simple roots is in fact sufficient to determine all roots of a Lie algebra, because of the symmetries of a root system. The simple roots in fact form a basis for \(\mathbb{R}^m\text{,}\) so, in particular, there are \(m\) simple roots, where \(m\) is the rank of the Lie algebra.</p>
+<article class="example example-like" id="example-84"><a data-knowl="" class="id-ref original" data-refid="hk-example-84"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.14</span><span class="period">.</span><span class="space"> </span><span class="title">Simple roots for \(\mathfrak{su}(3)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-84"><article class="example example-like"><p id="p-1001">In <a class="xref" data-knowl="./knowl/example-roots-su3.html" title="Example 5.9.11: Roots of \(\mathfrak{su}(3)\)">Example 5.9.11</a> we determined that the roots of \(\mathfrak{su}(3)\) are \(\pm (1,0)\text{,}\) \(\pm (\frac{1}{2}, \frac{\sqrt{3}}{2})\) and \(\pm (\frac{1}{2}, - \frac{\sqrt{3}}{2})\text{.}\) The positive roots are then \((1,0)\text{,}\) \((\frac{1}{2}, \frac{\sqrt{3}}{2})\) and \((\frac{1}{2}, - \frac{\sqrt{3}}{2})\text{.}\) Since</p>
+<div class="displaymath">
+\begin{equation*}
+(1,0) = (\frac{1}{2}, \frac{\sqrt{3}}{2}) + (\frac{1}{2}, - \frac{\sqrt{3}}{2}),
+\end{equation*}
+</div>
+<p data-braille="continuation">we see that \((1,0)\) is not a simple root. The other two positive roots, \((\frac{1}{2}, \pm \frac{\sqrt{3}}{2})\text{,}\) are the simple roots of \(\mathfrak{su}(3)\text{.}\)</p></article></div></section><section class="subsection" id="subsection-95"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.9.3</span> <span class="title">Root systems</span>
+</h3>
+<p id="p-1002">The discussion of the preceding section shows that to a Lie algebra \(\mathfrak{g}\text{,}\) we can associate a bunch of roots living in weight space \(\mathbb{R}^m\) by looking at the eigenvalues of the adjoint representation. These roots form what is called a <dfn class="terminology">root system</dfn>. It turns out that root systems are very constrained. Random bunch of vectors in \(\mathbb{R}^m\) certainly do not form root systems for some Lie algebra. It turns out that root systems can be defined abstractly, independently of Lie algebras, which we now do. In fact, we note here that root systems appear in many different contexts in mathematics, not just in the context of Lie theory.</p>
+<article class="definition definition-like" id="definition-55"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.15</span><span class="period">.</span><span class="space"> </span><span class="title">Root system.</span>
+</h6>
+<p id="p-1003">A <dfn class="terminology">root system</dfn> \(\Phi\) in \(\mathbb{R}^m\) is a finite number of vectors (roots) in \(\mathbb{R}^m\) such that:</p>
+<ul class="disc">
+<li id="li-144">The roots span \(\mathbb{R}^m\text{.}\)</li>
+<li id="li-145">For any root \(\alpha \in \Phi\text{,}\) the only scalar multiple of \(\alpha\) that is also in \(\Phi\) is \(- \alpha\text{.}\)</li>
+<li id="li-146">For every \(\alpha \in \Phi\text{,}\) \(\Phi\) is closed under reflections through the hyperplane perpendicular to \(\alpha\text{.}\) This can be rephrased as the condition that for any two \(\alpha,\beta \in \Phi,\) we must have that<div class="displaymath">
+\begin{equation*}
+\sigma_\alpha(\beta) = \beta - 2 \frac{\alpha \cdot \beta}{\alpha \cdot \alpha} \in \Phi.
+\end{equation*}
+</div>
+</li>
+<li id="li-147">For any two \(\alpha,\beta \in \Phi,\)<div class="displaymath">
+\begin{equation*}
+2 \frac{\alpha \cdot \beta}{\alpha \cdot \alpha} \in \mathbb{Z}.
+\end{equation*}
+</div>
+</li>
+</ul></article><p id="p-1004">Note that one can construct root systems by “putting together” smaller root systems. Two roots systems can be combined into a bigger one by considering the spaces \(\mathbb{R}^{m_1}\) and \(\mathbb{R}^{m_2}\) as mutually orthogonal subspaces of a bigger space \(\mathbb{R}^{m_1 + m_2}\text{.}\) Then the two roots systems form a bigger root system in \(\mathbb{R}^{m_1+m_2}\text{.}\) We say that root systems that cannot be obtained in this way are <dfn class="terminology">irreducible</dfn>. In other words, a root system \(\Phi\) is irreducible if it cannot be partitioned into two roots systems \(\Phi = \Phi_1 \cup \Phi_2\) such that \(\alpha \cdot \beta = 0\) for all \(\alpha \in \Phi_1\) and \(\beta \in \Phi_2\text{.}\)</p>
+<p id="p-1005">The crucial result in our context is that <em class="emphasis">there is a one-to-one correspondence between simple Lie algebras and irreducible roots systems (up to isomorphisms)</em>. This is absolutely key. We have already seen how, given a Lie algebra \(\mathfrak{g}\text{,}\) we can calculate its roots, which are the weights of its adjoint representation. Then one can show that for any simple Lie algebra, these roots form an irreducible root system, according to the definition above. So we know that we can assign a unique irreducible root system to a simple Lie algebra.</p>
+<p id="p-1006">What needs to be shown is the reverse direction. First, we must show that starting with an irreducible root system, we can assign at most one associated simple Lie algebra. In other words, two non-isomorphic simple Lie algebras cannot share the same irreducible root system. This is not so trivial, but intuitively, it is expected, since two non-isomorphic simple Lie algebras cannot have the same structure constants, and hence cannot have the same roots. Second, we must show that to any irreducible root system one can assign at least one simple Lie algebra. In other words, that any irreducible root system arises as the root system of a simple Lie algebra. As we will see, this is clear for the four infinite families of irreducible root systems, since those arise as root systems of basic matrix Lie groups. But it is not so obvious to prove for the five exceptional root systems.</p></section><section class="subsection" id="subsection-96"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.9.4</span> <span class="title">Classification of simple Lie algebras</span>
+</h3>
+<p id="p-1007">The fact that simple Lie algebras are in one-to-one correspondence with irreducible root systems (up to isomorphisms) imply that to classify simple Lie algebras, we only need to classify irreducible root systems, which is a nice combinatorial problem. Root systems are in fact nicely encapsulated into so-called <dfn class="terminology">Dynkin diagrams</dfn>.</p>
+<p id="p-1008">We construct the Dynkin diagram associated to a root system \(\Phi\) as follows. We assign a node to each of the simple roots. Then we draw edges between nodes according to the angle between the roots. The definition of a root system implies that the only possible angles between root vectors are \(\pi/2\text{,}\) \(2 \pi/3\text{,}\) \(3 \pi/4\) and \(5 \pi /6\text{.}\) We draw and edge between nodes as follows:</p>
+<ul class="disc">
+<li id="li-148">No edge if the root vectors are perpendicular (\(\pi/2\));</li>
+<li id="li-149">A single edge if the angle between the root vectors is \(2 \pi /3\text{;}\)</li>
+<li id="li-150">A double edge if the angle between the root vectors is \(3 \pi /4\text{;}\)</li>
+<li id="li-151">A triple edge if the angle between the root vectors is \(5 \pi /6\text{.}\)</li>
+</ul>
+<p data-braille="continuation">Moreover, in the last two cases, one can show that the two root vectors cannot have equal length. Thus we draw an arrow pointing towards the shorter vector.</p>
+<article class="example example-like" id="example-85"><a data-knowl="" class="id-ref original" data-refid="hk-example-85"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.16</span><span class="period">.</span><span class="space"> </span><span class="title">Dynkin diagram for \(\mathfrak{su}(3)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-85"><article class="example example-like"><p id="p-1009">Going back to \(\mathfrak{su}(3)\text{,}\) we found that the two simple roots are given by \((\frac{1}{2}, \pm \frac{\sqrt{3}}{2})\text{.}\) So the Dynkin diagram will have two nodes. The angle between the two simple roots is \(2 \pi /3\text{,}\) and hence the two nodes are connected by a single edge. The Dynkin diagram of \(\mathfrak{su}(3)\) is shown in <a class="xref" data-knowl="./knowl/figure-dynkin-su3.html" title="Figure 5.9.17">Figure 5.9.17</a>.</p>
+<figure class="figure figure-like" id="figure-dynkin-su3"><div class="image-box" style="width: 15%; margin-left: 42.5%; margin-right: 42.5%;"><img src="figures/dynkinsu3.png" style="width: 100%; height: auto;" alt=""></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">5.9.17<span class="period">.</span></span><span class="space"> </span>The Dynkin diagram for \(\mathfrak{su}(3)\text{.}\)</figcaption></figure></article></div>
+<p id="p-1010">Using Dynkin diagrams, one can classify all possible irreducible root systems, and hence all simple Lie algebra (up to isomorphisms). The classification is shown in <a class="xref" data-knowl="./knowl/figure-dynkin.html" title="Figure 5.9.18">Figure 5.9.18</a>. It turns out that there are four infinite families, usually denoted by \(A_n, B_n, C_n\) and \(D_n\text{,}\) and five exceptional cases, denoted by \(G_2\text{,}\) \(F_4\text{,}\) \(E_6\text{,}\) \(E_7\) and \(E_8\text{.}\)</p>
+<figure class="figure figure-like" id="figure-dynkin"><div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="figures/dynkin.png" style="width: 100%; height: auto;" alt=""></div>
+<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">5.9.18<span class="period">.</span></span><span class="space"> </span>Classification of irreducible root systems in terms of Dynkin diagrams (taken from <a class="external" href="https://en.wikipedia.org/wiki/Semisimple_Lie_algebra" target="_blank">wikipedia</a>).</figcaption></figure><p id="p-1011">The infinite families correspond to the root systems of well-known simple Lie algebras. We have that \(A_n \cong \mathfrak{su}(n+1)\text{,}\) \(B_n \cong \mathfrak{so}(2n+1)\text{,}\) \(C_n \cong \mathfrak{sp}(2n)\text{,}\) and \(D_n \cong \mathfrak{so}(2n)\text{.}\) The only family that we have not studied in this class is \(C_n \cong \mathfrak{sp}(2n)\text{,}\) which corresponds to the Lie algebra associated to \(2n \times 2n\) symplectic matrices.</p>
+<p id="p-1012">The five exceptional root systems also correspond to simple Lie algebras, but those are not realized in terms of matrices with simple properties (such as orthogonal, unitary, symplectic, etc.) But these exceptional Lie algebras are common in physics: for instance, in one flavour of string theory (so-called “heterotic string theory”), the starting gauge group of the theory is \(E_8 \times E_8\text{,}\) where \(E_8\) is the Lie group whose Lie algebra has root system given by the \(E_8\) exceptional case.</p>
+<article class="remark remark-like" id="remark-32"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.9.19</span><span class="period">.</span>
+</h6>
+<p id="p-1013">Looking at <a class="xref" data-knowl="./knowl/figure-dynkin.html" title="Figure 5.9.18">Figure 5.9.18</a>, we see that the infinite families \(A_n\) and \(D_n\text{,}\) as well as the exceptional cases \(E_6, E_7, E_8\) are special because they only have single edges. We call such diagrams <dfn class="terminology">simply laced</dfn>. Those Dynkin diagrams arise often in many different contexts in mathematics.   Whenever these diagrams arise, we refer to their classification in mathematics as an <dfn class="terminology">ADE classification</dfn>.</p></article></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

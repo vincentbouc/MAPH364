@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:56-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body><article class="hiddenproof"><p>We can compute \(N_m\) as follows:</p>
+<div class="displaymath">
+\begin{align*}
+N_m |m+1 \rangle =\amp \Gamma_+ |m \rangle\\
+=\amp \Gamma_+ \Gamma_- |m+1 \rangle\\
+=\amp (\Gamma_- \Gamma_+ + \Gamma_3) |m+1 \rangle\\
+=\amp (N_{m+1} + (m+1) )|m+1 \rangle.
+\end{align*}
+</div>
+<p data-braille="continuation">Therefore, we get a recursion</p>
+<div class="displaymath">
+\begin{equation*}
+N_m = N_{m+1} + (m+1).
+\end{equation*}
+</div>
+<p data-braille="continuation">We can solve this recursion as follows. First, since \(|j \rangle\) is the highest weight state, we know that \(N_{j} = 0.\) Thus</p>
+<div class="displaymath">
+\begin{equation*}
+N_{j-1} = j.
+\end{equation*}
+</div>
+<p data-braille="continuation">Then</p>
+<div class="displaymath">
+\begin{equation*}
+N_{j-2} = N_{j-1} + (j-1) = j + (j-1).
+\end{equation*}
+</div>
+<p data-braille="continuation">By induction, we get</p>
+<div class="displaymath">
+\begin{equation*}
+N_{j-s} = \sum_{k=0}^{s-1} (j-k) = s j - \frac{1}{2} s(s-1) = \frac{s}{2} (2 j - s + 1),
+\end{equation*}
+</div>
+<p data-braille="continuation">for \(s = 0,\ldots,2 j.\) We redefine the index as \(m = j - s\) to get:</p>
+<div class="displaymath">
+\begin{equation*}
+N_m = \frac{j-m}{2} (j + m + 1) = \frac{1}{2}j(j+1) - \frac{1}{2}m (m+1).
+\end{equation*}
+</div></article></body>
+</html>

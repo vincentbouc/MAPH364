@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Conjugacy classes</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-cosets.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-group.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-symmetric-group.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-cosets.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-group.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-symmetric-group.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy" class="active">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-conjugacy"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">1.7</span> <span class="title">Conjugacy classes</span>
+</h2>
+<a href="section-conjugacy.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-7"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-7"><p id="p-118">You should be able to:</p></div>
+<ul class="disc"><li id="li-32">Determine the conjugacy classes of a finite group.</li></ul></article><section class="subsection" id="subsection-11"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.7.1</span> <span class="title">Definition</span>
+</h3>
+<p id="p-119">We have already discussed briefly the idea of equivalence classes. Given a group \(G\text{,}\) the idea is to define an equivalence relation, which we generally denote by \(\equiv\text{,}\) between elements of the group, which is reflexive (\(a \equiv a\)), symmetric (if \(a \equiv b\) then \(b \equiv a\)) and transitive (if \(a \equiv b\) and \(b \equiv c\) then \(a \equiv c\)). Once we have an equivalence relation, we can define equivalence classes, which are subsets of elements of the group that are equivalent according to \(\equiv\text{.}\)</p>
+<p id="p-120">There is a particularly interesting equivalence relation, known as conjugation, that partitions any finite group into equivalence classes, known as conjugacy classes.</p>
+<article class="definition definition-like" id="definition-13"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.7.1</span><span class="period">.</span><span class="space"> </span><span class="title">Conjugacy classes.</span>
+</h6>
+<p id="p-121">We say that two elements \(a,b \in G\) are <dfn class="terminology">conjugate</dfn> if there exists an element \(g \in G\) such that \(a = g b g^{-1}\text{.}\) This is an example of an equivalence relation. Then we can form equivalence classes, that is, classes of elements of \(G\) that are conjugate to each other. The set of all elements conjugate to one another is called a <dfn class="terminology">conjugacy class</dfn>.</p></article><p id="p-122">Conjugacy classes are composed of elements that somehow behave in a similar way. What “similar” means here depends on the context. As we will see, for the symmetric group \(S_n\text{,}\) conjugacy classes will be comprised of permutations that have the same cycle structure. In the group of three-dimensional rotations \(SO(3)\text{,}\) we can characterize rotations by specifying an axis of rotation and an angle of rotation. Then one can show that all rotations that have the same angle belong to the same conjugacy class.</p>
+<p id="p-123">As we will see, conjugacy classes are very useful in the study of groups, especially in representation theory.</p></section><section class="subsection" id="subsection-12"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">1.7.2</span> <span class="title">Properties of conjugacy classes</span>
+</h3>
+<p id="p-124">It is clear that conjugacy classes are disjoint, since an element cannot be in two different conjugacy classes. So we can partition a group \(G\) into its conjugacy classes.</p>
+<p id="p-125">It is also interesting to note that all elements in a given conjugacy class have the same order.</p>
+<article class="definition definition-like" id="definition-14"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">1.7.2</span><span class="period">.</span><span class="space"> </span><span class="title">Order of an element of a group.</span>
+</h6>
+<p id="p-126">We define the <dfn class="terminology">order of an element \(a \in G\)</dfn>  to be the smallest integer \(n\) such that \(a^n = e\text{.}\)</p></article><p id="p-127">With this definition we can prove the following lemma:</p>
+<article class="lemma theorem-like" id="lemma-2"><h6 class="heading">
+<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">1.7.3</span><span class="period">.</span>
+</h6>
+<p id="p-128">All elements of a given conjugacy class have the same order.</p></article><article class="hiddenproof" id="proof-6"><a data-knowl="" class="id-ref original" data-refid="hk-proof-6"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-6"><article class="hiddenproof"><p id="p-129">Suppose that \(a \in G\) has order \(n\text{.}\) If \(b\) is conjugate to \(a\text{,}\) that is \(b = g a g^{-1}\) for some \(g \in G\text{,}\) then</p>
+<div class="displaymath">
+\begin{equation*}
+b^n = (g a g^{-1} )^n = (g a g^{-1}) (g a g^{-1}) \cdots (g a g^{-1}) = g a^n g^{-1}  = g e g^{-1} = e. 
+\end{equation*}
+</div>
+<p data-braille="continuation">It follows that \(b^n = e\text{,}\) and hence the order of \(b\) is \(\leq n\text{.}\)</p>
+<p id="p-130">To finish the proof, we need to argue that there cannot be an integer \(m \lt n\) such that \(b^m= e\text{,}\) so that the order of \(b\) is precisely \(n\text{.}\) Suppose that there is such a \(m \lt n\text{.}\) Then</p>
+<div class="displaymath">
+\begin{equation*}
+b^m = g a^m g^{-1} = e.
+\end{equation*}
+</div>
+<p data-braille="continuation">Multiplying by \(g^{-1}\) on the left and \(g\) on the right, we get that \(a^m = e\text{.}\) But \(n\) must be the smallest integer such that \(a^n = e\text{,}\) therefore this is a contradiction. It follows that the order of \(b\) is equal to \(n\text{.}\)</p></article></div>
+<p id="p-131">We can also prove the following interesting result:</p>
+<article class="lemma theorem-like" id="lemma-3"><h6 class="heading">
+<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">1.7.4</span><span class="period">.</span>
+</h6>
+<p id="p-132">Each element in the centre of a group \(G\) constitutes a conjugacy class by itself. And hence the identity is always a conjugacy class by itself, and for an Abelian group \(G\text{,}\) each element forms its own distinct class.</p></article><article class="hiddenproof" id="proof-7"><a data-knowl="" class="id-ref original" data-refid="hk-proof-7"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-7"><article class="hiddenproof"><p id="p-133">Let \(h \in Z(G)\) be an element of the centre of \(G\text{.}\) Then for all \(g \in G\text{,}\) we have \(h g = g h\text{,}\) and hence for all \(g \in G\text{,}\) \(g h g^{-1} = h\text{,}\) therefore the only element conjugate to \(h\) is \(h\) itself.</p>
+<p id="p-134">The two corollaries follow directly, since the identity is always an element of the centre of a group, and if \(G\) is abelian, then \(Z(G) = G\text{.}\)</p></article></div></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

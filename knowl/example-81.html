@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:57-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<article class="example example-like"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.6</span><span class="period">.</span><span class="space"> </span><span class="title">Cartan subalgebra of \(\mathfrak{su}(3)\).</span>
+</h6>
+<p>Let us first extract the Lie algebra \(\mathfrak{su}(3)\text{.}\) In general, it is straightforward to show that the Lie algebra \(\mathfrak{su}(N)\) is the algebra of \(N \times N\) traceless Hermitian matrices, with bracket given by the standard matrix commutator (more precisely, this defines the fundamental representation of \(\mathfrak{su}(N)\)).</p>
+<p>In the case of \(\mathfrak{su}(3)\text{,}\) the dimension of the space of traceless \(3 \times 3\) Hermitian matrices is \(3^2-1 = 8\text{.}\) We can write down an explicit basis for \(3 \times 3\) traceless Hermitian matrices. This is given by the so-called <dfn class="terminology">Gell-Mann matrices</dfn>:</p>
+<div class="displaymath">
+\begin{align}
+\lambda_1 =\amp \begin{pmatrix} 0 \amp 1 \amp 0 \\ 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}, \amp \lambda_2 =\amp \begin{pmatrix} 0 \amp -i \amp 0 \\ i \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix},\amp \lambda_3 =\amp \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp -1 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix},\tag{5.9.1}\\
+\lambda_4 =\amp \begin{pmatrix} 0 \amp 0 \amp 1 \\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix},\amp \lambda_5 =\amp \begin{pmatrix} 0 \amp 0 \amp -i \\ 0 \amp 0 \amp 0 \\ i \amp 0 \amp 0 \end{pmatrix}, \amp \amp\tag{5.9.2}\\
+\lambda_6 =\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 1 \\ 0 \amp 1 \amp 0 \end{pmatrix},\amp \lambda_7=\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp -i \\ 0 \amp i \amp 0 \end{pmatrix}, \amp \lambda_8 =\amp \frac{1}{\sqrt{3}} \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp -2 \end{pmatrix}.\tag{5.9.3}
+\end{align}
+</div>
+<p data-braille="continuation">It is conventional to define the generators of \(\mathfrak{su}(3)\) in terms of the Gell-Mann matrices as \(L_i = \frac{1}{2} \lambda_i\text{.}\) The commutation relations then give</p>
+<div class="displaymath">
+\begin{equation*}
+[L_i, L_j] = i \sum_{k=1}^8 c_{ijk} L_k,
+\end{equation*}
+</div>
+<p data-braille="continuation">with the non-vanishing structure constants given by (with other non-vanishing ones related by symmetry):</p>
+<div class="displaymath">
+\begin{align*}
+c_{123} =\amp 1,\\
+c_{147} =\amp - c_{156} = c_{246} = c_{257} = c_{345} = - c_{367} = \frac{1}{2},\\
+c_{458} =\amp c_{678} = \frac{\sqrt{3}}{2}.
+\end{align*}
+</div>
+<p>Looking at the Gell-Mann matrices, we see that there are two diagonal generators with real eigenvalues: \(L_3\) and \(L_8\text{.}\) We conclude that these generate the Cartan subalgebra of \(\mathfrak{su}(3)\text{.}\) Thus, while the dimension of \(\mathfrak{su}(3)\) is \(8\text{,}\) its rank is \(2\text{.}\) In general, the dimension of \(\mathfrak{su}(N)\) is \(N^2-1\) while its rank is \(N-1\text{.}\)</p></article><span class="incontext"><a href="section-lie-classification.html#example-81">in-context</a></span>
+</body>
+</html>

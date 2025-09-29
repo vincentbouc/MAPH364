@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:55-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<h6 class="heading"><span class="type">Paragraph</span></h6>
+<p>The key insight of Lie is that we can now recover finite rotations from the knowledge of the generator \(X\) alone. Let \(R(\theta)\) be a rotation by a finite angle \(\theta\text{.}\) Pick a large integer \(N\text{.}\) We can recover \(R(\theta)\) by doing \(R(\theta/N)\) \(N\) times. In the limit as \(N \to \infty\text{,}\) \(R(\theta/N)\) becomes an infinitesimal rotation. Thus we get:</p>
+<div class="displaymath">
+\begin{equation*}
+R(\theta) = \lim_{N \to \infty} R(\theta/N)^N = \lim_{N \to \infty} \left( I + \frac{\theta}{N} X \right)^N.
+\end{equation*}
+</div>
+<p data-braille="continuation">If we naively use the relation \(e^x = \lim_{N \to \infty} (1+ \frac{x}{N})^N\) for matrices, we would conclude that</p>
+<div class="displaymath">
+\begin{equation*}
+R(\theta) = e^{\theta X}.
+\end{equation*}
+</div>
+<p data-braille="continuation">In other words, we can recover finite rotations by exponentiating the infinitesimal generator! That is cool. This is due to the group structure, which says that we can recover rotations by successively repeating rotations of smaller angles.</p>
+<span class="incontext"><a href="section-rotations.html#p-652">in-context</a></span>
+</body>
+</html>

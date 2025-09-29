@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:53-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Quantum Mechanics</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-crystallography.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-applications.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-coupled-harmonic.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-crystallography.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-applications.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-coupled-harmonic.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics" class="active">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-quantum-mechanics"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">3.2</span> <span class="title">Quantum Mechanics</span>
+</h2>
+<a href="section-quantum-mechanics.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-25"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-36"><p id="p-526">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-84">Explain why the states of a quantum mechanical system can be labeled using irreducible representations of the symmetry group, and how the degeneracy of states is computed by looking at the dimensions of the irreducible representations.</li>
+<li id="li-85">Use representation theory to determine the form of the states in the case of a cyclic periodic potential (Bloch's theorem).</li>
+</ul></article><section class="introduction" id="introduction-37"><p id="p-527">In this section we give a very brief introduction to the power of group and representation theory in quantum mechanics.</p></section><section class="subsection" id="subsection-46"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.2.1</span> <span class="title">Schrodinger equation</span>
+</h3>
+<p id="p-528">The starting point of quantum mechanics is Schrodinger equation. The state of a physical system in quantum mechanics is determined by a wave-function \(\Psi\text{,}\) which is a solution of a differential equation known as the <dfn class="terminology">Schrodinger equation</dfn> of the system:</p>
+<div class="displaymath">
+\begin{equation}
+i \hbar \frac{\partial}{\partial t} \Psi = H \Psi,\label{equation-schrodinger}\tag{3.2.1}
+\end{equation}
+</div>
+<p data-braille="continuation">where \(H\) is the <dfn class="terminology">Hamiltonian</dfn>, which is a linear differential operator. It can be seen as a quantization of the Hamiltonian of classical mechanics, as we will see later on.</p>
+<article class="remark remark-like" id="remark-13"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">3.2.1</span><span class="period">.</span>
+</h6>
+<p id="p-529">There is something important here that is not often mentioned: quantum mechanics is in many ways easier than classical mechanics. That is because in quantum mechanics, we are solving a linear differential equation to determine the wave-function \(\Psi\text{.}\) So the superposition principle applies; given two solutions \(\Psi_1\) and \(\Psi_2\) of the Schrodinger equation, any linear combination of those is also a solution. So we can really think of the vector space of solutions (the Hilbert space of states), and think of the Hamiltonian as an operator on that space (if it is finite-dimensional, we can choose a basis and represent it as a matrix).</p>
+<p id="p-530">On the contrary, in classical mechanics, to solve a problem one needs to solve the equations of motion for, say, the position function \(x(t)\text{.}\) Newton's law can be rewritten as</p>
+<div class="displaymath">
+\begin{equation*}
+m \frac{d^2}{dt^2} \vec{x}(t) = - \nabla V(\vec{x}).
+\end{equation*}
+</div>
+<p data-braille="continuation">These equations of motion for \(\vec{x}(t)\)are generally non-linear, except for the case of harmonic motion, i.e. masses connected by springs, in which case \(\nabla V(\vec{x})\) is linear in \(\vec{x}\text{.}\) So in general, the superposition principle does not apply in classical mechanics, and linear combinations of solutions are not solutions of the equations of motion.</p>
+<p id="p-531">This is why group and representation theory are much more useful and powerful in quantum mechanics than in classical mechanics.</p></article><p id="p-532">To solve Schrodinger equation we do a separation of variables. We write \(\Psi = \psi e^{-i E t/\hbar}\text{,}\) where \(\psi\) does not depend on time. Substituting back in <a class="xref" data-knowl="./knowl/equation-schrodinger.html" title="Equation 3.2.1">(3.2.1)</a>, we get:</p>
+<div class="displaymath">
+\begin{equation*}
+H \psi = E \psi,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is an eigenvalue problem for the Hamiltonian of the system. \(E\) here is the energy of the system. This is the key equation that we need to solve.</p></section><section class="subsection" id="subsection-47"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.2.2</span> <span class="title">The symmetry group of the Hamiltonian</span>
+</h3>
+<p id="p-533">The power of group and representation theory is that we will be allowed to characterize the form of the space of solutions for a given quantum mechanical problem without ever solving the eigenvalue problem. All that we will use are the symmetry properties of the system.</p>
+<p id="p-534">Suppose that \(R\) is another operator acting on the space of states. We know how an operator transforms: it transforms by a similar transformation. Thus, the Hamiltonian transforms as</p>
+<div class="displaymath">
+\begin{equation*}
+H' = R^{-1} H R.
+\end{equation*}
+</div>
+<p data-braille="continuation">We say that the Hamiltonian is <dfn class="terminology">invariant</dfn> under \(R\) if \(H' = H\text{,}\) that is,</p>
+<div class="displaymath">
+\begin{equation*}
+H = R^{-1} H R,
+\end{equation*}
+</div>
+<p data-braille="continuation">or, equivalently,</p>
+<div class="displaymath">
+\begin{equation*}
+R H = H R.
+\end{equation*}
+</div>
+<p data-braille="continuation">We can look at all such operators \(R\) that commute with \(H\text{:}\) those form a group \(G\text{,}\) which we call the <dfn class="terminology">symmetry group of the Hamiltonian</dfn>.</p>
+<p id="p-535">More precisely, we could start with the symmetry group \(G\text{,}\) realized in terms of properties of the Hamiltonian (for instance some explicit symmetry of the system, such as periodicity). Then the operators \(R\) would form a representation of the group \(G\text{,}\) acting on the space of states of the system.</p></section><section class="subsection" id="subsection-48"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.2.3</span> <span class="title">Irreducible representations and degeneracy of states</span>
+</h3>
+<p id="p-536">Now, the key is to realize that two eigenfunctions that are mapped into each other by a symmetry transformation \(R\) must have the same energy eigenvalue \(E\text{.}\) Indeed, if \(H \psi = E \psi\text{,}\) then</p>
+<div class="displaymath">
+\begin{equation*}
+H (R \psi) = R (H \psi) = R (E \psi) = E (R \psi).
+\end{equation*}
+</div>
+<p data-braille="continuation">So what this means is that we can group the eigenfunctions of the systems into subspaces that are invariant under the action of the symmetry group; all eigenfunctions in each of these subspaces share the same eigenvalue.</p>
+<p id="p-537">This statement follows neatly from representation theory. If \(R\) is an irreducible presentation, then, since \(H R = R H\text{,}\) by Schur's lemma we must have \(H = E I\) for some number \(E\text{.}\) What this means is that all states have the same energy eivenvalue. However, in general \(R\) is not irreducible. But one can choose a basis for the space of states wuch that \(R\) decomposes as direct sum of irreducible representations \(R = \bigoplus_\alpha R^{(\alpha)}\text{,}\) and by Schur's lemma, it follows that with respect to this choice of basis the Hamiltonian also decomposes as a direct sum of diagonal matrices \(H = \bigoplus_\alpha E^{(\alpha)} I\text{,}\) where \(I\) is the identity matrix of the size of the corresponding irreducible representation \(R^{(\alpha)}\text{.}\)</p>
+<p id="p-538">To summarize, what this means is that <em class="emphasis">we can choose a basis for the space of states, composed of eigenfunctions of the Hamiltonian, in which the state space decomposes as a direct sum of subspaces that transform according to irreducible representations of the symmetry group. All states in each such subspace are eigenfunctions of the Hamiltonian with the same energy eigenvalue.</em></p>
+<p id="p-539">This leads to the very important physical concept of degeneracy.</p>
+<article class="definition definition-like" id="definition-40"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">3.2.2</span><span class="period">.</span><span class="space"> </span><span class="title">Degeneracy of states.</span>
+</h6>
+<p id="p-540">We say that two eigenfunctions of the Hamiltonian are <dfn class="terminology">degenerate</dfn> if they share the same energy eigenvalue.</p></article><p id="p-541">At first, in the history of physics, when eigenstates that shared the same energy eigenvalues were discovered, it was very puzzling to physicists. What should states have the same energy eigenvalue? When you diagonalize a generic matrix, you expect distinct eigenvalues.</p>
+<p id="p-542">But from the viewpoint of the representation theory, degeneracy is expected, and in fact can be constrained using representation theory. Indeed, we know that the “degree of degeneracy” of an eigenfunction (that is, the number of degenerate states) is at least as large as the dimension of the irreducible representation that it belongs to. It can be larger if two eigenspaces corresponding to different irreducible representations have the same energy eigenvalue; we call such degeneracy “accidental”, since it is not determined by symmetry. However, most degeneracies are determined by symmetry.</p>
+<p id="p-543">This provides a beautiful interplay between mathematics and physics. On the one hand, if we know the group of symmetry of a system, we can determine the possible degeneracies, simply by enumerating its irreducible representations and their dimensions. On the other hand, if we observe experimentally that say 8 states are degenerate (as was observed in the 50s when eight baryons were observed with approximately the same mass), then we can use this information to restrict the possible groups of symmetries: assuming that the degeneracy is not accidental, the group of symmetries must be such that it has an 8-dimensional irreducible representation.</p>
+<p id="p-544">The upshot of this discussion could be summarized as follows:</p>
+<ul class="disc">
+<li id="li-86">To each energy eigenvalue we can associate a corresponding irreducible representation of the symmetry group of the Hamiltonian. The degeneracy of the eigenvalue is the dimension of the irreducible representation (it could be larger if there is accidental degeneracy).</li>
+<li id="li-87">In the basis for the space of states given by eigenfunctions of the Hamiltonian, the state space decomposes as a direct sum of subspaces that transform according to irreducible representations of the symmetry group. All eigenfunctions in a given subspace share the same energy eigenvalue. Thus, we can label the eigenfunctions of the system using the irreducible representations of the symmetry group, which we call in physics the <dfn class="terminology">quantum numbers</dfn>.</li>
+</ul></section><section class="subsection" id="subsection-49"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">3.2.4</span> <span class="title">Examples</span>
+</h3>
+<p id="p-545">We will look at two simple examples of the construction. But most relevant examples to quantum mechanics involve continuous groups and their representations, thus for this we will need to wait until later.</p>
+<article class="example example-like" id="example-60"><a data-knowl="" class="id-ref original" data-refid="hk-example-60"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">3.2.3</span><span class="period">.</span><span class="space"> </span><span class="title">Parity.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-60"><article class="example example-like"><p id="p-546">Let us start with a very simple one-dimensional example. The Hamiltonian of a one-dimensional system takes the form \(H = - \frac{1}{2} \frac{d^2}{dx^2} + V(x)\) for some potential function \(V(x)\text{.}\) Now suppose that \(V(-x)=V(x)\text{.}\) Then the mapping \(x \mapsto -x\) leaves the Hamiltonian \(H\) invariant. This symmetry group is the order two group \(\mathbb{Z}_2 = \{e,a\}\text{.}\)</p>
+<p id="p-547">This means that we can label the eigenfunctions of the system according to irreducible representations of the symmetry group. Here, \(\mathbb{Z}_2\) has only two one-dimensional irreducible representations: the trivial representation (given by \(T(e)=T(a) = 1\)), and the parity representation (given by \(P(e)=1\text{,}\) \(P(a)=-1\)). Those act on states of the system (eigenfunctions). States that transform according to the trivial representation satisfy:</p>
+<div class="displaymath">
+\begin{equation*}
+\psi(-x) = T(a) \psi(x) =  \psi(x),
+\end{equation*}
+</div>
+<p data-braille="continuation">that is, they are even. States that transform according to the parity representation transform as:</p>
+<div class="displaymath">
+\begin{equation*}
+\psi(-x) = S(a) \psi(x) = - \psi(x),
+\end{equation*}
+</div>
+<p data-braille="continuation">that is, they are odd. The upshot of the representation theory is that we can label the states according to whether they are even or odd.</p>
+<p id="p-548">We also know that there is no degeneracy here (barring accidental degeneracy), since all irreducible representations of \(\mathbb{Z}_2\) are one-dimensional.</p>
+<p id="p-549">This example is of course almost trivial: the goal was just to get familiar with how to use the language of representation theory to understand states of a quantum mechanical system.</p></article></div>
+<article class="example example-like" id="example-61"><a data-knowl="" class="id-ref original" data-refid="hk-example-61"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">3.2.4</span><span class="period">.</span><span class="space"> </span><span class="title">Bloch's theorem.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-61"><article class="example example-like"><p id="p-550">The second example is more interesting, and in fact is of fundamental importance in solid state physics. We stick with a one-dimensional system, but we consider a potential \(V(x)\) that is periodic: \(V(x+a) = V(x)\) for some constant \(a\text{.}\) We consider the mapping \(T: x \to x+a\text{.}\) This generates a discrete, infinite, abelian group \(G\text{.}\)</p>
+<p id="p-551">Since  \(G\) is abelian, it only has one-dimensional irreducible representations. So as before, there is no degeneracy of states. We can label states using irreducible representations. Those representations are unitary. So for a one-dimensional irreducible representation \(S_k\) we get the transformation:</p>
+<div class="displaymath">
+\begin{equation*}
+\psi(x+a) = S_k \psi(x) = e^{i k a} \psi(x),
+\end{equation*}
+</div>
+<p data-braille="continuation">for some real number \(k\text{.}\) Since \(e^{i k a} = e^{i k a + i 2\pi}\text{,}\) the representations are indexed by a real number \(k\) such that</p>
+<div class="displaymath">
+\begin{equation*}
+- \frac{\pi}{a} \leq k \lt \frac{\pi}{a}.
+\end{equation*}
+</div>
+<p data-braille="continuation">So the states of the system can be labeled by such a real number. This is an example of a <a class="external" href="https://en.wikipedia.org/wiki/Brillouin_zone" target="_blank">Brillouin zone</a>.</p>
+<p id="p-552">We can look at the special case of a one-dimensional crystal (note that it can be easily generalized to more than one dimension) with a finite number of sites, say \(N\text{.}\) We can impose a periodic boundary condition, meaning that if we translate from the \(N\)th site, we go back to the first one. Thus the group of symmetry is generated by the translation \(T\text{,}\) but with the condition \(T^n = e\text{.}\) This group is the cyclic group \(\mathbb{Z}_N\text{.}\)</p>
+<p id="p-553">The abelian group \(\mathbb{Z}_N\) has \(N\) one-dimensional irreducible representations \(S_k\text{.}\) Those are given by representing the generator \(T\) by the roots of unity \(S_k(T) = w^k\text{,}\) for \(k=0,1,\ldots,N-1\text{,}\) where \(w = e^{2 \pi i /N}\text{.}\) So we can label the states according to how they transform. For instance, a state \(\psi_k\) that transforms in the \(k\)th irreducible representation would transform as</p>
+<div class="displaymath">
+\begin{equation}
+\psi_k(x+a) = S_k(T) \psi_k(x) = e^{2 \pi i k / N} \psi_k(x).\label{equation-trans-bloch}\tag{3.2.2}
+\end{equation}
+</div>
+<p data-braille="continuation">Now let us write the state \(\psi_k(x)\) as</p>
+<div class="displaymath">
+\begin{equation}
+\psi_k(x) = e^{i \phi_k(x)} u_k(x),\label{equation-phi-bloch}\tag{3.2.3}
+\end{equation}
+</div>
+<p data-braille="continuation">where \(u_k(x+a) = u_k(x)\) and \(\phi_k(x)\) is some phase factor. Because of <a class="xref" data-knowl="./knowl/equation-trans-bloch.html" title="Equation 3.2.2">(3.2.2)</a>, we must have:</p>
+<div class="displaymath">
+\begin{equation*}
+\psi_k(x+a) = e^{i \phi_k(x+a)} u(x) = e^{2 \pi i k / N} \psi_k(x) = e^{2 \pi i k / N + i \phi_k(x)} u(x) .
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus we must have</p>
+<div class="displaymath">
+\begin{equation}
+\phi_k(x+a) = \frac{2 \pi k}{N} + \phi_k(x),\label{equation-phase-bloch}\tag{3.2.4}
+\end{equation}
+</div>
+<p data-braille="continuation">and, iterating, \(\phi_k(x+m a) = \frac{2 \pi k m}{N} + \phi_k(x)\text{.}\) Thus \(\phi_k\) is a linear function of \(m\text{,}\) and hence of \(x + m a\text{.}\) Therefore we can write \(\phi_k(x) = A x + B\) for some \(A\) and \(B\text{.}\) Substituting back in <a class="xref" data-knowl="./knowl/equation-phase-bloch.html" title="Equation 3.2.4">(3.2.4)</a>, we get:</p>
+<div class="displaymath">
+\begin{equation*}
+A = \frac{2 \pi k}{N a}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus \(\phi_k(x) = \frac{2 \pi k}{N a} x + B\text{.}\) Subsituting back in <a class="xref" data-knowl="./knowl/equation-phi-bloch.html" title="Equation 3.2.3">(3.2.3)</a>, and redefining \(u_k(x)\) to include in it the arbitrary constant \(B\text{,}\) we get:</p>
+<div class="displaymath">
+\begin{equation*}
+\psi_k(x) = e^{\frac{2 \pi i k x}{N a}} u_k(x).
+\end{equation*}
+</div>
+<p data-braille="continuation">This is known as a <a class="external" href="https://en.wikipedia.org/wiki/Bloch_wave" target="_blank">Bloch wave</a>: it is a periodic function \(u_k(x)\) multiplied by a plane wave. Representation theory tells us that the quantum mechanical states of a periodic lattice have this form. This is pretty much the statement of <a class="external" href="https://en.wikipedia.org/wiki/Bloch_wave#Proof_of_Bloch's_theorem" target="_blank">Bloch's theorem</a>: that a basis of wavefunctions is given by Bloch waves, and that these wavefunctions are energy eigenstates of the system.</p>
+<p id="p-554">The amazing thing is that this result follows directly from representation theory, without ever solving the Schrodinger equation! All that we used is the periodic symmetry of the lattice. The particular form of the potential would then be needed to solve for the periodic functions \(u_k(x)\) and identity the particular energy eigenvalues corresponding to the eigenstates of the system.</p></article></div></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

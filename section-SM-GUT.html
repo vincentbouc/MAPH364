@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:54-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>The Standard Model of particle physics and GUTs</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-representation-sun-tensors.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-lorentz.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-representation-sun-tensors.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-lorentz.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT" class="active">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-SM-GUT"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">5.6</span> <span class="title">The Standard Model of particle physics and GUTs</span>
+</h2>
+<a href="section-SM-GUT.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-37"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-62"><p id="p-881">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-127">Recognize that particles of the Standard Model can be labelled as representations of the gauge group \(SU(3) \times SU(2) \times U(1)\text{.}\)</li>
+<li id="li-128">State the general idea, from the perspective of representation theory, of Grand Unified Theories (GUTs).</li>
+</ul></article><section class="introduction" id="introduction-63"><p id="p-882">We are now ready to do some cool physics and see how particles in the Standard Model can be labeled by representations, and how the idea of Grand Unified Theories (GUTs) then naturally arises.</p></section><section class="subsection" id="subsection-85"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.6.1</span> <span class="title">The Standard Model of particle physics</span>
+</h3>
+<p id="p-883">In this section we summarize some representation-theoretic aspects of the Standard Model in particle physics. For more on the mathematical formulation of the Standard Model, see for instance this <a class="external" href="https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model" target="_blank">wikipedia page</a></p>. <p id="p-884">It has been emphasized a number of times in this course that states of a quantum mechanical systems can be labeled using irreducible representations of the group of symmetries. In quantum field theory, these states correspond to particles. So in the particle physics, we can label particles in terms of how they transform under the group of symmetries, i.e., in terms of the corresponding representations.</p>
+<p id="p-885">There are two sources of symmetries in the Standard Model of particle physics. One is the Lorentz group (or Poincare group) corresponding to symmetries of spacetime. So we can label particles according to how they transform under the Lorentz group. We have not seen yet the representations of the Lorentz group, but, roughly speaking, they are similar to the representations of \(SO(3)\text{.}\) In particular, this source of symmetry gives rise to the spin of a particle, which tells us in which representation of the Lorentz group it transforms.</p>
+<p id="p-886">Another source of symmetries is the gauge group of the Standard Model, which is a group of transformations of the theory that leaves the physics invariant (such as the \(U(1)\) transformations of the electromagnetic potential in electromagnetism). It turns out that the gauge group of the Standard Model is \(SU(3) \times SU(2) \times U(1)\text{.}\) The \(SU(2) \times U(1)\) factor comes from the electroweak force, while the \(SU(3)\) factor corresponds to the strong force. Therefore, particles are labeled by how they transform under this gauge group: in other words, they are labeled by representations of \(SU(3)\text{,}\) \(SU(2)\) and \(U(1)\text{.}\)</p>
+<p id="p-887">Recall the irreducible representations of \(U(1)\) are all one-dimensional (since \(U(1)\) is abelian), and take the form \(e^{i k \theta}\) with \(\theta \in [0,2 \pi)\) and \(k\) a non-negative integer. So they are indexed by an integer, which we call the charge. It is customary in the Standard Model to specify this charge as being the so-called “weak hypercharge”, which is not quite an integer, but rather a rational number.</p>
+<p id="p-888">So we usually specify a representation of \(SU(3) \times SU(2) \times U(1)\) as \((\mathbf{p}, \mathbf{q})_n\text{,}\) where \(\mathbf{p}\) is the \(p\)-dimensional representation of \(SU(3)\text{,}\) \(\mathbf{q}\) is the \(q\)-dimensional representation of \(SU(2)\text{,}\) and \(n\) is the weak hypercharge. With this notation, we can list the particles of the Standard Model, with their spin (representation of the Lorentz group) and their representation under \(SU(3) \times SU(2) \times U(1)\text{.}\) The following standard table is pretty much taken from <a class="external" href="https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model" target="_blank">wikipedia</a>.</p>
+<figure class="table figure-like" id="table-standard-model"><table>
+<tr>
+<td class="l m b1 r0 l1 t1 lines">Particle</td>
+<td class="l m b1 r0 l0 t1 lines">Name</td>
+<td class="l m b1 r1 l0 t1 lines" data-braille="last-cell">Representation</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l1 t0 lines">Spin \(1\)</td>
+<td class="l m b1 r0 l0 t0 lines"></td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell"></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\(B\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(Z\) boson</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\((\mathbf{1}, \mathbf{1})_0\)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\(W\)</td>
+<td class="l m b0 r0 l0 t0 lines">\(W\) boson</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\((\mathbf{1}, \mathbf{3})_0\)</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l1 t0 lines">\(G\)</td>
+<td class="l m b1 r0 l0 t0 lines">gluon</td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell">\((\mathbf{8}, \mathbf{1})_0\)</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l1 t0 lines">Spin \(1/2\)</td>
+<td class="l m b1 r0 l0 t0 lines"></td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell"></td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\(q_L\)</td>
+<td class="l m b0 r0 l0 t0 lines">left-handed quark</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\((\mathbf{3}, \mathbf{2})_{1/3}\)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\(u_L^c\)</td>
+<td class="l m b0 r0 l0 t0 lines">left-handed antiquark (up)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\((\overline{\mathbf{3}}, \mathbf{1})_{-4/3}\)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\(d_L^c\)</td>
+<td class="l m b0 r0 l0 t0 lines">left-handed antiquark (down)</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\((\overline{\mathbf{3}}, \mathbf{1})_{2/3}\)</td>
+</tr>
+<tr>
+<td class="l m b0 r0 l1 t0 lines">\(\ell_L\)</td>
+<td class="l m b0 r0 l0 t0 lines">left-handed lepton</td>
+<td class="l m b0 r1 l0 t0 lines" data-braille="last-cell">\((\mathbf{1}, \mathbf{2})_{1}\)</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l1 t0 lines">\(\ell_L^c\)</td>
+<td class="l m b1 r0 l0 t0 lines">left-handed antilepton</td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell">\((\mathbf{1}, \mathbf{1})_{2}\)</td>
+</tr>
+<tr>
+<td class="l m b1 r0 l1 t0 lines">Spin \(0\)</td>
+<td class="l m b1 r0 l0 t0 lines"></td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell"></td>
+</tr>
+<tr>
+<td class="l m b1 r0 l1 t0 lines">\(H\)</td>
+<td class="l m b1 r0 l0 t0 lines">Higgs boson</td>
+<td class="l m b1 r1 l0 t0 lines" data-braille="last-cell">\((\mathbf{1}, \mathbf{2})_{1}\)</td>
+</tr>
+</table>
+<figcaption><span class="type">Table</span><span class="space"> </span><span class="codenumber">5.6.1<span class="period">.</span></span><span class="space"> </span>The Standard Model of particle physics</figcaption></figure><p id="p-889">What is pretty cool is that you should now understand what the notation stands for, and be able to read this table!</p>
+<p id="p-890">A few things to note:</p>
+<ul class="disc">
+<li id="li-129">The spin \(1\) particles, which correspond to the gauge bosons (that carry forces), all come in the adjoint representations of \(SU(3)\text{,}\) \(SU(2)\) and \(U(1)\text{.}\) This is a general feature, gauge bosons generally transform according to the adjoint representation.</li>
+<li id="li-130">The matter particles, i.e. those that compose matter, such as electrons, muons, quarks, etc. all correspond to spin \(1/2\) particles (i.e. they are spinors).</li>
+<li id="li-131">The Higgs boson is the only spin \(0\) particle.</li>
+<li id="li-132">However, with the recent discovery of neutrino masses and neutrino oscillation, it is generally believed that one more particle should be added to the Standard Model, which would responsible for giving masses to the neutrinos. This particle is the “right-handed neutrino”, which would transform according to the trivial representation \((\mathbf{1}, \mathbf{1})_0\text{.}\) The existence of the right-handed neutrino has not been confirmed experimentally however.</li>
+</ul>
+<p id="p-891">This is all very cool. But, from a theoretical physics viewpoint, the representations that appear in the Standard Model appear rather random. Why are there particles transforming in the \((\mathbf{3},\mathbf{2})_{1/3}\) representation, but not in, say, the \((\overline{\mathbf{3}}, \mathbf{2})_{1/3}\) representation? Who chose this seemingly random list of representations?</p>
+<p id="p-892">One answer to this question could be that there is no answer, and that this is just what Nature says. That is a fine answer. But often, when there is something that seems rather random or mysterious, this means that we are missing something. And going a little deeper into representation theory, one sees that indeed, these representations are not random. This is the fundamental idea behind Grand Unified Theories (GUTs).</p></section><section class="subsection" id="subsection-86"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.6.2</span> <span class="title">\(SU(5)\) GUT</span>
+</h3>
+<p id="p-893">The idea of GUTs is that perhaps the gauge group of the Standard Model is in fact larger than \(SU(3) \times SU(2) \times U(1)\text{,}\) but is somehow broken to \(SU(3) \times SU(2) \times U(1)\) at some higher energy scale. Why would that be a good idea? You will see!</p>
+<p id="p-894">Perhaps the simplest embedding of \(SU(3) \times SU(2) \times U(1)\) as a subgroup of a larger group is</p>
+<div class="displaymath">
+\begin{equation*}
+SU(3) \times SU(2) \times U(1) \subset SU(5).
+\end{equation*}
+</div>
+<p data-braille="continuation">This embedding can be seen in terms of the defining representations. Roughly speaking, one constructs a subgroup of \(5 \times 5\) special unitary matrices by looking at those that are block diagonal, with a \(3 \times 3\) block with determinant one (\(SU(3)\)) and a \(2 \times 2\) block with determinant one (\(SU(2)\)). You also include diagonal matrices of the form  \(\text{diag}(a,a,b,b,b)\) with \(a^2 b^3 = 1\text{,}\) which generates a copy of \(U(1)\text{.}\)</p>
+<p id="p-895">Now given irreducible representations of \(SU(5)\text{,}\) one can restrict to the subgroup \(SU(3) \times SU(2) \times U(1) \subset SU(5)\text{.}\) Those will generally now be reducible representations of the subgroup. One can work out how those decompose as direct sums of irreducible representations of the subgroups. Such restriction and decomposition are called branching rules in physics, and some textbooks include tons of table of such branching rules (see for instance Slansky's book <a class="external" href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.126.1581%5Camp%20rep=rep1%5Camp%20type=pdf" target="_blank">Group Theory for Unified Model Building</a>.)</p>
+<p id="p-896">Let us then look at the simplest irreducible representations of \(SU(5)\text{.}\) We know what those are: they are the tensor representations that we constructed earlier. Here are the first few, with how they decompose as direct sums of irreducible representations of the subgroup \(SU(3) \times SU(2) \times U(1) \subset SU(5)\text{:}\)</p>
+<div class="displaymath">
+\begin{align*}
+\mathbf{1} \to\amp (\mathbf{1}, \mathbf{1})_0,\\
+\mathbf{5} \to\amp (\mathbf{3}, \mathbf{1})_{-1/3} \oplus (\mathbf{1}, \mathbf{2})_{1/2},\\
+\overline{\mathbf{5}} \to\amp (\overline{\mathbf{3}}, \mathbf{1})_{1/3} \oplus (\mathbf{1}, \mathbf{2})_{-1/2},\\
+\mathbf{10} \to\amp (\mathbf{3}, \mathbf{2})_{1/6} \oplus (\overline{\mathbf{3}}, \mathbf{1})_{-2/3} \oplus (\mathbf{1}, \mathbf{1})_1,\\
+\mathbf{24} \to\amp (\mathbf{8}, \mathbf{1})_0 \oplus (\mathbf{1}, \mathbf{3})_0 \oplus (\mathbf{1}, \mathbf{1}_0 \oplus (\mathbf{3}, \mathbf{2})_{-5/6} \oplus (\overline{\mathbf{3}}, \mathbf{2})_{5/6}.
+\end{align*}
+</div>
+<p data-braille="continuation">The last representation is the adjoint representation, whose decomposition always includes the adjoint representation of the subgroup, and extra stuff.</p>
+<p id="p-897">Now the really cool thing here is that all the seemingly random representations corresponding to the matter content of the Standard Model (see <a class="xref" data-knowl="./knowl/table-standard-model.html" title="Table 5.6.1">Table 5.6.1</a>) are in fact the irreducible representations that appear in the decomposition of the representation \(\overline{\mathbf{5}} \oplus \mathbf{10}\) of \(SU(5)\text{!}\) (Note that the weak hypercharge in the decomposition above has been rescaled by \(2\) in comparison with <a class="xref" data-knowl="./knowl/table-standard-model.html" title="Table 5.6.1">Table 5.6.1</a>, which is just a choice of convention.) Thus the representations do not appear so random anymore. This is so nice that it cannot simply be a coincidence.</p>
+<p id="p-898">As for the other particles of the Standard Model, the gauge bosons arise from the decomposition of the adjoint \(\mathbf{24}\) of \(SU(5)\text{,}\) and the Higgs arises from the \(\mathbf{5}\) and \(\overline{\mathbf{5}}\text{.}\) The right-handed neutrino, if observed, would need to be added as coming from the trivial representation \(\mathbf{1}\) of \(SU(5).\)</p>
+<p id="p-899">This is what motivated <a class="external" href="https://en.wikipedia.org/wiki/Georgi%E2%80%93Glashow_model" target="_blank">Georgi and Glashow</a> to try to come up with a gauge theory based on \(SU(5)\) that would underly the Standard Model. However, the simplest such models run into trouble; for instance, they predict proton decay with a lifetime that is too short to be consistent with experiments (proton decay has never been observed). But this just means that the simple Georgi-Glashow model cannot be correct. The beauty of the representation-theoretic unification may appear in a different context. It is just too nice to be coincidental.</p></section><section class="subsection" id="subsection-87"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.6.3</span> <span class="title">\(SO(10)\) GUT</span>
+</h3>
+<p id="p-900">In fact, one can keep going and look at further embeddings into larger gauge groups. The next level of embedding consists in looking at the subgroup</p>
+<div class="displaymath">
+\begin{equation*}
+SU(5) \times U(1) \subset SO(10).
+\end{equation*}
+</div>
+<p data-braille="continuation">As you will see, things become even nicer!</p>
+<p id="p-901">As before, we look at irreducible representations of \(SO(10)\text{,}\) and see how their restriction to the subgroup decomposes as a direct sum of irreducible representations of the subgroup. The first few non-trivial representations (we include the spin representation \(\mathbf{16}\)) decompose as follows.</p>
+<div class="displaymath">
+\begin{align*}
+\mathbf{10} \to\amp \mathbf{5}_{-2} \oplus \overline{\mathbf{5}}_{2},\\
+\mathbf{16} \to\amp \mathbf{10}_1 \oplus \overline{\mathbf{5}}_{-3} \oplus \mathbf{1}_5,\\
+\mathbf{45} \to\amp \mathbf{24}_0 \oplus \mathbf{10}_{-4} \oplus \overline{\mathbf{10}}_{4} \oplus \mathbf{1}_0.
+\end{align*}
+</div>
+<p id="p-902">Amazingly, all the matter content, <em class="emphasis">including the right-handed neutrino</em>, arises from the decomposition of a single representation, the spin representation \(\mathbf{16}\) of \(SO(10)\text{!}\) Isn't that amazing? This cannot be a coincidence.</p>
+<p id="p-903">As for the rest of the particles, the gauge bosons as always come from the decomposition of the adjoint \(\mathbf{45}\) of \(SO(10)\text{,}\) while the Higgs comes from the \(\mathbf{10}\) of \(SO(10)\text{.}\)</p>
+<p id="p-904">The <a class="external" href="https://en.wikipedia.org/wiki/SO(10)_(physics)" target="_blank">\(SO(10)\) GUTs</a> do not suffer from the proton decay problem of \(SU(5)\text{.}\) However, they have other issues, such as the so-called “doublet-triplet splitting problem”.</p>
+<p id="p-905">Nevertheless, the point here is that the representation-theoretic “unification” of the particles of the Standard Model is really quite elegant. What it points to is that the larger groups \(SU(5)\) and/or \(SO(10)\) may perhaps play a role in whatever theory of physics goes beyond the Standard Model. If this is the case, it would be a tremendous achievement of representation theory in particle physics.</p></section><section class="subsection" id="subsection-88"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.6.4</span> <span class="title">Beyond \(SO(10)\)</span>
+</h3>
+<p id="p-906">Why stop at \(SO(10)\text{?}\) In fact, there is a natural chain of embeddings:</p>
+<div class="displaymath">
+\begin{equation*}
+SU(5) \subset SO(10) \subset E_6 \subset E_7 \subset E_8,
+\end{equation*}
+</div>
+<p data-braille="continuation">where \(E_6, E_7, E_8\) are exceptional Lie groups. The fundamental representation of \(E_6\) is \(27\)-dimensional, and it turns out that for the subgroup \(SO(10) \times U(1) \subset E_6\) it decomposes as</p>
+<div class="displaymath">
+\begin{equation*}
+\mathbf{27} \to \mathbf{16}_{1} \oplus \mathbf{10}_{-2} \oplus \mathbf{1}_4.
+\end{equation*}
+</div>
+<p data-braille="continuation">In particular, it now gives rise to not only the matter content of the Standard Model (\(\mathbf{16}_1\)), but also the Higgs (\(\mathbf{10}_{-2}\)). All those unify into a single representation of \(E_6\text{!}\) Let me state that one more time: all the matter content of the Standard Model, including the Higgs and the right-handed neutrino, all combine into the fundamental representation of \(E_6\text{.}\) Wow!</p>
+<p id="p-907">As for the gauge bosons, as always, they come from the decomposition of the adjoint of \(E_6\text{.}\)</p>
+<p id="p-908">Why then stop at \(E_6\text{?}\) Well, now there is a good reason to stop. \(E_6\) is the only exceptional group that has complex representations, and those are needed to give rise to chiral fermions as in the Standard Model through standard symmetry breaking by a mechanism of Higgs-type. So standard GUT theories must somehow stop at \(E_6\text{.}\) It is no good to try to construct standard GUT theories with gauge group larger than \(E_6\text{.}\) In any case, all the matter content has already unified into a single representation, so there is no reason really to look at larger gauge groups.</p>
+<p id="p-909">However, in string theory we can go further, and in fact we often must. But in string theory we can break symmetries using other mechanisms, such as string mechanisms, so we are allowed to go further. In fact, some flavours of string theory (such as heterotic string theory) naturally come with an \(E_8\) gauge group. So it seems like this representation-theoretic unification does take place in string theory, at least in some string models. Of course, we do not know yet whether string theory is a valid description of Nature. But it is quite nice that it naturally gives rise to a representation-theoretic unification of the particles of the Standard Model.</p>
+<p id="p-910">In any case, I hope that I have convinced you in this section that representation theory is essential to understand the Standard Model of particle physics. And that it points towards some sort of unification of the matter content into representations of a larger gauge group, which, if physically correct, would be a striking prediction of representation theory.</p></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

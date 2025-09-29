@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:54-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Unitary representations of the Poincare group</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-lorentz.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-lie-classification.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-lorentz.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-lie-classification.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare" class="active">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-poincare"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">5.8</span> <span class="title">Unitary representations of the Poincare group</span>
+</h2>
+<a href="section-poincare.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-39"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-67"><p id="p-943">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-135">Sketch how unitary irreducible representations of the Poincare group are constructed using little groups.</li>
+<li id="li-136">State Wigner's classification of non-negative energy unitary irreducible representations of the Poincare group.</li>
+</ul></article><section class="introduction" id="introduction-68"><p id="p-944">In the previous section we studied finite-dimensional representations of the Lorentz group. As we saw, because the Lorentz group is non-compact, all those representations are not unitary, since there is not non-trivial unitary finite-dimensional representation. But in quantum mechanics and in particle physics in general, we are interested in unitary representations. The reason is that the representations act on the Hilbert space of states, i.e. they tell us how wave-functions transform. Since the norm square of the wavefunction gives the probability that the system is observed in a given state, we want the representations to preserve the norm square, or, in other words, to preserve the inner product. That is, we want unitary representations.</p>
+<p id="p-945">Moreover, the symmetry group of spacetime is larger than the Lorentz group: it also includes translations. This is the so-called Poincare group (also called “inhomogeneous Lorentz group” in older references). Putting this together, in particle physics we can in fact identify particles by how they transform under the group of symmetries. So we think of particles as irreducible unitary representations of the Poincare group. More precisely, since wave-functions are only defined up to scale, we allow irreducible unitary projective representations. This is what we study in this section.</p></section><section class="subsection" id="subsection-91"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.8.1</span> <span class="title">The Poincare group</span>
+</h3>
+<p id="p-946">Let us start by recalling the main features of the Poincare group. The Poincare group acts on a four-dimensional spacetime with coordinates \(x^\mu\) as</p>
+<div class="displaymath">
+\begin{equation*}
+x^\mu \mapsto (x')^\mu = \sum_{\nu=1}^4 L^\mu_\nu x^\nu + a^\mu,
+\end{equation*}
+</div>
+<p data-braille="continuation">where \(L^\mu_\nu\) are the components of a Lorentz transformation. Thus the Poincare group includes both Lorentz transformations and translations.</p>
+<p id="p-947">We can extract the Lie algebra of the Poincare group as usual. It is \(10\)-dimensional. A convenient choice of basis uses the generators \(J_{\mu \nu} = - J_{\nu \mu}\) for the Lorentz transformations, and four generators \(P_\mu\) for the translations. The commutation relations can be written as</p>
+<div class="displaymath">
+\begin{align*}
+[P_\mu, P_\nu] =\amp 0,\\
+[J_{\mu \nu}, P_\rho] =\amp -i (\eta_{\mu \rho} P_\nu - \eta_{\nu \rho} P_\mu),\\
+[J_{\mu \nu}, J_{\rho \sigma}] =\amp -i(\eta_{\mu \rho} M_{\nu \sigma} - \eta_{\mu \sigma} M_{\nu \rho} - \eta_{\nu \rho} M_{\mu \sigma} + \eta_{\nu \sigma} M_{\mu \rho}),
+\end{align*}
+</div>
+<p data-braille="continuation">where \(\eta_{\mu \nu}\) are the components of the Minkowski metric (i.e. the diagonal matrix \(\text{diag}(-1,1,1,1)\)).</p>
+<article class="remark remark-like" id="remark-28"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.8.1</span><span class="period">.</span>
+</h6>
+<p id="p-948">The generators \(J_{\mu \nu}\) for Lorentz transformations are connected to the generators of rotation \(J_i\) and boosts \(K_i\) introduced in <a class="xref" data-knowl="./knowl/equation-lie-so31.html" title="Equation 5.7.6">(5.7.6)</a> by</p>
+<div class="displaymath">
+\begin{equation*}
+J_i = \frac{1}{2}\sum_{m,n=1}^3 \epsilon_{i m n} J^{m n}, \qquad K_i = J_{i 0},
+\end{equation*}
+</div>
+<p data-braille="continuation">where we raised indices using the Minkowksi metric as usual.</p></article></section><section class="subsection" id="subsection-92"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.8.2</span> <span class="title">Wigner's classification</span>
+</h3>
+<section class="introduction" id="introduction-69"><p id="p-949">The goal of this section is to classify unitary representations of the Poincare group. First, since the group is non-compact, we know that the only finite-dimensional unitary representation is the trivial representation. So all non-trivial unitary representations are infinite-dimensional.</p>
+<p id="p-950">The classification of unitary representations of the Poincare group is known as <dfn class="terminology">Wigner's classification</dfn>, since it was originally achieved in Wigner's famous paper <a class="external" href="https://www.jstor.org/stable/pdf/1968551.pdf" target="_blank">“On unitary representations of the inhomogeneous Lorentz group”</a>. This is a very nice paper in fact, have a look!</p>
+<p id="p-951">More precisely, Wigner was interested in representations that are physical, and may correspond to physical particles. Thus, what he classified are irreducible unitary representations that have non-negative, real, mass (\(m \geq 0\)) - negative mass representations are not expected to be physical. We will see in a second how mass arises from the point of view of representations of the Poincare group.</p>
+<p id="p-952">The method that he used is the method of induced representations, also known as the method of <dfn class="terminology">little groups</dfn> in physics. In this approach, one constructs the representations of a group starting from the representations of a subgroup. We will not explain how the method of induced representations works in these notes, but will simply go through the main steps in the context of the Poincare group. We will be very hand-wavy, but I suppose that's ok. For more information one could for instance refer to <a class="external" href="https://arxiv.org/pdf/hep-th/0611263.pdf" target="_blank">these lecture notes</a>.</p>
+<p id="p-953">The starting point is to consider the subgroup of the Poincare group consisting of translations. From the point of view of Lie algebras, we consider the subspace generated by the translation generators \(P_\mu\text{.}\) Those generators commute, and hence can be simultaneously diagonalized. We pick an eigenvector \(|p \rangle\text{,}\) with (real) eigenvalues \(p_\mu\text{:}\)</p>
+<div class="displaymath">
+\begin{equation*}
+P_\mu |p \rangle = p_\mu |p \rangle.
+\end{equation*}
+</div>
+<article class="remark remark-like" id="remark-29"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.8.2</span><span class="period">.</span>
+</h6>
+<p id="p-954">We note in passing that the Poincare algebra has two Casimir invariants. One of them is \(P^2 = \sum_{\mu=1}^4 P_\mu P^\mu,\) and the other is constructed as \(W^2 = \sum_{\mu=1}^4 W_\mu W^\mu\) with</p>
+<div class="displaymath">
+\begin{equation*}
+W_\sigma = - \frac{1}{2} \sum_{\mu,\nu,\sigma=1}^4 \epsilon_{\mu \nu \rho \sigma} J^{\mu \nu} P^\sigma.
+\end{equation*}
+</div>
+<p data-braille="continuation">\(W_\sigma\) is known as the <dfn class="terminology">Pauli-Lubanski pseudovector</dfn>. In any case, since those are Casimir invariants, we can label the irreducible representations by the eigenvalues of these operators. In particular, the eigenvalue of \(P^2\) on the state \(| p \rangle\) is \(- m^2 := \sum_{\mu=1}^4 p_\mu p^\mu.\) What this means is that the “mass squared” \(m^2\) is one of the label for representations of the Poincare group. Thus mass appears naturally in this context; it is one of the label that specifies the representations of the Poincare group.</p></article><p id="p-955">In any case, going back to the classification, we fix an eigenvector \(|p \rangle\text{,}\) with eigenvalues \(p_\mu\text{.}\) The idea of the method of little groups is to now consider the subgroup of the Poincare group that leaves \(p_\mu\) invariant: this is called the <dfn class="terminology">little group</dfn> (in mathematics, it is called the “stabilizer subgroup”). The idea of the method is to induce unitary irreducible representations of the whole group from the unitary irreducible representations of the little group. In other words, we classify the states with a fixed momentum \(p_\mu\) in terms of the unitary irreducible representations of the little group.</p>
+<p id="p-956">Concretely, we need to separate the classification into three cases, depending on the choice of starting eigenvector \(|p \rangle\text{:}\)</p>
+<ol class="decimal">
+<li id="li-137">Positive mass \(m &gt;0\text{,}\) in which case we choose \(|p \rangle\) to have eigenvalues \(p_\mu = (m, 0, 0, 0)\) (that is, we use Lorentz transformations to bring ourselves to the rest frame of the particle);</li>
+<li id="li-138">Zero mass \(m = 0\) but with non-zero \(p_\mu\text{,}\) in which case we choose \(|p \rangle\) to have eigenvalues \(p_\mu = (p,0,0,p)\text{,}\) \(p &gt;0\text{;}\)</li>
+<li id="li-139">Zero mass \(m=0\) and zero eigenvalues \(p_\mu = (0,0,0,0)\text{.}\)</li>
+</ol>
+<p data-braille="continuation">The next step is to determine the little group for each of these cases, and classify the irreducible representations of the little groups.</p></section><section class="subsubsection" id="subsubsection-5"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span> <span class="codenumber">5.8.2.1</span> <span class="title">Zero mass and zero momentum</span>
+</h4>
+<p id="p-957">Let us start with the case \(m=0\) and \(p_\mu = (0,0,0,0)\text{.}\) In this case, the little group that leaves \(p_\mu\) fixed is the whole Lorentz group. But we know that its only finite-dimensional unitary representation is the trivial representation. Thus what this case corresponds to is the trivial representation for the Poincare group. We call a state that transforms according to that representation the <dfn class="terminology">vacuum</dfn>, since it is invariant under all symmetries of the Poincare group.</p></section><section class="subsubsection" id="subsubsection-6"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span> <span class="codenumber">5.8.2.2</span> <span class="title">Positive mass</span>
+</h4>
+<p id="p-958">Next, let us consider the case where \(m &gt; 0\) and we are in the rest frame of the particle, that is, \(p_\mu = (m,0,0,0)\text{.}\) In this case, the little group is the subgroup of the Poincare group that leaves \((m,0,0,0)\) invariant. It turns out that this is given by the group of rotations in three-dimensional space, that is, \(SO(3)\text{.}\)</p>
+<p id="p-959">Nice! Because we already know the irreducible unitary projective representations of \(SO(3)\text{.}\) We know that there is an infinite family of them, indexed by a non-negative half-integer \(j\) called the spin, and with dimensions \(2j+1\text{.}\) We know that when \(j \in \mathbb{Z}\) we get an ordinary representation, while when \(j \notin \mathbb{Z}\) we get a spin representation.</p>
+<p id="p-960">Thus, massive particles are classified by an irreducible representation of \(SO(3)\text{,}\) identified by its spin \(j\text{,}\) which is half-integer.</p></section><section class="subsubsection" id="subsubsection-7"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span> <span class="codenumber">5.8.2.3</span> <span class="title">Zero mass with non-zero \(p_\mu\)</span>
+</h4>
+<p id="p-961">Let us now do the case of massless particles, but with non-zero \(p_\mu\text{.}\) We choose a frame such that \(p_\mu = (p,0,0,p)\text{.}\)</p>
+<p id="p-962">The little group here that fixes \((p,0,0,p)\) is not so obvious to see. But it turns out to be given by the special Euclidean group \(SE(2)\text{,}\) which consists of rotations and translations in two dimensions (with Euclidean signature). Thus, to complete Wigner's classification, we need to understand the unitary representations of \(SE(2)\text{.}\)</p>
+<p id="p-963">The Lie algebra \(\mathfrak{se}(2)\) associated to the special Euclidean group \(SE(2)\) is three-dimensional. One generator \(J\) is the generator of infinitesimal rotations, with the two other generators \(P_1\) and \(P_2\) being generators of infinitesimal translations. The commutation relations are:</p>
+<div class="displaymath">
+\begin{equation*}
+[J,P_1] = i P_2, \qquad [J,P_2] = -i P_1, \qquad [P_1, P_2] = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">We are interested in irreducible unitary representations of \(SE(2)\text{.}\)</p>
+<p id="p-964">Since \(SE(2)\) is non-compact, all its non-trivial unitary representations are infinite-dimensional. But they come in two types: so-called “finite spin representations” and “continuous spin representations”.</p>
+<p id="p-965">The easiest way to construct representations of \(SE(2)\) is to in fact use the method of induced representations again. In this case, we consider the subspace of the Lie algebra generated by translations, and pick an eigenstate \(|k\rangle\) with eigenvalues \(k_i\) under translations:</p>
+<div class="displaymath">
+\begin{equation*}
+P_i |k \rangle = k_i |k \rangle, \qquad i=1,2.
+\end{equation*}
+</div>
+<p data-braille="continuation">We then consider the two cases with either \(k_i = 0\) or \(k_i \neq 0\text{.}\)</p>
+<p id="p-966">In the \(k_i=0\) case, the little group is the group of rotations \(SO(2)\text{.}\) Thus irreducible unitary representations of \(SE(2)\) in this case are induced from the unitary irreducible representations of \(SO(2)\text{,}\) which are all one-dimensional, and indexed by an integer \(h\) which we call the <dfn class="terminology">helicity</dfn>. In fact, since we also allow spin representations (more precisely, the little group should have been the double cover of \(SE(2)\)), we allow the helicity \(h\) to be a half-integer.</p>
+<p id="p-967">In the case where \(k_i \neq 0\text{,}\) we choose a frame such that \(k_i = (k, 0)\text{.}\) The little group is \(SO(1)\text{,}\) which is trivial. In fact, this case gives rise to so-called “continuous spin” (or “infinite spin”) representations. There are two of them here. We will not comment further on this, since those do not appear to be physical.</p></section><section class="subsubsection" id="subsubsection-8"><h4 class="heading hide-type">
+<span class="type">Subsubsection</span> <span class="codenumber">5.8.2.4</span> <span class="title">The end result of Wigner's classification</span>
+</h4>
+<p id="p-968">The end result of the classification is rather remarkable. What it says is that unitary irreducible representations of the Poincare group, which we call “particles” in physics, are indexed by two parameters: a continuous parameter \(m\text{,}\) that we call the “mass of the particle”, and a discrete parameter \(j \in \frac{1}{2} \mathbb{Z}\) or \(h \in \frac{1}{2} \mathbb{Z}\text{,}\) which we call the “spin” or “helicity” of a particle. More precisely, focusing on the case of non-negative mass, particles come in two kinds (we omit the vacuum case here and the continuous spin representations):</p>
+<ul class="disc">
+<li id="li-140">Massive particles, which are indexed by a positive real number \(m &gt;0\) (the mass), and a half-integer \(j\) (the spin).</li>
+<li id="li-141">Massless particles, which are indexed by a zero mass (\(m=0\)), and a half-integer \(h\) (the helicity).</li>
+</ul>
+<p data-braille="continuation">Isn't that great? This is why it makes sense to talk about the mass and spin (or helicity) of particles: that's because those index the unitary irreducible representations of the Poincare group! Moreover, the distinction between massive and massless particles which is crucial in physics appear naturally here in terms of representations. Beautiful!</p></section></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

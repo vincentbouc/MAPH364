@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:55-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body><article class="hiddenproof"><p>Suppose that \(T\) is \(n\)-dimensional, and \(S\) is \(m\)-dimensional. First we note that \(A\) is a \(m \times n\) matrix. Suppose that there is a subspace \(W \subset V\) such that \(A w = 0\) if and only if \(w \in W\text{.}\) Let \(P\) be the projection matrix on the subspace \(W \subset V\text{.}\) Then \(A P = 0\text{.}\) It follows that</p>
+<div class="displaymath">
+\begin{equation*}
+A T(g) P = S(g) A P = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">But then, this implies that \(T(g) P \in W\text{,}\) or, in other words, \(T(g) w \in W\) for any \(w \in W\text{.}\) This means that \(W\) is a \(T\)-invariant subspace. Since \(W\) is irreducible, the only possible invariant subspaces are the trivial ones, namely either \(W = V\) or \(W = \{0 \}\text{.}\) In the first case, this implies that \(A=0\text{.}\) In the second case, this means that \(A v\) is never zero for all non-zero \(v \in V\text{.}\)</p>
+<p>We can redo the same argument by starting with a subspace \(W' \in U\) such that \(u A = 0\) if and only if \(u \in W'\text{.}\) Following the same steps as above, we end up with two possibilities; either \(A=0\) or \(u A\) is never zero for all non-zero \(u \in U\text{.}\)</p>
+<p>So we are left with two cases: either \(A=0\text{,}\) or \(A v\) and \(u A\) are never zero for non-zero \(v \in V\) and \(u \in U\text{.}\) We now show that the second case implies that \(A\) is an invertible square matrix. First, if the number of rows is less than the number of columns, than there must exist a \(v \in V\) such that \(A v = 0\text{,}\) which is a contradiction. Similarly, if the number of columns is less than the number of rows, than there must exist a \(u \in U\) such that \(u A =0\text{,}\) which is a contradiction. Therefore \(A\) must be square, that is, \(m=n\text{.}\) Finally, we know that a square matrix has a non-trivial kernel if and only its determinant is zero. Therefore \(A\) must have non-zero determinant, or equivalently, it must be invertible.</p>
+<p>Therefore, we conclude that either \(A=0\) or \(A\) is an invertible square matrix. In the latter case, if then follows that</p>
+<div class="displaymath">
+\begin{equation*}
+A T(g) A^{-1} = S(g),
+\end{equation*}
+</div>
+<p data-braille="continuation">that is, \(T\) and \(S\) are equivalent representations.</p></article></body>
+</html>

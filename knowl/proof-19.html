@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:55-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<article class="hiddenproof"><h6 class="heading"><span class="type">Proof</span></h6>
+<p>This theorem follows from Schur's lemmas. Let \(T\) and \(S\) be inequivalent irreducible unitary representations of dimensions \(d\) and \(d'\) respectively. Consider an arbitrary \(d \times d'\) matrix \(X\text{,}\) and let</p>
+<div class="displaymath">
+\begin{equation*}
+A = \sum_{g \in G} T(g) X S(g^{-1}) = \sum_{g \in G} T(g) X S^\dagger (g),
+\end{equation*}
+</div>
+<p data-braille="continuation">where the second equality follows since \(S\) is unitary. Now multiply by \(T(h)\) on the left for any \(h \in G\text{:}\)</p>
+<div class="displaymath">
+\begin{align*}
+T(h) A = \amp \sum_{g \in G} T(h) T(g) X S(g^{-1}) \\
+= \amp \sum_{g \in G} T(h) T(g) X S(g^{-1}) S(h^{-1}) S(h)\\
+= \amp \sum_{g \in G} T(h g) X S^\dagger(g) S^\dagger(h) S(h)\\
+= \amp \sum_{g \in G} T(h g) X  (S(h) S(g) )^\dagger S(h)\\
+= \amp \left(\sum_{g \in G} T(h g) X S( (h g)^{-1} )  \right) S(h).
+\end{align*}
+</div>
+<p data-braille="continuation">By the rearrangement theorem <a class="xref" data-knowl="./knowl/theorem-rearrangement.html" title="Theorem 1.4.2: Rearrangement theorem">Theorem 1.4.2</a>, multiplying all \(g \in G\) by \(h \in G\) does not change the sum over \(G\text{,}\) it simply rearranges the order of the terms in the sum. Thus we get:</p>
+<div class="displaymath">
+\begin{equation*}
+T(h) A = A S(h).
+\end{equation*}
+</div>
+<p data-braille="continuation">But then, by Schur's first lemma <a class="xref" data-knowl="./knowl/lemma-schur-first.html" title="Lemma 2.5.1: Schur's first lemma">Lemma 2.5.1</a>, and the fact that \(T\) and \(S\) are assumed to be inequivalent, we conclude that \(A = 0\text{.}\) Therefore</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{g \in G} T(g) X S^\dagger (g) = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">Now we can choose \(X\) to be any matrix. In particular, we can choose it to be a matrix with zero entries everywhere except in the \(j\)'th row and \(k\)'th column where it is one. Then we get:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{g \in G} T(g)_{ij} S^\dagger (g)_{k l} = 0,
+\end{equation*}
+</div>
+<p data-braille="continuation">for all \(i,j,k,l\text{,}\) which is the first orthogonality relation.</p>
+<p>For the second one, we start with the matrix</p>
+<div class="displaymath">
+\begin{equation*}
+A = \sum_{g \in G} T(g) X T(g^{-1}) = \sum_{g \in G} T(g) X T^\dagger (g).
+\end{equation*}
+</div>
+<p data-braille="continuation">Going through the same steps, we end up with the statement</p>
+<div class="displaymath">
+\begin{equation*}
+T(h) A = A T(h).
+\end{equation*}
+</div>
+<p data-braille="continuation">Schur's second lemma <a class="xref" data-knowl="./knowl/lemma-schur-second.html" title="Lemma 2.5.2: Schur's second lemma">Lemma 2.5.2</a> now implies that \(A = \lambda_X I\) for some complex number \(\lambda_X \in \mathbb{C}\text{.}\) We wrote \(\lambda_X\) to remind ourselves that the constant depends on the choice of matrix \(X\) in the definition of \(A\text{.}\) Thus we have</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{g \in G} T(g) X T(g^{-1}) = \lambda_X I.
+\end{equation*}
+</div>
+<p>Next, we need to fix the constants \(\lambda_X\text{.}\) We take the trace on both sides of the equation. On the left-hand-side, we get:</p>
+<div class="displaymath">
+\begin{align*}
+\sum_{g \in G} \Tr \left( T(g) X T(g^{-1}) \right)= \amp \sum_{g \in G} \Tr \left( X T(g^{-1}) T(g) \right)\\
+= \amp \sum_{g \in G} \Tr X\\
+= \amp |G| \Tr X.
+\end{align*}
+</div>
+<p data-braille="continuation">On the right-hand-side, we get:</p>
+<div class="displaymath">
+\begin{equation*}
+\lambda_X \Tr I = d \lambda_X,
+\end{equation*}
+</div>
+<p data-braille="continuation">where \(d\) is the dimension of the representation. Therefore we conclude that</p>
+<div class="displaymath">
+\begin{equation*}
+\lambda_X = \frac{|G|}{d} \Tr X,
+\end{equation*}
+</div>
+<p data-braille="continuation">and the relation becomes</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{g \in G} T(g) X T(g^{-1}) = I \frac{|G|}{d} \Tr X .
+\end{equation*}
+</div>
+<p>To conclude the proof, we choose the matrices \(X\) as above, with zero entries everywhere except in position \((j,k)\text{,}\) where it is taken to be \(1\text{.}\) Using index notation, if we write the left-hand-side as \(\sum_{g \in G} T(g)_{ij} T^\dagger (g)_{k l}\text{,}\) we can write \(I = \delta_{i l}\text{,}\) and \(\Tr X = \delta_{j k}\text{,}\) since the trace is non-zero only if the entry \(1\) in \(X\) is on the diagonal. Therefore, we obtain the second orthogonality relation:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{g \in G} T(g)_{i j} T^\dagger(g)_{k l} =\frac{|G|}{d} \delta_{i l} \delta_{j k}.
+\end{equation*}
+</div></article><span class="incontext"><a href="section-got.html#proof-19">in-context</a></span>
+</body>
+</html>

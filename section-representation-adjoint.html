@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:53-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Representations of Lie algebras and the adjoint representation</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-representation-so3-tensors.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-highest-weight.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-representation-so3-tensors.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-highest-weight.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint" class="active">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-representation-adjoint"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">5.2</span> <span class="title">Representations of Lie algebras and the adjoint representation</span>
+</h2>
+<a href="section-representation-adjoint.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-33"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-54"><p id="p-761">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-114">Recall the definition of representations of Lie algebras, and distinguish with representations of Lie groups.</li>
+<li id="li-115">Determine the adjoint representation of a Lie algebra.</li>
+</ul></article><section class="introduction" id="introduction-55"><p id="p-762">The irreducible representations of a Lie algebra are in one-to-one correspondence with the irreducible representations of its associated simply connected Lie group (the universal covering). Concretely, given a representation of a Lie algebra, one may obtain the corresponding representation of the Lie group by exponentiation. Since representations of Lie algebras are easier to construct than for the corresponding Lie groups, we now move on to the construction of irreducible representations of Lie algebras.</p>
+<p id="p-763">In this section we will define more precisely what representations of Lie algebras are, and then look at one important representation that exists for all Lie algebras: the adjoint representation.</p></section><section class="subsection" id="subsection-71"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.2.1</span> <span class="title">Definition</span>
+</h3>
+<p id="p-764">Recall that a Lie algebra \(\mathfrak{g}\) is a vector space with a bracket \([\cdot,\cdot]\) that satisfies a bunch of axioms. Suppose that \(\mathfrak{g}\) is \(n\)-dimensional, and pick a basis \(L_1,\ldots,L_n\) for \(\mathfrak{g}\text{.}\) Then we can write</p>
+<div class="displaymath">
+\begin{equation}
+[L_i, L_j] = \sum_{k=1}^n c_{ijk} L_k,\label{equation-sc}\tag{5.2.1}
+\end{equation}
+</div>
+<p data-braille="continuation">for some choice of structure constant \(c_{ijk}\text{.}\)</p>
+<p id="p-765">A representation of a Lie algebra is simply a mapping that represents the elements of \(\mathfrak{g}\) as matrices, with the bracket \([\cdot,\cdot]\) realized as commutator of matrices. Concretely, one maps the basis \(L_1,\ldots,L_n\) to \(n\) matrices that satisfy the commutation relations <a class="xref" data-knowl="./knowl/equation-sc.html" title="Equation 5.2.1">(5.2.1)</a>. As usual, if the matrices are \(d \times d\text{,}\) we call \(d\) the dimension of the representation.</p>
+<p id="p-766">More formally:</p>
+<article class="definition definition-like" id="definition-45"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.2.1</span><span class="period">.</span><span class="space"> </span><span class="title">Representation of a Lie algebra.</span>
+</h6>
+<p id="p-767">Let \(\mathfrak{g}\) be a Lie algebra, and let \(V\) be a vector space. Let \(\mathfrak{gl}(V)\) be the Lie algebra of all linear endomorphisms (i.e. linear maps \(V \to V\)) with bracket given by commutator of matrices \([X,Y] = X Y - Y X\text{.}\) A <dfn class="terminology">representation</dfn> \(\Gamma\) of \(\mathfrak{g}\) is a mapping</p>
+<div class="displaymath">
+\begin{equation*}
+\Gamma: \mathfrak{g} \to \mathfrak{gl}(V)
+\end{equation*}
+</div>
+<p data-braille="continuation">that is compatible with the brackets (this is called a <dfn class="terminology">Lie algebra homomorphism</dfn>):</p>
+<div class="displaymath">
+\begin{equation*}
+\Gamma([x,y]) = [\Gamma(x), \Gamma(y)] := \Gamma(x) \Gamma(y) - \Gamma(y) \Gamma(x),
+\end{equation*}
+</div>
+<p data-braille="continuation">for all \(x,y \in \mathfrak{g}\text{.}\) The <dfn class="terminology">dimension</dfn> of the representation is the dimension of \(V\text{.}\)</p></article><p id="p-768">As for groups, we can talk about <dfn class="terminology">irreducible representations</dfn>, which are representations such that \(V\) has no proper invariant subspace, that is, no proper subrepresentation.</p>
+<article class="remark remark-like" id="remark-23"><h6 class="heading">
+<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.2.2</span><span class="period">.</span>
+</h6>
+<p id="p-769">When we define representations of groups, we map group elements to linear operators in \(GL(V)\text{,}\) that is, invertible matrices. Invertibility is required because of the group properties, since we map the group operation to matrix multiplication. For Lie algebras, we map elements of the vector space to linear operators in \(\mathfrak{gl}(V)\text{,}\) i.e. matrices that are not necessarily invertible. This is an important distinction.</p></article><p id="p-770">We have already seen examples of Lie algebra representations.</p>
+<article class="example example-like" id="example-76"><a data-knowl="" class="id-ref original" data-refid="hk-example-76"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.2.3</span><span class="period">.</span><span class="space"> </span><span class="title">Trivial representation.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-76"><article class="example example-like"><p id="p-771">As for groups, the trivial representation \(\Gamma\) always exists for Lie algebra. It is defined by sending all elements of \(\mathfrak{g}\) to the zero endomorphism \(0\) of a one-dimensional vector space \(V\text{,}\) which maps all elements of \(V\) to the origin. Indeed, if \(\Gamma(L_i)=0\) for \(i=1,\ldots,n\text{,}\) where \(L_1,\ldots,L_n\) is a basis for \(\mathfrak{g}\text{,}\) then it certainly preserves the bracket, since</p>
+<div class="displaymath">
+\begin{equation*}
+[\Gamma(L_i), \Gamma(L_j)] = \sum_{k=1}^n c_{ijk} \Gamma(L_k),
+\end{equation*}
+</div>
+<p data-braille="continuation">for any choice of structure constants.</p></article></div>
+<article class="example example-like" id="example-defining-su2-so3"><a data-knowl="" class="id-ref original" data-refid="hk-example-defining-su2-so3"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.2.4</span><span class="period">.</span><span class="space"> </span><span class="title">The defining representation for \(SU(2)\) and \(SO(3)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-defining-su2-so3"><article class="example example-like"><p id="p-772">We constructed the Lie algebras \(\mathfrak{su}(2) \cong \mathfrak{so}(3)\) by looking at the infinitesimal generators of \(SU(2)\) and \(SO(3)\) in their fundamental, or defining, representations. This gives rise to a corresponding representation of the Lie algebras.</p>
+<p id="p-773">For \(SU(2)\text{,}\) we started with the \(2\)-dimensional representation of \(SU(2)\) consisting of \(2 \times 2\) special unitary matrices. We found in <a class="xref" data-knowl="./knowl/equation-pauli.html" title="Equation 4.4.1">(4.4.1)</a> that the generators are the Pauli matrices:</p>
+<div class="displaymath">
+\begin{equation}
+T_1 = \frac{1}{2} \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix},\qquad
+T_2 = \frac{1}{2} \begin{pmatrix} 0 \amp -i \\ i \amp 0 \end{pmatrix},\qquad
+T_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.\label{equation-pauli-bis}\tag{5.2.2}
+\end{equation}
+</div>
+<p data-braille="continuation">Those satisfy the commutation relations</p>
+<div class="displaymath">
+\begin{equation*}
+[T_i,T_j] = i \sum_{k=1}^3 \epsilon_{ijk} T_k,
+\end{equation*}
+</div>
+<p data-braille="continuation">which defines the three-dimensional Lie algebra \(\mathfrak{su}(2)\text{.}\) More precisely, the Pauli matrices <a class="xref" data-knowl="./knowl/equation-pauli-bis.html" title="Equation 5.2.2">(5.2.2)</a> furnish a two-dimensional representation of the Lie algebra \(\mathfrak{su}(2)\text{,}\) since they map the generators to \(2 \times 2\) matrices that obey the appropriate commutation relations.</p>
+<p id="p-774">In the case of \(SO(3)\text{,}\) we started with the \(3\)-dimensional representation of \(SO(3)\) consisting of \(3 \times 3\) special orthogonal matrices. We found in <a class="xref" data-knowl="./knowl/equation-so3-gen.html" title="Equation 4.2.4">(4.2.4)</a> that the infinitesimal generators are:</p>
+<div class="displaymath">
+\begin{equation}
+L_1 = -i \begin{pmatrix} 0 \amp 0 \amp 0\\ 0 \amp 0 \amp 1 \\ 0 \amp -1 \amp 0 \end{pmatrix}, \qquad
+L_2 = -i \begin{pmatrix} 0 \amp 0 \amp -1\\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix}, \qquad
+L_3 = -i \begin{pmatrix} 0 \amp 1 \amp 0\\ -1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}.\label{equation-so3-generators}\tag{5.2.3}
+\end{equation}
+</div>
+<p data-braille="continuation">Those also satisfy the commutation relations:</p>
+<div class="displaymath">
+\begin{equation*}
+[L_i, L_j] = i \sum_{k=1}^3 \epsilon_{ijk} L_k.
+\end{equation*}
+</div>
+<p data-braille="continuation">Thus <a class="xref" data-knowl="./knowl/equation-so3-generators.html" title="Equation 5.2.3">(5.2.3)</a> defines another representation of the same Lie algebra \(\mathfrak{su}(2) \cong \mathfrak{so}(3)\text{,}\) this time a three-dimensional one.</p></article></div></section><section class="subsection" id="subsection-72"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">5.2.2</span> <span class="title">The adjoint representation</span>
+</h3>
+<p id="p-775">Before we move on to the study of irreducible representations of the Lie algebra \(\mathfrak{su}(2)\text{,}\) let us define an important representation that exists for all Lie algebras \(\mathfrak{g}\text{,}\) which is called the adjoint representation.</p>
+<article class="lemma theorem-like" id="lemma-15"><h6 class="heading">
+<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">5.2.5</span><span class="period">.</span><span class="space"> </span><span class="title">The adjoint representation.</span>
+</h6>
+<p id="p-776">Let \(\mathfrak{g}\) be a \(n\)-dimensional Lie algebra, and pick a basis \(L_1,\ldots,L_n\text{,}\) with bracket</p>
+<div class="displaymath">
+\begin{equation*}
+[L_i, L_j] = \sum_{k=1}^n c_{ijk} L_k.
+\end{equation*}
+</div>
+<p data-braille="continuation">The structure constants define a \(n\)-dimensional representation of \(\mathfrak{g}\text{,}\) called the <dfn class="terminology">adjoint representation</dfn>, as follows. One defines \(n\) matrices \(\Gamma_1, \ldots, \Gamma_n\) by</p>
+<div class="displaymath">
+\begin{equation*}
+(\Gamma_i)_{jk} := - c_{ijk}.
+\end{equation*}
+</div>
+<p data-braille="continuation">What this equation means is that the \(jk\)'th component of the matrix \(\Gamma_i\) is given by the structure constant \(- c_{ijk}\text{.}\) Then these \(\Gamma_1, \ldots, \Gamma_n\) form a \(n\)-dimensional representation of \(\mathfrak{g}\text{.}\)</p></article><article class="hiddenproof" id="proof-37"><a data-knowl="" class="id-ref original" data-refid="hk-proof-37"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-37"><article class="hiddenproof"><p id="p-777">To show that it is a representation, we need to check that the mapping respects the bracket, that is, that the matrices \(\Gamma_i\) satisfy the commutation relations</p>
+<div class="displaymath">
+\begin{equation*}
+[\Gamma_i, \Gamma_j] = \sum_{k=1}^n c_{ijk} \Gamma_k.
+\end{equation*}
+</div>
+<p data-braille="continuation">Well, it turns out that this is a direct consequence of the Jacobi identity. Recall that for a Lie algebra \(\mathfrak{g}\text{,}\) the bracket \([\cdot,\cdot]\) satisfies the Jacobi identity</p>
+<div class="displaymath">
+\begin{equation*}
+[x,[y,z]]+[y,[z,x]]+[z,[x,y]] = 0,
+\end{equation*}
+</div>
+<p data-braille="continuation">for all \(x,y,z \in \mathfrak{g}\text{.}\) In particular, if we pick \(x=L_i, y=L_j, z=L_k,\) we get</p>
+<div class="displaymath">
+\begin{equation}
+[L_i, [L_j,L_k]] + [L_j, [L_k,L_i]] + [L_k,[L_i,L_j]] = 0.\label{equation-jacobi-basis}\tag{5.2.4}
+\end{equation}
+</div>
+<p data-braille="continuation">But \([L_i, L_j] = \sum_{k=1}^n c_{ijk} L_k.\) Thus we can rewrite <a class="xref" data-knowl="./knowl/equation-jacobi-basis.html" title="Equation 5.2.4">(5.2.4)</a> as</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^n \left(c_{jk a} [L_i,L_a] + c_{kia} [L_j,L_a] + c_{ija} [L_k, L_a] \right) = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">Doing the same thing one more time we get:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^n \sum_{b=1}^n \left( c_{jka} c_{iab}  + c_{kia} c_{jab} + c_{ija} c_{kab} \right) L_b = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">Since the \(L_b\) are linearly independent, this means that the coefficients of the linear combination must be identically zero, so we obtain the following condition on the structure constants:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^n \left( c_{jka} c_{iab}  + c_{kia} c_{jab} + c_{ija} c_{kab} \right) = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">We note that \(c_{ijk} = - c_{ji k}\text{,}\) so we can write:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^n \left( c_{ika} c_{jab}  - c_{jka} c_{iab} \right) = - \sum_{a=1}^n c_{ija} c_{a kb}.
+\end{equation*}
+</div>
+<p id="p-778">Now if we use the definition of the matrices of the adjoint representation \((\Gamma_i)_{jk} =- c_{ijk}\text{,}\) we can rewrite this equation as</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^n \left((\Gamma_i)_{ka} (\Gamma_j)_{a b} - (\Gamma_j)_{ka} (\Gamma_i)_{a b} \right) = \sum_{a=1}^n c_{ija} (\Gamma_a)_{k b}. 
+\end{equation*}
+</div>
+<p data-braille="continuation">This is an equation for the \(kb\)'th component of a matrix, where the sum over \(a\) comes from matrix multiplication. Thus it can be rewritten in matrix form as the equation</p>
+<div class="displaymath">
+\begin{equation*}
+\Gamma_i \Gamma_j - \Gamma_j \Gamma_i = \sum_{a=1}^n c_{ija} \Gamma_a,
+\end{equation*}
+</div>
+<p data-braille="continuation">which is precisely the commutation relation of the Lie algebra.</p></article></div>
+<p id="p-779">We can define the adjoint representation a little more abstractly, for those who like this stuff. The adjoint representation is a representation that maps elements of the vector space \(\mathfrak{g}\) to linear operators on the vector space \(\mathfrak{g}\) itself. That is, we think of elements of the Lie algebra as operators acting on the algebra itself. The formal definition is the following:</p>
+<article class="definition definition-like" id="definition-46"><h6 class="heading">
+<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.2.6</span><span class="period">.</span><span class="space"> </span><span class="title">The adjoint representation (bis).</span>
+</h6>
+<p id="p-780">Let \(\mathfrak{g}\) be a Lie algebra, and let \(\mathfrak{gl}(\mathfrak{g})\) be the Lie algebra of linear endomorphisms of \(\mathfrak{g}\text{.}\) The adjoint representation is defined as the mapping</p>
+<div class="displaymath">
+\begin{align*}
+ad:\amp \mathfrak{g} \to \mathfrak{gl}(\mathfrak{g})\\
+\amp x \mapsto ad_x:= [ x,\cdot],
+\end{align*}
+</div>
+<p data-braille="continuation">where \(ad_x= [x,\cdot]\) is the operator on \(\mathfrak{g}\) defined by</p>
+<div class="displaymath">
+\begin{align*}
+ad_x:\amp \mathfrak{g} \to \mathfrak{g}\\
+\amp y \mapsto [x,y].
+\end{align*}
+</div></article><p id="p-781">In this more abstract formulation, we send an element \(x \in \mathfrak{g}\) to the operator that acts on \(\mathfrak{g}\) by evaluating the bracket of any \(y \in \mathfrak{g}\) with the fixed \(x \in \mathfrak{g}\text{.}\) It may not be obvious at first that this is equivalent to the definition in terms of structure constants, but it is. We will leave the comparison as an exercise.</p>
+<article class="exercise exercise-like" id="exercise-14"><a data-knowl="" class="id-ref original" data-refid="hk-exercise-14"><h6 class="heading">
+<span class="type">Checkpoint</span><span class="space"> </span><span class="codenumber">5.2.7</span><span class="period">.</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-exercise-14"><article class="exercise exercise-like"><p id="p-782">Show that the abstract definition of the adjoint representation is equivalent to the definition in terms of structure constants, by calculating the components of the matrices corresponding to the linear operators \(ad_{L_i}\text{.}\)</p></article></div>
+<article class="example example-like" id="example-78"><a data-knowl="" class="id-ref original" data-refid="hk-example-78"><h6 class="heading">
+<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.2.8</span><span class="period">.</span><span class="space"> </span><span class="title">The adjoint representation of \(\mathfrak{su}(2)\).</span>
+</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-78"><article class="example example-like"><p id="p-783">Let us now construct the adjoint representation of \(\mathfrak{su}(2)\text{.}\) We recall the commutation relations</p>
+<div class="displaymath">
+\begin{equation*}
+[T_i,T_j] = i \sum_{k=1}^3 \epsilon_{ijk} T_k.
+\end{equation*}
+</div>
+<p data-braille="continuation">The structure constants are thus \(c_{ijk} = i \epsilon_{ijk}\text{.}\) We construct the adjoint representation by defining the three matrices \(\Gamma_i\text{,}\) \(i=1,2,3\) with components given by</p>
+<div class="displaymath">
+\begin{equation*}
+(\Gamma_i)_{jk} = -i \epsilon_{ijk}.
+\end{equation*}
+</div>
+<p data-braille="continuation">Recalling the definition of the Levi-Civita symbol, we see that these matrices take the form</p>
+<div class="displaymath">
+\begin{align*}
+\Lambda_1 = \amp -i \begin{pmatrix} 0 \amp 0 \amp 0\\ 0 \amp 0 \amp 1 \\ 0 \amp -1 \amp 0 \end{pmatrix},\\
+\Lambda_2 =\amp -i \begin{pmatrix} 0 \amp 0 \amp -1\\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix},\\
+\Lambda_3 =\amp -i \begin{pmatrix} 0 \amp 1 \amp 0\\ -1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}.
+\end{align*}
+</div>
+<p data-braille="continuation">Those are precisely the generators of \(SO(3)\text{,}\) see <a class="xref" data-knowl="./knowl/equation-so3-generators.html" title="Equation 5.2.3">(5.2.3)</a>! Therefore, the adjoint representation of \(\mathfrak{su}(2) \cong \mathfrak{so}(3)\) constructs the infinitesimal generators of \(SO(3)\text{,}\) and by exponentiation the defining representation of \(SO(3)\text{.}\) Note that this is particular to \(SO(3)\) though; in general, the adjoint representation of a Lie algebra does not construct the defining representation of its associated Lie group. For instance, for \(SO(n)\text{,}\) the defining representation is \(n\)-dimensional (consisting of \(n \times n\) rotation matrices), while the adjoint representation of the Lie algebra \(\mathfrak{so}(n)\) is \(\frac{1}{2}n (n-1)\)-dimensional (the dimension of the Lie algebra). These dimensions match only when \(n=3\text{.}\)</p></article></div></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

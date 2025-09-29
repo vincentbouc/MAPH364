@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:52-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<html lang="en-US">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>Reducibility and decomposition</title>
+<meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+    tex2jax: {
+        inlineMath: [['\\(','\\)']]
+    },
+    asciimath2jax: {
+        ignoreClass: ".*",
+        processClass: "has_am"
+    },
+    jax: ["input/AsciiMath"],
+    extensions: ["asciimath2jax.js"],
+    TeX: {
+        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
+        // scrolling to fragment identifiers is controlled by other Javascript
+        positionToHash: false,
+        equationNumbers: { autoNumber: "none", useLabelIds: true, },
+        TagSide: "right",
+        TagIndent: ".8em",
+    },
+    // HTML-CSS output Jax to be dropped for MathJax 3.0
+    "HTML-CSS": {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+    CommonHTML: {
+        scale: 88,
+        mtextFontInherit: true,
+    },
+});
+</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
+<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
+<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
+<script>var logged_in = false;
+var role = 'student';
+var guest_access = true;
+var login_required = false;
+var js_version = 0.13;
+</script>
+</head>
+<body class="mathbook-book has-toc has-sidebar-left">
+<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\lt}{&lt;}
+\newcommand{\gt}{&gt;}
+\newcommand{\amp}{&amp;}
+\)</div>
+<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
+<a id="logo-link" href=""></a><div class="title-container">
+<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
+<p class="byline">Vincent Bouchard</p>
+</div>
+</div></div>
+<nav id="primary-navbar" class="navbar"><div class="container">
+<div class="navbar-top-buttons">
+<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-characters-orthogonality.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="section-example-S3.html" title="Next">Next</a></span></div>
+</div>
+<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
+<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-characters-orthogonality.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a class="next-button button toolbar-item" href="section-example-S3.html" title="Next">Next</a>
+</div>
+</div></nav></header><div class="page">
+<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
+<nav id="toc"><ul>
+<li class="link">
+<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
+<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
+<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
+<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
+<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
+<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
+<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
+<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
+<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
+<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
+<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
+<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
+<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
+<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
+<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
+<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
+<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
+<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
+<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
+<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
+<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
+<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
+<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
+<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition" class="active">Reducibility and decomposition</a></li>
+<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
+<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
+<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
+<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
+<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
+<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
+<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
+<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
+<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
+<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
+<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
+<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
+</ul>
+</li>
+<li class="link">
+<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
+<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
+<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
+<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
+<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
+<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
+<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
+<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
+<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
+<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
+</ul>
+</li>
+</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
+</div></div>
+<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-reducibility-decomposition"><h2 class="heading hide-type">
+<span class="type">Section</span> <span class="codenumber">2.9</span> <span class="title">Reducibility and decomposition</span>
+</h2>
+<a href="section-reducibility-decomposition.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-20"><h6 class="heading"><span class="type">Objectives</span></h6>
+<div class="introduction" id="introduction-26"><p id="p-423">You should be able to:</p></div>
+<ul class="disc">
+<li id="li-67">Use the decomposition theorem to calculate the direct sum decomposition of a reducible representation.</li>
+<li id="li-68">Use the character of a representation to determine whether it is reducible or not.</li>
+</ul></article><section class="introduction" id="introduction-27"><p id="p-424">In the previous section we used characters to characterize inequivalent irreducible representations of finite groups. We found that the number of inequivalent irreducible representations of \(G\) is equal to the number of conjugacy classes in \(G\text{,}\) and that the dimensions of the irreducible representations are constrained by the order \(G\text{.}\) We saw that the orthogonality relations for characters can be neatly encoded in terms of a character table.</p>
+<p id="p-425">In this section we show how characters can also be used to study whether a given representation is reducible or not: the so-called “reducibility criterion”. In the case of a reducible (semisimple) representation, we also study how characters can be used to find the decomposition of the representation as a direct sum of irreducible representations: the so-called “decomposition theorem”.</p></section><section class="subsection" id="subection-criterion-reducibility"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">2.9.1</span> <span class="title">A criterion for reducibility</span>
+</h3>
+<a href="section-reducibility-decomposition.html#subection-criterion-reducibility" class="permalink">¶</a><p id="p-426">Using orthogonality of characters we can find a simple criterion to determine whether a representation is reducible or not.</p>
+<p id="p-427">Let \(T: G \to GL(V)\) be a semisimple representation. It can be decomposed as a sum of irreducible representations</p>
+<div class="displaymath">
+\begin{equation*}
+T = \bigoplus_{\alpha=1}^c m_\alpha T^{(\alpha)},
+\end{equation*}
+</div>
+<p data-braille="continuation">where \(m_\alpha\) is an integer that denotes the number of times that \(T^{(\alpha)}\) appears in the decomposition. Taking the trace, we get a similar relation for the characters:</p>
+<div class="displaymath">
+\begin{equation*}
+\chi^{(T)}(g) = \sum_{\alpha=1}^c m_\alpha \chi^{(\alpha)}(g).
+\end{equation*}
+</div>
+<p data-braille="continuation">Therefore, the character of a semisimple representation is a linear combination of simple characters with non-negative coefficients. (Any class function can be written as a linear combination of simple characters, but what is special here is that the coefficients are non-negative.)</p>
+<p id="p-428">A semisimple representation will then be irreducible if and only if only one of the coefficients \(m_\alpha\) is non-zero and equal to one. Our goal is to find a simple criterion in terms of the characters of a representation to determine when this is the case, without first having to calculate the explicit direct sum decomposition of the representation.</p>
+<article class="theorem theorem-like" id="theorem-reducibility-criterion"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">2.9.1</span><span class="period">.</span><span class="space"> </span><span class="title">Criterion for reducibility.</span>
+</h6>
+<p id="p-429">A representation \(T\) of a finite group \(G\) is irreducible if and only if</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{i=1}^c n_i |\chi_i^{(T)}|^2 = |G|,
+\end{equation*}
+</div>
+<p data-braille="continuation">where \(n_i\) is the number of elements in the \(i\)'th conjugacy class. It it is reducible, then</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{i=1}^c n_i |\chi_i^{(T)}|^2 &gt; |G|.
+\end{equation*}
+</div></article><article class="hiddenproof" id="proof-27"><a data-knowl="" class="id-ref original" data-refid="hk-proof-27"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-27"><article class="hiddenproof"><p id="p-430">As explained above, the characters of a semisimple representation are a linear combination of simple characters with non-negative coefficients:</p>
+<div class="displaymath">
+\begin{equation*}
+\chi^{(T)}_i = \sum_{\alpha=1}^k m_\alpha \chi^{(\alpha)}_i.
+\end{equation*}
+</div>
+<p data-braille="continuation">The representation is irreducible if and only if only one of the coefficients \(m_\alpha\) is non-zero and equal to one.</p>
+<p id="p-431">Taking the complex conjugate we also have</p>
+<div class="displaymath">
+\begin{equation*}
+(\chi^{(T)}_i)^* = \sum_{\alpha=1}^k m_\alpha (\chi^{(\alpha)}_i)^*.
+\end{equation*}
+</div>
+<p data-braille="continuation">We take the product of these two equations, multiply by \(n_i\) (the number of elements in the \(i\)'th conjugacy class), and sum over \(i\text{.}\) We get:</p>
+<div class="displaymath">
+\begin{align*}
+\sum_{i=1}^c n_i \chi^{(T)}_i (\chi^{(T)}_i)^* =\amp\sum_{\alpha=1}^k \sum_{\beta=1}^k m_\beta m_\alpha \left( \sum_{i=1}^c n_i \chi^{(\alpha)}_i (\chi^{(\beta)}_i)^* \right)\\
+=\amp |G| \sum_{\alpha=1}^k m_\alpha^2 ,
+\end{align*}
+</div>
+<p data-braille="continuation">where we used the first orthogonality theorem <a class="xref" data-knowl="./knowl/theorem-orthogonality-characters-one.html" title="Theorem 2.8.1: Orthogonality of characters">Theorem 2.8.1</a>. In particular, \(T\) is irreducible if and only if all \(m_\alpha\) are zero except one that is equal to one, so we get that it is irreducible if and only if</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{i=1}^c n_i |\chi^{(T)}_i |^2 = |G|.
+\end{equation*}
+</div>
+<p data-braille="continuation">It thus follows that it is reducible if and only if</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{i=1}^c n_i |\chi_i^{(T)}|^2 &gt; |G|.
+\end{equation*}
+</div></article></div></section><section class="subsection" id="subsection-decomposition"><h3 class="heading hide-type">
+<span class="type">Subsection</span> <span class="codenumber">2.9.2</span> <span class="title">The decomposition theorem</span>
+</h3>
+<a href="section-reducibility-decomposition.html#subsection-decomposition" class="permalink">¶</a><p id="p-432">We now introduce the decomposition theorem, which gives us a way of determining the irreducible representations that appear in the direct sum decomposition of a semisimple representation. The decomposition theorem uses orthogonality of characters to determine the coefficients \(m_\alpha\) in the decomposition.</p>
+<article class="theorem theorem-like" id="theorem-decomposition"><h6 class="heading">
+<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">2.9.2</span><span class="period">.</span><span class="space"> </span><span class="title">The decomposition theorem.</span>
+</h6>
+<p id="p-433">Given a semisimple representation \(T\) of a finite group \(G\) with characters \(\chi_i^{(T)}\text{,}\) where \(i\) indexes the conjugacy classes of \(G\text{,}\) the coefficients \(m_\alpha\) in the direct sum decomposition</p>
+<div class="displaymath">
+\begin{equation*}
+T = \bigoplus_{\alpha=1}^c m_\alpha T^{(\alpha)}
+\end{equation*}
+</div>
+<p data-braille="continuation">are given by</p>
+<div class="displaymath">
+\begin{equation*}
+m_\alpha = \frac{1}{|G|} \sum_{i=1}^c n_i \chi_i^{(T)} (\chi_i^{(\alpha)})^*,
+\end{equation*}
+</div>
+<p data-braille="continuation">where \(n_i\) is the number of elements in the \(i\)'th conjugacy class, and \(\chi_i^{(\alpha)}\) are the characters of the irreducible representation \(T^{(\alpha)}\text{.}\)</p></article><article class="hiddenproof" id="proof-28"><a data-knowl="" class="id-ref original" data-refid="hk-proof-28"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-28"><article class="hiddenproof"><p id="p-434">We know that</p>
+<div class="displaymath">
+\begin{equation*}
+\chi^{(T)}_i = \sum_{\beta=1}^c m_\beta \chi^{(\beta)}_i.
+\end{equation*}
+</div>
+<p data-braille="continuation">We multiply by \(n_i (\chi_i^{(\alpha)})^*\) and sum over \(i\text{.}\) We get:</p>
+<div class="displaymath">
+\begin{align*}
+\sum_{i=1}^c n_i \chi^{(T)}_i (\chi_i^{(\alpha)})^* =\amp \sum_{\beta=1}^c m_\beta \left(\sum_{i=1}^c  n_i \chi^{(\beta)}_i (\chi_i^{(\alpha)})^* \right)\\
+=\amp |G| m_\alpha, 
+\end{align*}
+</div>
+<p data-braille="continuation">where we used the first orthogonality theorem <a class="xref" data-knowl="./knowl/theorem-orthogonality-characters-one.html" title="Theorem 2.8.1: Orthogonality of characters">Theorem 2.8.1</a>. Therefore</p>
+<div class="displaymath">
+\begin{equation*}
+n_\alpha = \frac{1}{|G|} \sum_{i=1}^c n_i \chi^{(T)}_i (\chi_i^{(\alpha)})^*.
+\end{equation*}
+</div></article></div>
+<p id="p-435">The decomposition theorem is useful to determine the direct sum decomposition of reducible representations. If one knows the characters of all irreducible representations of a given group, then calculating the coefficients \(m_\alpha\) of the decomposition of a reducible representation becomes a simple algebraic calculation.</p></section></section></div></main>
+</div>
+<div class="login-link"><span id="loginlogout" class="login">login</span></div>
+<script src="https://pretextbook.org/js/0.13/login.js"></script>
+</body>
+</html>

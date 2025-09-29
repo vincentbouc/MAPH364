@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<!--**************************************-->
+<!--*    Generated from PreTeXt source   *-->
+<!--*    on 2020-03-30T10:51:56-06:00    *-->
+<!--*                                    *-->
+<!--*      https://pretextbook.org       *-->
+<!--*                                    *-->
+<!--**************************************-->
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<h6 class="heading"><span class="type">Paragraph</span></h6>
+<p>To show that it is a representation, we need to check that the mapping respects the bracket, that is, that the matrices \(\Gamma_i\) satisfy the commutation relations</p>
+<div class="displaymath">
+\begin{equation*}
+[\Gamma_i, \Gamma_j] = \sum_{k=1}^n c_{ijk} \Gamma_k.
+\end{equation*}
+</div>
+<p data-braille="continuation">Well, it turns out that this is a direct consequence of the Jacobi identity. Recall that for a Lie algebra \(\mathfrak{g}\text{,}\) the bracket \([\cdot,\cdot]\) satisfies the Jacobi identity</p>
+<div class="displaymath">
+\begin{equation*}
+[x,[y,z]]+[y,[z,x]]+[z,[x,y]] = 0,
+\end{equation*}
+</div>
+<p data-braille="continuation">for all \(x,y,z \in \mathfrak{g}\text{.}\) In particular, if we pick \(x=L_i, y=L_j, z=L_k,\) we get</p>
+<div class="displaymath">
+\begin{equation}
+[L_i, [L_j,L_k]] + [L_j, [L_k,L_i]] + [L_k,[L_i,L_j]] = 0.\tag{5.2.4}
+\end{equation}
+</div>
+<p data-braille="continuation">But \([L_i, L_j] = \sum_{k=1}^n c_{ijk} L_k.\) Thus we can rewrite <a class="xref" data-knowl="./knowl/equation-jacobi-basis.html" title="Equation 5.2.4">(5.2.4)</a> as</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^n \left(c_{jk a} [L_i,L_a] + c_{kia} [L_j,L_a] + c_{ija} [L_k, L_a] \right) = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">Doing the same thing one more time we get:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^n \sum_{b=1}^n \left( c_{jka} c_{iab}  + c_{kia} c_{jab} + c_{ija} c_{kab} \right) L_b = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">Since the \(L_b\) are linearly independent, this means that the coefficients of the linear combination must be identically zero, so we obtain the following condition on the structure constants:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^n \left( c_{jka} c_{iab}  + c_{kia} c_{jab} + c_{ija} c_{kab} \right) = 0.
+\end{equation*}
+</div>
+<p data-braille="continuation">We note that \(c_{ijk} = - c_{ji k}\text{,}\) so we can write:</p>
+<div class="displaymath">
+\begin{equation*}
+\sum_{a=1}^n \left( c_{ika} c_{jab}  - c_{jka} c_{iab} \right) = - \sum_{a=1}^n c_{ija} c_{a kb}.
+\end{equation*}
+</div>
+<span class="incontext"><a href="section-representation-adjoint.html#p-777">in-context</a></span>
+</body>
+</html>
