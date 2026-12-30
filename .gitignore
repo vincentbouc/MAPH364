@@ -1,0 +1,6 @@
+/.venv/
+/output/
+/generated-assets/
+/logs/
+/.cache/
+/backup_before_corrections/

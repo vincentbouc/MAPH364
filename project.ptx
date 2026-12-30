@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PreTeXt build settings. Run ./build.sh to rebuild the HTML and PDF. -->
+<project ptx-version="2" source="." publication="publication" output-dir="output">
+  <targets>
+    <target name="web" format="html" source="MAPH364_lecture_notes.xml" publication="publication.ptx" output-dir="web"/>
+    <target name="print" format="pdf" source="MAPH364_lecture_notes.xml" publication="publication.ptx" output-dir="print" output-filename="notes.pdf"/>
+  </targets>
+</project>
