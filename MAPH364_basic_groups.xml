@@ -2,13 +2,14 @@
 
 <chapter xml:id="chapter-group">
 	<title>Basic concepts of group theory</title>
-    		
-	<section xml:id="section-group">
-    	<title>Groups</title>
 
 	<introduction>
 		<p>In this chapter we introduce the abstract concept of groups and study its properties.</p>
 	</introduction>
+    		
+	<section xml:id="section-group">
+    	<title>Groups</title>
+
 		
     	<objectives>
 			<introduction><p>You should be able to:</p></introduction>

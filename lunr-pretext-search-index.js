@@ -34,12 +34,12 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "1.1",
   "title": "Groups",
-  "body": " Groups   In this chapter we introduce the abstract concept of groups and study its properties.    You should be able to:   Recall the definition of a group.  Recognize various groups that occur frequently in physics and mathematics.  Show in particular examples that the group axioms are satisfied.  Distinguish between discrete, finite and continuous groups.  Determine whether a group is abelian.     Definition  In physics, we think of symmetries in terms of transformations of a system (think of rotations), that we can compose with each other. What we want to do here is capture the abstract properties that are shared by all such symmetry transformations. This is what the abstract concept of a group does. Basically, a group is a set with a binary operation (composition) that satisfies a bunch of axioms.   Group   A group is a set with a binary operation , which we call composition or multiplication, that satisfies the following axioms:   Closure : For all , .  Associativity : For all , .  Identity : There exists a group element , known as the identity, such that for all .  Inverses : For all , there exists an element such that .      It is easy to show a few elementary properties of groups:  The identity element of a group is always unique.  For each element , there is a unique inverse .  In a group, implies , and implies , as expected.    Prove these three properties.  We can further categorize groups according to some of their properties:   Abelian groups  If for all , i.e. composition is commutative, then we say that is abelian . We say that it is non-abelian otherwise.    Finite groups  If has a finite number of elements, we say that the group is finite . We call the order of .    Continuous and discrete groups  If we write , then the index can be either discrete or continuous. Note that a discrete group can well be infinite.     Examples  You already know many examples of groups. Let us look at a few of them:   Rotations  Rotations in two-dimensional space form a group, denoted by , which is an abelian continuous group. Rotations in three-dimensional space also form a group, which is denoted by , which happens to be non-abelian. Similarly, rotations in dimensions form the group , which is non-abelian for .    and under addition  The set with the operation of addition forms an abelian continuous group. If we restrict to the subset of integers , we still get an infinite abelian group, but it is now discrete.    The trivial group  The group with only one element forms a group under multiplication, but it is a rather boring one. It is called the trivial group .    The cyclic group  The two square roots of 1, , form the group under multiplication, which is an abelian discrete group of order 2. More generally, the 'th roots of unity, form the group under multiplication, which is an abelian discrete group of order .    The unitary group  Complex numbers of norm 1, namely with , form an abelian continuous group under multiplication called .    Addition of integers mod  Addition of integers mod generates an abelian discrete group of order . The elements of the set are , with the operation of addition mod . This has in fact the same abstract group structure as defined above.    The symmetric group  The set of invertible mappings of a finite set with elements forms a group, which is denoted and called the symmetric group (or permutation group). The elements of the group are permutations of objects. There are such distinct permutations, so has order , and is non-abelian for .    The general linear groups and  The set of invertible linear maps of a vector space forms a continuous group, known as the general linear group of and denoted by . If , we write ; if , we write . We can also think of those as the sets of invertible matrices with the operation of matrix multiplication (with either real or complex entries).    The special linear groups and  The set of matrices with unit determinant under matrix multiplication also forms a continuous group, since . This is called the special linear group  for matrices with real entries, and for matrices with complex entries.    The Lorentz and Poincaré groups  Lorentz transformations in Minkowski space form a continuous group. If we also include translations, we obtain the Poincaré group.    "
+  "body": " Groups   You should be able to:   Recall the definition of a group.  Recognize various groups that occur frequently in physics and mathematics.  Show in particular examples that the group axioms are satisfied.  Distinguish between discrete, finite and continuous groups.  Determine whether a group is abelian.     Definition  In physics, we think of symmetries in terms of transformations of a system (think of rotations), that we can compose with each other. What we want to do here is capture the abstract properties that are shared by all such symmetry transformations. This is what the abstract concept of a group does. Basically, a group is a set with a binary operation (composition) that satisfies a bunch of axioms.   Group   A group is a set with a binary operation , which we call composition or multiplication, that satisfies the following axioms:   Closure : For all , .  Associativity : For all , .  Identity : There exists a group element , known as the identity, such that for all .  Inverses : For all , there exists an element such that .      It is easy to show a few elementary properties of groups:  The identity element of a group is always unique.  For each element , there is a unique inverse .  In a group, implies , and implies , as expected.    Prove these three properties.  We can further categorize groups according to some of their properties:   Abelian groups  If for all , i.e. composition is commutative, then we say that is abelian . We say that it is non-abelian otherwise.    Finite groups  If has a finite number of elements, we say that the group is finite . We call the order of .    Continuous and discrete groups  If we write , then the index can be either discrete or continuous. Note that a discrete group can well be infinite.     Examples  You already know many examples of groups. Let us look at a few of them:   Rotations  Rotations in two-dimensional space form a group, denoted by , which is an abelian continuous group. Rotations in three-dimensional space also form a group, which is denoted by , which happens to be non-abelian. Similarly, rotations in dimensions form the group , which is non-abelian for .    and under addition  The set with the operation of addition forms an abelian continuous group. If we restrict to the subset of integers , we still get an infinite abelian group, but it is now discrete.    The trivial group  The group with only one element forms a group under multiplication, but it is a rather boring one. It is called the trivial group .    The cyclic group  The two square roots of 1, , form the group under multiplication, which is an abelian discrete group of order 2. More generally, the 'th roots of unity, form the group under multiplication, which is an abelian discrete group of order .    The unitary group  Complex numbers of norm 1, namely with , form an abelian continuous group under multiplication called .    Addition of integers mod  Addition of integers mod generates an abelian discrete group of order . The elements of the set are , with the operation of addition mod . This has in fact the same abstract group structure as defined above.    The symmetric group  The set of invertible mappings of a finite set with elements forms a group, which is denoted and called the symmetric group (or permutation group). The elements of the group are permutations of objects. There are such distinct permutations, so has order , and is non-abelian for .    The general linear groups and  The set of invertible linear maps of a vector space forms a continuous group, known as the general linear group of and denoted by . If , we write ; if , we write . We can also think of those as the sets of invertible matrices with the operation of matrix multiplication (with either real or complex entries).    The special linear groups and  The set of matrices with unit determinant under matrix multiplication also forms a continuous group, since . This is called the special linear group  for matrices with real entries, and for matrices with complex entries.    The Lorentz and Poincaré groups  Lorentz transformations in Minkowski space form a continuous group. If we also include translations, we obtain the Poincaré group.    "
 },
 {
-  "id": "section-group-3",
+  "id": "section-group-2",
   "level": "2",
-  "url": "section-group.html#section-group-3",
+  "url": "section-group.html#section-group-2",
   "type": "Objectives",
   "number": "1.1",
   "title": "",
@@ -55,63 +55,63 @@ var ptx_lunr_docs = [
   "body": " Group   A group is a set with a binary operation , which we call composition or multiplication, that satisfies the following axioms:   Closure : For all , .  Associativity : For all , .  Identity : There exists a group element , known as the identity, such that for all .  Inverses : For all , there exists an element such that .     "
 },
 {
-  "id": "section-group-4-5",
+  "id": "section-group-3-5",
   "level": "2",
-  "url": "section-group.html#section-group-4-5",
+  "url": "section-group.html#section-group-3-5",
   "type": "Checkpoint",
   "number": "1.1.2",
   "title": "",
   "body": "Prove these three properties. "
 },
 {
-  "id": "section-group-4-7",
+  "id": "section-group-3-7",
   "level": "2",
-  "url": "section-group.html#section-group-4-7",
+  "url": "section-group.html#section-group-3-7",
   "type": "Definition",
   "number": "1.1.3",
   "title": "Abelian groups.",
   "body": " Abelian groups  If for all , i.e. composition is commutative, then we say that is abelian . We say that it is non-abelian otherwise.  "
 },
 {
-  "id": "section-group-4-8",
+  "id": "section-group-3-8",
   "level": "2",
-  "url": "section-group.html#section-group-4-8",
+  "url": "section-group.html#section-group-3-8",
   "type": "Definition",
   "number": "1.1.4",
   "title": "Finite groups.",
   "body": " Finite groups  If has a finite number of elements, we say that the group is finite . We call the order of .  "
 },
 {
-  "id": "section-group-4-9",
+  "id": "section-group-3-9",
   "level": "2",
-  "url": "section-group.html#section-group-4-9",
+  "url": "section-group.html#section-group-3-9",
   "type": "Definition",
   "number": "1.1.5",
   "title": "Continuous and discrete groups.",
   "body": " Continuous and discrete groups  If we write , then the index can be either discrete or continuous. Note that a discrete group can well be infinite.  "
 },
 {
-  "id": "section-group-5-3",
+  "id": "section-group-4-3",
   "level": "2",
-  "url": "section-group.html#section-group-5-3",
+  "url": "section-group.html#section-group-4-3",
   "type": "Example",
   "number": "1.1.6",
   "title": "Rotations.",
   "body": " Rotations  Rotations in two-dimensional space form a group, denoted by , which is an abelian continuous group. Rotations in three-dimensional space also form a group, which is denoted by , which happens to be non-abelian. Similarly, rotations in dimensions form the group , which is non-abelian for .  "
 },
 {
-  "id": "section-group-5-4",
+  "id": "section-group-4-4",
   "level": "2",
-  "url": "section-group.html#section-group-5-4",
+  "url": "section-group.html#section-group-4-4",
   "type": "Example",
   "number": "1.1.7",
   "title": "<span class=\"process-math\">\\(\\mathbb{R}\\)<\/span> and <span class=\"process-math\">\\(\\mathbb{Z}\\)<\/span> under addition.",
   "body": " and under addition  The set with the operation of addition forms an abelian continuous group. If we restrict to the subset of integers , we still get an infinite abelian group, but it is now discrete.  "
 },
 {
-  "id": "section-group-5-5",
+  "id": "section-group-4-5",
   "level": "2",
-  "url": "section-group.html#section-group-5-5",
+  "url": "section-group.html#section-group-4-5",
   "type": "Example",
   "number": "1.1.8",
   "title": "The trivial group.",
@@ -127,54 +127,54 @@ var ptx_lunr_docs = [
   "body": " The cyclic group  The two square roots of 1, , form the group under multiplication, which is an abelian discrete group of order 2. More generally, the 'th roots of unity, form the group under multiplication, which is an abelian discrete group of order .  "
 },
 {
-  "id": "section-group-5-7",
+  "id": "section-group-4-7",
   "level": "2",
-  "url": "section-group.html#section-group-5-7",
+  "url": "section-group.html#section-group-4-7",
   "type": "Example",
   "number": "1.1.10",
   "title": "The unitary group <span class=\"process-math\">\\(U(1)\\)<\/span>.",
   "body": " The unitary group  Complex numbers of norm 1, namely with , form an abelian continuous group under multiplication called .  "
 },
 {
-  "id": "section-group-5-8",
+  "id": "section-group-4-8",
   "level": "2",
-  "url": "section-group.html#section-group-5-8",
+  "url": "section-group.html#section-group-4-8",
   "type": "Example",
   "number": "1.1.11",
   "title": "Addition of integers mod <span class=\"process-math\">\\(N\\)<\/span>.",
   "body": " Addition of integers mod  Addition of integers mod generates an abelian discrete group of order . The elements of the set are , with the operation of addition mod . This has in fact the same abstract group structure as defined above.  "
 },
 {
-  "id": "section-group-5-9",
+  "id": "section-group-4-9",
   "level": "2",
-  "url": "section-group.html#section-group-5-9",
+  "url": "section-group.html#section-group-4-9",
   "type": "Example",
   "number": "1.1.12",
   "title": "The symmetric group <span class=\"process-math\">\\(S_n\\)<\/span>.",
   "body": " The symmetric group  The set of invertible mappings of a finite set with elements forms a group, which is denoted and called the symmetric group (or permutation group). The elements of the group are permutations of objects. There are such distinct permutations, so has order , and is non-abelian for .  "
 },
 {
-  "id": "section-group-5-10",
+  "id": "section-group-4-10",
   "level": "2",
-  "url": "section-group.html#section-group-5-10",
+  "url": "section-group.html#section-group-4-10",
   "type": "Example",
   "number": "1.1.13",
   "title": "The general linear groups <span class=\"process-math\">\\(GL(n,\\mathbb{R})\\)<\/span> and <span class=\"process-math\">\\(GL(n,\\mathbb{C})\\)<\/span>.",
   "body": " The general linear groups and  The set of invertible linear maps of a vector space forms a continuous group, known as the general linear group of and denoted by . If , we write ; if , we write . We can also think of those as the sets of invertible matrices with the operation of matrix multiplication (with either real or complex entries).  "
 },
 {
-  "id": "section-group-5-11",
+  "id": "section-group-4-11",
   "level": "2",
-  "url": "section-group.html#section-group-5-11",
+  "url": "section-group.html#section-group-4-11",
   "type": "Example",
   "number": "1.1.14",
   "title": "The special linear groups <span class=\"process-math\">\\(SL(n,\\mathbb{R})\\)<\/span> and <span class=\"process-math\">\\(SL(n,\\mathbb{C})\\)<\/span>.",
   "body": " The special linear groups and  The set of matrices with unit determinant under matrix multiplication also forms a continuous group, since . This is called the special linear group  for matrices with real entries, and for matrices with complex entries.  "
 },
 {
-  "id": "section-group-5-12",
+  "id": "section-group-4-12",
   "level": "2",
-  "url": "section-group.html#section-group-5-12",
+  "url": "section-group.html#section-group-4-12",
   "type": "Example",
   "number": "1.1.15",
   "title": "The Lorentz and Poincaré groups.",
