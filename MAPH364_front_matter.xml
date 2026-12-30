@@ -11,17 +11,17 @@
     </titlepage>
 
     <abstract>
-        <p>These are lecture notes for MA PH 464 offered at the University of Alberta.</p>
+        <p>These are lecture notes for MA PH 364 offered at the University of Alberta.</p>
     </abstract>
 
     	
     <preface xml:id="preface">
         <title>Motivation</title>
-        <p>Symmetry is the language of modern physics. When confronted with a physical system, the theoretical physicist's main tool to formulate a mathematical description of the system is to study its symmetries. Those correspond to transformations of the physical system that leaves the physics invariant.</p>
+        <p>Symmetry is the language of modern physics. When confronted with a physical system, the theoretical physicist's main tool to formulate a mathematical description of the system is to study its symmetries. Those correspond to transformations of the physical system that leave the physics invariant.</p>
 
     	<p>The mathematical language for studying transformations and symmetries is group theory. This is why group theory is omnipresent in modern theoretical physics. We study what kind of transformations leave a physical system invariant; those transformations generally form an abstract group (the symmetry group of the system), and then we use the language of group theory to describe the physical system.</p>
         
-        <p>Groups are defined abstractly. But what they consist in is a set of symmetries (of an object, a theory, etc.) that is closed under composition and contains inverse operations. Most symmetries of nature are of that sort, which is why group theory appears universally.</p>
+        <p>Groups are defined abstractly. But what they consist of is a set of symmetries (of an object, a theory, etc.) that is closed under composition and contains inverse operations. Most symmetries of nature are of that sort, which is why group theory appears universally.</p>
         
         <p>But in fact in physics what we are interested in is how groups act on something: an object, a theory. This is what representation theory is about: it represents the elements of a group as acting on something. While in geometry, one may ask what the symmetries of a particular object are, in representation theory, the question is turned around: given a group, what kind of objects does it act on? This is the central theme of representation theory.</p>
 
@@ -36,10 +36,17 @@
         <p>These lecture notes are not meant to be original. They are heavily influenced by already existing lecture notes and textbooks on group theory in physics. The main references that I have been using are:
         <ul>
             <li>Anthony Zee, <url href="https://press.princeton.edu/titles/10773.html">Group Theory in a Nutshell for Physicists</url>, Princeton University Press, 2016.</li>
-            <li>Dimitri Vedensky, lecture notes on <url href="http://www.cmth.ph.ic.ac.uk/people/d.vvedensky/courses.html">Group Theory</url>.</li>
+            <li>Dimitri Vvedensky, lecture notes on <url href="http://www.cmth.ph.ic.ac.uk/people/d.vvedensky/courses.html">Group Theory</url>.</li>
             <li>Jock McOrist, lecture notes on <url href="http://personal.ee.surrey.ac.uk/J.Mcorist/representation-theory/MATM035.pdf">Representation Theory</url>.</li>
             <li>Eugene A. Lim, lecture notes on <url href="http://www.damtp.cam.ac.uk//user/eal40/teach/symmetry/symgroups.pdf">Symmetry in Physics</url>.</li>
         </ul>
+        </p>
+    </acknowledgement>
+
+    <acknowledgement>
+        <title>AI disclosure</title>
+        
+        <p>These lecture notes were originally written in 2019-2020, well before the AI revolution in mathematics, and hence AI was not used in writing these lecture notes. However, Claude Opus 5.6 (Anthropic) was used in December 2026 to review the lecture notes and fix typos and small mistakes.
         </p>
     </acknowledgement>
     

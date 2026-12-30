@@ -9,7 +9,7 @@
     </docinfo>
     
     <book xml:id="notes">
-    	<title>MA PH 464 - Group Theory in Physics</title>
+    	<title>MA PH 364 - Group Theory in Physics</title>
     	<subtitle>Lecture Notes</subtitle>
     	
     	<xi:include href="MAPH364_front_matter.xml" />

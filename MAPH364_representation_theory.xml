@@ -6,17 +6,17 @@
 	<introduction>
 		<p>What is representation theory? So far we have studied groups as abstract objects, defined by a set and some operation on it satisfying a bunch of axioms. Abstraction is beautiful, but sometimes it is useful to make things more concrete. From a mathematical point of view, this is what representation theory does for you.</p>
 		
-		<p>The idea is simple. In fact we have already encountered it in the previous section. A representation of a group is basically a concrete realization of a group as acting on something. In this course, we will mostly deal with matrix representations; that is, we will realize the elements of an abstract group as matrices. More formally, we will define a representation as a group homomorphism from an abstract group to a subgroup of <m>GL(V)</m> for some finite-dimensional (complex) vector space <m>V</m>. After choosing a basis on <m>V</m>, we can represent the group elements by <m>n \times n</m> matrices. We will call the dimension <m>n</m> of the vector space the dimension of the representation.</p>
+		<p>The idea is simple. In fact we have already encountered it in the previous chapter. A representation of a group is basically a concrete realization of a group as acting on something. In this course, we will mostly deal with matrix representations; that is, we will realize the elements of an abstract group as matrices. More formally, we will define a representation as a group homomorphism from an abstract group to a subgroup of <m>GL(V)</m> for some finite-dimensional (complex) vector space <m>V</m>. After choosing a basis on <m>V</m>, we can represent the group elements by <m>n \times n</m> matrices. We will call the dimension <m>n</m> of the vector space the dimension of the representation.</p>
 		
-		<p>In other words, what we are doing is shifting viewpoint. One can think of group theory as studying the group of symmetries of a given object, or theory, or what not. Instead, we now start with an abstract group, and ask the question: on what kind of objects can this group act on? Representation theory is concerned with studying all possible ways that a given group can act.</p>
+		<p>In other words, what we are doing is shifting viewpoint. One can think of group theory as studying the group of symmetries of a given object, or theory, or what not. Instead, we now start with an abstract group, and ask the question: what kind of objects can this group act on? Representation theory is concerned with studying all possible ways that a given group can act.</p>
 		
 		<p>But representation theory is also more than just the study of a question of mathematical interest. In fact, in many ways it is the essence of group theory. Groups usually arise because they act on something. They are symmetries of some object, or some physical theories. Thus the elements of the group are really realized concretely, in a given context, as things that operate on some vector space, and after choosing a basis, they can be represented as matrices. So in many contexts, especially in physics, we encounter groups in terms of their representations.</p>
 		
 		<p>In fact, many physicists think of some groups as their representations. When physicists think of the group <m>SO(3)</m> of rotations in three dimensions, they will often think of the corresponding <m>3 \times 3</m> rotation matrices. But <m>SO(3)</m> itself, as a group, is an abstract entity; a mathematician would think of rotations as abstract elements of <m>SO(3)</m>, with the abstract group operation of <m>SO(3)</m>. The <m>3 \times 3</m> matrices form in fact a three-dimensional representation of <m>SO(3)</m> (but there are in fact many more representations of <m>SO(3)</m>!) </p>
 		
-		<p>In any case, in physics groups often arise as symmetry groups of a particular system. So one has a  particular physical system, and a group of symmetry acts on it to leave the physical observables invariant. However, the mathematical objects describing the physical theory (or the space of solutions) may not be invariant; for instance, while the observables in quantum field theory may be invariant, the fields themselves will not be. Thus they must transform in a certain way. This is where representation theory comes in; they will transform in some representation of the group of symmetry. This is why group theory and representation theory is so fundamental in modern physics!</p>
+		<p>In any case, in physics groups often arise as symmetry groups of a particular system. So one has a particular physical system, and a group of symmetries acts on it to leave the physical observables invariant. However, the mathematical objects describing the physical theory (or the space of solutions) may not be invariant; for instance, while the observables in quantum field theory may be invariant, the fields themselves will not be. Thus they must transform in a certain way. This is where representation theory comes in; they will transform in some representation of the group of symmetries. This is why group theory and representation theory are so fundamental in modern physics!</p>
 		
-		<p>Let me give a slightly more concrete example of this to end this introduction. In quantum mechanics, we may consider a Hamiltonian that is invariant under a group of transformations. A very important question then is to find how the solutions of the Schrodinger equation corresponding to this particular Hamiltonian behave under these symmetry transformations. This is answered by representation theory; we can think of the group of symmetries as linear transformations on the vector space of solutions, which is precisely the notion of a representation of the group. This can then be used to classify the eigenfunctions of the Hamiltonian according to how they transform under the symmetry group. Very powerful! So let us study representation theory!</p>
+		<p>Let me give a slightly more concrete example of this to end this introduction. In quantum mechanics, we may consider a Hamiltonian that is invariant under a group of transformations. A very important question then is to find how the solutions of the Schrödinger equation corresponding to this particular Hamiltonian behave under these symmetry transformations. This is answered by representation theory; we can think of the group of symmetries as linear transformations on the vector space of solutions, which is precisely the notion of a representation of the group. This can then be used to classify the eigenfunctions of the Hamiltonian according to how they transform under the symmetry group. Very powerful! So let us study representation theory!</p>
 		
 <!--		<p>To be more precise, suppose that we have a Hamiltonian <m>H</m> that depends on some real parameters <m>\{ x_1, \ldots, x_p\} \in \mathbb{R}^p</m>. A symmetry group is a group <m>G</m> whose action on <m>\mathbb{R}^p</m> leaves <m>H</m> invariant, i.e. <m>H(\mathbf{x} \cdot g) = H(\mathbf{x})</m>. As an example, the Hamiltonian for the one-dimensional harmonic oscillator,
 		<me>H = - \frac{\hbar^2}{2 m} \frac{\mathrm{d}^2}{\mathrm{d} x^2} + \frac{1}{2} m \omega^2 x^2,</me>
@@ -58,10 +58,10 @@
 			
 			<definition>
 				<title>Faithful representations</title>
-				<p>If <m>T</m> is one-to-one (that is, if it is a group isomorphism on its image), then we say that it is a <term>faithful</term> representation. We say that it is <term>unfaithful</term> otherwise.</p>
+				<p>If <m>T</m> is one-to-one (that is, if it is a group isomorphism onto its image), then we say that it is a <term>faithful</term> representation. We say that it is <term>unfaithful</term> otherwise.</p>
 			</definition>
 			
-			<p>Now we can ask many questions about groups. Do every group have a representation (aside from the trivial representation)? If so, how many does it have? What are their dimensions? How do we characterize representations, and how do we distinguish between them? This is the essence of representation theory. In other words, we want to characterize and classify all possible ways that a given group can act. That is, we want to understand its representations.</p>
+			<p>Now we can ask many questions about groups. Does every group have a representation (aside from the trivial representation)? If so, how many does it have? What are their dimensions? How do we characterize representations, and how do we distinguish between them? This is the essence of representation theory. In other words, we want to characterize and classify all possible ways that a given group can act. That is, we want to understand its representations.</p>
 		</subsection>
 		
 		<subsection>
@@ -72,7 +72,7 @@
 			<example>
 				<title>Identity representation</title>
 				
-				<p>We start with the most boring example. For any group <m>G</m>, consider the mapping <m>G \to GL(V)</m>, with <m>V = \mathbb{C}</m>, given by sending <m>g \mapsto 1</m> for all <m>g \in G</m>. This is certainly a group homomorphism, but it is a rather boring one. It exists for any group <m>G</m>. It is called the <term>identity representation</term> (or trivial representation). For any non-trivial <m>G</m>, it is a dimension one, unfaithful, representation.</p>
+				<p>We start with the most boring example. For any group <m>G</m>, consider the mapping <m>G \to GL(V)</m>, with <m>V = \mathbb{C}</m>, given by sending <m>g \mapsto 1</m> for all <m>g \in G</m>. This is certainly a group homomorphism, but it is a rather boring one. It exists for any group <m>G</m>. It is called the <term>identity representation</term> (or trivial representation). For any non-trivial <m>G</m>, it is a one-dimensional, unfaithful representation.</p>
 			</example>
 		
 			<example xml:id="example-representation-sn">
@@ -140,7 +140,7 @@
 				<title>One-dimensional representations of <m>\mathbb{Z}_n</m></title>
 				<p>In <xref ref="example-cyclic-roots" />, we defined the cyclic group <m>\mathbb{Z}_n</m> as the set of <m>n</m>'th roots of unity under multiplication. This is in fact a one-dimensional representation of the abstract group <m>\mathbb{Z}_n</m>. Indeed, writing the group elements as <m>a_k = e^{2 \pi i k/ n}</m> for <m>k \in \{0, 1, \ldots, n-1 \}</m> is in fact a faithful one-dimensional representation of <m>\mathbb{Z}_n</m>. But there are other one-dimensional representations. One could write <m>a_k = e^{2 \pi i k \ell/n}</m> for some fixed <m>\ell \in \{0,1,\ldots,n-1\}</m>; this gives in total <m>n</m> different one-dimensional representations for <m>\mathbb{Z}_n</m>. We recover the original one for <m>\ell =1</m>.</p>
 				
-				<p>Are these all faithful? Certainly not. Setting <m>\ell=0</m> gives the trivial representation <m>a_k = 1</m> for all <m>k \in \{0,1,\ldots, n-1 \}</m>, which is clearly not faithful. In general, the representation will be faithful if <m>\ell</m> and <m>n</m> are coprime. Can you check that? </p>
+				<p>Are these all faithful? Certainly not. Setting <m>\ell=0</m> gives the trivial representation <m>a_k = 1</m> for all <m>k \in \{0,1,\ldots, n-1 \}</m>, which is clearly not faithful. In general, the representation will be faithful if and only if <m>\ell</m> and <m>n</m> are coprime. Can you check that? </p>
 				
 				<p>For instance, for <m>\mathbb{Z}_3</m>, if we denote the third root of unity <m>\omega = e^{2 \pi i /3}</m>, we get three one-dimensional representations, namely <m>\{1, 1, 1\}, \{1, \omega, \omega^2 \}</m> and <m>\{1, \omega^2, \omega \}</m>. The last two are faithful.</p>
 				
@@ -152,7 +152,7 @@
 				
 				<p>Consider now the group of real numbers <m>\mathbb{R}</m> under addition. To build a representation for this group, we need to rewrite addition as matrix multiplication. How can we do that?</p>
 				
-				<p>One simple way is to use the exponential map. For any <m>u \in \mathbb{R}</m>, we define the one-dimensional matrix <m>D(u) = e^u</m>. Then <m>D(u+v) = D(u) D(v)</m>, hence it is a group homomorphism. In fact, it is an isomorphism, so it gives a faithful one-dimensional representation.</p>
+				<p>One simple way is to use the exponential map. For any <m>u \in \mathbb{R}</m>, we define the one-dimensional matrix <m>D(u) = e^u</m>. Then <m>D(u+v) = D(u) D(v)</m>, hence it is a group homomorphism. In fact, it is an isomorphism onto its image, so it gives a faithful one-dimensional representation.</p>
 				
 				<p>We can also build a two-dimensional representation easily. Consider the matrices
 				<me>D(u) = \begin{pmatrix} 1 \amp 0 \\ u \amp 1 \end{pmatrix}.</me>
@@ -211,7 +211,7 @@
 			
 			<p>We defined representations as group homomorphisms between abstract groups <m>G</m> and operators on a vector space <m>V</m>. After choosing a basis, we can think of those as invertible matrices. So if we think of representations in terms of matrices, we want to make sure that we only study <q>different</q> representations. What we mean here is that we do not want to distinguish between matrix representations that come from the same operators, but in different choices of bases.</p>
 			
-			<p>Recall from linear algebra that if you are given a vector equation <m>\mathbf{b} = A \mathbf{a}</m>, and that you want to rewrite this equation in a different basis which is obtained by applying the transformation <m>B</m>, we get:
+			<p>Recall from linear algebra that if you are given a vector equation <m>\mathbf{b} = A \mathbf{a}</m>, and you want to rewrite this equation in a different basis which is obtained by applying the transformation <m>B</m>, we get:
 			<me>B \mathbf{b} = B A \mathbf{a} = B A B^{-1} B\mathbf{a}.</me>
 			So, in this new basis with <m>\mathbf{b}' = B \mathbf{b}</m> and <m>\mathbf{a}' = B \mathbf{a}</m>, we get the equation
 			<me>\mathbf{b}' = A' \mathbf{a}',</me>
@@ -234,14 +234,14 @@
 		<subsection>
 			<title>Irreducible and reducible representations</title>
 
-			<p>Our goal is to understand and classify representations of groups in general. But not all representations are equally interesting. We want to define a notion of representations that are <q>minimal</q>, in the sense that they are somehow the building block for constructing all representations of a given group. <q>Minimal</q> representations should be representations that have no <q>sub-structure</q>. Let us first define the concept of subrepresentation.</p>
+			<p>Our goal is to understand and classify representations of groups in general. But not all representations are equally interesting. We want to define a notion of representations that are <q>minimal</q>, in the sense that they are somehow the building blocks for constructing all representations of a given group. <q>Minimal</q> representations should be representations that have no <q>sub-structure</q>. Let us first define the concept of subrepresentation.</p>
 
 			<definition xml:id="definition-subrepresentation">
 				<title>Subrepresentation</title>
 				<p>Let <m>T: G \to GL(V)</m> be a representation of a finite group <m>G</m>. A vector subspace <m>U \subset V</m> is said to be <term><m>T</m>-invariant</term> if <m>T(g) u \in U</m> for all <m>u \in U</m>. The restriction of <m>T</m> to the subspace <m>U</m> is called a <term>subrepresentation</term>.</p>
 			</definition>
 
-			<p>Thus, if a representation has a subrepresentation, this means that there exists a subspace <m>U \subset V</m> that is closed under the action of the operators in the image of the representation. So it has some sub-structure. We want our <q>minimal</q> representations, our building block, to have no such sub-structure.</p>
+			<p>Thus, if a representation has a subrepresentation, this means that there exists a subspace <m>U \subset V</m> that is closed under the action of the operators in the image of the representation. So it has some sub-structure. We want our <q>minimal</q> representations, our building blocks, to have no such sub-structure.</p>
 			
 			<definition xml:id="definition-reducible">
 				<title>Reducible and irreducible representations</title>
@@ -250,7 +250,7 @@
 
 			<p>Irreducible representations are the minimal representations that we are looking for. They are the true building blocks of representation theory. In fact, a central goal of representation theory is to establish criteria to determine whether a given representation is irreducible or not, and to classify all possible irreducible representations of a given group.</p>
 			
-			<p>By the way in the beginning of this section we said that we would focus on finite-dimensional representations, but that representations could also be defined for infinite-dimensional vector spaces. However, there is a theorem that says that:</p>
+			<p>By the way, in the beginning of this section we said that we would focus on finite-dimensional representations, but that representations could also be defined for infinite-dimensional vector spaces. However, there is a theorem that says that:</p>
 			
 			<theorem xml:id="theorem-finite-representations">
 				<title>Irreducible representations of a finite group</title>
@@ -279,7 +279,7 @@
 			<me>\begin{pmatrix}
 				T(g) \amp 0 \\
 				0 \amp T(g)
-				\end{pmatrix}</me>
+				\end{pmatrix}.</me>
 		</p>
 
 		<p>Those are examples of direct sums of representations.</p>
@@ -295,7 +295,7 @@
 				</p>
 			</definition>
 			
-			<p>Representations that are constructed as direct sums are certainly not minimal. More precisely, with our definition of minimality above, we can see that all direct sum representations are reducible. Indeed, consider a direct sum representation <m>T \oplus S: G \to GL(V \oplus W)</m>. Then the subspaces <m>V \subset V \oplus W</m> and <m>W \subset V \oplus W</m> are certainly <m>T</m>-invariant, as all matrices <m>T(g)</m> are block diagonal, and hence do not mix elements of <m>V</m> with elements of <m>W</m>. Thus the restrictions of <m>T \oplus S</m> to the subspaces <m>V</m> and <m>W</m> are subrepresentations, and hence <m>T \oplus S</m> is reducible.</p>
+			<p>Representations that are constructed as direct sums are certainly not minimal. More precisely, with our definition of minimality above, we can see that all direct sum representations are reducible. Indeed, consider a direct sum representation <m>T \oplus S: G \to GL(V \oplus W)</m>. Then the subspaces <m>V \subset V \oplus W</m> and <m>W \subset V \oplus W</m> are certainly <m>(T \oplus S)</m>-invariant, as all matrices <m>T(g) \oplus S(g)</m> are block diagonal, and hence do not mix elements of <m>V</m> with elements of <m>W</m>. Thus the restrictions of <m>T \oplus S</m> to the subspaces <m>V</m> and <m>W</m> are subrepresentations, and hence <m>T \oplus S</m> is reducible.</p>
 
 			
 			<p>So we have seen that all direct sum representations are reducible. But this raises an interesting question: is the converse true? Can all reducible representations be written as direct sums of irreducible representations? In other words, can all reducible representations be written in block diagonal form? We will see shortly that the answer is yes for finite groups, but no in general. Thus it makes sense to distinguish between representations that can or cannot be written as direct sums of irreducible representations.</p>
@@ -333,7 +333,7 @@
 		<subsection>
 			<title>Restriction to subgroups</title>
 			
-			<p>Reducible representations also arise naturally when one considers a subgroup <m>H</m> of a group <m>G</m>. A representation of <m>G</m> clearly gives a representation of <m>H</m> if one keeps only the matrices corresponding to the elements of the subgroup <m>H \subset G</m>. However, when restricted to a subgroup <m>H \subset G</m>, a representation that is irreducible for <m>G</m> may become reducible for <m>H</m>. Indeed, the induced representation for <m>H</m> may have a subrepresentation (suppose for example that all matrices corresponding to the subgroup are block diagonal), while the original representation for <m>G</m> may not (suppose that the matrices corresponding to elements of <m>G</m> not in <m>H</m> are not block diagonal). A central theme in physics is to find how a given irreducible representation of <m>G</m> decomposes into a direct sum of irreducible representations of <m>H</m> upon restriction to a subgroup <m>H \subset G</m>.</p>
+			<p>Reducible representations also arise naturally when one considers a subgroup <m>H</m> of a group <m>G</m>. A representation of <m>G</m> clearly gives a representation of <m>H</m> if one keeps only the matrices corresponding to the elements of the subgroup <m>H \subset G</m>. However, when restricted to a subgroup <m>H \subset G</m>, a representation that is irreducible for <m>G</m> may become reducible for <m>H</m>. Indeed, the restricted representation for <m>H</m> may have a subrepresentation (suppose for example that all matrices corresponding to the subgroup are block diagonal), while the original representation for <m>G</m> may not (suppose that the matrices corresponding to elements of <m>G</m> not in <m>H</m> are not block diagonal). A central theme in physics is to find how a given irreducible representation of <m>G</m> decomposes into a direct sum of irreducible representations of <m>H</m> upon restriction to a subgroup <m>H \subset G</m>.</p>
 			
 			<example>
 				<title>Restriction to <m>\mathbb{Z}_2 \subset S_3</m></title>
@@ -351,9 +351,9 @@
 		<subsection>
 			<title>Tensor product representations</title>
 			
-			<p>We have already seen one way of constructing higher-dimensional representations from lower-dimensional ones. Given two representations <m>T: G \to GL(V)</m> and <m>S: G \to GL(V')</m> of the same group, we have already seen how to construct a <m>(m+n)</m>-dimensional representation on <m>V \oplus V'</m> by adjoining the matrices into <m>(m+n) \times (m+n)</m> block diagonal matrices. We called this construction the direct sum, and denoted it by <m>T \oplus S</m>. </p>
+			<p>We have already seen one way of constructing higher-dimensional representations from lower-dimensional ones. Given two representations <m>T: G \to GL(V)</m> and <m>S: G \to GL(V')</m> of the same group, of dimensions <m>m</m> and <m>n</m> respectively, we have already seen how to construct an <m>(m+n)</m>-dimensional representation on <m>V \oplus V'</m> by adjoining the matrices into <m>(m+n) \times (m+n)</m> block diagonal matrices. We called this construction the direct sum, and denoted it by <m>T \oplus S</m>. </p>
 			
-			<p>There is another way to construct higher-dimensional representations from lower-dimensional ones. We can also take the <q>product</q> of representations to construct a new <m>m n</m>-dimensional representation: this is called the tensor product representation, and we denote it by <m>T \otimes S</m>. What we are really doing here is define a new representation <m>T \otimes S</m> that is an operator on the tensor product of the underlying vector spaces. If you know what this means, great, otherwise I will simply be pedestrian here and construct the matrix representation <m>T \otimes S</m> explicitly.</p>
+			<p>There is another way to construct higher-dimensional representations from lower-dimensional ones. We can also take the <q>product</q> of representations to construct a new <m>m n</m>-dimensional representation: this is called the tensor product representation, and we denote it by <m>T \otimes S</m>. What we are really doing here is defining a new representation <m>T \otimes S</m> that is an operator on the tensor product of the underlying vector spaces. If you know what this means, great, otherwise I will simply be pedestrian here and construct the matrix representation <m>T \otimes S</m> explicitly.</p>
 			<p>Let us start with the simpler case where <m>T</m> and <m>S</m> are two-dimensional representations, with matrices:
 			<me>T(g) = \begin{pmatrix} T_{11}(g) \amp T_{12}(g) \\ T_{21}(g) \amp T_{22}(g) \end{pmatrix}, \qquad S(g) = \begin{pmatrix} S_{11}(g) \amp S_{12}(g) \\ S_{21}(g) \amp S_{22}(g) \end{pmatrix}.</me>
 			Then the <m>4 \times 4</m> matrices <m>T \otimes S(g)</m> are constructed by taking the product of all matrix entries (this is not a matrix product of course):
@@ -367,9 +367,9 @@
 			</p>
 			
 			<p>It is easy to see how this generalizes to arbitrary <m>m</m> and <m>n</m>. The <m>mn \times mn</m> tensor product matrices are constructed as:
-				<me>T \otimes S(g) = \begin{pmatrix} T_{11}(g) S(g)\amp \ldots\amp T_{1n}(g) S(g) \\
+				<me>T \otimes S(g) = \begin{pmatrix} T_{11}(g) S(g)\amp \ldots\amp T_{1m}(g) S(g) \\
 				\vdots \amp \ddots \amp \vdots \\
-				T_{n1}(g) S(g) \amp \ldots \amp T_{n n}(g)S(g)
+				T_{m1}(g) S(g) \amp \ldots \amp T_{m m}(g) S(g)
 				\end{pmatrix},</me>
 			where of course one could expand out by writing down the matrices <m>S(g)</m> explicitly as above.
 			</p>
@@ -400,9 +400,11 @@
     	</objectives>		
 		
 	
-			<p>One type of representations is particularly important in physics: unitary representations. Those are widely used in quantum mechanics. So studying unitary representations in general allows physicists to learn lots of interesting things about quantum systems. You can look at <url href="http://www.math.columbia.edu/~woit/lga-qcc.pdf">these slides by Peter Woit</url> if you want to know more about this, but we will come back to this later on in this course.</p>
+			<introduction>
+			<p>One type of representation is particularly important in physics: unitary representations. Those are widely used in quantum mechanics. So studying unitary representations in general allows physicists to learn lots of interesting things about quantum systems. You can look at <url href="http://www.math.columbia.edu/~woit/lga-qcc.pdf">these slides by Peter Woit</url> if you want to know more about this, but we will come back to this later on in this course.</p>
 			
 			<p>Mathematically, unitary representations are also generally easier to handle than general representations: they satisfy nice properties not shared by general representations. It turns out that for finite groups, all representations are equivalent to unitary representations. This is not so simple for infinite groups though.</p>
+			</introduction>
 			
 			<subsection>
 				<title>Review of linear algebra</title>
@@ -415,7 +417,7 @@
 				</definition>
 				
 				<remark>
-					<p>Note that in the literature, particularly in the mathematics literature, the notation <m>A^*</m> is often use to denote the adjoint <m>A^\dagger</m>.</p>
+					<p>Note that in the literature, particularly in the mathematics literature, the notation <m>A^*</m> is often used to denote the adjoint <m>A^\dagger</m>.</p>
 				</remark>
 				
 				<definition>
@@ -430,7 +432,7 @@
 					<p>All eigenvalues of a Hermitian matrix <m>A \in GL(n,\mathbb{C})</m> are real, and <m>A</m> has <m>n</m> linearly independent eigenvectors that can all be chosen to be orthogonal.</p>
 				</theorem>
 				
-				<p>Another type of complex-valued matrices is important:</p>
+				<p>Another type of complex-valued matrix is important:</p>
 				
 				<definition>
 					<title>Unitary matrices</title>
@@ -467,7 +469,7 @@
 					<p>Note that if the representation is real-valued, unitarity becomes orthogonality. So unitary real-valued representations are orthogonal representations.</p>
 				</remark>-->
 				
-				<p>Unitary representations may seem like very special and constrained. Which raises a question: how common are unitary representations?</p>
+				<p>Unitary representations may seem very special and constrained. This raises a question: how common are unitary representations?</p>
 
 				<p>Let us consider first one-dimensional representations of a finite group <m>G</m>. To any element <m>g \in G</m>, a one-dimensional representation <m>T</m> associates a complex number <m>T(g) = r e^{i \theta}</m>. (This is the polar form of a non-zero complex number, where <m>r>0</m> is the modulus, and <m>\theta \in [0,2 \pi) </m>.) Since <m>G</m> is finite, we know that <m>g</m> has finite order, and hence there must exist an integer <m>n</m> such that <m>g^n = e</m>. That is, <m>T(g^n) = r^n e^{i n \theta} = T(e) = 1</m>. This is only possible if <m>r = 1</m>. In other words, what this means is that <m>T(g)</m> has modulus one, and hence is a one-dimensional unitary matrix, since <m>T^\dagger(g) T(g) = r^2 = 1</m>. Therefore, all one-dimensional representations of finite groups are unitary. Note that it was key in the argument that the group is finite.</p>
 
@@ -500,7 +502,7 @@
 					The last line follows because of the <xref ref="theorem-rearrangement">Rearrangement theorem</xref>, since multiplying the group elements <m>g \in G</m> by a fixed element <m>g'</m> only rearranges the terms in the sum. This invariance property will be useful later on.
 					</p>
 					
-					<p>Now notice that <m>H</m> is Hermitian, since <m>H^\dagger = H</m>. Thus we know that it has real eigenvalues, and that is can be diagonalized by a unitary matrix. Hence we can write <m>D = U^\dagger H U</m>, where <m>D</m> is a diagonal matrix with real entries and <m>U</m> is unitary. Further, we now show that <m>D</m> has real positive entries. We have:
+					<p>Now notice that <m>H</m> is Hermitian, since <m>H^\dagger = H</m>. Thus we know that it has real eigenvalues, and that it can be diagonalized by a unitary matrix. Hence we can write <m>D = U^\dagger H U</m>, where <m>D</m> is a diagonal matrix with real entries and <m>U</m> is unitary. Further, we now show that <m>D</m> has real positive entries. We have:
 					<md>
 						<mrow>D = U^\dagger H U</mrow>
 						<mrow>= \sum_{g \in G} U^\dagger T^\dagger(g) T(g) U</mrow>
@@ -509,7 +511,7 @@
 							where we defined <m>A(g) = T(g) U</m>. Now consider the <m>j</m>'th diagonal entry <m>D_{jj}</m>. It is given by summing over <m>g \in G</m> the contributions given by <m>A_j^\dagger(g)A_j(g)</m>, where <m>A_j(g)</m> denotes the <m>j</m>'th column vector in <m>A(g)</m>. Since for each <m>g\in G</m> and each <m>j</m>, <m>A_j(g)</m> is a non-zero vector, then <m>A_j^\dagger(g) A_j(g) > 0</m>, and hence <m>D_{jj}>0</m>.
 				</p>
 					
-				<p>We then define the diagonal matrix <m>D^{1/2}</m> whose entries are the square roots of the entries of <m>D</m>, and <m>D^{-1/2}</m> as the inverse of <m>D^{1/2}</m>. We now form the matrices <m>B(g) = D^{1/2} U^\dagger T(g) U D^{-1/2}</m>, and their adjoints <m>B^\dagger(g) = D^{-1/2} U^\dagger T^\dagger(g) U D^{1/2}</m>. Why are we constructing these matrices? Note that, since <m>U</m> is unitary, and hence <m>U^\dagger = U^{-1}</m>, the transformation <m>B(g) = D^{1/2} U^\dagger T(g) U D^{-1/2}</m> is a similarity transformation. Thus the representations furnished by the matrices <m>B(g)</m> and the <m>T(g)</m> are equivalent. Our goal is to show that the new representation <m>B(g)</m> is explicitly unitary, which would prove the theorem, namely that any representation of a finite group is equivalent to a unitary representation.</p>
+				<p>We then define the diagonal matrix <m>D^{1/2}</m> whose entries are the square roots of the entries of <m>D</m>, and <m>D^{-1/2}</m> as the inverse of <m>D^{1/2}</m>. We now form the matrices <m>B(g) = D^{1/2} U^\dagger T(g) U D^{-1/2}</m>, and their adjoints <m>B^\dagger(g) = D^{-1/2} U^\dagger T^\dagger(g) U D^{1/2}</m>. Why are we constructing these matrices? Note that, since <m>U</m> is unitary, and hence <m>U^\dagger = U^{-1}</m>, the transformation <m>B(g) = D^{1/2} U^\dagger T(g) U D^{-1/2}</m> is a similarity transformation. Thus the representations furnished by the matrices <m>B(g)</m> and <m>T(g)</m> are equivalent. Our goal is to show that the new representation <m>B(g)</m> is explicitly unitary, which would prove the theorem, namely that any representation of a finite group is equivalent to a unitary representation.</p>
 
 				<p>So let us show that the matrices <m>B(g)</m> are unitary. We have:
 					<md>
@@ -527,7 +529,7 @@
 				<remark xml:id="remark-finite-unitarity">
 					<p>Note here that the requirement of having a finite group <m>G</m> was crucial in the proof. Otherwise, the expression
 					<me>H = \sum_{g \in G} T^\dagger(g) T(g)</me>
-					doesn't even make sense, since the sum would be over an infinite-dimensional set (or a continuous space if the group is continuous).
+					doesn't even make sense, since the sum would be over an infinite set (or a continuous space if the group is continuous).
 					</p>
 				</remark>
 
@@ -544,11 +546,11 @@
 				which is not the identity for non-zero <m>u \in \mathbb{R}</m>. So this is not a unitary transformation, and one can show that it cannot be brought into a unitary transformation by a similarity transformation. In fact, the same representation restricted to <m>u \in \mathbb{Z}</m> is also not unitary for the infinite but discrete group <m>(\mathbb{Z}, +)</m>.
 				</p>
 				
-				<p>So for what kind of groups, beyond finite groups, is the unitarity theorem true? The general result is that the theorem holds if the group is <term>compact</term>. To define compact groups, we first need to define the concept of topological groups. Topological groups are groups <m>G</m> that are given the extra structure of a topology on <m>G</m>, such that the group's binary operation and function mapping elements to their inverses are continuous with respect to this topology. Then, a compact group is a topological group such that its topology is compact.</p>
+				<p>So for what kind of groups, beyond finite groups, is the unitarity theorem true? The general result is that the theorem holds if the group is <term>compact</term>. To define compact groups, we first need to define the concept of topological groups. Topological groups are groups <m>G</m> that are given the extra structure of a topology on <m>G</m>, such that the group's binary operation and the function mapping elements to their inverses are continuous with respect to this topology. Then, a compact group is a topological group such that its topology is compact.</p>
 
-				<p>In the end, they key point is that because of the existence of this compact topology on <m>G</m>, for compact groups we can <q>replace</q> the sum over elements of the group by an appropriate integral over the continuous group with respect to some measure (the Haar measure), and the resulting integral then converges. Using this the proof above goes through with minor modifications, and the unitarity theorem holds for compact groups.  Examples of compact groups include <m>SO(n)</m> and <m>SU(n)</m>, which appear frequently in physics. Note however that the Lorentz group is not compact. </p>
+				<p>In the end, the key point is that because of the existence of this compact topology on <m>G</m>, for compact groups we can <q>replace</q> the sum over elements of the group by an appropriate integral over the continuous group with respect to some measure (the Haar measure), and the resulting integral then converges. Using this the proof above goes through with minor modifications, and the unitarity theorem holds for compact groups.  Examples of compact groups include <m>SO(n)</m> and <m>SU(n)</m>, which appear frequently in physics. Note however that the Lorentz group is not compact. </p>
 				
-				<p>Note that not only the unitarity theorem holds for compact groups, but <xref ref="theorem-finite-representations"/> also applies to compact groups: <em>all irreducible representations of compact groups are finite-dimensional.</em></p>
+				<p>Note that not only does the unitarity theorem hold for compact groups, but <xref ref="theorem-finite-representations"/> also applies to compact groups: <em>all irreducible representations of compact groups are finite-dimensional.</em></p>
 				</remark>
 				
 			</subsection>
@@ -576,7 +578,7 @@
 		</theorem>
 		
 		<proof>
-			<p>Let <m>T:G \to GL(V)</m> be a unitary representation. If <m>T</m> is irreducible, then we are done. So let us assume that <m>T</m> is reducible. Then there exists a <m>T</m>-invariant subspace <m>U \subset V</m>. Let <m>W</m> be the orthogonal complement of <m>U</m> in <m>V</m>. Then <m>V = U \oplus W</m>. We now show that <m>W</m> is also <m>T</m>-invariant, and hence the representation <m>T</m> must leave both <m>U</m> and its orthogonal complement <m>W</m> invariant. This means that it must decompose in block diagonal form, i.e. it is a direct sum of representations.</p>
+			<p>Let <m>T:G \to GL(V)</m> be a unitary representation. If <m>T</m> is irreducible, then we are done. So let us assume that <m>T</m> is reducible. Then there exists a non-trivial <m>T</m>-invariant subspace <m>U \subset V</m>. Let <m>W</m> be the orthogonal complement of <m>U</m> in <m>V</m>. Then <m>V = U \oplus W</m>. We now show that <m>W</m> is also <m>T</m>-invariant, and hence the representation <m>T</m> must leave both <m>U</m> and its orthogonal complement <m>W</m> invariant. This means that it must decompose in block diagonal form, i.e. it is a direct sum of representations.</p>
 
 			<p>To prove this, we formulate the <m>T</m>-invariance condition using projection operators. Recall a few facts from linear algebra. A projection <m>P</m> on a vector space <m>V</m> is an operator <m>P: V \to V</m> such that <m>P^2 = P</m>. Let <m>U \subset V</m> be the range of <m>P</m>, and <m>W \subset V</m> be its kernel. Then one can think of <m>P</m> as projecting vectors onto the subspace <m>U</m>. Further, it follows that <m>V = U \oplus W</m>, and that <m>Q = I - P </m> is also a projection, but now onto the subspace <m>W \subset V</m>. If we have a notion of inner product on <m>V</m>, we can define an orthogonal projection <m>P</m>: a projection for which the range <m>U</m> and the kernel <m>W</m> are orthogonal. A projection is orthogonal if and only if it is given by a Hermitian matrix.</p>
 
@@ -599,7 +601,7 @@
 		
 		<corollary xml:id="corollary-finite-semisimple">
 			<title>Finite-dimensional representations of finite groups are semisimple</title>
-			<p>All finite-dimensional representations of finites groups are equivalent to semisimple representations. That is, they are either irreducible or equivalent to direct sums of irreducible representations.</p>
+			<p>All finite-dimensional representations of finite groups are equivalent to semisimple representations. That is, they are either irreducible or equivalent to direct sums of irreducible representations.</p>
 		</corollary>
 		
 		<p>Thus as far as finite groups are concerned, irreducible representations really are the true building blocks, since all finite-dimensional representations can be constructed as direct sums of irreducible representations.</p>
@@ -609,11 +611,11 @@
 			<p>The key result here is <xref ref="theorem-unitary-semisimple" />, which applies to finite-dimensional unitary representations in general, regardless of whether the group is finite or infinite. Moreover, for the case of compact groups, such as <m>SU(n)</m> and <m>SO(n)</m>, the unitarity theorem <xref ref="theorem-unitarity" /> also holds. Thus one can generalize <xref ref="corollary-finite-semisimple" /> to compact groups: <em>all finite-dimensional representations of compact groups are either irreducible or equivalent to direct sums of irreducible representations.</em></p>
 					
 			<p>However, just like the unitarity theorem, this is not true in general for infinite groups. For instance, consider the two-dimensional representation of <m>(\mathbb{R},+)</m> given by
-			<me>\begin{pmatrix}1 \amp 0 \\ u \amp 1 \end{pmatrix}, \qquad u \in \mathbb{R}</me>
+			<me>\begin{pmatrix}1 \amp 0 \\ u \amp 1 \end{pmatrix}, \qquad u \in \mathbb{R}.</me>
 			This representation is not a direct sum, hence it is not semisimple, but it is reducible. Indeed, the subspace spanned by <m>\begin{pmatrix}0\\1 \end{pmatrix}</m> is invariant, hence this two-dimensional representation has a one-dimensional subrepresentation, even if it is not block diagonal and cannot be brought into block diagonal form by a similarity transformation.</p>	
 		</remark>
 		
-		<p>The outcome of the last two sections is that, as long as finite (or compact) groups are concerned, we only have to deal with direct sums of irreducible representations (up to equivalence). Phew!</p>
+		<p>The outcome of the last two sections is that, as far as finite (or compact) groups are concerned, we only have to deal with direct sums of irreducible representations (up to equivalence). Phew!</p>
 	</section>
     		
 	<section xml:id="section-schur">
@@ -637,7 +639,7 @@
 		<subsection>
 			<title>Schur's first lemma</title>
 			
-			<p>Schur's first lemma gives us a criterion to determine when two representations are irreducible.</p>
+			<p>Schur's first lemma gives us a criterion to determine when two irreducible representations are equivalent.</p>
 			
 			<lemma xml:id="lemma-schur-first">
 				<title>Schur's first lemma</title>
@@ -648,15 +650,15 @@
 			</lemma>			
 						
 			<proof>
-			<p>Suppose that <m>T</m> is <m>n</m>-dimensional, and <m>S</m> is <m>m</m>-dimensional. First we note that <m>A</m> is a <m>m \times n</m> matrix. Suppose that there is a subspace <m>W \subset V</m> such that <m>A w = 0</m> if and only if <m>w \in W</m>. Let <m>P</m> be the projection matrix on the subspace <m>W \subset V</m>. Then <m>A P = 0</m>. It follows that
+			<p>Suppose that <m>T</m> is <m>n</m>-dimensional, and <m>S</m> is <m>m</m>-dimensional. First we note that <m>A</m> is an <m>m \times n</m> matrix. Suppose that there is a subspace <m>W \subset V</m> such that <m>A w = 0</m> if and only if <m>w \in W</m>. Let <m>P</m> be the projection matrix on the subspace <m>W \subset V</m>. Then <m>A P = 0</m>. It follows that
 			<me>A T(g) P = S(g) A P = 0.</me>
-			But then, this implies that <m>T(g) P \in W</m>, or, in other words, <m>T(g) w \in W</m> for any <m>w \in W</m>. This means that <m>W</m> is a <m>T</m>-invariant subspace. Since <m>W</m> is irreducible, the only possible invariant subspaces are the trivial ones, namely either <m>W = V</m> or <m>W = \{0 \}</m>. In the first case, this implies that <m>A=0</m>. In the second case, this means that <m>A v</m> is never zero for all non-zero <m>v \in V</m>.</p>
+			But then, this implies that <m>T(g) P v \in W</m> for all <m>v \in V</m>, or, in other words, <m>T(g) w \in W</m> for any <m>w \in W</m>. This means that <m>W</m> is a <m>T</m>-invariant subspace. Since <m>T</m> is irreducible, the only possible invariant subspaces are the trivial ones, namely either <m>W = V</m> or <m>W = \{0 \}</m>. In the first case, this implies that <m>A=0</m>. In the second case, this means that <m>A v</m> is never zero for all non-zero <m>v \in V</m>.</p>
 			
-			<p>We can redo the same argument by starting with a subspace <m>W' \in U</m> such that <m>u A = 0</m> if and only if <m>u \in W'</m>. Following the same steps as above, we end up with two possibilities; either <m>A=0</m> or <m>u A</m> is never zero for all non-zero <m>u \in U</m>.</p>
+			<p>We can redo the same argument by starting with a subspace <m>W' \subset U</m> such that <m>u A = 0</m> if and only if <m>u \in W'</m>. Following the same steps as above, we end up with two possibilities; either <m>A=0</m> or <m>u A</m> is never zero for all non-zero <m>u \in U</m>.</p>
 			
-			<p>So we are left with two cases: either <m>A=0</m>, or <m>A v</m> and <m>u A</m> are never zero for non-zero <m>v \in V</m> and <m>u \in U</m>. We now show that the second case implies that <m>A</m> is an invertible square matrix. First, if the number of rows is less than the number of columns, than there must exist a <m>v \in V</m> such that <m>A v = 0</m>, which is a contradiction. Similarly, if the number of columns is less than the number of rows, than there must exist a <m>u \in U</m> such that <m>u A =0</m>, which is a contradiction. Therefore <m>A</m> must be square, that is, <m>m=n</m>. Finally, we know that a square matrix has a non-trivial kernel if and only its determinant is zero. Therefore <m>A</m> must have non-zero determinant, or equivalently, it must be invertible.</p>
+			<p>So we are left with two cases: either <m>A=0</m>, or <m>A v</m> and <m>u A</m> are never zero for non-zero <m>v \in V</m> and <m>u \in U</m>. We now show that the second case implies that <m>A</m> is an invertible square matrix. First, if the number of rows is less than the number of columns, then there must exist a non-zero <m>v \in V</m> such that <m>A v = 0</m>, which is a contradiction. Similarly, if the number of columns is less than the number of rows, then there must exist a non-zero <m>u \in U</m> such that <m>u A =0</m>, which is a contradiction. Therefore <m>A</m> must be square, that is, <m>m=n</m>. Finally, we know that a square matrix has a non-trivial kernel if and only if its determinant is zero. Therefore <m>A</m> must have non-zero determinant, or equivalently, it must be invertible.</p>
 			
-			<p>Therefore, we conclude that either <m>A=0</m> or <m>A</m> is an invertible square matrix. In the latter case, if then follows that
+			<p>Therefore, we conclude that either <m>A=0</m> or <m>A</m> is an invertible square matrix. In the latter case, it then follows that
 			<me>A T(g) A^{-1} = S(g),</me>
 			that is, <m>T</m> and <m>S</m> are equivalent representations.</p>
 			</proof>
@@ -715,7 +717,7 @@
     </objectives>		
 	
 	<p>
-		We are now in a position to prove one of the most fundamental result in representation theory: the great orthogonality theorem. In essence, what the theorem says is that if we think of irreducible representations as being given by <q>vectors of matrices</q>, where the <q>vectors</q> are indexed by the group elements, then they satisfy orthogonality relations. This is key to determine the possible irreducible representations of given group.
+		We are now in a position to prove one of the most fundamental results in representation theory: the great orthogonality theorem. In essence, what the theorem says is that if we think of irreducible representations as being given by <q>vectors of matrices</q>, where the <q>vectors</q> are indexed by the group elements, then they satisfy orthogonality relations. This is key to determine the possible irreducible representations of a given group.
 	</p>
 	
 		<theorem xml:id="theorem-orthogonality">
@@ -723,7 +725,7 @@
 			<p>Let <m>T:G \to GL(V)</m> and <m>S: G \to GL(V')</m> be two inequivalent irreducible unitary representations of a finite group <m>G</m>. Let <m>T(g)_{ij}</m> and <m>S(g)_{ij}</m> denote the matrix elements of the corresponding matrices, for all <m>g \in G</m>. Then
 			<me>\sum_{g \in G} T^\dagger(g)_{ij} S(g)_{kl} = 0.</me></p>
 			
-			<p>For the matrices of a single irreducible unitary representation (or two equivalent ones), the relation is:
+			<p>For the matrices of a single irreducible unitary representation, the relation is:
 			<me>\sum_{g \in G} T^\dagger(g)_{ij} T(g)_{kl} = \frac{|G|}{d} \delta_{il} \delta_{j k},</me>
 			where <m>d</m> is the dimension of the representation.</p>
 		</theorem>
@@ -756,20 +758,20 @@
 			<me>\sum_{g \in G} T(g) X T(g^{-1}) = \lambda_X I.</me>
 			</p>
 			
-			<p>Next, we need to fix the constants <m>\lambda_X</m>. We take the trace on both sides of the equation. On the left-hand-side, we get:
+			<p>Next, we need to fix the constants <m>\lambda_X</m>. We take the trace on both sides of the equation. On the left-hand side, we get:
 			<md>
 				<mrow>\sum_{g \in G} \Tr \left( T(g) X T(g^{-1}) \right)= \amp \sum_{g \in G} \Tr \left( X T(g^{-1}) T(g) \right)</mrow>
 				<mrow>= \amp \sum_{g \in G} \Tr X</mrow>
 				<mrow>= \amp |G| \Tr X.</mrow>
 			</md>
-			On the right-hand-side, we get:
+			On the right-hand side, we get:
 			<me>\lambda_X \Tr I = d \lambda_X,</me>
 			where <m>d</m> is the dimension of the representation. Therefore we conclude that
 			<me>\lambda_X = \frac{|G|}{d} \Tr X,</me>
 			and the relation becomes
 			<me>\sum_{g \in G} T(g) X T(g^{-1}) = I \frac{|G|}{d} \Tr X .</me>
 			</p>
-			<p>To conclude the proof, we choose the matrices <m>X</m> as above, with zero entries everywhere except in position <m>(j,k)</m>, where it is taken to be <m>1</m>. Using index notation, if we write the left-hand-side as <m>\sum_{g \in G} T(g)_{ij} T^\dagger (g)_{k l}</m>, we can write <m>I = \delta_{i l}</m>, and <m>\Tr X = \delta_{j k}</m>, since the trace is non-zero only if the entry <m>1</m> in <m>X</m> is on the diagonal. Therefore, we obtain the second orthogonality relation:
+			<p>To conclude the proof, we choose the matrices <m>X</m> as above, with zero entries everywhere except in position <m>(j,k)</m>, where it is taken to be <m>1</m>. Using index notation, if we write the left-hand side as <m>\sum_{g \in G} T(g)_{ij} T^\dagger (g)_{k l}</m>, we can write <m>I = \delta_{i l}</m>, and <m>\Tr X = \delta_{j k}</m>, since the trace is non-zero only if the entry <m>1</m> in <m>X</m> is on the diagonal. Therefore, we obtain the second orthogonality relation:
 			<me>\sum_{g \in G} T(g)_{i j} T^\dagger(g)_{k l} =\frac{|G|}{d} \delta_{i l} \delta_{j k}.</me>
 			</p>
 		</proof>
@@ -799,14 +801,14 @@
    			</ul>
     </objectives>
 	
-	<introduction>In this section we introduce the notion of the character of a representation. The idea is simple: we take the traces of the matrices in a given representation. Characters will give a clean way of studying and classifying irreducible representations, and determining whether a given representation is reducible or not.</introduction>
+	<introduction><p>In this section we introduce the notion of the character of a representation. The idea is simple: we take the traces of the matrices in a given representation. Characters will give a clean way of studying and classifying irreducible representations, and determining whether a given representation is reducible or not.</p></introduction>
 	
 	<subsection>
 		<title>Definition</title>
 	
 	<definition>
 		<title>The character of a representation</title>
-		<p>Let <m>T: G \to GL(V)</m> be a representation of <m>G</m>. The <term>character</term> of this representation is given by the map <m>\chi: G \to \mathbb{C}</m>, which assigns to every group element the trace of the corresponding matrix in the representation <m>T</m>:
+		<p>Let <m>T: G \to GL(V)</m> be a representation of <m>G</m>. The <term>character</term> of this representation is given by the map <m>\chi^{(T)}: G \to \mathbb{C}</m>, which assigns to every group element the trace of the corresponding matrix in the representation <m>T</m>:
 		<me>
 			\chi^{(T)}(g) = \Tr T(g).
 		</me>
@@ -840,7 +842,7 @@
 	</lemma>
 	
 	<proof>
-		<p>Two representation <m>T</m> and <m>S</m> are equivalent if their matrices are related by a similarity transformation <m>T(g) = A S(g) A^{-1}</m>. Taking the trace, and using cyclicity again, we get:
+		<p>Two representations <m>T</m> and <m>S</m> are equivalent if their matrices are related by a similarity transformation <m>T(g) = A S(g) A^{-1}</m>. Taking the trace, and using cyclicity again, we get:
 		<me>\Tr T(g) = \Tr \left( A S(g) A^{-1} \right) = \Tr \left( S(g) A^{-1} A \right) = \Tr S(g).</me></p>
 	</proof>
 	
@@ -850,7 +852,7 @@
 	
 	<lemma>
 		<title>Character of a direct sum and a tensor product</title>
-		<p>Let <m>T: G \to GL(V)</m> and <m>S: G \to GL(V)</m> be two representations of <m>G</m>. Then
+		<p>Let <m>T: G \to GL(V)</m> and <m>S: G \to GL(W)</m> be two representations of <m>G</m>. Then
 		<me>\chi^{(T \oplus S)}(g) = \chi^{(T)}(g) + \chi^{(S)}(g), \qquad \chi^{(T \otimes S)}(g) = \chi^{(T)}(g) \chi^{(S)}(g).
 		</me></p>
 	</lemma>
@@ -903,22 +905,22 @@
 		</theorem>
 		
 		<proof>
-			<p>This is a direct consequence of the great orthogonality theorem <xref ref="theorem-orthogonality" />. Using the notation <m>\delta_{TS}</m>, we can state <xref ref="theorem-orthogonality" /> as
+			<p>This is a direct consequence of the great orthogonality theorem <xref ref="theorem-orthogonality" />. Using the notation <m>\delta_{TS}</m> (and choosing the matrices of equivalent representations to be identical, which does not change their characters), we can state <xref ref="theorem-orthogonality" /> as
 			<me>\sum_{g \in G} T^\dagger(g)_{ij} S(g)_{kl} = \frac{|G|}{d} \delta_{il} \delta_{j k} \delta_{TS}.</me>
 			We look at the special case with <m>i=j</m>, <m>k=l</m>, and we sum over <m>i</m> and <m>k</m>. We get:
 			<me> \sum_{i,k} \sum_{g \in G}T^\dagger(g)_{ii} S(g)_{kk} = \sum_{i,k} \frac{|G|}{d} \delta_{ik} \delta_{ik} \delta_{TS}. </me>
-			The left-hand-side is simply <m>\sum_{g \in G}\left(\chi^{(T)}\right)^*(g) \chi^{(S)}(g)</m>. For the right-hand-side, we notice that
+			The left-hand side is simply <m>\sum_{g \in G}\left(\chi^{(T)}\right)^*(g) \chi^{(S)}(g)</m>. For the right-hand side, we notice that
 			<me>\sum_{i,k}\delta_{ik} \delta_{ik} = \sum_{i,k}\delta_{ik} = \sum_{i=1}^d 1 = d.</me>
 			Therefore
 			<me>\sum_{g \in G} \left(\chi^{(T)}\right)^*(g) \chi^{(S)}(g) = |G| \delta_{TS}.</me>
 			</p>
 		</proof>
 		
-		<p>We have shown that the characters are orthogonal vectors in the vector space of class functions, which has dimensions <m>c</m>, the number of conjugacy classes. It thus follows immediately that:</p>
+		<p>We have shown that the characters are orthogonal vectors in the vector space of class functions, which has dimension <m>c</m>, the number of conjugacy classes. It thus follows immediately that:</p>
 		
 		<corollary>
 			<title>Upper bound on the number of irreps</title>
-			<p>The number <m>\rho</m> of inequivalent irreducible representations of a finite group is less or equal than the number <m>c</m> of conjugacy classes.</p>
+			<p>The number <m>\rho</m> of inequivalent irreducible representations of a finite group is less than or equal to the number <m>c</m> of conjugacy classes.</p>
 		</corollary>		
 	</subsection>
 	
@@ -953,7 +955,7 @@
 			<p>It follows from this statement that simple characters form an orthogonal basis on the space of class functions. Thus any class function can be written as a linear combination of simple characters.</p>
 		</remark>
 		
-		<p>Using orthogonality of characters we can also determine the possible dimensions of irreducible representations. Perhaps surprisingly, not only is the number of irreducible representations fixed, but their dimensions is also highly constrained. In other words, for a group of a certain size, its irreducible representations cannot be too large.</p>
+		<p>Using orthogonality of characters we can also determine the possible dimensions of irreducible representations. Perhaps surprisingly, not only is the number of irreducible representations fixed, but their dimensions are also highly constrained. In other words, for a group of a certain size, its irreducible representations cannot be too large.</p>
 		
 		<theorem xml:id="theorem-dimensions-irreducible">
 			<title>Dimensions of irreducible representations</title>
@@ -987,7 +989,7 @@
 	<subsection>
 		<title>Character table</title>
 		
-		<p>The character table of a finite group is a common way of summarizing the characters of the irreducible representations of a finite group <m>G</m>. It is very useful in physics, for instance to determine the direct sum decomposition of reducible representations using the decomposition theorem (see <xref ref="theorem-decomposition" />). In fact some textbook on group theory for physics compile character tables for various groups.</p>
+		<p>The character table of a finite group is a common way of summarizing the characters of the irreducible representations of a finite group <m>G</m>. It is very useful in physics, for instance to determine the direct sum decomposition of reducible representations using the decomposition theorem (see <xref ref="theorem-decomposition" />). In fact some textbooks on group theory for physics compile character tables for various groups.</p>
 		
 		<p>The rows of a character table are labeled by the inequivalent irreducible representations of <m>G</m>, while the columns are labeled by the conjugacy classes of <m>G</m>. Since the number of inequivalent irreducible representations is equal to the number of conjugacy classes, the character table is always square. Each entry in the table gives the character of the given irreducible representation in the corresponding conjugacy class. Orthogonality relations between characters are very useful to fill in the character table of a given group, even without knowing all details of its irreducible representations. We will see how this goes in the example of <m>S_3</m> shortly (see <xref ref="section-example-S3"/>).</p>
 		
@@ -1007,7 +1009,7 @@
     </objectives>
 	
 	<introduction>
-		<p>In the previous section we used characters to characterize inequivalent irreducible representations of finite groups. We found that the number of inequivalent irreducible representations of <m>G</m> is equal to the number of conjugacy classes in <m>G</m>, and that the dimensions of the irreducible representations are constrained by the order <m>G</m>. We saw that the orthogonality relations for characters can be neatly encoded in terms of a character table.</p>
+		<p>In the previous section we used characters to characterize inequivalent irreducible representations of finite groups. We found that the number of inequivalent irreducible representations of <m>G</m> is equal to the number of conjugacy classes in <m>G</m>, and that the dimensions of the irreducible representations are constrained by the order of <m>G</m>. We saw that the orthogonality relations for characters can be neatly encoded in terms of a character table.</p>
 		<p>In this section we show how characters can also be used to study whether a given representation is reducible or not: the so-called <q>reducibility criterion</q>. In the case of a reducible (semisimple) representation, we also study how characters can be used to find the decomposition of the representation as a direct sum of irreducible representations: the so-called <q>decomposition theorem</q>.</p>
 	</introduction>
 	
@@ -1029,22 +1031,22 @@
 			<title>Criterion for reducibility</title>
 			<p>A representation <m>T</m> of a finite group <m>G</m> is irreducible if and only if
 			<me>\sum_{i=1}^c n_i |\chi_i^{(T)}|^2 = |G|,</me>
-			where <m>n_i</m> is the number of elements in the <m>i</m>'th conjugacy class. It it is reducible, then
+			where <m>n_i</m> is the number of elements in the <m>i</m>'th conjugacy class. If it is reducible, then
 			<me>\sum_{i=1}^c n_i |\chi_i^{(T)}|^2 > |G|.</me></p>
 		</theorem>
 		
 		<proof>
 			<p>As explained above, the characters of a semisimple representation are a linear combination of simple characters with non-negative coefficients:
-			<me>\chi^{(T)}_i = \sum_{\alpha=1}^k m_\alpha \chi^{(\alpha)}_i.</me>
+			<me>\chi^{(T)}_i = \sum_{\alpha=1}^c m_\alpha \chi^{(\alpha)}_i.</me>
 				The representation is irreducible if and only if only one of the coefficients <m>m_\alpha</m> is non-zero and equal to one.</p>
 
 			<p>
 			Taking the complex conjugate we also have
-			<me>(\chi^{(T)}_i)^* = \sum_{\alpha=1}^k m_\alpha (\chi^{(\alpha)}_i)^*.</me>
+			<me>(\chi^{(T)}_i)^* = \sum_{\alpha=1}^c m_\alpha (\chi^{(\alpha)}_i)^*.</me>
 						We take the product of these two equations, multiply by <m>n_i</m> (the number of elements in the <m>i</m>'th conjugacy class), and sum over <m>i</m>. We get:
 			<md>
-				<mrow>\sum_{i=1}^c n_i \chi^{(T)}_i (\chi^{(T)}_i)^* =\amp\sum_{\alpha=1}^k \sum_{\beta=1}^k m_\beta m_\alpha \left( \sum_{i=1}^c n_i \chi^{(\alpha)}_i (\chi^{(\beta)}_i)^* \right)</mrow>
-				<mrow>=\amp |G| \sum_{\alpha=1}^k m_\alpha^2 ,</mrow>
+				<mrow>\sum_{i=1}^c n_i \chi^{(T)}_i (\chi^{(T)}_i)^* =\amp\sum_{\alpha=1}^c \sum_{\beta=1}^c m_\beta m_\alpha \left( \sum_{i=1}^c n_i \chi^{(\alpha)}_i (\chi^{(\beta)}_i)^* \right)</mrow>
+				<mrow>=\amp |G| \sum_{\alpha=1}^c m_\alpha^2 ,</mrow>
 			</md>
 			where we used the first orthogonality theorem <xref ref="theorem-orthogonality-characters-one" />.
 			In particular, <m>T</m> is irreducible if and only if all <m>m_\alpha</m> are zero except one that is equal to one, so we get that it is irreducible if and only if
@@ -1081,7 +1083,7 @@
 				<mrow>=\amp |G| m_\alpha, </mrow>
 			</md>
 			where we used the first orthogonality theorem <xref ref="theorem-orthogonality-characters-one" />. Therefore
-			<me>n_\alpha = \frac{1}{|G|} \sum_{i=1}^c n_i \chi^{(T)}_i (\chi_i^{(\alpha)})^*.</me>
+			<me>m_\alpha = \frac{1}{|G|} \sum_{i=1}^c n_i \chi^{(T)}_i (\chi_i^{(\alpha)})^*.</me>
 			</p>
 		</proof>
 		
@@ -1114,7 +1116,7 @@
 			<title>The character table</title>
 
 		
-		<p>First, recall that <m>S_3</m> is the group of permutations of three objects. It has six elements. They are split into three conjugacy classes, corresponding to the three possible cycle structures. There is one permutation with three one-cycles (the identity permutation); 3 permutations with one two-cycle and one one-cycle (the transpositions); and 2 permutations with a three-cycle (the cyclic permutations of length 3). Let us denote the corresponding conjugacy classes as <m>C_1</m>, <m>C_2</m>and <m>C_3</m>, with number of elements respectively <m>n_1=1</m>, <m>n_2=3</m> and <m>n_3=2</m>.</p>
+		<p>First, recall that <m>S_3</m> is the group of permutations of three objects. It has six elements. They are split into three conjugacy classes, corresponding to the three possible cycle structures. There is one permutation with three one-cycles (the identity permutation); 3 permutations with one two-cycle and one one-cycle (the transpositions); and 2 permutations with a three-cycle (the cyclic permutations of length 3). Let us denote the corresponding conjugacy classes as <m>C_1</m>, <m>C_2</m> and <m>C_3</m>, with number of elements respectively <m>n_1=1</m>, <m>n_2=3</m> and <m>n_3=2</m>.</p>
 		
 		<p>Since the number of inequivalent irreducible representations is equal to the number of conjugacy classes (<xref ref="theorem-number-of-irreps" />), we know that <m>S_3</m> has three inequivalent irreducible representations. Let us denote those by <m>T^{(\alpha)}</m> with <m>\alpha=1,2,3.</m> We have already found two of them: the identity representation (<m>T^{(1)}</m>) and the parity representation (<m>T^{(2)}</m>), which are both one-dimensional. We do not know yet the third one.</p>
 		
@@ -1124,7 +1126,7 @@
 		
 		<p>Even if we do not know the third two-dimensional irreducible representation explicitly, we can still construct the character table of <m>S_3</m> using orthogonality of characters. The character table should look like:</p>
 			<table>
-				<caption>Constructing the character table for <m>S_3</m></caption>
+				<title>Constructing the character table for <m>S_3</m></title>
 				<tabular left="minor" top="minor">
 					<row bottom="minor">
 						<cell right="minor"></cell>
@@ -1152,19 +1154,19 @@
 					</row>
 				</tabular>
 			</table>
-			<p>We have already filled many entries, and left two unknowns (<m>a</m> and <m>b</m>), which we will determine shortly. The first column is given by the trace of the matrices corresponding to the identity element of the group, which are just identity matrices. So these entries are just the dimension of the representations. This is true in general: the first column is always given by the dimensions of the representations.</p>
+			<p>We have already filled many entries, and left two unknowns (<m>a</m> and <m>b</m>), which we will determine shortly. The first column is given by the trace of the matrices corresponding to the identity element of the group, which are just identity matrices. So these entries are just the dimensions of the representations. This is true in general: the first column is always given by the dimensions of the representations.</p>
 			<p>The first row corresponds to the identity representation, which assigns 1 to all group elements. So the characters are always 1.</p>
 			<p>The second row corresponds to the parity representation, which assigns 1 to even permutations and -1 to odd permutations. The permutations in the conjugacy classes <m>C_1</m> and <m>C_3</m> are even, while those in <m>C_2</m> are odd, so we can fill the second row appropriately.</p>
 			
 			<p>There are two entries left, <m>a</m> and <m>b</m>. To find them, we use orthogonality of characters. We will use orthogonality of columns, which is just the statement of the second orthogonality relation <xref ref="theorem-orthogonality-characters-two" />. This relation says that
 			<me>\sum_{\alpha=1}^3 (\chi_i^{(\alpha)} )^* \chi_j^{(\alpha)} = \frac{|G|}{n_i} \delta_{ij}.</me>
-			Applying this to the first and second conjugacy classes (the first and second columns), that is, setting <m>i=1</m> and <m>j=2</m>, the right-hand-side becomes zero, and we get:
+			Applying this to the first and second conjugacy classes (the first and second columns), that is, setting <m>i=1</m> and <m>j=2</m>, the right-hand side becomes zero, and we get:
 			<me>(1)(1) + (1)(-1) + (2) (a) = 0.</me>
 			Therefore <m>a=0</m>. Similarly, using the first and third columns (<m>i=1</m> and <m>j=3</m>), we get:
 			<me>(1)(1) + (1)(1) + (2)(b) = 0,</me>
 			that is <m>b = -1</m>. We have thus completed the character table of <m>S_3</m>:</p>
 			<table xml:id="table-character-S3">
-				<caption>The character table for <m>S_3</m></caption>
+				<title>The character table for <m>S_3</m></title>
 				<tabular left="minor" top="minor">
 					<row bottom="minor">
 						<cell right="minor"></cell>
@@ -1197,23 +1199,23 @@
 			<me>(1)(1) + (1)(1) + (-1)(-1) = \frac{|G|}{2} = \frac{6}{2} = 3,</me>
 			which is indeed true.</p>
 			
-			<p>The first orthogonality relation <xref ref="theorem-orthogonality-characters-one" /> correspond to orthogonality between rows. Recall that it says that:
+			<p>The first orthogonality relation <xref ref="theorem-orthogonality-characters-one" /> corresponds to orthogonality between rows. Recall that it says that:
 			<me>\sum_{i=1}^3 n_i (\chi_i^{(\alpha)} )^* \chi_i^{(\beta)} = |G| \delta_{\alpha \beta}.</me>
 			For instance, using it for the second and third irreducible representations (<m>\alpha=2</m> and <m>\beta=3</m>), we get:
-			<me>1 (1)(2) + 3 (1)(0) + 2(1)(-1) = 0,</me>
-			which is indeed correct. Applying to the third row (<m>\alpha=\beta=3</m>), we get:
+			<me>1 (1)(2) + 3 (-1)(0) + 2(1)(-1) = 0,</me>
+			which is indeed correct. Applying it to the third row (<m>\alpha=\beta=3</m>), we get:
 			<me>1 (2)(2) + 3 (0)(0) + 2(-1)(-1) = |G| = 6,</me>
 			which is again correct. Orthogonality relations are indeed satisfied!</p>
 			
 			<p>We can also check that the reducibility criterion <xref ref="theorem-reducibility-criterion" /> is satisfied for the irreducible representations. For instance, looking at the two-dimensional irreducible representation <m>T^{(3)}</m>, we get:
 			<me>\sum_{i=1}^3 n_i |\chi_i^{(3)}|^2 = 1 (2)^2 + 3 (0)^2 + 2 (-1)^2 = 6,</me>
-				which is indeed equal to <m>|G|=6</m>, therefore the representation is irreducible, as we know. In fact, we know this two-dimensional irreducible representation of <m>S^3</m> very well: it is the two-dimensional representation constructed from symmetries of the equilateral triangle in <xref ref="example-other-sn" />. Indeed, one can check that the characters of this representation match with the third row of the character table for <m>S^3</m>. </p>
+				which is indeed equal to <m>|G|=6</m>, therefore the representation is irreducible, as we know. In fact, we know this two-dimensional irreducible representation of <m>S_3</m> very well: it is the two-dimensional representation constructed from symmetries of the equilateral triangle in <xref ref="example-other-sn" />. Indeed, one can check that the characters of this representation match with the third row of the character table for <m>S_3</m>. </p>
 			
 			</subsection>
 			<subsection>
 				<title>The decomposition theorem</title>
 			
-			<p>Let us now study the reducibility criterion and decomposition theorem. Let us consider the three-dimensional permutation representation <m>T</m> of <m>S_3</m> from <xref ref="example-representation-sn"/>. Writing down the <m>3 \times 3</m> matrices explicitly, it is easy to calculate the characters by taking the traces. The trace of the identity matrix is 3; the trace of the three matrices corresponding to the transpositions is 1; and the trace of the two matrices corresponding to the cyclic permutations are 0. Thus, the characters of <m>T</m> are:
+			<p>Let us now study the reducibility criterion and decomposition theorem. Let us consider the three-dimensional permutation representation <m>T</m> of <m>S_3</m> from <xref ref="example-representation-sn"/>. Writing down the <m>3 \times 3</m> matrices explicitly, it is easy to calculate the characters by taking the traces. The trace of the identity matrix is 3; the trace of the three matrices corresponding to the transpositions is 1; and the trace of the two matrices corresponding to the cyclic permutations is 0. Thus, the characters of <m>T</m> are:
 			<me>\chi_1^{(T)} = 3, \qquad \chi_2^{(T)} = 1, \qquad \chi_3^{(T)} = 0.</me>
 			</p>
 			
@@ -1250,9 +1252,9 @@
 			</ul>
     </objectives>
 	
-	<p>As a last example in this section, let us study the regular representation for any finite group, which was introduced in <xref ref="example-regular-representation"/>. Recall that the regular representation is defined using Cayley's theorem. We think of a finite group <m>G</m> of order <m>n</m> as a subgroup of <m>S_n</m>, and keep only the matrices of the <m>n</m>-dimensional permutation representation of <m>S_n</m> that correspond to the elements of the subgroup to obtain the regular representation of <m>G</m>. Thus the regular representation is a <m>n</m>-dimensional representation.</p>
+	<p>As a last example in this section, let us study the regular representation for any finite group, which was introduced in <xref ref="example-regular-representation"/>. Recall that the regular representation is defined using Cayley's theorem. We think of a finite group <m>G</m> of order <m>n</m> as a subgroup of <m>S_n</m>, and keep only the matrices of the <m>n</m>-dimensional permutation representation of <m>S_n</m> that correspond to the elements of the subgroup to obtain the regular representation of <m>G</m>. Thus the regular representation is an <m>n</m>-dimensional representation.</p>
 	
-	<p>It turns that for any finite group <m>G</m>, the characters of the regular representation are very easy to compute. First, the matrix corresponding to the identity element is the identity matrix, thus its trace is <m>n</m>, the dimension of the representation. What is the trace of the matrices corresponding to the other group elements in <m>G</m>? Recall from Cayley's theorem that one defines the mapping <m>G \to S_n</m> by looking at the permutations of the group elements corresponding to the rows of the mulitiplication table. But by the rearrangement theorem <xref ref="theorem-rearrangement" />, we know that each row must permute every single element (no element can be left fixed, since they cannot appear twice in the same column in the multiplication table). Thus, the corresponding <m>n</m>-dimensional permutation matrices will necessarily only have zeroes on the diagonal (otherwise it would leave some elements fixed). Their traces are then necessarily zero!</p>
+	<p>It turns out that for any finite group <m>G</m>, the characters of the regular representation are very easy to compute. First, the matrix corresponding to the identity element is the identity matrix, thus its trace is <m>n</m>, the dimension of the representation. What is the trace of the matrices corresponding to the other group elements in <m>G</m>? Recall from Cayley's theorem that one defines the mapping <m>G \to S_n</m> by looking at the permutations of the group elements corresponding to the rows of the multiplication table. But by the rearrangement theorem <xref ref="theorem-rearrangement" />, we know that each row must permute every single element (no element can be left fixed, since they cannot appear twice in the same column in the multiplication table). Thus, the corresponding <m>n</m>-dimensional permutation matrices will necessarily only have zeroes on the diagonal (otherwise it would leave some elements fixed). Their traces are then necessarily zero!</p>
 	
 	<p>Therefore we conclude that for any finite group <m>G</m> of order <m>n</m>, its <m>n</m>-dimensional regular representation <m>R</m> will have characters <m>\chi_1^{(R)} = n</m> for the conjugacy class containing the identity element and <m>\chi_i^{(R)} = 0</m> for all other conjugacy classes <m>i > 1</m>. </p>
 	
@@ -1262,26 +1264,26 @@
 	</p>
 	
 	<p>We can also find its decomposition into a direct sum of irreducible representations for all finite groups! Recall from the decomposition theorem <xref ref="theorem-decomposition" /> that, if we write the decomposition as
-	<me>T^{(S)} = \bigoplus_{\alpha=1}^c m_\alpha T^{(\alpha)},</me>
+	<me>T^{(R)} = \bigoplus_{\alpha=1}^c m_\alpha T^{(\alpha)},</me>
 	the coefficients are given by
-	<me>m_\alpha = \frac{1}{|G|} \sum_{i=1}^c n_i \chi_i^{(S)} (\chi_i^{(\alpha)})^*.</me>
-	In the case of the regular representation of a group of order <m>n</m>, since the only non-vanishing character is <m>\chi_1^{(S)} = n</m>, for any <m>\alpha</m> we calculate:
+	<me>m_\alpha = \frac{1}{|G|} \sum_{i=1}^c n_i \chi_i^{(R)} (\chi_i^{(\alpha)})^*.</me>
+	In the case of the regular representation of a group of order <m>n</m>, since the only non-vanishing character is <m>\chi_1^{(R)} = n</m>, for any <m>\alpha</m> we calculate:
 	<me>m_\alpha = \frac{1}{n} \left( n (\chi_1^{(\alpha)})^* \right)=   (\chi_1^{(\alpha)})^*.</me>
 	But for any irreducible representation, the character of the identity element is the trace of the identity matrix, which is just the dimension of the representation:
 	<me>\chi_1^{(\alpha)} = d_\alpha.</me>
 	Therefore <m>m_\alpha = d_\alpha</m>, for all irreducible representations!</p>
 	
 	<p>Therefore for any finite group the regular representation decomposes as the direct sum of irreducible representations:
-	<me>T^{(S)} = \bigoplus_{\alpha=1}^c d_\alpha T^{(\alpha)}</me>,
+	<me>T^{(R)} = \bigoplus_{\alpha=1}^c d_\alpha T^{(\alpha)},</me>
 	whose coefficients are precisely the dimensions of the irreducible representations! In other words, in the decomposition each irreducible representation appears exactly the same number of times as its dimension. Isn't that cool?</p>
 	
 	<p>For instance, the six-dimensional regular representation of <m>S_3</m> has a direct sum decomposition:
-	<me>T^{(S)} = T^{(1)} \oplus T^{(2)} \oplus T^{(3)} \oplus T^{(3)},</me>
+	<me>T^{(R)} = T^{(1)} \oplus T^{(2)} \oplus T^{(3)} \oplus T^{(3)},</me>
 	where as before <m>T^{(1)}</m> is the one-dimensional identity representation, <m>T^{(2)}</m> is the one-dimensional parity representation, and <m>T^{(3)}</m> is the two-dimensional irreducible representation of <m>S_3</m> (since the latter is two-dimensional it appears twice in the decomposition of the regular representation).
 	</p>
 	
 	<remark>
-		<p>The existence of the regular representation for all finite groups also provide a simple proof of <xref ref="theorem-dimensions-irreducible" /> about the dimensions of irreducible representations of finite groups. Indeed, the regular representation is <m>n</m>-dimensional, where <m>n = |G|</m>, and is equivalent to a block diagonal matrix with blocks of size <m>d_\alpha</m>, where <m>d_\alpha</m>is the dimension of the irreducible representations, and such that each block appears exactly <m>d_\alpha</m> times. Thus, simply comparing the dimension of the matrices, we conclude directly that
+		<p>The existence of the regular representation for all finite groups also provides a simple proof of <xref ref="theorem-dimensions-irreducible" /> about the dimensions of irreducible representations of finite groups. Indeed, the regular representation is <m>n</m>-dimensional, where <m>n = |G|</m>, and is equivalent to a block diagonal matrix with blocks of size <m>d_\alpha</m>, where <m>d_\alpha</m> is the dimension of the irreducible representation <m>T^{(\alpha)}</m>, and such that each block appears exactly <m>d_\alpha</m> times. Thus, simply comparing the dimension of the matrices, we conclude directly that
 		<me>\sum_{\alpha=1}^c d_\alpha^2 = |G|.</me></p>
 	</remark>
 	
@@ -1300,11 +1302,11 @@
 	<introduction>
 		<p>In this course we focus on group representations on complex vector spaces. However, sometimes such a representation may be real, just like complex numbers may be real. So a natural question is: given a representation on a complex vector space, can we determine easily when a representation is real or not?</p>
 		
-		<p>First, how do we know whether a complex number <m>z</m> is actually real? Well, it is easy, you look at it, and see whether its imaginary part is zero! More precisely, the statement is that <m>z</m> is real if and only if <m>z = z^*</m>, that is, <m>z</m> is equal to is complex conjugate, which means that its imaginary part vanishes.</p>
+		<p>First, how do we know whether a complex number <m>z</m> is actually real? Well, it is easy, you look at it, and see whether its imaginary part is zero! More precisely, the statement is that <m>z</m> is real if and only if <m>z = z^*</m>, that is, <m>z</m> is equal to its complex conjugate, which means that its imaginary part vanishes.</p>
 		
-		<p>We can do the same thing with matrices. We say that a matrix <m>M</m> is real if and only if <m>M^*</m>. Note that this is really the complex conjugate, not the complex conjugate transpose. So this means that all the matrix entries are real numbers.</p>
+		<p>We can do the same thing with matrices. We say that a matrix <m>M</m> is real if and only if <m>M = M^*</m>. Note that this is really the complex conjugate, not the complex conjugate transpose. So this means that all the matrix entries are real numbers.</p>
 		
-		<p>Now what about representations? When is a representation real? This is of great interest in physics; for instance, once one understands particles in terms of representations, then anti-particles transform in the complex conjugate representations. So understanding the relation between a representation and is complex conjugate is crucial.</p>
+		<p>Now what about representations? When is a representation real? This is of great interest in physics; for instance, once one understands particles in terms of representations, then anti-particles transform in the complex conjugate representations. So understanding the relation between a representation and its complex conjugate is crucial.</p>
 	</introduction>
 
 	
@@ -1333,7 +1335,7 @@
 		</definition>
 		
 		<remark>
-			<p>In terms of characters, it follows that if the characters <m>\chi_i^{(T)}</m> are complex, i.e. not equal to their complex conjugate, then <m>T</m> is complex. The converse is not true however; if the characters are real, then we cannot conclude that <m>T</m> and <m>T^*</m> are equivalent.</p>
+			<p>In terms of characters, it follows that if the characters <m>\chi_i^{(T)}</m> are complex, i.e. not equal to their complex conjugate, then <m>T</m> is complex. For finite groups the converse is also true: if the characters are real, then <m>T</m> and <m>T^*</m> have the same characters, and hence they are equivalent. Note however that this does not mean that <m>T</m> is equivalent to a representation whose matrices only have real entries, as we will now see.</p>
 		</remark>
 		
 		<p>We now show that we can divide non-complex representations further, when we focus on irreducible representations. We first need a lemma that tells us there are only two types of possible similarity transformations between an irreducible representation and its complex conjugate.</p>
@@ -1352,7 +1354,7 @@
 			<me>
 				T^\dagger(g) = (S^{-1})^T T(g)^T S^T.
 			</me>
-			Since <m>T</m> is unitary, the left-hand-side is equal to <m>T(g)^{-1} = T(g^{-1})</m>. Thus we get:
+			Since <m>T</m> is unitary, the left-hand side is equal to <m>T(g)^{-1} = T(g^{-1})</m>. Thus we get:
 			<me>
 				T(g^{-1}) = (S^{-1})^T T(g)^T S^T,
 			</me>
@@ -1370,7 +1372,7 @@
 			<me>
 				S = (S^T)^T = (\lambda S)^T = \lambda S^T = \lambda^2 S,
 			</me>
-			and hence <m>\lambda^2 = 1</m>. It follows that <m>S = \pm S</m>, that is, it is either symmetric or anti-symmetric.
+			and hence <m>\lambda^2 = 1</m>. It follows that <m>S^T = \pm S</m>, that is, it is either symmetric or anti-symmetric.
 			</p>
 		</proof>
 		
@@ -1391,7 +1393,7 @@
 		</lemma>
 		
 		<proof>
-			<p>First, we notice that the similarity transformation <m>S</m> can be taken to be unitary. Indeed, since <m>T^*(g) = S T(g) S^{-1}</m>
+			<p>First, we notice that the similarity transformation <m>S</m> can be taken to be unitary. Indeed, since <m>T^*(g) = S T(g) S^{-1}</m>, we have
 			<me>
 				S T(g) = T^*(g) S = \left(T(g^{-1}) \right)^T S,
 			</me>
@@ -1430,7 +1432,7 @@
 			<title>The Frobenius-Schur indicator</title>
 			<p>Let <m>T</m> be an irreducible unitary representation of a finite group <m>G</m>, and define the Frobenius-Schur indicator as <m>\frac{1}{|G|} \sum_{g \in G} \chi(g^2)</m>. Then
 			<me>
-				\frac{1}{|G|} \sum_{g \in G} \chi(g^2) = \begin{cases} 1 \amp \text{if $T$ is real} \\
+				\frac{1}{|G|} \sum_{g \in G} \chi(g^2) = \begin{cases} 1 \amp \text{if $T$ is real,} \\
 				-1 \amp \text{if $T$ is pseudoreal,} \\
 				0 \amp \text{if $T$ is complex.}
 				\end{cases}
@@ -1442,17 +1444,17 @@
 		
 		<exercise><p>Prove <xref ref="theorem-frobenius-schur" />.</p></exercise>
 		
-		<p>So to determine whether an irreducible representation is real, pseudoreal or complex, we simply need to evaluate the Frobenius-Schur indicator. We also note here that if <m>g</m> and <m>h</m> are in the same conjugacy class, than <m>g^2</m> and <m>h^2</m> also are; thus the Frobenius-Schur indicator is also a class function, and could be written as a sum over conjugacy classes.</p>
+		<p>So to determine whether an irreducible representation is real, pseudoreal or complex, we simply need to evaluate the Frobenius-Schur indicator. We also note here that if <m>g</m> and <m>h</m> are in the same conjugacy class, then <m>g^2</m> and <m>h^2</m> also are; thus <m>\chi(g^2)</m> is also a class function, and the Frobenius-Schur indicator could be written as a sum over conjugacy classes.</p>
 		
 		<remark>
-			<p>The classification between real, pseudoreal and complex irreducible representations also hold for compact groups. Moreover, those can be distinguished using the Frobenius-Schur indicator as above, but with the sum replaced by an integral over the compact group.</p>
+			<p>The classification into real, pseudoreal and complex irreducible representations also holds for compact groups. Moreover, those can be distinguished using the Frobenius-Schur indicator as above, but with the sum replaced by an integral over the compact group.</p>
 		</remark>
 		
 
 		
 		<example>
 			<title>Irreducible representations of <m>S_3</m></title>
-			<p>As an example, let us look at the irreducible representations of <m>S_3</m>, as studied in <xref ref="section-example-S3" />. To evaluate the Frobenius-Schur indicator we will need the square of the group elements. We note that the square of the identity is still the identity. As for the transpositions (conjugacy class <m>C_2</m>), their square is the identity. For the cyclic permutations (conjugacy class <m>C_3</m>), we calculate. Take for instance <m>(123)</m>. The square is <m>(123)(123) = (132)</m>, and hence it is still a cyclic permutation of length three. Thus the square of elements in the conjugacy class <m>C_3</m> are still in <m>C_3</m>.
+			<p>As an example, let us look at the irreducible representations of <m>S_3</m>, as studied in <xref ref="section-example-S3" />. To evaluate the Frobenius-Schur indicator we will need the square of the group elements. We note that the square of the identity is still the identity. As for the transpositions (conjugacy class <m>C_2</m>), their square is the identity. For the cyclic permutations (conjugacy class <m>C_3</m>), we calculate. Take for instance <m>(123)</m>. The square is <m>(123)(123) = (132)</m>, and hence it is still a cyclic permutation of length three. Thus the squares of elements in the conjugacy class <m>C_3</m> are still in <m>C_3</m>.
 			</p>
 			
 			<p>Let us now determine whether the irreducible representations are real, pseudoreal or complex. First, the two one-dimensional representations are manifestly real, since they map all group elements to real numbers. Let us, for fun, evaluate the Frobenius-Schur indicator for these two representations.</p>
@@ -1462,14 +1464,14 @@
 			and hence the representation is real, as expected (this is obviously always the case for the trivial representation).
 			</p>
 			
-			<p>For the non-trivial one-dimensional representation <m>T^{(2)}</m> (using the notation in <xref ref="section-example-S3" />). The sum is:
+			<p>For the non-trivial one-dimensional representation <m>T^{(2)}</m> (using the notation in <xref ref="section-example-S3" />), the sum is:
 			<me>\frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(2)}(g^2) = \frac{1}{6} \left( (1)(1) + (3)(1) +(2)(1) \right) = 1,
 			</me>
 			and hence this representation is also real, as expected.
 			</p>
 			
 			<p>Finally, we look at the two-dimensional representation. We get:
-			<me>\frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(2)}(g^2) = \frac{1}{6} \left((1)(2) + (3)(2) + (2)(-1)\right) = 1,</me>
+			<me>\frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(3)}(g^2) = \frac{1}{6} \left((1)(2) + (3)(2) + (2)(-1)\right) = 1,</me>
 			and thus this representation is also real! This is interesting, because depending on how you think about these <m>2 \times 2</m> matrices, they may be written as matrices with complex entries. But in fact in <xref ref="example-other-sn" /> we had already seen one way to write these matrices with real entries, and thus the representation must be real indeed.
 			</p>
 			
@@ -1494,9 +1496,9 @@
 		</example>
 		
 		<example>
-			<title>The cyclic group <m>\mathbb{Z}_n</m></title>
+			<title>The cyclic group <m>\mathbb{Z}_4</m></title>
 			
-			<p>As a last example, let us look at the one-dimensional representation for the cyclic group <m>\mathbb{Z}_4</m> given by the complex numbers <m>\{1,-i,-1,i\}.</m> We calculate the square of the elements. We get that <m>1^2 = (-1)^2 = 1,</m> and <m>(-i)^2 = i^2 = -1</m>. Thus the Frobenius-Schur indicator is:
+			<p>As a last example, let us look at the one-dimensional representation of the cyclic group <m>\mathbb{Z}_4</m> given by the complex numbers <m>\{1,-i,-1,i\}.</m> We calculate the square of the elements. We get that <m>1^2 = (-1)^2 = 1,</m> and <m>(-i)^2 = i^2 = -1</m>. Thus the Frobenius-Schur indicator is:
 			<me>
 				\frac{1}{4} \left(1 + (-1) + 1 + (-1) \right) = 0,
 			</me>

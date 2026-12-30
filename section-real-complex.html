@@ -1,343 +1,773 @@
 <!DOCTYPE html>
-<!--**************************************-->
-<!--*    Generated from PreTeXt source   *-->
-<!--*    on 2020-03-30T10:51:52-06:00    *-->
-<!--*                                    *-->
-<!--*      https://pretextbook.org       *-->
-<!--*                                    *-->
-<!--**************************************-->
-<html lang="en-US">
-<head>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <title>Real, pseudoreal and complex representations</title>
-<meta name="Keywords" content="Authored in PreTeXt">
-<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-    tex2jax: {
-        inlineMath: [['\\(','\\)']]
-    },
-    asciimath2jax: {
-        ignoreClass: ".*",
-        processClass: "has_am"
-    },
-    jax: ["input/AsciiMath"],
-    extensions: ["asciimath2jax.js"],
-    TeX: {
-        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
-        // scrolling to fragment identifiers is controlled by other Javascript
-        positionToHash: false,
-        equationNumbers: { autoNumber: "none", useLabelIds: true, },
-        TagSide: "right",
-        TagIndent: ".8em",
-    },
-    // HTML-CSS output Jax to be dropped for MathJax 3.0
-    "HTML-CSS": {
-        scale: 88,
-        mtextFontInherit: true,
-    },
-    CommonHTML: {
-        scale: 88,
-        mtextFontInherit: true,
-    },
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
 });
-</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
-<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
-<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
-<script>var logged_in = false;
-var role = 'student';
-var guest_access = true;
-var login_required = false;
-var js_version = 0.13;
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="MA PH 364 - Group Theory in Physics">
+<meta property="og:title" content="MA PH 364 - Group Theory in Physics">
+<meta property="book:title" content="MA PH 364 - Group Theory in Physics">
+<meta name="twitter:description" content="Lecture Notes">
+<meta property="og:description" content="Lecture Notes">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.60"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.60"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.8';
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
-<body class="mathbook-book has-toc has-sidebar-left">
-<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="notes.html"><span class="title">MA PH 364 - Group Theory in Physics</span> <span class="subtitle">Lecture Notes</span></a></div>
+<p class="byline">Vincent Bouchard</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="section-regular.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="chapter-representation.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><a class="next-button button" href="chapter-applications.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\DeclareMathOperator{\Tr}{Tr}
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
 \newcommand{\amp}{&amp;}
-\)</div>
-<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
-<a id="logo-link" href=""></a><div class="title-container">
-<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
-<p class="byline">Vincent Bouchard</p>
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="front.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-front" class="structural toc-item-list">
+<li class="toc-item toc-abstract"><div class="toc-title-box"><a href="front.html#front-3" class="internal"><span class="title">Abstract</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface.html" class="internal"><span class="title">Motivation</span></a></div></li>
+<li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="front-5.html" class="internal"><span class="title">References</span></a></div></li>
+<li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="front-6.html" class="internal"><span class="title">AI disclosure</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter-group.html" class="internal"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a></div>
+<ul id="ptx-toc-group-chapter-group" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-group.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Groups</span></a></div>
+<ul id="ptx-toc-group-section-group" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-group.html#section-group-4" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-group.html#section-group-5" class="internal"><span class="codenumber">1.1.2</span> <span class="title">Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-subgroup.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Subgroups</span></a></div>
+<ul id="ptx-toc-group-section-subgroup" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-subgroup.html#section-subgroup-3" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-subgroup.html#section-subgroup-4" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Examples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-subgroup.html#section-subgroup-5" class="internal"><span class="codenumber">1.2.3</span> <span class="title">A few universal subgroups</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-direct-product.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Direct product</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-multiplication-table.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Multiplication table</span></a></div>
+<ul id="ptx-toc-group-section-multiplication-table" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-multiplication-table.html#section-multiplication-table-3" class="internal"><span class="codenumber">1.4.1</span> <span class="title">The idea</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-multiplication-table.html#section-multiplication-table-4" class="internal"><span class="codenumber">1.4.2</span> <span class="title">The rearrangement theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-multiplication-table.html#section-multiplication-table-5" class="internal"><span class="codenumber">1.4.3</span> <span class="title">Groups of order 2 and 3</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-presentation.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Presentation</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-cosets.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Cosets</span></a></div>
+<ul id="ptx-toc-group-section-cosets" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-cosets.html#section-cosets-3" class="internal"><span class="codenumber">1.6.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-cosets.html#section-cosets-4" class="internal"><span class="codenumber">1.6.2</span> <span class="title">Cosets and Lagrange’s theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-conjugacy.html" class="internal"><span class="codenumber">1.7</span> <span class="title">Conjugacy classes</span></a></div>
+<ul id="ptx-toc-group-section-conjugacy" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-conjugacy.html#section-conjugacy-3" class="internal"><span class="codenumber">1.7.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-conjugacy.html#section-conjugacy-4" class="internal"><span class="codenumber">1.7.2</span> <span class="title">Properties of conjugacy classes</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-symmetric-group.html" class="internal"><span class="codenumber">1.8</span> <span class="title">The symmetric group <span class="process-math">\(S_n\)</span></span></a></div>
+<ul id="ptx-toc-group-section-symmetric-group" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-symmetric-group.html#subsection-cayleys-theorem" class="internal"><span class="codenumber">1.8.1</span> <span class="title">Cayley’s theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-symmetric-group.html#section-symmetric-group-5" class="internal"><span class="codenumber">1.8.2</span> <span class="title">Notation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-symmetric-group.html#section-symmetric-group-6" class="internal"><span class="codenumber">1.8.3</span> <span class="title">Cycles</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-symmetric-group.html#section-symmetric-group-7" class="internal"><span class="codenumber">1.8.4</span> <span class="title">Conjugacy classes</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-normal.html" class="internal"><span class="codenumber">1.9</span> <span class="title">Normal subgroups</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-quotient.html" class="internal"><span class="codenumber">1.10</span> <span class="title">Quotient groups</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-homomorphism.html" class="internal"><span class="codenumber">1.11</span> <span class="title">Homomorphisms and isomorphisms</span></a></div>
+<ul id="ptx-toc-group-section-homomorphism" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-homomorphism.html#section-homomorphism-4" class="internal"><span class="codenumber">1.11.1</span> <span class="title">Definitions and examples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-homomorphism.html#section-homomorphism-5" class="internal"><span class="codenumber">1.11.2</span> <span class="title">First isomorphism theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-fun-stuff-groups.html" class="internal"><span class="codenumber">1.12</span> <span class="title">Fun stuff</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="chapter-representation.html" class="internal"><span class="codenumber">2</span> <span class="title">Representation theory</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-chapter-representation">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter-representation-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-representation.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Representations</span></a></div>
+<ul id="ptx-toc-group-section-representation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation.html#section-representation-3" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation.html#section-representation-4" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-properties-representation.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Properties of representations</span></a></div>
+<ul id="ptx-toc-group-section-properties-representation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#section-properties-representation-3" class="internal"><span class="codenumber">2.2.1</span> <span class="title">Equivalent representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#section-properties-representation-4" class="internal"><span class="codenumber">2.2.2</span> <span class="title">Irreducible and reducible representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#subsection-semisimple" class="internal"><span class="codenumber">2.2.3</span> <span class="title">Semisimple representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#section-properties-representation-6" class="internal"><span class="codenumber">2.2.4</span> <span class="title">Restriction to subgroups</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#section-properties-representation-7" class="internal"><span class="codenumber">2.2.5</span> <span class="title">Tensor product representations</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-unitary.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Unitary representations</span></a></div>
+<ul id="ptx-toc-group-section-unitary" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-unitary.html#section-unitary-4" class="internal"><span class="codenumber">2.3.1</span> <span class="title">Review of linear algebra</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-unitary.html#section-unitary-5" class="internal"><span class="codenumber">2.3.2</span> <span class="title">The unitarity theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-semisimple.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Semisimplicity</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-schur.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Schur’s lemmas</span></a></div>
+<ul id="ptx-toc-group-section-schur" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-schur.html#section-schur-4" class="internal"><span class="codenumber">2.5.1</span> <span class="title">Schur’s first lemma</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-schur.html#section-schur-5" class="internal"><span class="codenumber">2.5.2</span> <span class="title">Schur’s second lemma</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-schur.html#section-schur-6" class="internal"><span class="codenumber">2.5.3</span> <span class="title">Irreducible representations of abelian groups</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-got.html" class="internal"><span class="codenumber">2.6</span> <span class="title">The great orthogonality theorem</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-characters.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Characters</span></a></div>
+<ul id="ptx-toc-group-section-characters" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters.html#section-characters-4" class="internal"><span class="codenumber">2.7.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters.html#section-characters-5" class="internal"><span class="codenumber">2.7.2</span> <span class="title">A few simple properties</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-characters-orthogonality.html" class="internal"><span class="codenumber">2.8</span> <span class="title">Orthogonality for characters</span></a></div>
+<ul id="ptx-toc-group-section-characters-orthogonality" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters-orthogonality.html#section-characters-orthogonality-4" class="internal"><span class="codenumber">2.8.1</span> <span class="title">First orthogonality theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters-orthogonality.html#section-characters-orthogonality-5" class="internal"><span class="codenumber">2.8.2</span> <span class="title">Second orthogonality theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters-orthogonality.html#section-characters-orthogonality-6" class="internal"><span class="codenumber">2.8.3</span> <span class="title">Some important consequences</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters-orthogonality.html#section-characters-orthogonality-7" class="internal"><span class="codenumber">2.8.4</span> <span class="title">Character table</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-reducibility-decomposition.html" class="internal"><span class="codenumber">2.9</span> <span class="title">Reducibility and decomposition</span></a></div>
+<ul id="ptx-toc-group-section-reducibility-decomposition" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-reducibility-decomposition.html#subection-criterion-reducibility" class="internal"><span class="codenumber">2.9.1</span> <span class="title">A criterion for reducibility</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-reducibility-decomposition.html#subsection-decomposition" class="internal"><span class="codenumber">2.9.2</span> <span class="title">The decomposition theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-example-S3.html" class="internal"><span class="codenumber">2.10</span> <span class="title">An example: <span class="process-math">\(S_3\)</span></span></a></div>
+<ul id="ptx-toc-group-section-example-S3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-example-S3.html#section-example-S3-4" class="internal"><span class="codenumber">2.10.1</span> <span class="title">The character table</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-example-S3.html#section-example-S3-5" class="internal"><span class="codenumber">2.10.2</span> <span class="title">The decomposition theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-regular.html" class="internal"><span class="codenumber">2.11</span> <span class="title">An example: the regular representation</span></a></div></li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="section-real-complex.html" class="internal"><span class="codenumber">2.12</span> <span class="title">Real, pseudoreal and complex representations</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-section-real-complex">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-real-complex.html#section-real-complex-4" class="internal"><span class="codenumber">2.12.1</span> <span class="title">Real, pseudoreal and complex</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-real-complex.html#section-real-complex-5" class="internal"><span class="codenumber">2.12.2</span> <span class="title">The Frobenius-Schur indicator</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter-applications.html" class="internal"><span class="codenumber">3</span> <span class="title">Applications</span></a></div>
+<ul id="ptx-toc-group-chapter-applications" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter-applications-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-crystallography.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Crystallography</span></a></div>
+<ul id="ptx-toc-group-section-crystallography" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-4" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Point groups</span></a></div>
+<ul id="ptx-toc-group-section-crystallography-4" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-4-2" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-4-3" class="internal"><span class="codenumber">3.1.1.2</span> <span class="title">Molecular point groups</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-5" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Space groups</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-6" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Crystals</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-quantum-mechanics.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Quantum Mechanics</span></a></div>
+<ul id="ptx-toc-group-section-quantum-mechanics" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-quantum-mechanics.html#section-quantum-mechanics-4" class="internal"><span class="codenumber">3.2.1</span> <span class="title">The Schrödinger equation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-quantum-mechanics.html#section-quantum-mechanics-5" class="internal"><span class="codenumber">3.2.2</span> <span class="title">The symmetry group of the Hamiltonian</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-quantum-mechanics.html#section-quantum-mechanics-6" class="internal"><span class="codenumber">3.2.3</span> <span class="title">Irreducible representations and degeneracy of states</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-quantum-mechanics.html#section-quantum-mechanics-7" class="internal"><span class="codenumber">3.2.4</span> <span class="title">Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-coupled-harmonic.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Coupled harmonic oscillators</span></a></div>
+<ul id="ptx-toc-group-section-coupled-harmonic" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-coupled-harmonic.html#section-coupled-harmonic-4" class="internal"><span class="codenumber">3.3.1</span> <span class="title">Normal modes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-coupled-harmonic.html#section-coupled-harmonic-5" class="internal"><span class="codenumber">3.3.2</span> <span class="title">Representation theory to the rescue</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-coupled-harmonic.html#section-coupled-harmonic-6" class="internal"><span class="codenumber">3.3.3</span> <span class="title">Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-lagrangian.html" class="internal"><span class="codenumber">3.4</span> <span class="title">The Lagrangian</span></a></div>
+<ul id="ptx-toc-group-section-lagrangian" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lagrangian.html#section-lagrangian-4" class="internal"><span class="codenumber">3.4.1</span> <span class="title">The Lagrangian and classical mechanics</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lagrangian.html#section-lagrangian-5" class="internal"><span class="codenumber">3.4.2</span> <span class="title">The Lagrangian and quantum physics</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lagrangian.html#section-lagrangian-6" class="internal"><span class="codenumber">3.4.3</span> <span class="title">Symmetries and conservation laws</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter-Lie-groups.html" class="internal"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a></div>
+<ul id="ptx-toc-group-chapter-Lie-groups" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter-Lie-groups-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-Lie-groups.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Lie groups</span></a></div>
+<ul id="ptx-toc-group-section-Lie-groups" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-Lie-groups.html#section-Lie-groups-4" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Continuous (topological) groups and Lie groups: abstract definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-Lie-groups.html#subsection-matrix-Lie" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Matrix Lie groups</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-Lie-groups.html#subsection-Lie-transformations" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Lie groups as groups of transformations of a target space</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-rotations.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Rotations in two and three dimensions</span></a></div>
+<ul id="ptx-toc-group-section-rotations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-rotations.html#section-rotations-4" class="internal"><span class="codenumber">4.2.1</span> <span class="title">Rotations in two dimensions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-rotations.html#section-rotations-5" class="internal"><span class="codenumber">4.2.2</span> <span class="title">Rotations in three dimensions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-rotations.html#section-rotations-6" class="internal"><span class="codenumber">4.2.3</span> <span class="title">Commutation and the commutator</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-rotations.html#subsection-differential-rep" class="internal"><span class="codenumber">4.2.4</span> <span class="title">Differential representation</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-lie-algebras.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Lie algebras</span></a></div>
+<ul id="ptx-toc-group-section-lie-algebras" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-algebras.html#subsection-lie-from-group" class="internal"><span class="codenumber">4.3.1</span> <span class="title">The Lie algebra of a Lie group</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-algebras.html#section-lie-algebras-5" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Abstract definition of a Lie algebra</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-algebras.html#section-lie-algebras-6" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Recovering a Lie group from a Lie algebra</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-su2.html" class="internal"><span class="codenumber">4.4</span> <span class="title"><span class="process-math">\(SU(2)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-su2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-su2.html#section-su2-4" class="internal"><span class="codenumber">4.4.1</span> <span class="title">The Lie algebra <span class="process-math">\(\mathfrak{su}(2)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-su2.html#section-su2-5" class="internal"><span class="codenumber">4.4.2</span> <span class="title"><span class="process-math">\(SU(2)\)</span> vs <span class="process-math">\(SO(3)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-general-remarks.html" class="internal"><span class="codenumber">4.5</span> <span class="title">General remarks</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter-lie-representations.html" class="internal"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a></div>
+<ul id="ptx-toc-group-chapter-lie-representations" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter-lie-representations-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-representation-so3-tensors.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Tensor representations of <span class="process-math">\(SO(3)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-representation-so3-tensors" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-so3-tensors.html#section-representation-so3-tensors-4" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Representations of <span class="process-math">\(SO(2)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-so3-tensors.html#section-representation-so3-tensors-5" class="internal"><span class="codenumber">5.1.2</span> <span class="title">Representations of <span class="process-math">\(SO(3)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-so3-tensors.html#section-representation-so3-tensors-6" class="internal"><span class="codenumber">5.1.3</span> <span class="title">Irreducible representations of <span class="process-math">\(SO(3)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-representation-adjoint.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Representations of Lie algebras and the adjoint representation</span></a></div>
+<ul id="ptx-toc-group-section-representation-adjoint" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-adjoint.html#section-representation-adjoint-4" class="internal"><span class="codenumber">5.2.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-adjoint.html#section-representation-adjoint-5" class="internal"><span class="codenumber">5.2.2</span> <span class="title">The adjoint representation</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-highest-weight.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The highest weight construction for <span class="process-math">\(\mathfrak{su}(2)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-highest-weight" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-4" class="internal"><span class="codenumber">5.3.1</span> <span class="title">The highest weight construction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-5" class="internal"><span class="codenumber">5.3.2</span> <span class="title">Normalization of states</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-6" class="internal"><span class="codenumber">5.3.3</span> <span class="title">Matrix representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-7" class="internal"><span class="codenumber">5.3.4</span> <span class="title">Casimir invariant</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-8" class="internal"><span class="codenumber">5.3.5</span> <span class="title">Differential representation and spherical harmonics</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-projective-spin.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Projective and spin representations</span></a></div>
+<ul id="ptx-toc-group-section-projective-spin" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-projective-spin.html#section-projective-spin-4" class="internal"><span class="codenumber">5.4.1</span> <span class="title">Projective representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-projective-spin.html#section-projective-spin-5" class="internal"><span class="codenumber">5.4.2</span> <span class="title">Spin representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-projective-spin.html#section-projective-spin-6" class="internal"><span class="codenumber">5.4.3</span> <span class="title">Spin representations for <span class="process-math">\(SO(3)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-representation-sun-tensors.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Tensor representations of <span class="process-math">\(SU(N)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-representation-sun-tensors" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-sun-tensors.html#section-representation-sun-tensors-4" class="internal"><span class="codenumber">5.5.1</span> <span class="title">Tensor representations of <span class="process-math">\(SO(N)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-sun-tensors.html#section-representation-sun-tensors-5" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Tensor representations of <span class="process-math">\(SU(N)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-sun-tensors.html#section-representation-sun-tensors-6" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Tensor representations of <span class="process-math">\(SU(2)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-sun-tensors.html#section-representation-sun-tensors-7" class="internal"><span class="codenumber">5.5.4</span> <span class="title">Tensor representations of <span class="process-math">\(SU(3)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-SM-GUT.html" class="internal"><span class="codenumber">5.6</span> <span class="title">The Standard Model of particle physics and GUTs</span></a></div>
+<ul id="ptx-toc-group-section-SM-GUT" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-SM-GUT.html#section-SM-GUT-4" class="internal"><span class="codenumber">5.6.1</span> <span class="title">The Standard Model of particle physics</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-SM-GUT.html#section-SM-GUT-5" class="internal"><span class="codenumber">5.6.2</span> <span class="title"><span class="process-math">\(SU(5)\)</span> GUT</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-SM-GUT.html#section-SM-GUT-6" class="internal"><span class="codenumber">5.6.3</span> <span class="title"><span class="process-math">\(SO(10)\)</span> GUT</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-SM-GUT.html#section-SM-GUT-7" class="internal"><span class="codenumber">5.6.4</span> <span class="title">Beyond <span class="process-math">\(SO(10)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-lorentz.html" class="internal"><span class="codenumber">5.7</span> <span class="title">Representations of the Lorentz group</span></a></div>
+<ul id="ptx-toc-group-section-lorentz" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="section-lorentz.html#section-lorentz-4" class="internal"><span class="codenumber">5.7.1</span> <span class="title">Representations of <span class="process-math">\(SO(4)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-lorentz-4" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-lorentz.html#section-lorentz-4-3" class="internal"><span class="codenumber">5.7.1.1</span> <span class="title">The spin group <span class="process-math">\(Spin(4)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-lorentz.html#section-lorentz-4-4" class="internal"><span class="codenumber">5.7.1.2</span> <span class="title">Representations of <span class="process-math">\(SO(4)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lorentz.html#section-lorentz-5" class="internal"><span class="codenumber">5.7.2</span> <span class="title">Representation theory of the Lorentz group</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-poincare.html" class="internal"><span class="codenumber">5.8</span> <span class="title">Unitary representations of the Poincaré group</span></a></div>
+<ul id="ptx-toc-group-section-poincare" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-4" class="internal"><span class="codenumber">5.8.1</span> <span class="title">The Poincaré group</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="section-poincare.html#section-poincare-5" class="internal"><span class="codenumber">5.8.2</span> <span class="title">Wigner’s classification</span></a></div>
+<ul id="ptx-toc-group-section-poincare-5" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-5-3" class="internal"><span class="codenumber">5.8.2.1</span> <span class="title">Zero mass and zero momentum</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-5-4" class="internal"><span class="codenumber">5.8.2.2</span> <span class="title">Positive mass</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-5-5" class="internal"><span class="codenumber">5.8.2.3</span> <span class="title">Zero mass with non-zero <span class="process-math">\(p_\mu\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-5-6" class="internal"><span class="codenumber">5.8.2.4</span> <span class="title">The end result of Wigner’s classification</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-lie-classification.html" class="internal"><span class="codenumber">5.9</span> <span class="title">Classification of simple Lie algebras</span></a></div>
+<ul id="ptx-toc-group-section-lie-classification" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-classification.html#section-lie-classification-4" class="internal"><span class="codenumber">5.9.1</span> <span class="title">Simple Lie algebras</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-classification.html#section-lie-classification-5" class="internal"><span class="codenumber">5.9.2</span> <span class="title">Construction of the classification</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-classification.html#section-lie-classification-6" class="internal"><span class="codenumber">5.9.3</span> <span class="title">Root systems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-classification.html#section-lie-classification-7" class="internal"><span class="codenumber">5.9.4</span> <span class="title">Classification of simple Lie algebras</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="section-real-complex">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Real, pseudoreal and complex representations</span>
+</h1>
+<article class="objectives goal-like" id="section-real-complex-2"><h2 class="heading"><span class="type">Objectives</span></h2>
+<div class="introduction" id="section-real-complex-2-1">
+<div class="para" id="section-real-complex-2-1-1">You should be able to:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-</div></div>
-<nav id="primary-navbar" class="navbar"><div class="container">
-<div class="navbar-top-buttons">
-<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-regular.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a id="nextbutton" class="next-button button toolbar-item" href="chapter-applications.html" title="Next">Next</a></span></div>
 </div>
-<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
-<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-regular.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-representation.html" title="Up">Up</a><a class="next-button button toolbar-item" href="chapter-applications.html" title="Next">Next</a>
+<ul class="disc" id="section-real-complex-2-2">
+<li id="section-real-complex-2-2-1">
+<div class="para" id="p-derived-section-real-complex-2-2-1">Determine whether a given representation is real, pseudoreal or complex.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Objective"><a tabindex="-1" href="#section-real-complex-2-2-1" title="Copy heading and permalink for Objective" aria-label="Copy heading and permalink for Objective">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Objectives 2.12"><a tabindex="-1" href="#section-real-complex-2" title="Copy heading and permalink for Objectives 2.12" aria-label="Copy heading and permalink for Objectives 2.12">🔗</a></div>
+</article>
+<section class="introduction" id="section-real-complex-3">
+<div class="para" id="section-real-complex-3-1">In this course we focus on group representations on complex vector spaces. However, sometimes such a representation may be real, just like complex numbers may be real. So a natural question is: given a representation on a complex vector space, can we determine easily when a representation is real or not?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-</div></nav></header><div class="page">
-<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
-<nav id="toc"><ul>
-<li class="link">
-<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
-<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
-<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
-</ul>
-</li>
-<li class="link">
-<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
-<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
-<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
-<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
-<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
-<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
-<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
-<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
-<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
-<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
-<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
-<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
-<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
-</ul>
-</li>
-<li class="link">
-<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
-<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
-<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
-<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
-<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
-<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
-<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
-<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
-<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
-<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
-<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
-<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
-<li><a href="section-real-complex.html" data-scroll="section-real-complex" class="active">Real, pseudoreal and complex representations</a></li>
-</ul>
-</li>
-<li class="link">
-<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
-<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
-<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
-<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
-<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
-</ul>
-</li>
-<li class="link">
-<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
-<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
-<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
-<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
-<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
-<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
-</ul>
-</li>
-<li class="link">
-<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
-<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
-<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
-<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
-<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
-<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
-<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
-<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
-<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
-<li><a href="section-lie-classification.html" data-scroll="section-lie-classification">Classification of simple Lie algebras</a></li>
-</ul>
-</li>
-</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
-</div></div>
-<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-real-complex"><h2 class="heading hide-type">
-<span class="type">Section</span> <span class="codenumber">2.12</span> <span class="title">Real, pseudoreal and complex representations</span>
+<div class="para" id="section-real-complex-3-2">First, how do we know whether a complex number <span class="process-math">\(z\)</span> is actually real? Well, it is easy, you look at it, and see whether its imaginary part is zero! More precisely, the statement is that <span class="process-math">\(z\)</span> is real if and only if <span class="process-math">\(z = z^*\text{,}\)</span> that is, <span class="process-math">\(z\)</span> is equal to its complex conjugate, which means that its imaginary part vanishes.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-real-complex-3-3">We can do the same thing with matrices. We say that a matrix <span class="process-math">\(M\)</span> is real if and only if <span class="process-math">\(M = M^*\text{.}\)</span> Note that this is really the complex conjugate, not the complex conjugate transpose. So this means that all the matrix entries are real numbers.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-real-complex-3-4">Now what about representations? When is a representation real? This is of great interest in physics; for instance, once one understands particles in terms of representations, then anti-particles transform in the complex conjugate representations. So understanding the relation between a representation and its complex conjugate is crucial.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="section-real-complex-4">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Real, pseudoreal and complex</span>
 </h2>
-<a href="section-real-complex.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-23"><h6 class="heading"><span class="type">Objectives</span></h6>
-<div class="introduction" id="introduction-31"><p id="p-461">You should be able to:</p></div>
-<ul class="disc"><li id="li-73">Determine whether a given representation is real, pseudoreal or complex.</li></ul></article><section class="introduction" id="introduction-32"><p id="p-462">In this course we focus on group representations on complex vector spaces. However, sometimes such a representation may be real, just like complex numbers may be real. So a natural question is: given a representation on a complex vector space, can we determine easily when a representation is real or not?</p>
-<p id="p-463">First, how do we know whether a complex number \(z\) is actually real? Well, it is easy, you look at it, and see whether its imaginary part is zero! More precisely, the statement is that \(z\) is real if and only if \(z = z^*\text{,}\) that is, \(z\) is equal to is complex conjugate, which means that its imaginary part vanishes.</p>
-<p id="p-464">We can do the same thing with matrices. We say that a matrix \(M\) is real if and only if \(M^*\text{.}\) Note that this is really the complex conjugate, not the complex conjugate transpose. So this means that all the matrix entries are real numbers.</p>
-<p id="p-465">Now what about representations? When is a representation real? This is of great interest in physics; for instance, once one understands particles in terms of representations, then anti-particles transform in the complex conjugate representations. So understanding the relation between a representation and is complex conjugate is crucial.</p></section><section class="subsection" id="subsection-41"><h3 class="heading hide-type">
-<span class="type">Subsection</span> <span class="codenumber">2.12.1</span> <span class="title">Real, pseudoreal and complex</span>
+<div class="para" id="section-real-complex-4-2">Let <span class="process-math">\(T : G \to GL(V)\)</span> be a representation of a group <span class="process-math">\(G\)</span> on a complex vector space <span class="process-math">\(V\text{.}\)</span> Let us first define the complex conjugate representation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="lemma theorem-like" id="section-real-complex-4-3"><h3 class="heading">
+<span class="type">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Complex conjugate representation.</span>
 </h3>
-<p id="p-466">Let \(T : G \to GL(V)\) be a representation of a group \(G\) on a complex vector space \(V\text{.}\) Let us first define the complex conjugate representation.</p>
-<article class="lemma theorem-like" id="lemma-10"><h6 class="heading">
-<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">2.12.1</span><span class="period">.</span><span class="space"> </span><span class="title">Complex conjugate representation.</span>
-</h6>
-<p id="p-467">Let \(T : G \to GL(V)\) be a representation of a group \(G\) on a complex vector space \(V\text{.}\) Then \(T^*\text{,}\) which is obtained by taking the complex conjugate matrices \(T(g)^*\text{,}\) is also a representation \(T^*:G \to GL(V)\text{,}\) and is called the <dfn class="terminology">complex conjugate representation</dfn>. Note that its characters are \(\chi^{(T^*)}_i = (\chi_i^{(T)})^*\text{.}\)</p></article><article class="hiddenproof" id="proof-29"><a data-knowl="" class="id-ref original" data-refid="hk-proof-29"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-29"><article class="hiddenproof"><p id="p-468">If \(T\) is a group homomorphism, then \(T(g h) = T(g)T(h)\) for any \(g,h \in G\text{.}\) Taking the complex conjugate of the matrices, \(T^*(g h) = T(g)^* T(h)^*\text{,}\) and hence \(T^*\) is also a group homomorphism.</p></article></div>
-<p id="p-469">We would like to say that a representation is real if the entries of the corresponding matrices are real numbers. Or, more precisely, the matrices should be equivalent (by a similarity transformation) to matrices with only real numbers. We would also like to translate this condition into the statement that a real representation is equivalent to its complex conjugate. But this is subtle; real representations are indeed equivalent to their complex conjugate, but the converse is not true. Let us be a little more careful.</p>
-<article class="definition definition-like" id="definition-38"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">2.12.2</span><span class="period">.</span><span class="space"> </span><span class="title">Complex representations.</span>
-</h6>
-<p id="p-470">We say that \(T\) is <dfn class="terminology">complex</dfn> if it is not equivalent to its complex conjugate representation \(T^*\text{.}\) We say that it is <dfn class="terminology">non-complex</dfn> otherwise. That is, \(T\) is non-complex if there exists a matrix \(S\) such that for all \(g \in G\text{,}\)</p>
-<div class="displaymath">
+<div class="para" id="section-real-complex-4-3-2">Let <span class="process-math">\(T : G \to GL(V)\)</span> be a representation of a group <span class="process-math">\(G\)</span> on a complex vector space <span class="process-math">\(V\text{.}\)</span> Then <span class="process-math">\(T^*\text{,}\)</span> which is obtained by taking the complex conjugate matrices <span class="process-math">\(T(g)^*\text{,}\)</span> is also a representation <span class="process-math">\(T^*:G \to GL(V)\text{,}\)</span> and is called the <dfn class="terminology">complex conjugate representation</dfn>. Note that its characters are <span class="process-math">\(\chi^{(T^*)}_i = (\chi_i^{(T)})^*\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 2.12.1: Complex conjugate representation"><a tabindex="-1" href="#section-real-complex-4-3" title="Copy heading and permalink for Lemma 2.12.1: Complex conjugate representation" aria-label="Copy heading and permalink for Lemma 2.12.1: Complex conjugate representation">🔗</a></div>
+</article>
+<details id="section-real-complex-4-4" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para" id="section-real-complex-4-4-1">If <span class="process-math">\(T\)</span> is a group homomorphism, then <span class="process-math">\(T(g h) = T(g)T(h)\)</span> for any <span class="process-math">\(g,h \in G\text{.}\)</span> Taking the complex conjugate of the matrices, <span class="process-math">\(T^*(g h) = T(g)^* T(h)^*\text{,}\)</span> and hence <span class="process-math">\(T^*\)</span> is also a group homomorphism.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-4-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 2.12.1.1"><a tabindex="-1" href="#section-real-complex-4-4" title="Copy heading and permalink for Proof 2.12.1.1" aria-label="Copy heading and permalink for Proof 2.12.1.1">🔗</a></div>
+</article></details>
+<div class="para" id="section-real-complex-4-5">We would like to say that a representation is real if the entries of the corresponding matrices are real numbers. Or, more precisely, the matrices should be equivalent (by a similarity transformation) to matrices with only real numbers. We would also like to translate this condition into the statement that a real representation is equivalent to its complex conjugate. But this is subtle; real representations are indeed equivalent to their complex conjugate, but the converse is not true. Let us be a little more careful.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="section-real-complex-4-6"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Complex representations.</span>
+</h3>
+<div class="para logical" id="section-real-complex-4-6-2">
+<div class="para">We say that <span class="process-math">\(T\)</span> is <dfn class="terminology">complex</dfn> if it is not equivalent to its complex conjugate representation <span class="process-math">\(T^*\text{.}\)</span> We say that it is <dfn class="terminology">non-complex</dfn> otherwise. That is, <span class="process-math">\(T\)</span> is non-complex if there exists a matrix <span class="process-math">\(S\)</span> such that for all <span class="process-math">\(g \in G\text{,}\)</span>
+</div>
+<div class="displaymath process-math" id="section-real-complex-4-6-2-8">
 \begin{equation*}
 T^*(g) = S T(g) S^{-1}.
 \end{equation*}
-</div></article><article class="remark remark-like" id="remark-11"><h6 class="heading">
-<span class="type">Remark</span><span class="space"> </span><span class="codenumber">2.12.3</span><span class="period">.</span>
-</h6>
-<p id="p-471">In terms of characters, it follows that if the characters \(\chi_i^{(T)}\) are complex, i.e. not equal to their complex conjugate, then \(T\) is complex. The converse is not true however; if the characters are real, then we cannot conclude that \(T\) and \(T^*\) are equivalent.</p></article><p id="p-472">We now show that we can divide non-complex representations further, when we focus on irreducible representations. We first need a lemma that tells us there are only two types of possible similarity transformations between an irreducible representation and its complex conjugate.</p>
-<article class="lemma theorem-like" id="lemma-11"><h6 class="heading">
-<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">2.12.4</span><span class="period">.</span><span class="space"> </span><span class="title">Symmetric or anti-symmetric.</span>
-</h6>
-<p id="p-473">Let \(T : G \to GL(V)\) be a non-complex unitary irreducible representation of a group \(G\) on a complex vector space \(V\text{.}\) Thus \(T\) is equivalent to \(T^*\text{:}\)</p>
-<div class="displaymath">
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.12.2: Complex representations"><a tabindex="-1" href="#section-real-complex-4-6" title="Copy heading and permalink for Definition 2.12.2: Complex representations" aria-label="Copy heading and permalink for Definition 2.12.2: Complex representations">🔗</a></div>
+</article>
+<article class="remark remark-like" id="section-real-complex-4-7"><h3 class="heading">
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.3</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="section-real-complex-4-7-1">In terms of characters, it follows that if the characters <span class="process-math">\(\chi_i^{(T)}\)</span> are complex, i.e. not equal to their complex conjugate, then <span class="process-math">\(T\)</span> is complex. For finite groups the converse is also true: if the characters are real, then <span class="process-math">\(T\)</span> and <span class="process-math">\(T^*\)</span> have the same characters, and hence they are equivalent. Note however that this does not mean that <span class="process-math">\(T\)</span> is equivalent to a representation whose matrices only have real entries, as we will now see.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-7-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 2.12.3"><a tabindex="-1" href="#section-real-complex-4-7" title="Copy heading and permalink for Remark 2.12.3" aria-label="Copy heading and permalink for Remark 2.12.3">🔗</a></div>
+</article>
+<div class="para" id="section-real-complex-4-8">We now show that we can divide non-complex representations further, when we focus on irreducible representations. We first need a lemma that tells us there are only two types of possible similarity transformations between an irreducible representation and its complex conjugate.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="lemma theorem-like" id="section-real-complex-4-9"><h3 class="heading">
+<span class="type">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Symmetric or anti-symmetric.</span>
+</h3>
+<div class="para logical" id="section-real-complex-4-9-2">
+<div class="para">Let <span class="process-math">\(T : G \to GL(V)\)</span> be a non-complex unitary irreducible representation of a group <span class="process-math">\(G\)</span> on a complex vector space <span class="process-math">\(V\text{.}\)</span> Thus <span class="process-math">\(T\)</span> is equivalent to <span class="process-math">\(T^*\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="section-real-complex-4-9-2-6">
 \begin{equation*}
 T^*(g) = S T(g) S^{-1},
 \end{equation*}
 </div>
-<p data-braille="continuation">for some matrix \(S\text{.}\) Then \(S\) is either a symmetric matrix or an anti-symmetric matrix.</p></article><article class="hiddenproof" id="proof-30"><a data-knowl="" class="id-ref original" data-refid="hk-proof-30"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-30"><article class="hiddenproof"><p id="p-474">We start with \(T^*(g) = S T(g) S^{-1}\text{.}\) We take the transpose, to get:</p>
-<div class="displaymath">
+<div class="para">for some matrix <span class="process-math">\(S\text{.}\)</span> Then <span class="process-math">\(S\)</span> is either a symmetric matrix or an anti-symmetric matrix.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-9-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 2.12.4: Symmetric or anti-symmetric"><a tabindex="-1" href="#section-real-complex-4-9" title="Copy heading and permalink for Lemma 2.12.4: Symmetric or anti-symmetric" aria-label="Copy heading and permalink for Lemma 2.12.4: Symmetric or anti-symmetric">🔗</a></div>
+</article>
+<details id="section-real-complex-4-10" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="section-real-complex-4-10-1">
+<div class="para">We start with <span class="process-math">\(T^*(g) = S T(g) S^{-1}\text{.}\)</span> We take the transpose, to get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lemma-schur-second.html" id="section-real-complex-4-10-1-2">
 \begin{equation*}
 T^\dagger(g) = (S^{-1})^T T(g)^T S^T.
 \end{equation*}
 </div>
-<p data-braille="continuation">Since \(T\) is unitary, the left-hand-side is equal to \(T(g)^{-1} = T(g^{-1})\text{.}\) Thus we get:</p>
-<div class="displaymath">
+<div class="para">Since <span class="process-math">\(T\)</span> is unitary, the left-hand side is equal to <span class="process-math">\(T(g)^{-1} = T(g^{-1})\text{.}\)</span> Thus we get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lemma-schur-second.html" id="section-real-complex-4-10-1-5">
 \begin{equation*}
 T(g^{-1}) = (S^{-1})^T T(g)^T S^T,
 \end{equation*}
 </div>
-<p data-braille="continuation">which shows that \(T(g)\) and \(T(g^{-1})\) are related. Now this equality is true for any \(g \in G\text{,}\) so we can write it for \(g^{-1}\) instead of \(g\text{.}\) We get:</p>
-<div class="displaymath">
+<div class="para">which shows that <span class="process-math">\(T(g)\)</span> and <span class="process-math">\(T(g^{-1})\)</span> are related. Now this equality is true for any <span class="process-math">\(g \in G\text{,}\)</span> so we can write it for <span class="process-math">\(g^{-1}\)</span> instead of <span class="process-math">\(g\text{.}\)</span> We get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lemma-schur-second.html" id="section-real-complex-4-10-1-11">
 \begin{equation*}
 T(g) = (S^{-1})^T T(g^{-1})^T S^T.
 \end{equation*}
 </div>
-<p data-braille="continuation">But \(T(g^{-1})^T = S T(g) S^{-1},\) and hence, substituting back,</p>
-<div class="displaymath">
+<div class="para">But <span class="process-math">\(T(g^{-1})^T = S T(g) S^{-1},\)</span> and hence, substituting back,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lemma-schur-second.html" id="section-real-complex-4-10-1-13">
 \begin{align*}
 T(g) =\amp (S^{-1})^T \left(S T(g) S^{-1} \right) S^T\\
 =\amp \left(S^{-1} S^T \right)^{-1} T(g) \left(S^{-1} S^T \right).
 \end{align*}
 </div>
-<p data-braille="continuation">What this means is that \(S^{-1} S^T\) commutes with all matrices \(T(g)\) of an irreducible representation. By Schur's lemma <a class="xref" data-knowl="./knowl/lemma-schur-second.html" title="Lemma 2.5.2: Schur's second lemma">Lemma 2.5.2</a>, we know that \(S^{-1} S^T = \lambda I\) for some \(\lambda \in \mathbb{C}\text{.}\) Thus \(S^T = \lambda S\text{.}\) This means that</p>
-<div class="displaymath">
+<div class="para">What this means is that <span class="process-math">\(S^{-1} S^T\)</span> commutes with all matrices <span class="process-math">\(T(g)\)</span> of an irreducible representation. By Schur’s lemma <a href="section-schur.html#lemma-schur-second" class="xref" data-knowl="./knowl/xref/lemma-schur-second.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 2.5.2: Schur’s second lemma">Lemma 2.5.2</a>, we know that <span class="process-math">\(S^{-1} S^T = \lambda I\)</span> for some <span class="process-math">\(\lambda \in \mathbb{C}\text{.}\)</span> Thus <span class="process-math">\(S^T = \lambda S\text{.}\)</span> This means that</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lemma-schur-second.html" id="section-real-complex-4-10-1-20">
 \begin{equation*}
 S = (S^T)^T = (\lambda S)^T = \lambda S^T = \lambda^2 S,
 \end{equation*}
 </div>
-<p data-braille="continuation">and hence \(\lambda^2 = 1\text{.}\) It follows that \(S = \pm S\text{,}\) that is, it is either symmetric or anti-symmetric.</p></article></div>
-<article class="definition definition-like" id="definition-39"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">2.12.5</span><span class="period">.</span><span class="space"> </span><span class="title">Real and pseudoreal representations.</span>
-</h6>
-<p id="p-475">Let \(T : G \to GL(V)\) be a non-complex unitary irreducible representation of a group \(G\) on a complex vector space \(V\text{.}\) Thus \(T\) is equivalent to \(T^*\text{:}\)</p>
-<div class="displaymath">
+<div class="para">and hence <span class="process-math">\(\lambda^2 = 1\text{.}\)</span> It follows that <span class="process-math">\(S^T = \pm S\text{,}\)</span> that is, it is either symmetric or anti-symmetric.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 2.12.1.2"><a tabindex="-1" href="#section-real-complex-4-10" title="Copy heading and permalink for Proof 2.12.1.2" aria-label="Copy heading and permalink for Proof 2.12.1.2">🔗</a></div>
+</article></details>
+<article class="definition definition-like" id="section-real-complex-4-11"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.5</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Real and pseudoreal representations.</span>
+</h3>
+<div class="para logical" id="section-real-complex-4-11-2">
+<div class="para">Let <span class="process-math">\(T : G \to GL(V)\)</span> be a non-complex unitary irreducible representation of a group <span class="process-math">\(G\)</span> on a complex vector space <span class="process-math">\(V\text{.}\)</span> Thus <span class="process-math">\(T\)</span> is equivalent to <span class="process-math">\(T^*\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="section-real-complex-4-11-2-6">
 \begin{equation*}
 T^*(g) = S T(g) S^{-1},
 \end{equation*}
 </div>
-<p data-braille="continuation">for some matrix \(S\text{.}\) We say that \(T\) is <dfn class="terminology">real</dfn> if \(S\) is symmetric, and <dfn class="terminology">pseudoreal</dfn> if \(S\) is anti-symmetric.</p></article><p id="p-476">Now if a representation is given by matrices \(T(g)\) that only have real entries, then it is certainly real according to our definition, since \(S\) can be taken to be the identity matrix. But is it true that all real representations are equivalent to representations with matrices that only have real entries? This is what we show next.</p>
-<article class="lemma theorem-like" id="lemma-12"><h6 class="heading">
-<span class="type">Lemma</span><span class="space"> </span><span class="codenumber">2.12.6</span><span class="period">.</span><span class="space"> </span><span class="title">Real is real.</span>
-</h6>
-<p id="p-477">A real irreducible unitary representation \(T\) is equivalent to a representation whose matrices only have real entries.</p></article><article class="hiddenproof" id="proof-31"><a data-knowl="" class="id-ref original" data-refid="hk-proof-31"><h6 class="heading"><span class="type">Proof<span class="period">.</span></span></h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-proof-31"><article class="hiddenproof"><p id="p-478">First, we notice that the similarity transformation \(S\) can be taken to be unitary. Indeed, since \(T^*(g) = S T(g) S^{-1}\)</p>
-<div class="displaymath">
+<div class="para">for some matrix <span class="process-math">\(S\text{.}\)</span> We say that <span class="process-math">\(T\)</span> is <dfn class="terminology">real</dfn> if <span class="process-math">\(S\)</span> is symmetric, and <dfn class="terminology">pseudoreal</dfn> if <span class="process-math">\(S\)</span> is anti-symmetric.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-11-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 2.12.5: Real and pseudoreal representations"><a tabindex="-1" href="#section-real-complex-4-11" title="Copy heading and permalink for Definition 2.12.5: Real and pseudoreal representations" aria-label="Copy heading and permalink for Definition 2.12.5: Real and pseudoreal representations">🔗</a></div>
+</article>
+<div class="para" id="section-real-complex-4-12">Now if a representation is given by matrices <span class="process-math">\(T(g)\)</span> that only have real entries, then it is certainly real according to our definition, since <span class="process-math">\(S\)</span> can be taken to be the identity matrix. But is it true that all real representations are equivalent to representations with matrices that only have real entries? This is what we show next.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="lemma theorem-like" id="section-real-complex-4-13"><h3 class="heading">
+<span class="type">Lemma</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Real is real.</span>
+</h3>
+<div class="para" id="section-real-complex-4-13-2">A real irreducible unitary representation <span class="process-math">\(T\)</span> is equivalent to a representation whose matrices only have real entries.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-13-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Lemma 2.12.6: Real is real"><a tabindex="-1" href="#section-real-complex-4-13" title="Copy heading and permalink for Lemma 2.12.6: Real is real" aria-label="Copy heading and permalink for Lemma 2.12.6: Real is real">🔗</a></div>
+</article>
+<details id="section-real-complex-4-14" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h3 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h3></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="section-real-complex-4-14-1">
+<div class="para">First, we notice that the similarity transformation <span class="process-math">\(S\)</span> can be taken to be unitary. Indeed, since <span class="process-math">\(T^*(g) = S T(g) S^{-1}\text{,}\)</span> we have</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lemma-schur-second.html" id="section-real-complex-4-14-1-3">
 \begin{equation*}
 S T(g) = T^*(g) S = \left(T(g^{-1}) \right)^T S,
 \end{equation*}
 </div>
-<p data-braille="continuation">and so \(S = T(g)^T S T(g)\text{.}\) We can then calculate:</p>
-<div class="displaymath">
+<div class="para">and so <span class="process-math">\(S = T(g)^T S T(g)\text{.}\)</span> We can then calculate:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/lemma-schur-second.html" id="section-real-complex-4-14-1-5">
 \begin{align*}
 S^\dagger S =\amp T(g)^\dagger S^\dagger T(g)^* T(g)^T S T(g)\\
 =\amp T(g)^\dagger S^\dagger S T(g),
 \end{align*}
 </div>
-<p data-braille="continuation">since \(T\) is unitary. Thus \(T(g) S^\dagger S = S^\dagger S T(g)\text{.}\) It follows that \(S^\dagger S\) commutes with all \(T(g)\text{,}\) and hence by Schur's lemma <a class="xref" data-knowl="./knowl/lemma-schur-second.html" title="Lemma 2.5.2: Schur's second lemma">Lemma 2.5.2</a>, we know that \(S^\dagger S = \lambda I\) for some \(\lambda \in \mathbb{C}\text{.}\)</p>
-<p id="p-479">But the similarity transformation \(S\) is defined only up to overall rescaling (and it is non-zero), so we can choose an appropriate rescaling so that \(S^\dagger S = I\text{,}\) that is, it is unitary.</p>
-<p id="p-480">Now that we know that \(S\) is unitary, we can prove the lemma. We assume that the representation is real, so that \(S\) is a symmetric unitary matrix. One can show that any symmetric unitary matrix \(S\) can be written as \(S = W^2\) for some unitary symmetric matrix \(W\) (proof left as exercise). Thus \(T^*(g) = S T(g) S^{-1}\) becomes \(T^*(g) = W^2 T(g) (W^{-1})^2\text{.}\) We multiply by \(W^{-1}\) on the left and \(W\) on the right to get:</p>
-<div class="displaymath">
+<div class="para">since <span class="process-math">\(T\)</span> is unitary. Thus <span class="process-math">\(T(g) S^\dagger S = S^\dagger S T(g)\text{.}\)</span> It follows that <span class="process-math">\(S^\dagger S\)</span> commutes with all <span class="process-math">\(T(g)\text{,}\)</span> and hence by Schur’s lemma <a href="section-schur.html#lemma-schur-second" class="xref" data-knowl="./knowl/xref/lemma-schur-second.html" data-reveal-label="Reveal" data-close-label="Close" title="Lemma 2.5.2: Schur’s second lemma">Lemma 2.5.2</a>, we know that <span class="process-math">\(S^\dagger S = \lambda I\)</span> for some <span class="process-math">\(\lambda \in \mathbb{C}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-14-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-real-complex-4-14-2">But the similarity transformation <span class="process-math">\(S\)</span> is defined only up to overall rescaling (and it is non-zero), so we can choose an appropriate rescaling so that <span class="process-math">\(S^\dagger S = I\text{,}\)</span> that is, it is unitary.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-14-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="section-real-complex-4-14-3">
+<div class="para">Now that we know that <span class="process-math">\(S\)</span> is unitary, we can prove the lemma. We assume that the representation is real, so that <span class="process-math">\(S\)</span> is a symmetric unitary matrix. One can show that any symmetric unitary matrix <span class="process-math">\(S\)</span> can be written as <span class="process-math">\(S = W^2\)</span> for some unitary symmetric matrix <span class="process-math">\(W\)</span> (proof left as exercise). Thus <span class="process-math">\(T^*(g) = S T(g) S^{-1}\)</span> becomes <span class="process-math">\(T^*(g) = W^2 T(g) (W^{-1})^2\text{.}\)</span> We multiply by <span class="process-math">\(W^{-1}\)</span> on the left and <span class="process-math">\(W\)</span> on the right to get:</div>
+<div class="displaymath process-math" id="section-real-complex-4-14-3-10">
 \begin{equation*}
 W^{-1} T^*(g) W = W T(g) W^{-1}.
 \end{equation*}
 </div>
-<p data-braille="continuation">Using the fact that \(W\) is unitary symmetric, we have \(W^{-1} = W^\dagger = W^*\text{,}\) and \(W = (W^{-1})^*\text{.}\) So we can write:</p>
-<div class="displaymath">
+<div class="para">Using the fact that <span class="process-math">\(W\)</span> is unitary symmetric, we have <span class="process-math">\(W^{-1} = W^\dagger = W^*\text{,}\)</span> and <span class="process-math">\(W = (W^{-1})^*\text{.}\)</span> So we can write:</div>
+<div class="displaymath process-math" id="section-real-complex-4-14-3-14">
 \begin{equation*}
 W T(g) W^{-1} = W^{-1} T^*(g) W = W^* T^*(g) (W^{-1})^* = \left( W T(g) W^{-1} \right)^*.
 \end{equation*}
 </div>
-<p data-braille="continuation">It thus follows that \(W T(g) W^{-1}\) has only real entries, thus \(T\) is equivalent to a representation with only real entries.</p></article></div></section><section class="subsection" id="subsection-42"><h3 class="heading hide-type">
-<span class="type">Subsection</span> <span class="codenumber">2.12.2</span> <span class="title">The Frobenius-Schur indicator</span>
+<div class="para">It thus follows that <span class="process-math">\(W T(g) W^{-1}\)</span> has only real entries, thus <span class="process-math">\(T\)</span> is equivalent to a representation with only real entries.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-4-14-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 2.12.1.3"><a tabindex="-1" href="#section-real-complex-4-14" title="Copy heading and permalink for Proof 2.12.1.3" aria-label="Copy heading and permalink for Proof 2.12.1.3">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 2.12.1: Real, pseudoreal and complex"><a tabindex="-1" href="#section-real-complex-4" title="Copy heading and permalink for Subsection 2.12.1: Real, pseudoreal and complex" aria-label="Copy heading and permalink for Subsection 2.12.1: Real, pseudoreal and complex">🔗</a></div>
+</section>
+<section class="subsection" id="section-real-complex-5">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Frobenius-Schur indicator</span>
+</h2>
+<div class="para" id="section-real-complex-5-2">We have now defined when an irreducible representation on a complex vector space is real, pseudoreal, or complex. We understand that a real representation is equivalent to a representation whose matrices only have real entries. But in general, the representation may not be given in this form. How do we determine whether an irreducible representation is real, pseudoreal or complex?<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-real-complex-5-3">Fortunately there is a neat criterion, known as the Frobenius-Schur indicator, which uses our beloved characters. Here goes!<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="theorem-frobenius-schur"><h3 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The Frobenius-Schur indicator.</span>
 </h3>
-<p id="p-481">We have now defined when an irreducible representation on a complex vector space is real, pseudoreal, or complex. We understand that a real representation is equivalent to a representation whose matrices only have real entries. But in general, the representation may not be given in this form. How do we determine whether an irreducible representation is real, pseudoreal or complex?</p>
-<p id="p-482">Fortunately there is a neat criterion, known as the Frobenius-Schur indicator, which uses our beloved characters. Here goes!</p>
-<article class="theorem theorem-like" id="theorem-frobenius-schur"><h6 class="heading">
-<span class="type">Theorem</span><span class="space"> </span><span class="codenumber">2.12.7</span><span class="period">.</span><span class="space"> </span><span class="title">The Frobenius-Schur indicator.</span>
-</h6>
-<p id="p-483">Let \(T\) be an irreducible unitary representation of a finite group \(G\text{,}\) and define the Frobenius-Schur indicator as \(\frac{1}{|G|} \sum_{g \in G} \chi(g^2)\text{.}\) Then</p>
-<div class="displaymath">
+<div class="para logical" id="theorem-frobenius-schur-2">
+<div class="para">Let <span class="process-math">\(T\)</span> be an irreducible unitary representation of a finite group <span class="process-math">\(G\text{,}\)</span> and define the Frobenius-Schur indicator as <span class="process-math">\(\frac{1}{|G|} \sum_{g \in G} \chi(g^2)\text{.}\)</span> Then</div>
+<div class="displaymath process-math" id="theorem-frobenius-schur-2-4">
 \begin{equation*}
-\frac{1}{|G|} \sum_{g \in G} \chi(g^2) = \begin{cases} 1 \amp \text{if $T$ is real} \\
+\frac{1}{|G|} \sum_{g \in G} \chi(g^2) = \begin{cases} 1 \amp \text{if $T$ is real,} \\
 -1 \amp \text{if $T$ is pseudoreal,} \\
 0 \amp \text{if $T$ is complex.}
 \end{cases}
 \end{equation*}
-</div></article><p id="p-484">We will leave the proof as an exercise.</p>
-<article class="exercise exercise-like" id="exercise-8"><a data-knowl="" class="id-ref original" data-refid="hk-exercise-8"><h6 class="heading">
-<span class="type">Checkpoint</span><span class="space"> </span><span class="codenumber">2.12.8</span><span class="period">.</span>
-</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-exercise-8"><article class="exercise exercise-like"><p id="p-485">Prove <a class="xref" data-knowl="./knowl/theorem-frobenius-schur.html" title="Theorem 2.12.7: The Frobenius-Schur indicator">Theorem 2.12.7</a>.</p></article></div>
-<p id="p-486">So to determine whether an irreducible representation is real, pseudoreal or complex, we simply need to evaluate the Frobenius-Schur indicator. We also note here that if \(g\) and \(h\) are in the same conjugacy class, than \(g^2\) and \(h^2\) also are; thus the Frobenius-Schur indicator is also a class function, and could be written as a sum over conjugacy classes.</p>
-<article class="remark remark-like" id="remark-12"><h6 class="heading">
-<span class="type">Remark</span><span class="space"> </span><span class="codenumber">2.12.9</span><span class="period">.</span>
-</h6>
-<p id="p-487">The classification between real, pseudoreal and complex irreducible representations also hold for compact groups. Moreover, those can be distinguished using the Frobenius-Schur indicator as above, but with the sum replaced by an integral over the compact group.</p></article><article class="example example-like" id="example-57"><a data-knowl="" class="id-ref original" data-refid="hk-example-57"><h6 class="heading">
-<span class="type">Example</span><span class="space"> </span><span class="codenumber">2.12.10</span><span class="period">.</span><span class="space"> </span><span class="title">Irreducible representations of \(S_3\).</span>
-</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-57"><article class="example example-like"><p id="p-488">As an example, let us look at the irreducible representations of \(S_3\text{,}\) as studied in <a href="section-example-S3.html" class="internal" title="Section 2.10: An example: \(S_3\)">Section 2.10</a>. To evaluate the Frobenius-Schur indicator we will need the square of the group elements. We note that the square of the identity is still the identity. As for the transpositions (conjugacy class \(C_2\)), their square is the identity. For the cyclic permutations (conjugacy class \(C_3\)), we calculate. Take for instance \((123)\text{.}\) The square is \((123)(123) = (132)\text{,}\) and hence it is still a cyclic permutation of length three. Thus the square of elements in the conjugacy class \(C_3\) are still in \(C_3\text{.}\)</p>
-<p id="p-489">Let us now determine whether the irreducible representations are real, pseudoreal or complex. First, the two one-dimensional representations are manifestly real, since they map all group elements to real numbers. Let us, for fun, evaluate the Frobenius-Schur indicator for these two representations.</p>
-<p id="p-490">For the trivial representation, we get:</p>
-<div class="displaymath">
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#theorem-frobenius-schur-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 2.12.7: The Frobenius-Schur indicator"><a tabindex="-1" href="#theorem-frobenius-schur" title="Copy heading and permalink for Theorem 2.12.7: The Frobenius-Schur indicator" aria-label="Copy heading and permalink for Theorem 2.12.7: The Frobenius-Schur indicator">🔗</a></div>
+</article>
+<div class="para" id="section-real-complex-5-5">We will leave the proof as an exercise.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="section-real-complex-5-6" class="exercise exercise-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Checkpoint</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3></summary>
+<article class="exercise exercise-like knowl__content">
+<div class="para" id="section-real-complex-5-6-1">Prove <a href="section-real-complex.html#theorem-frobenius-schur" class="xref" data-knowl="./knowl/xref/theorem-frobenius-schur.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.12.7: The Frobenius-Schur indicator">Theorem 2.12.7</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Checkpoint 2.12.8"><a tabindex="-1" href="#section-real-complex-5-6" title="Copy heading and permalink for Checkpoint 2.12.8" aria-label="Copy heading and permalink for Checkpoint 2.12.8">🔗</a></div>
+</article></details>
+<div class="para" id="section-real-complex-5-7">So to determine whether an irreducible representation is real, pseudoreal or complex, we simply need to evaluate the Frobenius-Schur indicator. We also note here that if <span class="process-math">\(g\)</span> and <span class="process-math">\(h\)</span> are in the same conjugacy class, then <span class="process-math">\(g^2\)</span> and <span class="process-math">\(h^2\)</span> also are; thus <span class="process-math">\(\chi(g^2)\)</span> is also a class function, and the Frobenius-Schur indicator could be written as a sum over conjugacy classes.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="remark remark-like" id="section-real-complex-5-8"><h3 class="heading">
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.9</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="section-real-complex-5-8-1">The classification into real, pseudoreal and complex irreducible representations also holds for compact groups. Moreover, those can be distinguished using the Frobenius-Schur indicator as above, but with the sum replaced by an integral over the compact group.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-8-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 2.12.9"><a tabindex="-1" href="#section-real-complex-5-8" title="Copy heading and permalink for Remark 2.12.9" aria-label="Copy heading and permalink for Remark 2.12.9">🔗</a></div>
+</article>
+<details id="section-real-complex-5-9" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Irreducible representations of <span class="process-math">\(S_3\)</span>.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="section-real-complex-5-9-2">As an example, let us look at the irreducible representations of <span class="process-math">\(S_3\text{,}\)</span> as studied in <a href="section-example-S3.html" class="internal" title="Section 2.10: An example: S_3">Section 2.10</a>. To evaluate the Frobenius-Schur indicator we will need the square of the group elements. We note that the square of the identity is still the identity. As for the transpositions (conjugacy class <span class="process-math">\(C_2\)</span>), their square is the identity. For the cyclic permutations (conjugacy class <span class="process-math">\(C_3\)</span>), we calculate. Take for instance <span class="process-math">\((123)\text{.}\)</span> The square is <span class="process-math">\((123)(123) = (132)\text{,}\)</span> and hence it is still a cyclic permutation of length three. Thus the squares of elements in the conjugacy class <span class="process-math">\(C_3\)</span> are still in <span class="process-math">\(C_3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-9-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-real-complex-5-9-3">Let us now determine whether the irreducible representations are real, pseudoreal or complex. First, the two one-dimensional representations are manifestly real, since they map all group elements to real numbers. Let us, for fun, evaluate the Frobenius-Schur indicator for these two representations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-9-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="section-real-complex-5-9-4">
+<div class="para">For the trivial representation, we get:</div>
+<div class="displaymath process-math" id="section-real-complex-5-9-4-1">
 \begin{equation*}
 \frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(1)}(g^2) = \frac{1}{6} \left((1)(1) + (3)(1) + (2)(1)  \right)= 1,
 \end{equation*}
 </div>
-<p data-braille="continuation">and hence the representation is real, as expected (this is obviously always the case for the trivial representation).</p>
-<p id="p-491">For the non-trivial one-dimensional representation \(T^{(2)}\) (using the notation in <a href="section-example-S3.html" class="internal" title="Section 2.10: An example: \(S_3\)">Section 2.10</a>). The sum is:</p>
-<div class="displaymath">
+<div class="para">and hence the representation is real, as expected (this is obviously always the case for the trivial representation).</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-9-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="section-real-complex-5-9-5">
+<div class="para">For the non-trivial one-dimensional representation <span class="process-math">\(T^{(2)}\)</span> (using the notation in <a href="section-example-S3.html" class="internal" title="Section 2.10: An example: S_3">Section 2.10</a>), the sum is:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/section-example-S3.html" id="section-real-complex-5-9-5-3">
 \begin{equation*}
 \frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(2)}(g^2) = \frac{1}{6} \left( (1)(1) + (3)(1) +(2)(1) \right) = 1,
 \end{equation*}
 </div>
-<p data-braille="continuation">and hence this representation is also real, as expected.</p>
-<p id="p-492">Finally, we look at the two-dimensional representation. We get:</p>
-<div class="displaymath">
+<div class="para">and hence this representation is also real, as expected.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-9-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="section-real-complex-5-9-6">
+<div class="para">Finally, we look at the two-dimensional representation. We get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/example-other-sn.html" id="section-real-complex-5-9-6-1">
 \begin{equation*}
-\frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(2)}(g^2) = \frac{1}{6} \left((1)(2) + (3)(2) + (2)(-1)\right) = 1,
+\frac{1}{|S_3|}\sum_{g \in S_3} \chi^{(3)}(g^2) = \frac{1}{6} \left((1)(2) + (3)(2) + (2)(-1)\right) = 1,
 \end{equation*}
 </div>
-<p data-braille="continuation">and thus this representation is also real! This is interesting, because depending on how you think about these \(2 \times 2\) matrices, they may be written as matrices with complex entries. But in fact in <a class="xref" data-knowl="./knowl/example-other-sn.html" title="Example 2.1.6: Other representations for \(S_n\)">Example 2.1.6</a> we had already seen one way to write these matrices with real entries, and thus the representation must be real indeed.</p></article></div>
-<article class="example example-like" id="example-58"><a data-knowl="" class="id-ref original" data-refid="hk-example-58"><h6 class="heading">
-<span class="type">Example</span><span class="space"> </span><span class="codenumber">2.12.11</span><span class="period">.</span><span class="space"> </span><span class="title">The two-dimensional representation of the quaternion group.</span>
-</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-58"><article class="example example-like"><p id="p-493">Let us now look at the two-dimensional representation of the quaternion group given in <a class="xref" data-knowl="./knowl/example-quaternion.html" title="Example 2.1.7: Two-dimensional representation of the quaternion group">Example 2.1.7</a>. First, we should check that it is irreducible. Using the criterion for irreducibility <a class="xref" data-knowl="./knowl/theorem-reducibility-criterion.html" title="Theorem 2.9.1: Criterion for reducibility">Theorem 2.9.1</a>, and calculating the traces of the matrices, we get:</p>
-<div class="displaymath">
+<div class="para">and thus this representation is also real! This is interesting, because depending on how you think about these <span class="process-math">\(2 \times 2\)</span> matrices, they may be written as matrices with complex entries. But in fact in <a href="section-representation.html#example-other-sn" class="xref" data-knowl="./knowl/xref/example-other-sn.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.1.6: Other representations for S_n">Example 2.1.6</a> we had already seen one way to write these matrices with real entries, and thus the representation must be real indeed.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-9-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.12.10: Irreducible representations of S_3"><a tabindex="-1" href="#section-real-complex-5-9" title="Copy heading and permalink for Example 2.12.10: Irreducible representations of S_3" aria-label="Copy heading and permalink for Example 2.12.10: Irreducible representations of S_3">🔗</a></div>
+</article></details>
+<details id="section-real-complex-5-10" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The two-dimensional representation of the quaternion group.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="section-real-complex-5-10-2">
+<div class="para">Let us now look at the two-dimensional representation of the quaternion group given in <a href="section-representation.html#example-quaternion" class="xref" data-knowl="./knowl/xref/example-quaternion.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 2.1.7: Two-dimensional representation of the quaternion group">Example 2.1.7</a>. First, we should check that it is irreducible. Using the criterion for irreducibility <a href="section-reducibility-decomposition.html#theorem-reducibility-criterion" class="xref" data-knowl="./knowl/xref/theorem-reducibility-criterion.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 2.9.1: Criterion for reducibility">Theorem 2.9.1</a>, and calculating the traces of the matrices, we get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/example-quaternion.html ./knowl/xref/theorem-reducibility-criterion.html" id="section-real-complex-5-10-2-3">
 \begin{equation*}
 (2)^2+(-2)^2+(0)+(0)+(0)+(0)+(0)+(0)= 8,
 \end{equation*}
 </div>
-<p data-braille="continuation">which is the order of the quaternion group. Thus it is irreducible. It is the only irreducible representation of dimension greater than one for the quaternion group.</p>
-<p id="p-494">Let us determine whether it is real, pseudoreal or complex. First, we note that for the quaternion group, \(i^2 = (-i)^2 = j^2 = (-j)^2 = k^2 = (-k)^2 = -1,\) and of course \(1^2 = (-1)^2 = 1\text{.}\) Thus the Frobenius-Schur indicator evaluates to:</p>
-<div class="displaymath">
+<div class="para">which is the order of the quaternion group. Thus it is irreducible. It is the only irreducible representation of dimension greater than one for the quaternion group.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-10-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="section-real-complex-5-10-3">
+<div class="para">Let us determine whether it is real, pseudoreal or complex. First, we note that for the quaternion group, <span class="process-math">\(i^2 = (-i)^2 = j^2 = (-j)^2 = k^2 = (-k)^2 = -1,\)</span> and of course <span class="process-math">\(1^2 = (-1)^2 = 1\text{.}\)</span> Thus the Frobenius-Schur indicator evaluates to:</div>
+<div class="displaymath process-math" id="section-real-complex-5-10-3-3">
 \begin{equation*}
 \frac{1}{8} \left( (2) + (2) +(-2)+(-2)+(-2)+(-2)+(-2)+(-2) \right)=  - 1.
 \end{equation*}
 </div>
-<p data-braille="continuation">We thus conclude that this representation is pseudoreal. That is, it is equivalent to its complex conjugate, but the similarity transformation involves an anti-symmetric matrix. This is an example where all the characters of the representation are real, but the representation is not, it is pseudoreal instead. In particular, the \(2 \times 2\) matrices cannot be brought into matrices with only real entries by a similarity transformation.</p></article></div>
-<article class="example example-like" id="example-59"><a data-knowl="" class="id-ref original" data-refid="hk-example-59"><h6 class="heading">
-<span class="type">Example</span><span class="space"> </span><span class="codenumber">2.12.12</span><span class="period">.</span><span class="space"> </span><span class="title">The cyclic group \(\mathbb{Z}_n\).</span>
-</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-59"><article class="example example-like"><p id="p-495">As a last example, let us look at the one-dimensional representation for the cyclic group \(\mathbb{Z}_4\) given by the complex numbers \(\{1,-i,-1,i\}.\) We calculate the square of the elements. We get that \(1^2 = (-1)^2 = 1,\) and \((-i)^2 = i^2 = -1\text{.}\) Thus the Frobenius-Schur indicator is:</p>
-<div class="displaymath">
+<div class="para">We thus conclude that this representation is pseudoreal. That is, it is equivalent to its complex conjugate, but the similarity transformation involves an anti-symmetric matrix. This is an example where all the characters of the representation are real, but the representation is not, it is pseudoreal instead. In particular, the <span class="process-math">\(2 \times 2\)</span> matrices cannot be brought into matrices with only real entries by a similarity transformation.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-10-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.12.11: The two-dimensional representation of the quaternion group"><a tabindex="-1" href="#section-real-complex-5-10" title="Copy heading and permalink for Example 2.12.11: The two-dimensional representation of the quaternion group" aria-label="Copy heading and permalink for Example 2.12.11: The two-dimensional representation of the quaternion group">🔗</a></div>
+</article></details>
+<details id="section-real-complex-5-11" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">2.12.12</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The cyclic group <span class="process-math">\(\mathbb{Z}_4\)</span>.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="section-real-complex-5-11-2">
+<div class="para">As a last example, let us look at the one-dimensional representation of the cyclic group <span class="process-math">\(\mathbb{Z}_4\)</span> given by the complex numbers <span class="process-math">\(\{1,-i,-1,i\}.\)</span> We calculate the square of the elements. We get that <span class="process-math">\(1^2 = (-1)^2 = 1,\)</span> and <span class="process-math">\((-i)^2 = i^2 = -1\text{.}\)</span> Thus the Frobenius-Schur indicator is:</div>
+<div class="displaymath process-math" id="section-real-complex-5-11-2-5">
 \begin{equation*}
 \frac{1}{4} \left(1 + (-1) + 1 + (-1) \right) = 0,
 \end{equation*}
 </div>
-<p data-braille="continuation">and hence the representation is complex, as expected.</p></article></div></section></section></div></main>
+<div class="para">and hence the representation is complex, as expected.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-real-complex-5-11-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="login-link"><span id="loginlogout" class="login">login</span></div>
-<script src="https://pretextbook.org/js/0.13/login.js"></script>
+<div class="autopermalink" aria-hidden="true" data-description="Example 2.12.12: The cyclic group \mathbb{Z}_4"><a tabindex="-1" href="#section-real-complex-5-11" title="Copy heading and permalink for Example 2.12.12: The cyclic group \mathbb{Z}_4" aria-label="Copy heading and permalink for Example 2.12.12: The cyclic group \mathbb{Z}_4">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 2.12.2: The Frobenius-Schur indicator"><a tabindex="-1" href="#section-real-complex-5" title="Copy heading and permalink for Subsection 2.12.2: The Frobenius-Schur indicator" aria-label="Copy heading and permalink for Subsection 2.12.2: The Frobenius-Schur indicator">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 2.12: Real, pseudoreal and complex representations"><a tabindex="-1" href="#section-real-complex" title="Copy heading and permalink for Section 2.12: Real, pseudoreal and complex representations" aria-label="Copy heading and permalink for Section 2.12: Real, pseudoreal and complex representations">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="section-regular.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><a class="next-button button" href="chapter-applications.html" title="Next"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></a>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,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"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
 </body>
 </html>

@@ -1,358 +1,834 @@
 <!DOCTYPE html>
-<!--**************************************-->
-<!--*    Generated from PreTeXt source   *-->
-<!--*    on 2020-03-30T10:51:54-06:00    *-->
-<!--*                                    *-->
-<!--*      https://pretextbook.org       *-->
-<!--*                                    *-->
-<!--**************************************-->
-<html lang="en-US">
-<head>
+<!--********************************************-->
+<!--*       Generated from PreTeXt source      *-->
+<!--*                                          *-->
+<!--*         https://pretextbook.org          *-->
+<!--*                                          *-->
+<!--********************************************-->
+<html lang="en-US" dir="ltr">
+<!--******************************************-->
+<!--*  Authored with PreTeXt                 *-->
+<!--*  pretextbook.org                       *-->
+<!--*  Theme: default-modern                 *-->
+<!--*  Palette:                              *-->
+<!--******************************************-->
+<head xmlns:og="http://ogp.me/ns#" xmlns:book="https://ogp.me/ns/book#">
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <title>Classification of simple Lie algebras</title>
-<meta name="Keywords" content="Authored in PreTeXt">
-<meta name="viewport" content="width=device-width,  initial-scale=1.0, user-scalable=0, minimum-scale=1.0, maximum-scale=1.0">
-<script type="text/x-mathjax-config">
-MathJax.Hub.Config({
-    tex2jax: {
-        inlineMath: [['\\(','\\)']]
-    },
-    asciimath2jax: {
-        ignoreClass: ".*",
-        processClass: "has_am"
-    },
-    jax: ["input/AsciiMath"],
-    extensions: ["asciimath2jax.js"],
-    TeX: {
-        extensions: ["extpfeil.js", "autobold.js", "https://pretextbook.org/js/lib/mathjaxknowl.js", ],
-        // scrolling to fragment identifiers is controlled by other Javascript
-        positionToHash: false,
-        equationNumbers: { autoNumber: "none", useLabelIds: true, },
-        TagSide: "right",
-        TagIndent: ".8em",
-    },
-    // HTML-CSS output Jax to be dropped for MathJax 3.0
-    "HTML-CSS": {
-        scale: 88,
-        mtextFontInherit: true,
-    },
-    CommonHTML: {
-        scale: 88,
-        mtextFontInherit: true,
-    },
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="_static/pretext/fonts/material-symbols-outlined.css">
+<link href="_static/pretext/css/theme.css" rel="stylesheet" type="text/css">
+<script type="module">import { startMathJax } from './_static/pretext/js/dist/mathjax_startup.js';
+startMathJax({
+hasWebworkReps: false,
+hasSage: false,
+isReact: false,
+htmlPresentation: false,
+lang: "en-US",
 });
-</script><script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/MathJax.js?config=TeX-AMS_CHTML-full"></script><script src="https://pretextbook.org/js/lib/jquery.min.js"></script><script src="https://pretextbook.org/js/lib/jquery.sticky.js"></script><script src="https://pretextbook.org/js/lib/jquery.espy.min.js"></script><script src="https://pretextbook.org/js/0.13/pretext.js"></script><script src="https://pretextbook.org/js/0.13/pretext_add_on.js"></script><script src="https://pretextbook.org/js/lib/knowl.js"></script><link href="https://fonts.googleapis.com/css?family=Open+Sans:400,400italic,600,600italic" rel="stylesheet" type="text/css">
-<link href="https://fonts.googleapis.com/css?family=Inconsolata:400,700&amp;subset=latin,latin-ext" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/pretext.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/pretext_add_on.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/banner_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/toc_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/knowls_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/style_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/colors_default.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/setcolors.css" rel="stylesheet" type="text/css">
-<!-- 2019-10-12: Temporary - CSS file for experiments with styling --><link href="developer.css" rel="stylesheet" type="text/css">
-<link href="https://pretextbook.org/css/0.31/features.css" rel="stylesheet" type="text/css">
-<script>var logged_in = false;
-var role = 'student';
-var guest_access = true;
-var login_required = false;
-var js_version = 0.13;
+</script><script defer data-pretext-mathjax="true" onerror="this.dataset.loadFailed = 'true';" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-mml-chtml.js"></script><meta name="Keywords" content="Authored in PreTeXt">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta property="og:type" content="book">
+<meta name="twitter:title" content="MA PH 364 - Group Theory in Physics">
+<meta property="og:title" content="MA PH 364 - Group Theory in Physics">
+<meta property="book:title" content="MA PH 364 - Group Theory in Physics">
+<meta name="twitter:description" content="Lecture Notes">
+<meta property="og:description" content="Lecture Notes">
+<meta name="twitter:card" content="summary">
+<script src="_static/pretext/js/jquery.min.js"></script><script src="_static/pretext/js/dist/pretext-core.js?v=2.60"></script><script src="_static/pretext/js/dist/pretext-read-aloud.js?v=2.60"></script><!--** eBookConfig configures Runestone components to run      **-->
+<!--** locally in the reader's browser                         **-->
+<!--** No external communication:                              **-->
+<!--**     log level is 0, Runestone Services are disabled     **-->
+<script type="text/javascript">
+eBookConfig = {};
+eBookConfig.useRunestoneServices = false;
+eBookConfig.host = 'http://127.0.0.1:8000';
+eBookConfig.course = 'PTX_Course_Title_Here';
+eBookConfig.basecourse = 'PTX_Base_Course';
+eBookConfig.isLoggedIn = false;
+eBookConfig.email = '';
+eBookConfig.logLevel = 0;
+eBookConfig.username = '';
+eBookConfig.enableScratchAC = false;
+eBookConfig.runestone_version = '8.4.8';
+</script>
+<!--*** Runestone Services ***-->
+<script src="_static/prefix-runtime.192da8b8aa8af17e.bundle.js"></script><script src="_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="_static/prefix-runestone.e435badf01969432.bundle.js"></script><link rel="stylesheet" type="text/css" href="_static/prefix-runestone.7bf230f34dbe9689.css">
+<script src="_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
-<body class="mathbook-book has-toc has-sidebar-left">
-<a class="assistive" href="#content">Skip to main content</a><div class="hidden-content" style="display:none">\(\DeclareMathOperator{\Tr}{Tr}
+<body class="pretext book ignore-math">
+<a class="assistive" href="#ptx-content">Skip to main content</a><header id="ptx-masthead" class="ptx-masthead" role="banner"><div class="ptx-banner"><div class="title-container">
+<div class="heading ptx-banner-heading"><a href="notes.html"><span class="title">MA PH 364 - Group Theory in Physics</span> <span class="subtitle">Lecture Notes</span></a></div>
+<p class="byline">Vincent Bouchard</p>
+</div></div></header><nav id="ptx-navbar" class="ptx-navbar navbar"><div class="ptx-navbar-contents">
+<button id="ptx-toc-toggle" type="button" aria-controls="ptx-sidebar" class="toc-toggle button" title="Contents"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d2;</span><span class="name">Contents</span></button><div class="ptx-search-box">
+<div class="ptx-search-widget"><button id="ptx-search-button" type="button" class="ptx-search-button button" title="Search Book"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe8b6;</span><span class="name">Search Book</span></button></div>
+<dialog id="ptx-search-dialog" class="ptx-dialog ptx-search-dialog"><div class="ptx-search-dialog-controls">
+<input aria-label="Search term" id="ptx-search-terms" class="ptx-search-terms" type="text" name="terms" placeholder="Search terms"><button aria-label="Close" id="ptx-search-close" class="ptx-search-close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div id="ptx-search-status" class="ptx-search-status" aria-live="polite" aria-atomic="true"></div>
+<h2 class="heading ptx-search-results-heading">Search Results: </h2>
+<div id="ptx-search-empty" class="ptx-search-empty"><span>No results.</span></div>
+<ol id="ptx-search-results" class="ptx-search-results"></ol></dialog>
+</div>
+<span class="nav-other-controls"><button id="ptx-read-aloud-button" class="ptx-read-aloud-button button" title="Read aloud" aria-expanded="false"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf1bc;</span><span class="name">Read aloud</span></button><div id="ptx-read-aloud-player" class="ptx-read-aloud-player" hidden="hidden" role="group" aria-label="Read aloud">
+<button id="ptx-read-aloud-prev" class="button" title="Previous sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe045;</span></button><button id="ptx-read-aloud-toggle" class="ptx-read-aloud-toggle button" title="Play"><span class="ptx-read-aloud-icon-play"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></span><span class="ptx-read-aloud-icon-pause"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe034;</span></span></button><button id="ptx-read-aloud-next" class="button" title="Next sentence"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe044;</span></button><a id="ptx-read-aloud-continue" class="ptx-read-aloud-continue button" hidden="hidden">Continue<span class="icon material-symbols-outlined" aria-hidden="true">&#xe037;</span></a><button id="ptx-read-aloud-settings-button" class="ptx-read-aloud-settings-button button" title="Reading settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe429;</span></button>
+</div>
+<dialog class="ptx-dialog ptx-read-aloud-settings-popup" id="ptx-read-aloud-settings-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Read aloud settings</h2>
+<button class="ptx-read-aloud-settings-close-button button" id="ptx-read-aloud-settings-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label for="ptx-read-aloud-voice"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe91f;</span><span>Voice</span></label><select id="ptx-read-aloud-voice"></select><label class="ptx-readability-slider-label" for="ptx-read-aloud-rate"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe9e4;</span><span>Reading speed</span><output id="ptx-read-aloud-rate-value" for="ptx-read-aloud-rate">1×</output></label><input type="range" id="ptx-read-aloud-rate" min="0.5" max="2" step="0.1" value="1"><label for="ptx-read-aloud-asides"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5d7;</span><span>Collapsed content</span></label><select id="ptx-read-aloud-asides"><option value="skip">Announce, do not read</option>
+<option value="read">Read automatically</option></select><label for="ptx-read-aloud-autoscroll"><input type="checkbox" id="ptx-read-aloud-autoscroll" checked><span>Follow along (auto-scroll)</span></label><label for="ptx-read-aloud-autocontinue"><input type="checkbox" id="ptx-read-aloud-autocontinue"><span>Continue to the next page automatically</span></label>
+</div></dialog><button id="ptx-readability-options-button" class="ptx-readability-options-button button" title="Readability settings"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf6f1;</span><span class="name">Readability settings</span></button><dialog class="ptx-dialog ptx-readability-options-popup" id="ptx-readability-options-popup"><div class="ptx-readability-options-popup-controls">
+<h2 class="heading">Readability settings</h2>
+<button class="ptx-readability-options-close-button button" id="ptx-readability-options-close-button" title="Close"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cd;</span></button>
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-line-height"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe240;</span><span>Line height</span><output id="ptx-readability-line-height-value" for="ptx-readability-line-height">1.35</output></label><input type="range" id="ptx-readability-line-height" min="1.10" max="3" step="0.05" value="1.35">
+</div>
+<div class="ptx-readability-options-group">
+<label class="ptx-readability-slider-label" for="ptx-readability-font-size"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe245;</span><span>Content font size</span><output id="ptx-readability-font-size-value" for="ptx-readability-font-size">100%</output></label><input type="range" id="ptx-readability-font-size" min="0.8" max="1.5" step="0.05" value="1">
+</div>
+<fieldset class="ptx-readability-options-group ptx-readability-options-group-theme">
+<legend>Theme</legend>
+<label for="ptx-readability-theme-system"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-system" value="system"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe1ab;</span><span>System</span></label><label for="ptx-readability-theme-light"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-light" value="light"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe518;</span><span>Light</span></label><label for="ptx-readability-theme-dark"><input type="radio" name="ptx-readability-theme" id="ptx-readability-theme-dark" value="dark"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe51c;</span><span>Dark</span></label>
+</fieldset>
+<fieldset class="ptx-readability-options-group">
+<legend>Assistive technologies</legend>
+<label for="ptx-readability-accessible-permalinks"><input type="checkbox" id="ptx-readability-accessible-permalinks"><span>🔗</span><span>Expose permalinks</span></label>
+</fieldset>
+<div class="ptx-readability-options-group"><button type="button" class="ptx-readability-reset-button button" id="ptx-readability-reset-button"><span class="icon material-symbols-outlined" aria-hidden="true">&#xf053;</span><span class="name">Reset All</span></button></div></dialog></span><span class="treebuttons"><a class="previous-button button" href="section-poincare.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="up-button button" href="chapter-lie-representations.html" title="Up"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Up</span></a><span class="next-button button disabled"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></span></span>
+</div></nav><div id="latex-macros" class="hidden-content process-math" style="display:none"><span class="process-math">\(\DeclareMathOperator{\Tr}{Tr}
 \newcommand{\lt}{&lt;}
 \newcommand{\gt}{&gt;}
 \newcommand{\amp}{&amp;}
-\)</div>
-<header id="masthead" class="smallbuttons"><div class="banner"><div class="container">
-<a id="logo-link" href=""></a><div class="title-container">
-<h1 class="heading"><a href="notes.html"><span class="title">MA PH 464 - Group Theory in Physics:</span> <span class="subtitle">Lecture Notes</span></a></h1>
-<p class="byline">Vincent Bouchard</p>
+\definecolor{fillinmathshade}{gray}{0.9}
+\newcommand{\fillinmath}[1]{\mathchoice{\colorbox{fillinmathshade}{$\displaystyle     \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\textstyle        \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptstyle      \phantom{\,#1\,}$}}{\colorbox{fillinmathshade}{$\scriptscriptstyle\phantom{\,#1\,}$}}}
+\)</span></div>
+<div class="ptx-page">
+<div id="ptx-sidebar" role="complementary" class="ptx-sidebar"><nav id="ptx-toc" tabindex="-1" aria-label="Contents" class="ptx-toc depth2 focused" data-preexpanded-levels="0" data-max-levels="2"><ul class="structural toc-item-list contains-active">
+<li class="toc-item toc-frontmatter">
+<div class="toc-title-box"><a href="front.html" class="internal"><span class="title">Front Matter</span></a></div>
+<ul id="ptx-toc-group-front" class="structural toc-item-list">
+<li class="toc-item toc-abstract"><div class="toc-title-box"><a href="front.html#front-3" class="internal"><span class="title">Abstract</span></a></div></li>
+<li class="toc-item toc-preface"><div class="toc-title-box"><a href="preface.html" class="internal"><span class="title">Motivation</span></a></div></li>
+<li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="front-5.html" class="internal"><span class="title">References</span></a></div></li>
+<li class="toc-item toc-acknowledgement"><div class="toc-title-box"><a href="front-6.html" class="internal"><span class="title">AI disclosure</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter-group.html" class="internal"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a></div>
+<ul id="ptx-toc-group-chapter-group" class="structural toc-item-list">
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-group.html" class="internal"><span class="codenumber">1.1</span> <span class="title">Groups</span></a></div>
+<ul id="ptx-toc-group-section-group" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-group.html#section-group-4" class="internal"><span class="codenumber">1.1.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-group.html#section-group-5" class="internal"><span class="codenumber">1.1.2</span> <span class="title">Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-subgroup.html" class="internal"><span class="codenumber">1.2</span> <span class="title">Subgroups</span></a></div>
+<ul id="ptx-toc-group-section-subgroup" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-subgroup.html#section-subgroup-3" class="internal"><span class="codenumber">1.2.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-subgroup.html#section-subgroup-4" class="internal"><span class="codenumber">1.2.2</span> <span class="title">Examples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-subgroup.html#section-subgroup-5" class="internal"><span class="codenumber">1.2.3</span> <span class="title">A few universal subgroups</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-direct-product.html" class="internal"><span class="codenumber">1.3</span> <span class="title">Direct product</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-multiplication-table.html" class="internal"><span class="codenumber">1.4</span> <span class="title">Multiplication table</span></a></div>
+<ul id="ptx-toc-group-section-multiplication-table" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-multiplication-table.html#section-multiplication-table-3" class="internal"><span class="codenumber">1.4.1</span> <span class="title">The idea</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-multiplication-table.html#section-multiplication-table-4" class="internal"><span class="codenumber">1.4.2</span> <span class="title">The rearrangement theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-multiplication-table.html#section-multiplication-table-5" class="internal"><span class="codenumber">1.4.3</span> <span class="title">Groups of order 2 and 3</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-presentation.html" class="internal"><span class="codenumber">1.5</span> <span class="title">Presentation</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-cosets.html" class="internal"><span class="codenumber">1.6</span> <span class="title">Cosets</span></a></div>
+<ul id="ptx-toc-group-section-cosets" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-cosets.html#section-cosets-3" class="internal"><span class="codenumber">1.6.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-cosets.html#section-cosets-4" class="internal"><span class="codenumber">1.6.2</span> <span class="title">Cosets and Lagrange’s theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-conjugacy.html" class="internal"><span class="codenumber">1.7</span> <span class="title">Conjugacy classes</span></a></div>
+<ul id="ptx-toc-group-section-conjugacy" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-conjugacy.html#section-conjugacy-3" class="internal"><span class="codenumber">1.7.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-conjugacy.html#section-conjugacy-4" class="internal"><span class="codenumber">1.7.2</span> <span class="title">Properties of conjugacy classes</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-symmetric-group.html" class="internal"><span class="codenumber">1.8</span> <span class="title">The symmetric group <span class="process-math">\(S_n\)</span></span></a></div>
+<ul id="ptx-toc-group-section-symmetric-group" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-symmetric-group.html#subsection-cayleys-theorem" class="internal"><span class="codenumber">1.8.1</span> <span class="title">Cayley’s theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-symmetric-group.html#section-symmetric-group-5" class="internal"><span class="codenumber">1.8.2</span> <span class="title">Notation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-symmetric-group.html#section-symmetric-group-6" class="internal"><span class="codenumber">1.8.3</span> <span class="title">Cycles</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-symmetric-group.html#section-symmetric-group-7" class="internal"><span class="codenumber">1.8.4</span> <span class="title">Conjugacy classes</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-normal.html" class="internal"><span class="codenumber">1.9</span> <span class="title">Normal subgroups</span></a></div></li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-quotient.html" class="internal"><span class="codenumber">1.10</span> <span class="title">Quotient groups</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-homomorphism.html" class="internal"><span class="codenumber">1.11</span> <span class="title">Homomorphisms and isomorphisms</span></a></div>
+<ul id="ptx-toc-group-section-homomorphism" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-homomorphism.html#section-homomorphism-4" class="internal"><span class="codenumber">1.11.1</span> <span class="title">Definitions and examples</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-homomorphism.html#section-homomorphism-5" class="internal"><span class="codenumber">1.11.2</span> <span class="title">First isomorphism theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-fun-stuff-groups.html" class="internal"><span class="codenumber">1.12</span> <span class="title">Fun stuff</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter-representation.html" class="internal"><span class="codenumber">2</span> <span class="title">Representation theory</span></a></div>
+<ul id="ptx-toc-group-chapter-representation" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter-representation-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-representation.html" class="internal"><span class="codenumber">2.1</span> <span class="title">Representations</span></a></div>
+<ul id="ptx-toc-group-section-representation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation.html#section-representation-3" class="internal"><span class="codenumber">2.1.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation.html#section-representation-4" class="internal"><span class="codenumber">2.1.2</span> <span class="title">Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-properties-representation.html" class="internal"><span class="codenumber">2.2</span> <span class="title">Properties of representations</span></a></div>
+<ul id="ptx-toc-group-section-properties-representation" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#section-properties-representation-3" class="internal"><span class="codenumber">2.2.1</span> <span class="title">Equivalent representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#section-properties-representation-4" class="internal"><span class="codenumber">2.2.2</span> <span class="title">Irreducible and reducible representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#subsection-semisimple" class="internal"><span class="codenumber">2.2.3</span> <span class="title">Semisimple representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#section-properties-representation-6" class="internal"><span class="codenumber">2.2.4</span> <span class="title">Restriction to subgroups</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-properties-representation.html#section-properties-representation-7" class="internal"><span class="codenumber">2.2.5</span> <span class="title">Tensor product representations</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-unitary.html" class="internal"><span class="codenumber">2.3</span> <span class="title">Unitary representations</span></a></div>
+<ul id="ptx-toc-group-section-unitary" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-unitary.html#section-unitary-4" class="internal"><span class="codenumber">2.3.1</span> <span class="title">Review of linear algebra</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-unitary.html#section-unitary-5" class="internal"><span class="codenumber">2.3.2</span> <span class="title">The unitarity theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-semisimple.html" class="internal"><span class="codenumber">2.4</span> <span class="title">Semisimplicity</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-schur.html" class="internal"><span class="codenumber">2.5</span> <span class="title">Schur’s lemmas</span></a></div>
+<ul id="ptx-toc-group-section-schur" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-schur.html#section-schur-4" class="internal"><span class="codenumber">2.5.1</span> <span class="title">Schur’s first lemma</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-schur.html#section-schur-5" class="internal"><span class="codenumber">2.5.2</span> <span class="title">Schur’s second lemma</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-schur.html#section-schur-6" class="internal"><span class="codenumber">2.5.3</span> <span class="title">Irreducible representations of abelian groups</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-got.html" class="internal"><span class="codenumber">2.6</span> <span class="title">The great orthogonality theorem</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-characters.html" class="internal"><span class="codenumber">2.7</span> <span class="title">Characters</span></a></div>
+<ul id="ptx-toc-group-section-characters" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters.html#section-characters-4" class="internal"><span class="codenumber">2.7.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters.html#section-characters-5" class="internal"><span class="codenumber">2.7.2</span> <span class="title">A few simple properties</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-characters-orthogonality.html" class="internal"><span class="codenumber">2.8</span> <span class="title">Orthogonality for characters</span></a></div>
+<ul id="ptx-toc-group-section-characters-orthogonality" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters-orthogonality.html#section-characters-orthogonality-4" class="internal"><span class="codenumber">2.8.1</span> <span class="title">First orthogonality theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters-orthogonality.html#section-characters-orthogonality-5" class="internal"><span class="codenumber">2.8.2</span> <span class="title">Second orthogonality theorem</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters-orthogonality.html#section-characters-orthogonality-6" class="internal"><span class="codenumber">2.8.3</span> <span class="title">Some important consequences</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-characters-orthogonality.html#section-characters-orthogonality-7" class="internal"><span class="codenumber">2.8.4</span> <span class="title">Character table</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-reducibility-decomposition.html" class="internal"><span class="codenumber">2.9</span> <span class="title">Reducibility and decomposition</span></a></div>
+<ul id="ptx-toc-group-section-reducibility-decomposition" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-reducibility-decomposition.html#subection-criterion-reducibility" class="internal"><span class="codenumber">2.9.1</span> <span class="title">A criterion for reducibility</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-reducibility-decomposition.html#subsection-decomposition" class="internal"><span class="codenumber">2.9.2</span> <span class="title">The decomposition theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-example-S3.html" class="internal"><span class="codenumber">2.10</span> <span class="title">An example: <span class="process-math">\(S_3\)</span></span></a></div>
+<ul id="ptx-toc-group-section-example-S3" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-example-S3.html#section-example-S3-4" class="internal"><span class="codenumber">2.10.1</span> <span class="title">The character table</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-example-S3.html#section-example-S3-5" class="internal"><span class="codenumber">2.10.2</span> <span class="title">The decomposition theorem</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-regular.html" class="internal"><span class="codenumber">2.11</span> <span class="title">An example: the regular representation</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-real-complex.html" class="internal"><span class="codenumber">2.12</span> <span class="title">Real, pseudoreal and complex representations</span></a></div>
+<ul id="ptx-toc-group-section-real-complex" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-real-complex.html#section-real-complex-4" class="internal"><span class="codenumber">2.12.1</span> <span class="title">Real, pseudoreal and complex</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-real-complex.html#section-real-complex-5" class="internal"><span class="codenumber">2.12.2</span> <span class="title">The Frobenius-Schur indicator</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter-applications.html" class="internal"><span class="codenumber">3</span> <span class="title">Applications</span></a></div>
+<ul id="ptx-toc-group-chapter-applications" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter-applications-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-crystallography.html" class="internal"><span class="codenumber">3.1</span> <span class="title">Crystallography</span></a></div>
+<ul id="ptx-toc-group-section-crystallography" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-4" class="internal"><span class="codenumber">3.1.1</span> <span class="title">Point groups</span></a></div>
+<ul id="ptx-toc-group-section-crystallography-4" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-4-2" class="internal"><span class="codenumber">3.1.1.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-4-3" class="internal"><span class="codenumber">3.1.1.2</span> <span class="title">Molecular point groups</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-5" class="internal"><span class="codenumber">3.1.2</span> <span class="title">Space groups</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-crystallography.html#section-crystallography-6" class="internal"><span class="codenumber">3.1.3</span> <span class="title">Crystals</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-quantum-mechanics.html" class="internal"><span class="codenumber">3.2</span> <span class="title">Quantum Mechanics</span></a></div>
+<ul id="ptx-toc-group-section-quantum-mechanics" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-quantum-mechanics.html#section-quantum-mechanics-4" class="internal"><span class="codenumber">3.2.1</span> <span class="title">The Schrödinger equation</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-quantum-mechanics.html#section-quantum-mechanics-5" class="internal"><span class="codenumber">3.2.2</span> <span class="title">The symmetry group of the Hamiltonian</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-quantum-mechanics.html#section-quantum-mechanics-6" class="internal"><span class="codenumber">3.2.3</span> <span class="title">Irreducible representations and degeneracy of states</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-quantum-mechanics.html#section-quantum-mechanics-7" class="internal"><span class="codenumber">3.2.4</span> <span class="title">Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-coupled-harmonic.html" class="internal"><span class="codenumber">3.3</span> <span class="title">Coupled harmonic oscillators</span></a></div>
+<ul id="ptx-toc-group-section-coupled-harmonic" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-coupled-harmonic.html#section-coupled-harmonic-4" class="internal"><span class="codenumber">3.3.1</span> <span class="title">Normal modes</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-coupled-harmonic.html#section-coupled-harmonic-5" class="internal"><span class="codenumber">3.3.2</span> <span class="title">Representation theory to the rescue</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-coupled-harmonic.html#section-coupled-harmonic-6" class="internal"><span class="codenumber">3.3.3</span> <span class="title">Examples</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-lagrangian.html" class="internal"><span class="codenumber">3.4</span> <span class="title">The Lagrangian</span></a></div>
+<ul id="ptx-toc-group-section-lagrangian" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lagrangian.html#section-lagrangian-4" class="internal"><span class="codenumber">3.4.1</span> <span class="title">The Lagrangian and classical mechanics</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lagrangian.html#section-lagrangian-5" class="internal"><span class="codenumber">3.4.2</span> <span class="title">The Lagrangian and quantum physics</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lagrangian.html#section-lagrangian-6" class="internal"><span class="codenumber">3.4.3</span> <span class="title">Symmetries and conservation laws</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-chapter">
+<div class="toc-title-box"><a href="chapter-Lie-groups.html" class="internal"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a></div>
+<ul id="ptx-toc-group-chapter-Lie-groups" class="structural toc-item-list">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter-Lie-groups-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-Lie-groups.html" class="internal"><span class="codenumber">4.1</span> <span class="title">Lie groups</span></a></div>
+<ul id="ptx-toc-group-section-Lie-groups" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-Lie-groups.html#section-Lie-groups-4" class="internal"><span class="codenumber">4.1.1</span> <span class="title">Continuous (topological) groups and Lie groups: abstract definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-Lie-groups.html#subsection-matrix-Lie" class="internal"><span class="codenumber">4.1.2</span> <span class="title">Matrix Lie groups</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-Lie-groups.html#subsection-Lie-transformations" class="internal"><span class="codenumber">4.1.3</span> <span class="title">Lie groups as groups of transformations of a target space</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-rotations.html" class="internal"><span class="codenumber">4.2</span> <span class="title">Rotations in two and three dimensions</span></a></div>
+<ul id="ptx-toc-group-section-rotations" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-rotations.html#section-rotations-4" class="internal"><span class="codenumber">4.2.1</span> <span class="title">Rotations in two dimensions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-rotations.html#section-rotations-5" class="internal"><span class="codenumber">4.2.2</span> <span class="title">Rotations in three dimensions</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-rotations.html#section-rotations-6" class="internal"><span class="codenumber">4.2.3</span> <span class="title">Commutation and the commutator</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-rotations.html#subsection-differential-rep" class="internal"><span class="codenumber">4.2.4</span> <span class="title">Differential representation</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-lie-algebras.html" class="internal"><span class="codenumber">4.3</span> <span class="title">Lie algebras</span></a></div>
+<ul id="ptx-toc-group-section-lie-algebras" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-algebras.html#subsection-lie-from-group" class="internal"><span class="codenumber">4.3.1</span> <span class="title">The Lie algebra of a Lie group</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-algebras.html#section-lie-algebras-5" class="internal"><span class="codenumber">4.3.2</span> <span class="title">Abstract definition of a Lie algebra</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-algebras.html#section-lie-algebras-6" class="internal"><span class="codenumber">4.3.3</span> <span class="title">Recovering a Lie group from a Lie algebra</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-su2.html" class="internal"><span class="codenumber">4.4</span> <span class="title"><span class="process-math">\(SU(2)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-su2" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-su2.html#section-su2-4" class="internal"><span class="codenumber">4.4.1</span> <span class="title">The Lie algebra <span class="process-math">\(\mathfrak{su}(2)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-su2.html#section-su2-5" class="internal"><span class="codenumber">4.4.2</span> <span class="title"><span class="process-math">\(SU(2)\)</span> vs <span class="process-math">\(SO(3)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section"><div class="toc-title-box"><a href="section-general-remarks.html" class="internal"><span class="codenumber">4.5</span> <span class="title">General remarks</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-chapter contains-active">
+<div class="toc-title-box"><a href="chapter-lie-representations.html" class="internal"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a></div>
+<ul class="structural toc-item-list contains-active" id="ptx-toc-group-chapter-lie-representations">
+<li class="toc-item toc-introduction"><div class="toc-title-box"><a href="chapter-lie-representations-2.html" class="internal"><span class="title">Introduction</span></a></div></li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-representation-so3-tensors.html" class="internal"><span class="codenumber">5.1</span> <span class="title">Tensor representations of <span class="process-math">\(SO(3)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-representation-so3-tensors" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-so3-tensors.html#section-representation-so3-tensors-4" class="internal"><span class="codenumber">5.1.1</span> <span class="title">Representations of <span class="process-math">\(SO(2)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-so3-tensors.html#section-representation-so3-tensors-5" class="internal"><span class="codenumber">5.1.2</span> <span class="title">Representations of <span class="process-math">\(SO(3)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-so3-tensors.html#section-representation-so3-tensors-6" class="internal"><span class="codenumber">5.1.3</span> <span class="title">Irreducible representations of <span class="process-math">\(SO(3)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-representation-adjoint.html" class="internal"><span class="codenumber">5.2</span> <span class="title">Representations of Lie algebras and the adjoint representation</span></a></div>
+<ul id="ptx-toc-group-section-representation-adjoint" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-adjoint.html#section-representation-adjoint-4" class="internal"><span class="codenumber">5.2.1</span> <span class="title">Definition</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-adjoint.html#section-representation-adjoint-5" class="internal"><span class="codenumber">5.2.2</span> <span class="title">The adjoint representation</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-highest-weight.html" class="internal"><span class="codenumber">5.3</span> <span class="title">The highest weight construction for <span class="process-math">\(\mathfrak{su}(2)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-highest-weight" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-4" class="internal"><span class="codenumber">5.3.1</span> <span class="title">The highest weight construction</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-5" class="internal"><span class="codenumber">5.3.2</span> <span class="title">Normalization of states</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-6" class="internal"><span class="codenumber">5.3.3</span> <span class="title">Matrix representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-7" class="internal"><span class="codenumber">5.3.4</span> <span class="title">Casimir invariant</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-highest-weight.html#section-highest-weight-8" class="internal"><span class="codenumber">5.3.5</span> <span class="title">Differential representation and spherical harmonics</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-projective-spin.html" class="internal"><span class="codenumber">5.4</span> <span class="title">Projective and spin representations</span></a></div>
+<ul id="ptx-toc-group-section-projective-spin" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-projective-spin.html#section-projective-spin-4" class="internal"><span class="codenumber">5.4.1</span> <span class="title">Projective representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-projective-spin.html#section-projective-spin-5" class="internal"><span class="codenumber">5.4.2</span> <span class="title">Spin representations</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-projective-spin.html#section-projective-spin-6" class="internal"><span class="codenumber">5.4.3</span> <span class="title">Spin representations for <span class="process-math">\(SO(3)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-representation-sun-tensors.html" class="internal"><span class="codenumber">5.5</span> <span class="title">Tensor representations of <span class="process-math">\(SU(N)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-representation-sun-tensors" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-sun-tensors.html#section-representation-sun-tensors-4" class="internal"><span class="codenumber">5.5.1</span> <span class="title">Tensor representations of <span class="process-math">\(SO(N)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-sun-tensors.html#section-representation-sun-tensors-5" class="internal"><span class="codenumber">5.5.2</span> <span class="title">Tensor representations of <span class="process-math">\(SU(N)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-sun-tensors.html#section-representation-sun-tensors-6" class="internal"><span class="codenumber">5.5.3</span> <span class="title">Tensor representations of <span class="process-math">\(SU(2)\)</span></span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-representation-sun-tensors.html#section-representation-sun-tensors-7" class="internal"><span class="codenumber">5.5.4</span> <span class="title">Tensor representations of <span class="process-math">\(SU(3)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-SM-GUT.html" class="internal"><span class="codenumber">5.6</span> <span class="title">The Standard Model of particle physics and GUTs</span></a></div>
+<ul id="ptx-toc-group-section-SM-GUT" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-SM-GUT.html#section-SM-GUT-4" class="internal"><span class="codenumber">5.6.1</span> <span class="title">The Standard Model of particle physics</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-SM-GUT.html#section-SM-GUT-5" class="internal"><span class="codenumber">5.6.2</span> <span class="title"><span class="process-math">\(SU(5)\)</span> GUT</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-SM-GUT.html#section-SM-GUT-6" class="internal"><span class="codenumber">5.6.3</span> <span class="title"><span class="process-math">\(SO(10)\)</span> GUT</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-SM-GUT.html#section-SM-GUT-7" class="internal"><span class="codenumber">5.6.4</span> <span class="title">Beyond <span class="process-math">\(SO(10)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-lorentz.html" class="internal"><span class="codenumber">5.7</span> <span class="title">Representations of the Lorentz group</span></a></div>
+<ul id="ptx-toc-group-section-lorentz" class="structural toc-item-list">
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="section-lorentz.html#section-lorentz-4" class="internal"><span class="codenumber">5.7.1</span> <span class="title">Representations of <span class="process-math">\(SO(4)\)</span></span></a></div>
+<ul id="ptx-toc-group-section-lorentz-4" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-lorentz.html#section-lorentz-4-3" class="internal"><span class="codenumber">5.7.1.1</span> <span class="title">The spin group <span class="process-math">\(Spin(4)\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-lorentz.html#section-lorentz-4-4" class="internal"><span class="codenumber">5.7.1.2</span> <span class="title">Representations of <span class="process-math">\(SO(4)\)</span></span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lorentz.html#section-lorentz-5" class="internal"><span class="codenumber">5.7.2</span> <span class="title">Representation theory of the Lorentz group</span></a></div></li>
+</ul>
+</li>
+<li class="toc-item toc-section">
+<div class="toc-title-box"><a href="section-poincare.html" class="internal"><span class="codenumber">5.8</span> <span class="title">Unitary representations of the Poincaré group</span></a></div>
+<ul id="ptx-toc-group-section-poincare" class="structural toc-item-list">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-4" class="internal"><span class="codenumber">5.8.1</span> <span class="title">The Poincaré group</span></a></div></li>
+<li class="toc-item toc-subsection">
+<div class="toc-title-box"><a href="section-poincare.html#section-poincare-5" class="internal"><span class="codenumber">5.8.2</span> <span class="title">Wigner’s classification</span></a></div>
+<ul id="ptx-toc-group-section-poincare-5" class="structural toc-item-list">
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-5-3" class="internal"><span class="codenumber">5.8.2.1</span> <span class="title">Zero mass and zero momentum</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-5-4" class="internal"><span class="codenumber">5.8.2.2</span> <span class="title">Positive mass</span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-5-5" class="internal"><span class="codenumber">5.8.2.3</span> <span class="title">Zero mass with non-zero <span class="process-math">\(p_\mu\)</span></span></a></div></li>
+<li class="toc-item toc-subsubsection"><div class="toc-title-box"><a href="section-poincare.html#section-poincare-5-6" class="internal"><span class="codenumber">5.8.2.4</span> <span class="title">The end result of Wigner’s classification</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toc-item toc-section contains-active">
+<div class="toc-title-box"><a href="section-lie-classification.html" class="internal"><span class="codenumber">5.9</span> <span class="title">Classification of simple Lie algebras</span></a></div>
+<ul class="structural toc-item-list active" id="ptx-toc-group-section-lie-classification">
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-classification.html#section-lie-classification-4" class="internal"><span class="codenumber">5.9.1</span> <span class="title">Simple Lie algebras</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-classification.html#section-lie-classification-5" class="internal"><span class="codenumber">5.9.2</span> <span class="title">Construction of the classification</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-classification.html#section-lie-classification-6" class="internal"><span class="codenumber">5.9.3</span> <span class="title">Root systems</span></a></div></li>
+<li class="toc-item toc-subsection"><div class="toc-title-box"><a href="section-lie-classification.html#section-lie-classification-7" class="internal"><span class="codenumber">5.9.4</span> <span class="title">Classification of simple Lie algebras</span></a></div></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul></nav></div>
+<main class="ptx-main"><div id="ptx-content" class="ptx-content">
+<section class="section" id="section-lie-classification">
+<h1 class="heading hide-type">
+<span class="type">Section</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Classification of simple Lie algebras</span>
+</h1>
+<article class="objectives goal-like" id="section-lie-classification-2"><h2 class="heading"><span class="type">Objectives</span></h2>
+<div class="introduction" id="section-lie-classification-2-1">
+<div class="para" id="section-lie-classification-2-1-1">You should be able to:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-</div></div>
-<nav id="primary-navbar" class="navbar"><div class="container">
-<div class="navbar-top-buttons">
-<button class="sidebar-left-toggle-button button active" aria-label="Show or hide table of contents sidebar">Contents</button><div class="tree-nav toolbar toolbar-divisor-3"><span class="threebuttons"><a id="previousbutton" class="previous-button toolbar-item button" href="section-poincare.html" title="Previous">Prev</a><a id="upbutton" class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><span id="nextbutton" class="next-button button toolbar-item disabled">Next</span></span></div>
 </div>
-<div class="navbar-bottom-buttons toolbar toolbar-divisor-4">
-<button class="sidebar-left-toggle-button button toolbar-item active">Contents</button><a class="previous-button toolbar-item button" href="section-poincare.html" title="Previous">Prev</a><a class="up-button button toolbar-item" href="chapter-lie-representations.html" title="Up">Up</a><span class="next-button button toolbar-item disabled">Next</span>
-</div>
-</div></nav></header><div class="page">
-<div id="sidebar-left" class="sidebar" role="navigation"><div class="sidebar-content">
-<nav id="toc"><ul>
-<li class="link">
-<a href="front.html" data-scroll="front"><span class="title">Front Matter</span></a><ul>
-<li><a href="preface.html" data-scroll="preface">Motivation</a></li>
-<li><a href="acknowledgement-1.html" data-scroll="acknowledgement-1">References</a></li>
-</ul>
+<ul class="disc" id="section-lie-classification-2-2">
+<li id="section-lie-classification-2-2-1">
+<div class="para" id="p-derived-section-lie-classification-2-2-1">Sketch the main ideas behind the classification of simple Lie algebras.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Objective"><a tabindex="-1" href="#section-lie-classification-2-2-1" title="Copy heading and permalink for Objective" aria-label="Copy heading and permalink for Objective">🔗</a></div>
 </li>
-<li class="link">
-<a href="chapter-group.html" data-scroll="chapter-group"><span class="codenumber">1</span> <span class="title">Basic concepts of group theory</span></a><ul>
-<li><a href="section-group.html" data-scroll="section-group">Groups</a></li>
-<li><a href="section-subgroup.html" data-scroll="section-subgroup">Subgroups</a></li>
-<li><a href="section-direct-product.html" data-scroll="section-direct-product">Direct product</a></li>
-<li><a href="section-multiplication-table.html" data-scroll="section-multiplication-table">Multiplication table</a></li>
-<li><a href="section-presentation.html" data-scroll="section-presentation">Presentation</a></li>
-<li><a href="section-cosets.html" data-scroll="section-cosets">Cosets</a></li>
-<li><a href="section-conjugacy.html" data-scroll="section-conjugacy">Conjugacy classes</a></li>
-<li><a href="section-symmetric-group.html" data-scroll="section-symmetric-group">The symmetric group \(S_n\)</a></li>
-<li><a href="section-normal.html" data-scroll="section-normal">Normal subgroups</a></li>
-<li><a href="section-quotient.html" data-scroll="section-quotient">Quotient groups</a></li>
-<li><a href="section-homomorphism.html" data-scroll="section-homomorphism">Homomorphisms and isomorphisms</a></li>
-<li><a href="section-fun-stuff-groups.html" data-scroll="section-fun-stuff-groups">Fun stuff</a></li>
-</ul>
+<li id="section-lie-classification-2-2-2">
+<div class="para" id="p-derived-section-lie-classification-2-2-2">State the result of the classification of simple Lie algebras.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Objective"><a tabindex="-1" href="#section-lie-classification-2-2-2" title="Copy heading and permalink for Objective" aria-label="Copy heading and permalink for Objective">🔗</a></div>
 </li>
-<li class="link">
-<a href="chapter-representation.html" data-scroll="chapter-representation"><span class="codenumber">2</span> <span class="title">Representation theory</span></a><ul>
-<li><a href="section-representation.html" data-scroll="section-representation">Representations</a></li>
-<li><a href="section-properties-representation.html" data-scroll="section-properties-representation">Properties of representations</a></li>
-<li><a href="section-unitary.html" data-scroll="section-unitary">Unitary representations</a></li>
-<li><a href="section-semisimple.html" data-scroll="section-semisimple">Semisimplicity</a></li>
-<li><a href="section-schur.html" data-scroll="section-schur">Schur's lemmas</a></li>
-<li><a href="section-got.html" data-scroll="section-got">The great orthogonality theorem</a></li>
-<li><a href="section-characters.html" data-scroll="section-characters">Characters</a></li>
-<li><a href="section-characters-orthogonality.html" data-scroll="section-characters-orthogonality">Orthogonality for characters</a></li>
-<li><a href="section-reducibility-decomposition.html" data-scroll="section-reducibility-decomposition">Reducibility and decomposition</a></li>
-<li><a href="section-example-S3.html" data-scroll="section-example-S3">An example: \(S_3\)</a></li>
-<li><a href="section-regular.html" data-scroll="section-regular">An example: the regular representation</a></li>
-<li><a href="section-real-complex.html" data-scroll="section-real-complex">Real, pseudoreal and complex representations</a></li>
 </ul>
-</li>
-<li class="link">
-<a href="chapter-applications.html" data-scroll="chapter-applications"><span class="codenumber">3</span> <span class="title">Applications</span></a><ul>
-<li><a href="section-crystallography.html" data-scroll="section-crystallography">Crystallography</a></li>
-<li><a href="section-quantum-mechanics.html" data-scroll="section-quantum-mechanics">Quantum Mechanics</a></li>
-<li><a href="section-coupled-harmonic.html" data-scroll="section-coupled-harmonic">Coupled harmonic oscillators</a></li>
-<li><a href="section-lagrangian.html" data-scroll="section-lagrangian">The Lagrangian</a></li>
-</ul>
-</li>
-<li class="link">
-<a href="chapter-Lie-groups.html" data-scroll="chapter-Lie-groups"><span class="codenumber">4</span> <span class="title">Lie groups and Lie algebras</span></a><ul>
-<li><a href="section-Lie-groups.html" data-scroll="section-Lie-groups">Lie groups</a></li>
-<li><a href="section-rotations.html" data-scroll="section-rotations">Rotations in two and three dimensions</a></li>
-<li><a href="section-lie-algebras.html" data-scroll="section-lie-algebras">Lie algebras</a></li>
-<li><a href="section-su2.html" data-scroll="section-su2">\(SU(2)\)</a></li>
-<li><a href="section-general-remarks.html" data-scroll="section-general-remarks">General remarks</a></li>
-</ul>
-</li>
-<li class="link">
-<a href="chapter-lie-representations.html" data-scroll="chapter-lie-representations"><span class="codenumber">5</span> <span class="title">Representation theory of Lie groups</span></a><ul>
-<li><a href="section-representation-so3-tensors.html" data-scroll="section-representation-so3-tensors">Tensor representations of \(SO(3)\)</a></li>
-<li><a href="section-representation-adjoint.html" data-scroll="section-representation-adjoint">Representations of Lie algebras and the adjoint representation</a></li>
-<li><a href="section-highest-weight.html" data-scroll="section-highest-weight">The highest weight construction for \(\mathfrak{su}(2)\)</a></li>
-<li><a href="section-projective-spin.html" data-scroll="section-projective-spin">Projective and spin representations</a></li>
-<li><a href="section-representation-sun-tensors.html" data-scroll="section-representation-sun-tensors">Tensor representations of \(SU(N)\)</a></li>
-<li><a href="section-SM-GUT.html" data-scroll="section-SM-GUT">The Standard Model of particle physics and GUTs</a></li>
-<li><a href="section-lorentz.html" data-scroll="section-lorentz">Representations of the Lorentz group</a></li>
-<li><a href="section-poincare.html" data-scroll="section-poincare">Unitary representations of the Poincare group</a></li>
-<li><a href="section-lie-classification.html" data-scroll="section-lie-classification" class="active">Classification of simple Lie algebras</a></li>
-</ul>
-</li>
-</ul></nav><div class="extras"><nav><a class="mathbook-link" href="https://pretextbook.org">Authored in PreTeXt</a><a href="https://www.mathjax.org"><img title="Powered by MathJax" src="https://www.mathjax.org/badge/badge.gif" alt="Powered by MathJax"></a></nav></div>
-</div></div>
-<main class="main"><div id="content" class="pretext-content"><section class="section" id="section-lie-classification"><h2 class="heading hide-type">
-<span class="type">Section</span> <span class="codenumber">5.9</span> <span class="title">Classification of simple Lie algebras</span>
+<div class="autopermalink" aria-hidden="true" data-description="Objectives 5.9"><a tabindex="-1" href="#section-lie-classification-2" title="Copy heading and permalink for Objectives 5.9" aria-label="Copy heading and permalink for Objectives 5.9">🔗</a></div>
+</article>
+<section class="introduction" id="section-lie-classification-3">
+<div class="para" id="section-lie-classification-3-1">In this section we will sketch the main ideas behind one of the most fundamental results in Lie theory, the classification of simple Lie algebras.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div></section>
+<section class="subsection" id="section-lie-classification-4">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Simple Lie algebras</span>
 </h2>
-<a href="section-lie-classification.html" class="permalink">¶</a><article class="objectives goal-like" id="objectives-40"><h6 class="heading"><span class="type">Objectives</span></h6>
-<div class="introduction" id="introduction-70"><p id="p-969">You should be able to:</p></div>
-<ul class="disc">
-<li id="li-142">Sketch the main ideas behind the classification of simple Lie algebras.</li>
-<li id="li-143">State the result of the classification of simple Lie algebras.</li>
-</ul></article><section class="introduction" id="introduction-71"><p id="p-970">In this section we will sketch the main ideas behind one of the most fundamental result in Lie theory, the classification of simple Lie algebras.</p></section><section class="subsection" id="subsection-93"><h3 class="heading hide-type">
-<span class="type">Subsection</span> <span class="codenumber">5.9.1</span> <span class="title">Simple Lie algebras</span>
+<div class="para" id="section-lie-classification-4-2">Recall the definition of simple groups (see <a href="section-normal.html#definition-simple-group" class="xref" data-knowl="./knowl/xref/definition-simple-group.html" data-reveal-label="Reveal" data-close-label="Close" title="Definition 1.9.5: Simple groups">Definition 1.9.5</a>): a group is simple if it has no non-trivial (or proper) normal subgroups. It turns out that there is a similar concept of a simple Lie algebra, which we now define.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="section-lie-classification-4-3"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.1</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Lie subalgebra.</span>
 </h3>
-<p id="p-971">Recall the definition of simple groups (see <a class="xref" data-knowl="./knowl/definition-simple-group.html" title="Definition 1.9.5: Simple groups">Definition 1.9.5</a>): a group is simple if it has no non-trivial (or proper) normal subgroups. It turns out that there is a similar concept of a simple Lie algebra, which we now define.</p>
-<article class="definition definition-like" id="definition-48"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.1</span><span class="period">.</span><span class="space"> </span><span class="title">Lie subalgebra.</span>
-</h6>
-<p id="p-972">Let \(\mathfrak{g}\) be a Lie algebra. A <dfn class="terminology">Lie subalgebra</dfn> is a subspace \(\mathfrak{h} \subset \mathfrak{g}\) that is closed under the bracket. That is, for all \(X,Y \in \mathfrak{h}\text{,}\) \([X,Y] \in \mathfrak{h}\text{.}\)</p></article><article class="definition definition-like" id="definition-49"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.2</span><span class="period">.</span><span class="space"> </span><span class="title">Invariant Lie subalgebra.</span>
-</h6>
-<p id="p-973">A Lie subalgebra \(\mathfrak{h} \subset \mathfrak{g}\) is <dfn class="terminology">invariant</dfn> if for all \(X \in \mathfrak{h}\) and all \(Y \in \mathfrak{g}\text{,}\) \([X,Y] \in \mathfrak{h}\text{.}\) In mathematical terminology, this is also called an <dfn class="terminology">ideal</dfn> in the Lie algebra \(\mathfrak{g}\text{.}\)</p></article><p id="p-974">The notion of invariant subalgebras is closely connected to the notion of normal subgroups. Indeed, the definition is pretty much the same, with the operation of conjugation for groups replaced by the bracket operation for algebras. Concretely, one can show that invariant Lie subalgebras give rise to normal subgroups of Lie groups by exponentiation.</p>
-<article class="definition definition-like" id="definition-50"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.3</span><span class="period">.</span><span class="space"> </span><span class="title">Simple Lie algebra.</span>
-</h6>
-<p id="p-975">A Lie algebra is <dfn class="terminology">simple</dfn> if it has no non-trivial invariant Lie subalgebras. It is <dfn class="terminology">semisimple</dfn> if it is a direct sum of simple Lie algebras.</p></article><p id="p-976">This is the algebra counterpart to the notion of simple groups. It turns out that simple Lie algebras are very nice, and in fact can be fully classified. This is what we now turn to.</p></section><section class="subsection" id="subsection-94"><h3 class="heading hide-type">
-<span class="type">Subsection</span> <span class="codenumber">5.9.2</span> <span class="title">Construction of the classification</span>
+<div class="para" id="section-lie-classification-4-3-2">Let <span class="process-math">\(\mathfrak{g}\)</span> be a Lie algebra. A <dfn class="terminology">Lie subalgebra</dfn> is a subspace <span class="process-math">\(\mathfrak{h} \subset \mathfrak{g}\)</span> that is closed under the bracket. That is, for all <span class="process-math">\(X,Y \in \mathfrak{h}\text{,}\)</span> <span class="process-math">\([X,Y] \in \mathfrak{h}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-4-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.9.1: Lie subalgebra"><a tabindex="-1" href="#section-lie-classification-4-3" title="Copy heading and permalink for Definition 5.9.1: Lie subalgebra" aria-label="Copy heading and permalink for Definition 5.9.1: Lie subalgebra">🔗</a></div>
+</article>
+<article class="definition definition-like" id="section-lie-classification-4-4"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Invariant Lie subalgebra.</span>
 </h3>
-<p id="p-977">To classify simple Lie algebras one needs to introduce a number of concepts that we have not discussed yet. We will be very brief here and only sketch the construction. The starting point is a generalization of the highest weight construction of irreducible representations of \(\mathfrak{su}(2)\) to general Lie algebras. It turns out that the adjoint representation plays a special role in this construction, and in fact knowing the adjoint representation is sufficient to recover the whole Lie algebra (as expected, since the adjoint is determined by the structure constants). In the end, we use an explicit description of the adjoint representation in terms of weights to classify all simple Lie algebras.</p>
-<p id="p-978">Let us start by introducing a few concepts. Recall that the starting point of the highest weight construction for \(\mathfrak{su}(2)\) was to diagonalize one of the generators of the Lie algebra. In general, we want to simultaneously diagonalize as many generators as possible. For this to be possible, these generators must commute. We are led to the following definition:</p>
-<article class="definition definition-like" id="definition-51"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.4</span><span class="period">.</span><span class="space"> </span><span class="title">Cartan subalgebra.</span>
-</h6>
-<p id="p-979">Let \(\mathfrak{g}\) be a Lie algebra. The <dfn class="terminology">Cartan subalgebra</dfn> \(\mathfrak{h} \subset \mathfrak{g}\) is the Abelian subalgebra spanned by the largest set of commuting Hermitian generators \(H_i\text{,}\) \(i=1,\ldots,m\text{.}\) We call \(m\) the <dfn class="terminology">rank</dfn> of the Lie algebra \(\mathfrak{g}\text{.}\)</p></article><p id="p-980">Note that by definition, the generators \(H_i\) of the Cartan subalgebra satisfy</p>
-<div class="displaymath">
+<div class="para" id="section-lie-classification-4-4-2">A Lie subalgebra <span class="process-math">\(\mathfrak{h} \subset \mathfrak{g}\)</span> is <dfn class="terminology">invariant</dfn> if for all <span class="process-math">\(X \in \mathfrak{h}\)</span> and all <span class="process-math">\(Y \in \mathfrak{g}\text{,}\)</span> <span class="process-math">\([X,Y] \in \mathfrak{h}\text{.}\)</span> In mathematical terminology, this is also called an <dfn class="terminology">ideal</dfn> in the Lie algebra <span class="process-math">\(\mathfrak{g}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-4-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.9.2: Invariant Lie subalgebra"><a tabindex="-1" href="#section-lie-classification-4-4" title="Copy heading and permalink for Definition 5.9.2: Invariant Lie subalgebra" aria-label="Copy heading and permalink for Definition 5.9.2: Invariant Lie subalgebra">🔗</a></div>
+</article>
+<div class="para" id="section-lie-classification-4-5">The notion of invariant subalgebras is closely connected to the notion of normal subgroups. Indeed, the definition is pretty much the same, with the operation of conjugation for groups replaced by the bracket operation for algebras. Concretely, one can show that invariant Lie subalgebras give rise to normal subgroups of Lie groups by exponentiation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-4-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="section-lie-classification-4-6"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Simple Lie algebra.</span>
+</h3>
+<div class="para" id="section-lie-classification-4-6-2">A Lie algebra is <dfn class="terminology">simple</dfn> if it is non-abelian and has no non-trivial invariant Lie subalgebras. It is <dfn class="terminology">semisimple</dfn> if it is a direct sum of simple Lie algebras.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-4-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.9.3: Simple Lie algebra"><a tabindex="-1" href="#section-lie-classification-4-6" title="Copy heading and permalink for Definition 5.9.3: Simple Lie algebra" aria-label="Copy heading and permalink for Definition 5.9.3: Simple Lie algebra">🔗</a></div>
+</article>
+<div class="para" id="section-lie-classification-4-7">This is the algebra counterpart to the notion of simple groups. It turns out that simple Lie algebras are very nice, and in fact can be fully classified. This is what we now turn to.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-4-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 5.9.1: Simple Lie algebras"><a tabindex="-1" href="#section-lie-classification-4" title="Copy heading and permalink for Subsection 5.9.1: Simple Lie algebras" aria-label="Copy heading and permalink for Subsection 5.9.1: Simple Lie algebras">🔗</a></div>
+</section>
+<section class="subsection" id="section-lie-classification-5">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.2</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Construction of the classification</span>
+</h2>
+<div class="para" id="section-lie-classification-5-2">To classify simple Lie algebras one needs to introduce a number of concepts that we have not discussed yet. We will be very brief here and only sketch the construction. The starting point is a generalization of the highest weight construction of irreducible representations of <span class="process-math">\(\mathfrak{su}(2)\)</span> to general Lie algebras. It turns out that the adjoint representation plays a special role in this construction, and in fact knowing the adjoint representation is sufficient to recover the whole Lie algebra (as expected, since the adjoint is determined by the structure constants). In the end, we use an explicit description of the adjoint representation in terms of weights to classify all simple Lie algebras.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-lie-classification-5-3">Let us start by introducing a few concepts. Recall that the starting point of the highest weight construction for <span class="process-math">\(\mathfrak{su}(2)\)</span> was to diagonalize one of the generators of the Lie algebra. In general, we want to simultaneously diagonalize as many generators as possible. For this to be possible, these generators must commute. We are led to the following definition:<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="section-lie-classification-5-4"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Cartan subalgebra.</span>
+</h3>
+<div class="para" id="section-lie-classification-5-4-2">Let <span class="process-math">\(\mathfrak{g}\)</span> be a Lie algebra. The <dfn class="terminology">Cartan subalgebra</dfn> <span class="process-math">\(\mathfrak{h} \subset \mathfrak{g}\)</span> is the abelian subalgebra spanned by the largest set of commuting Hermitian generators <span class="process-math">\(H_i\text{,}\)</span> <span class="process-math">\(i=1,\ldots,m\text{.}\)</span> We call <span class="process-math">\(m\)</span> the <dfn class="terminology">rank</dfn> of the Lie algebra <span class="process-math">\(\mathfrak{g}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.9.4: Cartan subalgebra"><a tabindex="-1" href="#section-lie-classification-5-4" title="Copy heading and permalink for Definition 5.9.4: Cartan subalgebra" aria-label="Copy heading and permalink for Definition 5.9.4: Cartan subalgebra">🔗</a></div>
+</article>
+<div class="para logical" id="section-lie-classification-5-5">
+<div class="para">Note that by definition, the generators <span class="process-math">\(H_i\)</span> of the Cartan subalgebra satisfy</div>
+<div class="displaymath process-math" id="section-lie-classification-5-5-2">
 \begin{equation*}
 H_i = H_i^\dagger, \qquad [H_i, H_j] = 0.
 \end{equation*}
 </div>
-<article class="remark remark-like" id="remark-30"><h6 class="heading">
-<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.9.5</span><span class="period">.</span>
-</h6>
-<p id="p-981">One should not confuse the dimension of a Lie algebra \(\mathfrak{g}\) with its rank. The dimension of \(\mathfrak{g}\) is the dimension of the vector space, while the rank of \(\mathfrak{g}\) is the dimension of its Cartan subalgebra. For instance, \(\mathfrak{su}(2)\) has dimension \(3\text{,}\) while its rank is \(1\text{,}\) since it has only one Cartan generator (see <a href="section-highest-weight.html" class="internal" title="Section 5.3: The highest weight construction for \(\mathfrak{su}(2)\)">Section 5.3</a>).</p></article><article class="example example-like" id="example-81"><a data-knowl="" class="id-ref original" data-refid="hk-example-81"><h6 class="heading">
-<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.6</span><span class="period">.</span><span class="space"> </span><span class="title">Cartan subalgebra of \(\mathfrak{su}(3)\).</span>
-</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-81"><article class="example example-like"><p id="p-982">Let us first extract the Lie algebra \(\mathfrak{su}(3)\text{.}\) In general, it is straightforward to show that the Lie algebra \(\mathfrak{su}(N)\) is the algebra of \(N \times N\) traceless Hermitian matrices, with bracket given by the standard matrix commutator (more precisely, this defines the fundamental representation of \(\mathfrak{su}(N)\)).</p>
-<p id="p-983">In the case of \(\mathfrak{su}(3)\text{,}\) the dimension of the space of traceless \(3 \times 3\) Hermitian matrices is \(3^2-1 = 8\text{.}\) We can write down an explicit basis for \(3 \times 3\) traceless Hermitian matrices. This is given by the so-called <dfn class="terminology">Gell-Mann matrices</dfn>:</p>
-<div class="displaymath">
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="remark remark-like" id="section-lie-classification-5-6"><h3 class="heading">
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.5</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="section-lie-classification-5-6-1">One should not confuse the dimension of a Lie algebra <span class="process-math">\(\mathfrak{g}\)</span> with its rank. The dimension of <span class="process-math">\(\mathfrak{g}\)</span> is the dimension of the vector space, while the rank of <span class="process-math">\(\mathfrak{g}\)</span> is the dimension of its Cartan subalgebra. For instance, <span class="process-math">\(\mathfrak{su}(2)\)</span> has dimension <span class="process-math">\(3\text{,}\)</span> while its rank is <span class="process-math">\(1\text{,}\)</span> since it has only one Cartan generator (see <a href="section-highest-weight.html" class="internal" title="Section 5.3: The highest weight construction for \mathfrak{su}(2)">Section 5.3</a>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-6-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 5.9.5"><a tabindex="-1" href="#section-lie-classification-5-6" title="Copy heading and permalink for Remark 5.9.5" aria-label="Copy heading and permalink for Remark 5.9.5">🔗</a></div>
+</article>
+<details id="section-lie-classification-5-7" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.6</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Cartan subalgebra of <span class="process-math">\(\mathfrak{su}(3)\)</span>.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="section-lie-classification-5-7-2">Let us first extract the Lie algebra <span class="process-math">\(\mathfrak{su}(3)\text{.}\)</span> In general, it is straightforward to show that the Lie algebra <span class="process-math">\(\mathfrak{su}(N)\)</span> is the algebra of <span class="process-math">\(N \times N\)</span> traceless Hermitian matrices, with bracket given by the standard matrix commutator (more precisely, this defines the fundamental representation of <span class="process-math">\(\mathfrak{su}(N)\)</span>).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="section-lie-classification-5-7-3">
+<div class="para">In the case of <span class="process-math">\(\mathfrak{su}(3)\text{,}\)</span> the dimension of the space of traceless <span class="process-math">\(3 \times 3\)</span> Hermitian matrices is <span class="process-math">\(3^2-1 = 8\text{.}\)</span> We can write down an explicit basis for <span class="process-math">\(3 \times 3\)</span> traceless Hermitian matrices. This is given by the so-called <dfn class="terminology">Gell-Mann matrices</dfn>:</div>
+<div class="displaymath process-math" id="section-lie-classification-5-7-3-6">
 \begin{align}
 \lambda_1 =\amp \begin{pmatrix} 0 \amp 1 \amp 0 \\ 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}, \amp \lambda_2 =\amp \begin{pmatrix} 0 \amp -i \amp 0 \\ i \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix},\amp \lambda_3 =\amp \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp -1 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix},\tag{5.9.1}\\
 \lambda_4 =\amp \begin{pmatrix} 0 \amp 0 \amp 1 \\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix},\amp \lambda_5 =\amp \begin{pmatrix} 0 \amp 0 \amp -i \\ 0 \amp 0 \amp 0 \\ i \amp 0 \amp 0 \end{pmatrix}, \amp \amp\tag{5.9.2}\\
-\lambda_6 =\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 1 \\ 0 \amp 1 \amp 0 \end{pmatrix},\amp \lambda_7=\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp -i \\ 0 \amp i \amp 0 \end{pmatrix}, \amp \lambda_8 =\amp \frac{1}{\sqrt{3}} \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp -2 \end{pmatrix}.\label{equation-gell-mann}\tag{5.9.3}
+\lambda_6 =\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 1 \\ 0 \amp 1 \amp 0 \end{pmatrix},\amp \lambda_7=\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp -i \\ 0 \amp i \amp 0 \end{pmatrix}, \amp \lambda_8 =\amp \frac{1}{\sqrt{3}} \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp -2 \end{pmatrix}.\tag{5.9.3}
 \end{align}
 </div>
-<p data-braille="continuation">It is conventional to define the generators of \(\mathfrak{su}(3)\) in terms of the Gell-Mann matrices as \(L_i = \frac{1}{2} \lambda_i\text{.}\) The commutation relations then give</p>
-<div class="displaymath">
+<div class="para">It is conventional to define the generators of <span class="process-math">\(\mathfrak{su}(3)\)</span> in terms of the Gell-Mann matrices as <span class="process-math">\(T_i = \frac{1}{2} \lambda_i\text{.}\)</span> The commutation relations then give</div>
+<div class="displaymath process-math" id="section-lie-classification-5-7-3-9">
 \begin{equation*}
-[L_i, L_j] = i \sum_{k=1}^8 c_{ijk} L_k,
+[T_i, T_j] = i \sum_{k=1}^8 c_{ijk} T_k,
 \end{equation*}
 </div>
-<p data-braille="continuation">with the non-vanishing structure constants given by (with other non-vanishing ones related by symmetry):</p>
-<div class="displaymath">
+<div class="para">with the non-vanishing structure constants given by (with other non-vanishing ones related by symmetry):</div>
+<div class="displaymath process-math" id="section-lie-classification-5-7-3-10">
 \begin{align*}
 c_{123} =\amp 1,\\
 c_{147} =\amp - c_{156} = c_{246} = c_{257} = c_{345} = - c_{367} = \frac{1}{2},\\
 c_{458} =\amp c_{678} = \frac{\sqrt{3}}{2}.
 \end{align*}
 </div>
-<p id="p-984">Looking at the Gell-Mann matrices, we see that there are two diagonal generators with real eigenvalues: \(L_3\) and \(L_8\text{.}\) We conclude that these generate the Cartan subalgebra of \(\mathfrak{su}(3)\text{.}\) Thus, while the dimension of \(\mathfrak{su}(3)\) is \(8\text{,}\) its rank is \(2\text{.}\) In general, the dimension of \(\mathfrak{su}(N)\) is \(N^2-1\) while its rank is \(N-1\text{.}\)</p></article></div>
-<p id="p-985">We want to continue mimicking the highest weight construction for \(\mathfrak{su}(2)\text{.}\) We construct representations of \(\mathfrak{g}\) by constructing the vector space on which they act. We take a basis for that vector space consisting of eigenvectors of the simultaneously diagonalizable Cartan generators. To each such basis vector \(|\alpha \rangle\) is associated a vector \(\alpha = (\alpha_1, \ldots, \alpha_m) \in \mathbb{R}^m\) of eigenvalues of this basis vector under the action of the Cartan generators \(H_1, \ldots, H_m\text{.}\) That is,</p>
-<div class="displaymath">
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-7-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-lie-classification-5-7-4">Looking at the Gell-Mann matrices, we see that there are two diagonal generators with real eigenvalues: <span class="process-math">\(T_3\)</span> and <span class="process-math">\(T_8\text{.}\)</span> We conclude that these generate the Cartan subalgebra of <span class="process-math">\(\mathfrak{su}(3)\text{.}\)</span> Thus, while the dimension of <span class="process-math">\(\mathfrak{su}(3)\)</span> is <span class="process-math">\(8\text{,}\)</span> its rank is <span class="process-math">\(2\text{.}\)</span> In general, the dimension of <span class="process-math">\(\mathfrak{su}(N)\)</span> is <span class="process-math">\(N^2-1\)</span> while its rank is <span class="process-math">\(N-1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-7-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.9.6: Cartan subalgebra of \mathfrak{su}(3)"><a tabindex="-1" href="#section-lie-classification-5-7" title="Copy heading and permalink for Example 5.9.6: Cartan subalgebra of \mathfrak{su}(3)" aria-label="Copy heading and permalink for Example 5.9.6: Cartan subalgebra of \mathfrak{su}(3)">🔗</a></div>
+</article></details>
+<div class="para logical" id="section-lie-classification-5-8">
+<div class="para">We want to continue mimicking the highest weight construction for <span class="process-math">\(\mathfrak{su}(2)\text{.}\)</span> We construct representations of <span class="process-math">\(\mathfrak{g}\)</span> by constructing the vector space on which they act. We take a basis for that vector space consisting of eigenvectors of the simultaneously diagonalizable Cartan generators. To each such basis vector <span class="process-math">\(|\alpha \rangle\)</span> is associated a vector <span class="process-math">\(\alpha = (\alpha_1, \ldots, \alpha_m) \in \mathbb{R}^m\)</span> of eigenvalues of this basis vector under the action of the Cartan generators <span class="process-math">\(H_1, \ldots, H_m\text{.}\)</span> That is,</div>
+<div class="displaymath process-math" id="section-lie-classification-5-8-6">
 \begin{equation*}
 H_i |\alpha \rangle = \alpha_i | \alpha \rangle.
 \end{equation*}
 </div>
-<article class="definition definition-like" id="definition-52"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.7</span><span class="period">.</span><span class="space"> </span><span class="title">Weight vector.</span>
-</h6>
-<p id="p-986">The <dfn class="terminology">weight vectors</dfn> of a representation \(\Gamma\) of a Lie algebra \(\mathfrak{g}\) are the vectors of eigenvalues of the eigenvectors of the Cartan generators. These vectors live in \(\mathbb{R}^m\text{,}\) where \(m\) is the rank of \(\mathfrak{g}\text{.}\) We call \(\mathbb{R}^m\) the <dfn class="terminology">weight space</dfn> of \(\mathfrak{g}\text{.}\)</p></article><article class="remark remark-like" id="remark-31"><h6 class="heading">
-<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.9.8</span><span class="period">.</span>
-</h6>
-<p id="p-987">Note that the weight space is the same for all representations of a Lie algebra \(\mathfrak{g}\text{,}\) but the weight vectors change. In fact, one can think of a representation as being determined by a set of weights in weight space.</p>
-<p id="p-988">This is indeed the natural generalization of the highest weight construction for \(\mathfrak{su}(2)\text{.}\) In this case, there was only one Cartan generator, so the weight space was one-dimensional, i.e. it was just \(\mathbb{R}\text{.}\) The weight vectors of a representation were given by the half-integers \(-j, -j+1, \ldots, j-1, j \in \mathbb{R}\text{,}\) for some non-negative half-integer \(j\text{.}\)</p></article><article class="example example-like" id="example-82"><a data-knowl="" class="id-ref original" data-refid="hk-example-82"><h6 class="heading">
-<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.9</span><span class="period">.</span><span class="space"> </span><span class="title">The weights of the fundamental representation of \(\mathfrak{su}(3)\).</span>
-</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-82"><article class="example example-like"><p id="p-989">Going back to \(\mathfrak{su}(3)\text{,}\) with generators given by the Gell-Mann matrices (see <a class="xref" data-knowl="./knowl/equation-gell-mann.html" title="Equation 5.9.3">(5.9.3)</a>, we can extract the weights of the representation by calculating the eigenvalues of the Cartan generators for the basis vectors \(e_1= \begin{pmatrix}1 \\ 0 \\ 0 \end{pmatrix}\text{,}\) \(e_2=\begin{pmatrix}0 \\ 1 \\ 0 \end{pmatrix}\text{,}\) \(e_3=\begin{pmatrix}0 \\ 0 \\ 1 \end{pmatrix}\) on which the representation acts. We get</p>
-<div class="displaymath">
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="section-lie-classification-5-9"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.7</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Weight vector.</span>
+</h3>
+<div class="para" id="section-lie-classification-5-9-2">The <dfn class="terminology">weight vectors</dfn> of a representation <span class="process-math">\(\Gamma\)</span> of a Lie algebra <span class="process-math">\(\mathfrak{g}\)</span> are the vectors of eigenvalues of the eigenvectors of the Cartan generators. These vectors live in <span class="process-math">\(\mathbb{R}^m\text{,}\)</span> where <span class="process-math">\(m\)</span> is the rank of <span class="process-math">\(\mathfrak{g}\text{.}\)</span> We call <span class="process-math">\(\mathbb{R}^m\)</span> the <dfn class="terminology">weight space</dfn> of <span class="process-math">\(\mathfrak{g}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-9-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.9.7: Weight vector"><a tabindex="-1" href="#section-lie-classification-5-9" title="Copy heading and permalink for Definition 5.9.7: Weight vector" aria-label="Copy heading and permalink for Definition 5.9.7: Weight vector">🔗</a></div>
+</article>
+<article class="remark remark-like" id="section-lie-classification-5-10"><h3 class="heading">
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.8</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="section-lie-classification-5-10-1">Note that the weight space is the same for all representations of a Lie algebra <span class="process-math">\(\mathfrak{g}\text{,}\)</span> but the weight vectors change. In fact, one can think of a representation as being determined by a set of weights in weight space.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-10-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-lie-classification-5-10-2">This is indeed the natural generalization of the highest weight construction for <span class="process-math">\(\mathfrak{su}(2)\text{.}\)</span> In this case, there was only one Cartan generator, so the weight space was one-dimensional, i.e. it was just <span class="process-math">\(\mathbb{R}\text{.}\)</span> The weight vectors of a representation were given by the half-integers <span class="process-math">\(-j, -j+1, \ldots, j-1, j \in \mathbb{R}\text{,}\)</span> for some non-negative half-integer <span class="process-math">\(j\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-10-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 5.9.8"><a tabindex="-1" href="#section-lie-classification-5-10" title="Copy heading and permalink for Remark 5.9.8" aria-label="Copy heading and permalink for Remark 5.9.8">🔗</a></div>
+</article>
+<details id="section-lie-classification-5-11" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">The weights of the fundamental representation of <span class="process-math">\(\mathfrak{su}(3)\)</span>.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="section-lie-classification-5-11-2">
+<div class="para">Going back to <span class="process-math">\(\mathfrak{su}(3)\text{,}\)</span> with generators given by the Gell-Mann matrices (see <a href="section-lie-classification.html#section-lie-classification-5-7-3-6" class="xref" data-knowl="./knowl/xref/equation-gell-mann.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.9.3">(5.9.3)</a>), we can extract the weights of the representation by calculating the eigenvalues of the Cartan generators for the basis vectors <span class="process-math">\(e_1= \begin{pmatrix}1 \\ 0 \\ 0 \end{pmatrix}\text{,}\)</span> <span class="process-math">\(e_2=\begin{pmatrix}0 \\ 1 \\ 0 \end{pmatrix}\text{,}\)</span> <span class="process-math">\(e_3=\begin{pmatrix}0 \\ 0 \\ 1 \end{pmatrix}\)</span> on which the representation acts. We get</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/equation-gell-mann.html" id="section-lie-classification-5-11-2-6">
 \begin{align*}
 T_3 e_1 =\amp \frac{1}{2} e_1, \qquad T_8 e_1 = \frac{1}{2 \sqrt{3}} e_1,\\
 T_3 e_2 =\amp - \frac{1}{2} e_2, \qquad T_8 e_2 =\frac{1}{2 \sqrt{3}} e_2,\\
-T_3 e_3 =\amp 0, \qquad T_8 e_3 = - \frac{1}{\sqrt{3}}.
+T_3 e_3 =\amp 0, \qquad T_8 e_3 = - \frac{1}{\sqrt{3}} e_3.
 \end{align*}
 </div>
-<p data-braille="continuation">So the weight vectors of the fundamental representation are \((\frac{1}{2},\frac{1}{2 \sqrt{3}}) \text{,}\) \((-\frac{1}{2},\frac{1}{2 \sqrt{3}})\) and \((0, -\frac{1}{\sqrt{3}})\text{,}\) which live in the weight space \(\mathbb{R}^2\text{.}\)</p></article></div>
-<p id="p-990">It turns out that the adjoint representation plays a very special role.</p>
-<article class="definition definition-like" id="definition-53"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.10</span><span class="period">.</span><span class="space"> </span><span class="title">Root.</span>
-</h6>
-<p id="p-991">The <dfn class="terminology">roots</dfn> of a Lie algebra \(\mathfrak{g}\) are the non-zero weights of its adjoint representation.</p></article><p id="p-992">The roots play an important role in the highest weight construction of representations. First, one can show that if \(\alpha\) is a root, then \(- \alpha\) is also a root. So roots come in pairs \(\pm \alpha\text{.}\) It turns out that the generators of the Lie algebra that are not generators of the Cartan subalgebra can also be grouped in pairs \(E_{\pm \alpha}\text{,}\) which play the role of raising and lowering operators. Indeed, one can show that if \(|\mu \rangle\) is an eigenvector of the Cartan generators \(H_i\text{,}\) \(i=1,\ldots,m\) with eigenvalue \(\mu = (\mu_1, \ldots, \mu_m)\text{,}\) then</p>
-<div class="displaymath">
+<div class="para">So the weight vectors of the fundamental representation are <span class="process-math">\((\frac{1}{2},\frac{1}{2 \sqrt{3}}) \text{,}\)</span> <span class="process-math">\((-\frac{1}{2},\frac{1}{2 \sqrt{3}})\)</span> and <span class="process-math">\((0, -\frac{1}{\sqrt{3}})\text{,}\)</span> which live in the weight space <span class="process-math">\(\mathbb{R}^2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-11-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.9.9: The weights of the fundamental representation of \mathfrak{su}(3)"><a tabindex="-1" href="#section-lie-classification-5-11" title="Copy heading and permalink for Example 5.9.9: The weights of the fundamental representation of \mathfrak{su}(3)" aria-label="Copy heading and permalink for Example 5.9.9: The weights of the fundamental representation of \mathfrak{su}(3)">🔗</a></div>
+</article></details>
+<div class="para" id="section-lie-classification-5-12">It turns out that the adjoint representation plays a very special role.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="section-lie-classification-5-13"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.10</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Root.</span>
+</h3>
+<div class="para" id="section-lie-classification-5-13-2">The <dfn class="terminology">roots</dfn> of a Lie algebra <span class="process-math">\(\mathfrak{g}\)</span> are the non-zero weights of its adjoint representation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-13-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.9.10: Root"><a tabindex="-1" href="#section-lie-classification-5-13" title="Copy heading and permalink for Definition 5.9.10: Root" aria-label="Copy heading and permalink for Definition 5.9.10: Root">🔗</a></div>
+</article>
+<div class="para logical" id="section-lie-classification-5-14">
+<div class="para">The roots play an important role in the highest weight construction of representations. First, one can show that if <span class="process-math">\(\alpha\)</span> is a root, then <span class="process-math">\(- \alpha\)</span> is also a root. So roots come in pairs <span class="process-math">\(\pm \alpha\text{.}\)</span> It turns out that the generators of the Lie algebra that are not generators of the Cartan subalgebra can also be grouped in pairs <span class="process-math">\(E_{\pm \alpha}\text{,}\)</span> which play the role of raising and lowering operators. Indeed, one can show that if <span class="process-math">\(|\mu \rangle\)</span> is an eigenvector of the Cartan generators <span class="process-math">\(H_i\text{,}\)</span> <span class="process-math">\(i=1,\ldots,m\)</span> with eigenvalue <span class="process-math">\(\mu = (\mu_1, \ldots, \mu_m)\text{,}\)</span> then</div>
+<div class="displaymath process-math" id="section-lie-classification-5-14-9">
 \begin{equation*}
-H_i E_{\pm \alpha} |mu \rangle = (\mu_i \pm \alpha_i) E_{\pm \alpha} |\mu \rangle.
+H_i E_{\pm \alpha} |\mu \rangle = (\mu_i \pm \alpha_i) E_{\pm \alpha} |\mu \rangle.
 \end{equation*}
 </div>
-<p data-braille="continuation">In other words, \(E_{\pm \alpha} |\mu \rangle\) is also an eigenvector of the Cartan generators, but with eigenvalues raised or lowered by the value of the corresponding root \(\alpha\text{.}\) In this way, we can define the notion of highest weight vector, and construct representations using the raising and lowering operators associated to the roots of the Lie algebra.</p>
-<p id="p-993">In fact we can also use the result above to determine the roots. If we can rearrange the remaining generators of the Lie algebra into pairs of raising and lowering operators \(E_{\pm \alpha}\text{,}\) when we can determine the roots by evaluating \([H_i, E_{\pm \alpha} ] = \pm \alpha_i E_{\pm \alpha}.\) The \(\alpha_i\) give the components of the root vector associated to this pair of lowering and raising operators. Note that to calculate these commutators, we can use whatever representation we want. So in this way, if we can identity the pairs of raising and lowering operators, we can obtain the roots without ever writing down the adjoint representation, for instance by calculating commutators using the simpler fundamental representation.</p>
-<article class="example example-like" id="example-roots-su3"><a data-knowl="" class="id-ref original" data-refid="hk-example-roots-su3"><h6 class="heading">
-<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.11</span><span class="period">.</span><span class="space"> </span><span class="title">Roots of \(\mathfrak{su}(3)\).</span>
-</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-roots-su3"><article class="example example-like"><p id="p-994">One way to find the roots of \(\mathfrak{su}(3)\) is to write down the \(8\times 8\) matrices corresponding to the Cartan generators \(T_3\) and \(T_8\) in the adjoint representation, and extract their eigenvalues. Or, we can use our knowledge of the Gell-Mann matrices <a class="xref" data-knowl="./knowl/equation-gell-mann.html" title="Equation 5.9.3">(5.9.3)</a> and deduce the three pairs of raising and lowering operators. Indeed, \((T_1, T_2)\text{,}\) \((T_4, T_5)\) and \((T_6, T_7)\) form pair of Pauli matrices embedded in \(3 \times 3\) matrices. So the pairs of raising and lowering operators for \(\mathfrak{su}(3)\) should be:</p>
-<div class="displaymath">
+<div class="para">In other words, <span class="process-math">\(E_{\pm \alpha} |\mu \rangle\)</span> is also an eigenvector of the Cartan generators, but with eigenvalues raised or lowered by the value of the corresponding root <span class="process-math">\(\alpha\text{.}\)</span> In this way, we can define the notion of highest weight vector, and construct representations using the raising and lowering operators associated to the roots of the Lie algebra.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-lie-classification-5-15">In fact we can also use the result above to determine the roots. If we can rearrange the remaining generators of the Lie algebra into pairs of raising and lowering operators <span class="process-math">\(E_{\pm \alpha}\text{,}\)</span> then we can determine the roots by evaluating <span class="process-math">\([H_i, E_{\pm \alpha} ] = \pm \alpha_i E_{\pm \alpha}.\)</span> The <span class="process-math">\(\alpha_i\)</span> give the components of the root vector associated to this pair of lowering and raising operators. Note that to calculate these commutators, we can use whatever representation we want. So in this way, if we can identify the pairs of raising and lowering operators, we can obtain the roots without ever writing down the adjoint representation, for instance by calculating commutators using the simpler fundamental representation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="example-roots-su3" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.11</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Roots of <span class="process-math">\(\mathfrak{su}(3)\)</span>.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="example-roots-su3-2">
+<div class="para">One way to find the roots of <span class="process-math">\(\mathfrak{su}(3)\)</span> is to write down the <span class="process-math">\(8\times 8\)</span> matrices corresponding to the Cartan generators <span class="process-math">\(T_3\)</span> and <span class="process-math">\(T_8\)</span> in the adjoint representation, and extract their eigenvalues. Or, we can use our knowledge of the Gell-Mann matrices <a href="section-lie-classification.html#section-lie-classification-5-7-3-6" class="xref" data-knowl="./knowl/xref/equation-gell-mann.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 5.9.3">(5.9.3)</a> and deduce the three pairs of raising and lowering operators. Indeed, <span class="process-math">\((T_1, T_2)\text{,}\)</span> <span class="process-math">\((T_4, T_5)\)</span> and <span class="process-math">\((T_6, T_7)\)</span> form pairs of Pauli matrices embedded in <span class="process-math">\(3 \times 3\)</span> matrices. So the pairs of raising and lowering operators for <span class="process-math">\(\mathfrak{su}(3)\)</span> should be:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/equation-gell-mann.html" id="example-roots-su3-2-11">
 \begin{align*}
 E_{\pm \alpha^{(1)}} =\amp \frac{1}{\sqrt{2}} (T_1 \pm i T_2),\\
 E_{\pm \alpha^{(2)}} =\amp \frac{1}{\sqrt{2}} (T_4 \pm i T_5),\\
-E_{\pm \alpha^{(3)}} =\amp \frac{1}{\sqrt{2}} (T_6 \pm i T_7).
+E_{\pm \alpha^{(3)}} =\amp \frac{1}{\sqrt{2}} (T_6 \mp i T_7).
 \end{align*}
 </div>
-<p data-braille="continuation">Then we can calculate the commutators to determine the roots \(\alpha^{(1)}, \alpha^{(2)},\alpha^{(3)}\text{.}\)</p>
-<p id="p-995">First, for \(\alpha^{(1)}\text{,}\) the commutator with \(T_3\) is just the same as for \(\mathfrak{su}(2)\text{,}\) so we get:</p>
-<div class="displaymath">
+<div class="para">Then we can calculate the commutators to determine the roots <span class="process-math">\(\alpha^{(1)}, \alpha^{(2)},\alpha^{(3)}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-roots-su3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="example-roots-su3-3">
+<div class="para">First, for <span class="process-math">\(\alpha^{(1)}\text{,}\)</span> the commutator with <span class="process-math">\(T_3\)</span> is just the same as for <span class="process-math">\(\mathfrak{su}(2)\text{,}\)</span> so we get:</div>
+<div class="displaymath process-math" id="example-roots-su3-3-4">
 \begin{equation*}
 [T_3, E_{\pm \alpha^{(1)}}] = \pm E_{\pm \alpha^{(1)}},
 \end{equation*}
 </div>
-<p data-braille="continuation">which means that \(\alpha^{(1)}_1 = 1\text{.}\) Furthermore, \(T_8\) commutes with \(T_1\) and \(T_2\text{,}\) and hence</p>
-<div class="displaymath">
+<div class="para">which means that <span class="process-math">\(\alpha^{(1)}_1 = 1\text{.}\)</span> Furthermore, <span class="process-math">\(T_8\)</span> commutes with <span class="process-math">\(T_1\)</span> and <span class="process-math">\(T_2\text{,}\)</span> and hence</div>
+<div class="displaymath process-math" id="example-roots-su3-3-9">
 \begin{equation*}
 [T_8, E_{\pm \alpha^{(1)}}] = 0,
 \end{equation*}
 </div>
-<p data-braille="continuation">that is \(\alpha^{(1)}_2 = 0.\) Thus the first two roots are \(\pm (1,0)\text{.}\)</p>
-<p id="p-996">For \(\alpha^{(2)}\) and \(\alpha^{(3)}\) we can calculate the commutator explicitly using the fundamental representation (Gell-Mann matrices). We get:</p>
-<div class="displaymath">
+<div class="para">that is <span class="process-math">\(\alpha^{(1)}_2 = 0.\)</span> Thus the first two roots are <span class="process-math">\(\pm (1,0)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-roots-su3-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="example-roots-su3-4">
+<div class="para">For <span class="process-math">\(\alpha^{(2)}\)</span> and <span class="process-math">\(\alpha^{(3)}\)</span> we can calculate the commutator explicitly using the fundamental representation (Gell-Mann matrices). We get:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/figure-roots-su3.html" id="example-roots-su3-4-3">
 \begin{align*}
 [T_3, E_{\pm \alpha^{(2)}}] =\amp \pm \frac{1}{2} E_{\pm \alpha^{(2)}}, \qquad  [T_8, E_{\pm \alpha^{(2)}}] = \pm \frac{\sqrt{3}}{2} E_{\pm \alpha^{(2)}},\\
 [T_3, E_{\pm \alpha^{(3)}}] =\amp \pm \frac{1}{2} E_{\pm \alpha^{(3)}}, \qquad  [T_8, E_{\pm \alpha^{(3)}}] = \mp \frac{\sqrt{3}}{2} E_{\pm \alpha^{(3)}}.
 \end{align*}
 </div>
-<p data-braille="continuation">Thus the remaining four roots are \(\pm (\frac{1}{2}, \frac{\sqrt{3}}{2})\) and \(\pm (\frac{1}{2}, - \frac{\sqrt{3}}{2})\text{.}\) The resulting root system is shown in <a class="xref" data-knowl="./knowl/figure-roots-su3.html" title="Figure 5.9.12">Figure 5.9.12</a>.</p>
-<figure class="figure figure-like" id="figure-roots-su3"><div class="image-box" style="width: 40%; margin-left: 30%; margin-right: 30%;"><img src="figures/rootsu3.png" style="width: 100%; height: auto;" alt=""></div>
-<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">5.9.12<span class="period">.</span></span><span class="space"> </span>The root system for \(\mathfrak{su}(3)\) (taken from <a class="external" href="https://en.wikipedia.org/wiki/Root_system" target="_blank">wikipedia</a>).</figcaption></figure></article></div>
-<p id="p-997">But our goal here is not to construct representations, but to classify simple Lie algebras. It turns out that the roots are key for this as well. Indeed, the roots tell us not only something about the adjoint representation, but in fact they can be used to reconstruct the whole algebra itself. This is perhaps expected, since the adjoint representation is defined in terms of the structure constants, and hence should package the information content of the Lie algebra itself.</p>
-<p id="p-998">To see how this goes we need a few more definitions.</p>
-<article class="definition definition-like" id="definition-54"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.13</span><span class="period">.</span><span class="space"> </span><span class="title">Positive and simple root.</span>
-</h6>
-<p id="p-999">A <dfn class="terminology">positive weight</dfn> is a weight of a representation such that the first non-zero component is positive. A <dfn class="terminology">positive root</dfn> is a positive weight for the adjoint representation. A <dfn class="terminology">simple root</dfn> is a positive root that cannot be written as a linear combination of other positive roots with all coefficients being positive.</p></article><p id="p-1000">One can show that knowing the simple roots is in fact sufficient to determine all roots of a Lie algebra, because of the symmetries of a root system. The simple roots in fact form a basis for \(\mathbb{R}^m\text{,}\) so, in particular, there are \(m\) simple roots, where \(m\) is the rank of the Lie algebra.</p>
-<article class="example example-like" id="example-84"><a data-knowl="" class="id-ref original" data-refid="hk-example-84"><h6 class="heading">
-<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.14</span><span class="period">.</span><span class="space"> </span><span class="title">Simple roots for \(\mathfrak{su}(3)\).</span>
-</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-84"><article class="example example-like"><p id="p-1001">In <a class="xref" data-knowl="./knowl/example-roots-su3.html" title="Example 5.9.11: Roots of \(\mathfrak{su}(3)\)">Example 5.9.11</a> we determined that the roots of \(\mathfrak{su}(3)\) are \(\pm (1,0)\text{,}\) \(\pm (\frac{1}{2}, \frac{\sqrt{3}}{2})\) and \(\pm (\frac{1}{2}, - \frac{\sqrt{3}}{2})\text{.}\) The positive roots are then \((1,0)\text{,}\) \((\frac{1}{2}, \frac{\sqrt{3}}{2})\) and \((\frac{1}{2}, - \frac{\sqrt{3}}{2})\text{.}\) Since</p>
-<div class="displaymath">
+<div class="para">Thus the remaining four roots are <span class="process-math">\(\pm (\frac{1}{2}, \frac{\sqrt{3}}{2})\)</span> and <span class="process-math">\(\pm (\frac{1}{2}, - \frac{\sqrt{3}}{2})\text{.}\)</span> The resulting root system is shown in <a href="section-lie-classification.html#figure-roots-su3" class="xref" data-knowl="./knowl/xref/figure-roots-su3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.9.12">Figure 5.9.12</a>.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#example-roots-su3-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="figure-roots-su3"><div class="image-box" style="width: 40%; margin-left: 30%; margin-right: 30%;"><img src="external/figures/rootsu3.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.12<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The root system for <span class="process-math">\(\mathfrak{su}(3)\)</span> (taken from <a class="external" href="https://en.wikipedia.org/wiki/Root_system" target="_blank">Wikipedia</a>).<div class="autopermalink" aria-hidden="true" data-description="Figure 5.9.12"><a tabindex="-1" href="#figure-roots-su3" title="Copy heading and permalink for Figure 5.9.12" aria-label="Copy heading and permalink for Figure 5.9.12">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Example 5.9.11: Roots of \mathfrak{su}(3)"><a tabindex="-1" href="#example-roots-su3" title="Copy heading and permalink for Example 5.9.11: Roots of \mathfrak{su}(3)" aria-label="Copy heading and permalink for Example 5.9.11: Roots of \mathfrak{su}(3)">🔗</a></div>
+</article></details>
+<div class="para" id="section-lie-classification-5-17">But our goal here is not to construct representations, but to classify simple Lie algebras. It turns out that the roots are key for this as well. Indeed, the roots tell us not only something about the adjoint representation, but in fact they can be used to reconstruct the whole algebra itself. This is perhaps expected, since the adjoint representation is defined in terms of the structure constants, and hence should package the information content of the Lie algebra itself.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-17" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-lie-classification-5-18">To see how this goes we need a few more definitions.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="section-lie-classification-5-19"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.13</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Positive and simple root.</span>
+</h3>
+<div class="para" id="section-lie-classification-5-19-2">A <dfn class="terminology">positive weight</dfn> is a weight of a representation such that the first non-zero component is positive. A <dfn class="terminology">positive root</dfn> is a positive weight for the adjoint representation. A <dfn class="terminology">simple root</dfn> is a positive root that cannot be written as a linear combination of other positive roots with all coefficients being positive.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-19-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.9.13: Positive and simple root"><a tabindex="-1" href="#section-lie-classification-5-19" title="Copy heading and permalink for Definition 5.9.13: Positive and simple root" aria-label="Copy heading and permalink for Definition 5.9.13: Positive and simple root">🔗</a></div>
+</article>
+<div class="para" id="section-lie-classification-5-20">One can show that knowing the simple roots is in fact sufficient to determine all roots of a Lie algebra, because of the symmetries of a root system. The simple roots in fact form a basis for <span class="process-math">\(\mathbb{R}^m\text{,}\)</span> so, in particular, there are <span class="process-math">\(m\)</span> simple roots, where <span class="process-math">\(m\)</span> is the rank of the Lie algebra.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-20" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="section-lie-classification-5-21" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.14</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Simple roots for <span class="process-math">\(\mathfrak{su}(3)\)</span>.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="section-lie-classification-5-21-2">
+<div class="para">In <a href="section-lie-classification.html#example-roots-su3" class="xref" data-knowl="./knowl/xref/example-roots-su3.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 5.9.11: Roots of \mathfrak{su}(3)">Example 5.9.11</a> we determined that the roots of <span class="process-math">\(\mathfrak{su}(3)\)</span> are <span class="process-math">\(\pm (1,0)\text{,}\)</span> <span class="process-math">\(\pm (\frac{1}{2}, \frac{\sqrt{3}}{2})\)</span> and <span class="process-math">\(\pm (\frac{1}{2}, - \frac{\sqrt{3}}{2})\text{.}\)</span> The positive roots are then <span class="process-math">\((1,0)\text{,}\)</span> <span class="process-math">\((\frac{1}{2}, \frac{\sqrt{3}}{2})\)</span> and <span class="process-math">\((\frac{1}{2}, - \frac{\sqrt{3}}{2})\text{.}\)</span> Since</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/example-roots-su3.html" id="section-lie-classification-5-21-2-9">
 \begin{equation*}
 (1,0) = (\frac{1}{2}, \frac{\sqrt{3}}{2}) + (\frac{1}{2}, - \frac{\sqrt{3}}{2}),
 \end{equation*}
 </div>
-<p data-braille="continuation">we see that \((1,0)\) is not a simple root. The other two positive roots, \((\frac{1}{2}, \pm \frac{\sqrt{3}}{2})\text{,}\) are the simple roots of \(\mathfrak{su}(3)\text{.}\)</p></article></div></section><section class="subsection" id="subsection-95"><h3 class="heading hide-type">
-<span class="type">Subsection</span> <span class="codenumber">5.9.3</span> <span class="title">Root systems</span>
+<div class="para">we see that <span class="process-math">\((1,0)\)</span> is not a simple root. The other two positive roots, <span class="process-math">\((\frac{1}{2}, \pm \frac{\sqrt{3}}{2})\text{,}\)</span> are the simple roots of <span class="process-math">\(\mathfrak{su}(3)\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-5-21-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 5.9.14: Simple roots for \mathfrak{su}(3)"><a tabindex="-1" href="#section-lie-classification-5-21" title="Copy heading and permalink for Example 5.9.14: Simple roots for \mathfrak{su}(3)" aria-label="Copy heading and permalink for Example 5.9.14: Simple roots for \mathfrak{su}(3)">🔗</a></div>
+</article></details><div class="autopermalink" aria-hidden="true" data-description="Subsection 5.9.2: Construction of the classification"><a tabindex="-1" href="#section-lie-classification-5" title="Copy heading and permalink for Subsection 5.9.2: Construction of the classification" aria-label="Copy heading and permalink for Subsection 5.9.2: Construction of the classification">🔗</a></div>
+</section>
+<section class="subsection" id="section-lie-classification-6">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.3</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Root systems</span>
+</h2>
+<div class="para" id="section-lie-classification-6-2">The discussion of the preceding section shows that to a Lie algebra <span class="process-math">\(\mathfrak{g}\text{,}\)</span> we can associate a bunch of roots living in weight space <span class="process-math">\(\mathbb{R}^m\)</span> by looking at the eigenvalues of the adjoint representation. These roots form what is called a <dfn class="terminology">root system</dfn>. It turns out that root systems are very constrained. A random bunch of vectors in <span class="process-math">\(\mathbb{R}^m\)</span> will generally not form a root system for some Lie algebra. It turns out that root systems can be defined abstractly, independently of Lie algebras, which we now do. In fact, we note here that root systems appear in many different contexts in mathematics, not just in the context of Lie theory.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-6-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="section-lie-classification-6-3"><h3 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.15</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Root system.</span>
 </h3>
-<p id="p-1002">The discussion of the preceding section shows that to a Lie algebra \(\mathfrak{g}\text{,}\) we can associate a bunch of roots living in weight space \(\mathbb{R}^m\) by looking at the eigenvalues of the adjoint representation. These roots form what is called a <dfn class="terminology">root system</dfn>. It turns out that root systems are very constrained. Random bunch of vectors in \(\mathbb{R}^m\) certainly do not form root systems for some Lie algebra. It turns out that root systems can be defined abstractly, independently of Lie algebras, which we now do. In fact, we note here that root systems appear in many different contexts in mathematics, not just in the context of Lie theory.</p>
-<article class="definition definition-like" id="definition-55"><h6 class="heading">
-<span class="type">Definition</span><span class="space"> </span><span class="codenumber">5.9.15</span><span class="period">.</span><span class="space"> </span><span class="title">Root system.</span>
-</h6>
-<p id="p-1003">A <dfn class="terminology">root system</dfn> \(\Phi\) in \(\mathbb{R}^m\) is a finite number of vectors (roots) in \(\mathbb{R}^m\) such that:</p>
-<ul class="disc">
-<li id="li-144">The roots span \(\mathbb{R}^m\text{.}\)</li>
-<li id="li-145">For any root \(\alpha \in \Phi\text{,}\) the only scalar multiple of \(\alpha\) that is also in \(\Phi\) is \(- \alpha\text{.}\)</li>
-<li id="li-146">For every \(\alpha \in \Phi\text{,}\) \(\Phi\) is closed under reflections through the hyperplane perpendicular to \(\alpha\text{.}\) This can be rephrased as the condition that for any two \(\alpha,\beta \in \Phi,\) we must have that<div class="displaymath">
+<div class="para logical" id="section-lie-classification-6-3-2">
+<div class="para">A <dfn class="terminology">root system</dfn> <span class="process-math">\(\Phi\)</span> in <span class="process-math">\(\mathbb{R}^m\)</span> is a finite number of vectors (roots) in <span class="process-math">\(\mathbb{R}^m\)</span> such that:</div>
+<ul class="disc" id="section-lie-classification-6-3-2-5">
+<li id="section-lie-classification-6-3-2-5-1">
+<div class="para" id="p-derived-section-lie-classification-6-3-2-5-1">The roots span <span class="process-math">\(\mathbb{R}^m\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#section-lie-classification-6-3-2-5-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="section-lie-classification-6-3-2-5-2">
+<div class="para" id="p-derived-section-lie-classification-6-3-2-5-2">For any root <span class="process-math">\(\alpha \in \Phi\text{,}\)</span> the only scalar multiples of <span class="process-math">\(\alpha\)</span> that are in <span class="process-math">\(\Phi\)</span> are <span class="process-math">\(\pm \alpha\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#section-lie-classification-6-3-2-5-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="section-lie-classification-6-3-2-5-3">
+<div class="para" id="p-derived-section-lie-classification-6-3-2-5-3">For every <span class="process-math">\(\alpha \in \Phi\text{,}\)</span> <span class="process-math">\(\Phi\)</span> is closed under reflections through the hyperplane perpendicular to <span class="process-math">\(\alpha\text{.}\)</span> This can be rephrased as the condition that for any two <span class="process-math">\(\alpha,\beta \in \Phi,\)</span> we must have that<div class="displaymath process-math" id="section-lie-classification-6-3-2-5-3-5">
 \begin{equation*}
-\sigma_\alpha(\beta) = \beta - 2 \frac{\alpha \cdot \beta}{\alpha \cdot \alpha} \in \Phi.
+\sigma_\alpha(\beta) = \beta - 2 \frac{\alpha \cdot \beta}{\alpha \cdot \alpha} \alpha \in \Phi.
 \end{equation*}
 </div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#section-lie-classification-6-3-2-5-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
 </li>
-<li id="li-147">For any two \(\alpha,\beta \in \Phi,\)<div class="displaymath">
+<li id="section-lie-classification-6-3-2-5-4">
+<div class="para" id="p-derived-section-lie-classification-6-3-2-5-4">For any two <span class="process-math">\(\alpha,\beta \in \Phi,\)</span><div class="displaymath process-math" id="section-lie-classification-6-3-2-5-4-2">
 \begin{equation*}
 2 \frac{\alpha \cdot \beta}{\alpha \cdot \alpha} \in \mathbb{Z}.
 \end{equation*}
 </div>
-</li>
-</ul></article><p id="p-1004">Note that one can construct root systems by “putting together” smaller root systems. Two roots systems can be combined into a bigger one by considering the spaces \(\mathbb{R}^{m_1}\) and \(\mathbb{R}^{m_2}\) as mutually orthogonal subspaces of a bigger space \(\mathbb{R}^{m_1 + m_2}\text{.}\) Then the two roots systems form a bigger root system in \(\mathbb{R}^{m_1+m_2}\text{.}\) We say that root systems that cannot be obtained in this way are <dfn class="terminology">irreducible</dfn>. In other words, a root system \(\Phi\) is irreducible if it cannot be partitioned into two roots systems \(\Phi = \Phi_1 \cup \Phi_2\) such that \(\alpha \cdot \beta = 0\) for all \(\alpha \in \Phi_1\) and \(\beta \in \Phi_2\text{.}\)</p>
-<p id="p-1005">The crucial result in our context is that <em class="emphasis">there is a one-to-one correspondence between simple Lie algebras and irreducible roots systems (up to isomorphisms)</em>. This is absolutely key. We have already seen how, given a Lie algebra \(\mathfrak{g}\text{,}\) we can calculate its roots, which are the weights of its adjoint representation. Then one can show that for any simple Lie algebra, these roots form an irreducible root system, according to the definition above. So we know that we can assign a unique irreducible root system to a simple Lie algebra.</p>
-<p id="p-1006">What needs to be shown is the reverse direction. First, we must show that starting with an irreducible root system, we can assign at most one associated simple Lie algebra. In other words, two non-isomorphic simple Lie algebras cannot share the same irreducible root system. This is not so trivial, but intuitively, it is expected, since two non-isomorphic simple Lie algebras cannot have the same structure constants, and hence cannot have the same roots. Second, we must show that to any irreducible root system one can assign at least one simple Lie algebra. In other words, that any irreducible root system arises as the root system of a simple Lie algebra. As we will see, this is clear for the four infinite families of irreducible root systems, since those arise as root systems of basic matrix Lie groups. But it is not so obvious to prove for the five exceptional root systems.</p></section><section class="subsection" id="subsection-96"><h3 class="heading hide-type">
-<span class="type">Subsection</span> <span class="codenumber">5.9.4</span> <span class="title">Classification of simple Lie algebras</span>
-</h3>
-<p id="p-1007">The fact that simple Lie algebras are in one-to-one correspondence with irreducible root systems (up to isomorphisms) imply that to classify simple Lie algebras, we only need to classify irreducible root systems, which is a nice combinatorial problem. Root systems are in fact nicely encapsulated into so-called <dfn class="terminology">Dynkin diagrams</dfn>.</p>
-<p id="p-1008">We construct the Dynkin diagram associated to a root system \(\Phi\) as follows. We assign a node to each of the simple roots. Then we draw edges between nodes according to the angle between the roots. The definition of a root system implies that the only possible angles between root vectors are \(\pi/2\text{,}\) \(2 \pi/3\text{,}\) \(3 \pi/4\) and \(5 \pi /6\text{.}\) We draw and edge between nodes as follows:</p>
-<ul class="disc">
-<li id="li-148">No edge if the root vectors are perpendicular (\(\pi/2\));</li>
-<li id="li-149">A single edge if the angle between the root vectors is \(2 \pi /3\text{;}\)</li>
-<li id="li-150">A double edge if the angle between the root vectors is \(3 \pi /4\text{;}\)</li>
-<li id="li-151">A triple edge if the angle between the root vectors is \(5 \pi /6\text{.}\)</li>
-</ul>
-<p data-braille="continuation">Moreover, in the last two cases, one can show that the two root vectors cannot have equal length. Thus we draw an arrow pointing towards the shorter vector.</p>
-<article class="example example-like" id="example-85"><a data-knowl="" class="id-ref original" data-refid="hk-example-85"><h6 class="heading">
-<span class="type">Example</span><span class="space"> </span><span class="codenumber">5.9.16</span><span class="period">.</span><span class="space"> </span><span class="title">Dynkin diagram for \(\mathfrak{su}(3)\).</span>
-</h6></a></article><div class="hidden-content tex2jax_ignore" id="hk-example-85"><article class="example example-like"><p id="p-1009">Going back to \(\mathfrak{su}(3)\text{,}\) we found that the two simple roots are given by \((\frac{1}{2}, \pm \frac{\sqrt{3}}{2})\text{.}\) So the Dynkin diagram will have two nodes. The angle between the two simple roots is \(2 \pi /3\text{,}\) and hence the two nodes are connected by a single edge. The Dynkin diagram of \(\mathfrak{su}(3)\) is shown in <a class="xref" data-knowl="./knowl/figure-dynkin-su3.html" title="Figure 5.9.17">Figure 5.9.17</a>.</p>
-<figure class="figure figure-like" id="figure-dynkin-su3"><div class="image-box" style="width: 15%; margin-left: 42.5%; margin-right: 42.5%;"><img src="figures/dynkinsu3.png" style="width: 100%; height: auto;" alt=""></div>
-<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">5.9.17<span class="period">.</span></span><span class="space"> </span>The Dynkin diagram for \(\mathfrak{su}(3)\text{.}\)</figcaption></figure></article></div>
-<p id="p-1010">Using Dynkin diagrams, one can classify all possible irreducible root systems, and hence all simple Lie algebra (up to isomorphisms). The classification is shown in <a class="xref" data-knowl="./knowl/figure-dynkin.html" title="Figure 5.9.18">Figure 5.9.18</a>. It turns out that there are four infinite families, usually denoted by \(A_n, B_n, C_n\) and \(D_n\text{,}\) and five exceptional cases, denoted by \(G_2\text{,}\) \(F_4\text{,}\) \(E_6\text{,}\) \(E_7\) and \(E_8\text{.}\)</p>
-<figure class="figure figure-like" id="figure-dynkin"><div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="figures/dynkin.png" style="width: 100%; height: auto;" alt=""></div>
-<figcaption><span class="type">Figure</span><span class="space"> </span><span class="codenumber">5.9.18<span class="period">.</span></span><span class="space"> </span>Classification of irreducible root systems in terms of Dynkin diagrams (taken from <a class="external" href="https://en.wikipedia.org/wiki/Semisimple_Lie_algebra" target="_blank">wikipedia</a>).</figcaption></figure><p id="p-1011">The infinite families correspond to the root systems of well-known simple Lie algebras. We have that \(A_n \cong \mathfrak{su}(n+1)\text{,}\) \(B_n \cong \mathfrak{so}(2n+1)\text{,}\) \(C_n \cong \mathfrak{sp}(2n)\text{,}\) and \(D_n \cong \mathfrak{so}(2n)\text{.}\) The only family that we have not studied in this class is \(C_n \cong \mathfrak{sp}(2n)\text{,}\) which corresponds to the Lie algebra associated to \(2n \times 2n\) symplectic matrices.</p>
-<p id="p-1012">The five exceptional root systems also correspond to simple Lie algebras, but those are not realized in terms of matrices with simple properties (such as orthogonal, unitary, symplectic, etc.) But these exceptional Lie algebras are common in physics: for instance, in one flavour of string theory (so-called “heterotic string theory”), the starting gauge group of the theory is \(E_8 \times E_8\text{,}\) where \(E_8\) is the Lie group whose Lie algebra has root system given by the \(E_8\) exceptional case.</p>
-<article class="remark remark-like" id="remark-32"><h6 class="heading">
-<span class="type">Remark</span><span class="space"> </span><span class="codenumber">5.9.19</span><span class="period">.</span>
-</h6>
-<p id="p-1013">Looking at <a class="xref" data-knowl="./knowl/figure-dynkin.html" title="Figure 5.9.18">Figure 5.9.18</a>, we see that the infinite families \(A_n\) and \(D_n\text{,}\) as well as the exceptional cases \(E_6, E_7, E_8\) are special because they only have single edges. We call such diagrams <dfn class="terminology">simply laced</dfn>. Those Dynkin diagrams arise often in many different contexts in mathematics.   Whenever these diagrams arise, we refer to their classification in mathematics as an <dfn class="terminology">ADE classification</dfn>.</p></article></section></section></div></main>
 </div>
-<div class="login-link"><span id="loginlogout" class="login">login</span></div>
-<script src="https://pretextbook.org/js/0.13/login.js"></script>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#section-lie-classification-6-3-2-5-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-6-3-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 5.9.15: Root system"><a tabindex="-1" href="#section-lie-classification-6-3" title="Copy heading and permalink for Definition 5.9.15: Root system" aria-label="Copy heading and permalink for Definition 5.9.15: Root system">🔗</a></div>
+</article>
+<div class="para" id="section-lie-classification-6-4">Note that one can construct root systems by “putting together” smaller root systems. Two root systems can be combined into a bigger one by considering the spaces <span class="process-math">\(\mathbb{R}^{m_1}\)</span> and <span class="process-math">\(\mathbb{R}^{m_2}\)</span> as mutually orthogonal subspaces of a bigger space <span class="process-math">\(\mathbb{R}^{m_1 + m_2}\text{.}\)</span> Then the two root systems form a bigger root system in <span class="process-math">\(\mathbb{R}^{m_1+m_2}\text{.}\)</span> We say that root systems that cannot be obtained in this way are <dfn class="terminology">irreducible</dfn>. In other words, a root system <span class="process-math">\(\Phi\)</span> is irreducible if it cannot be partitioned into two root systems <span class="process-math">\(\Phi = \Phi_1 \cup \Phi_2\)</span> such that <span class="process-math">\(\alpha \cdot \beta = 0\)</span> for all <span class="process-math">\(\alpha \in \Phi_1\)</span> and <span class="process-math">\(\beta \in \Phi_2\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-6-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-lie-classification-6-5">The crucial result in our context is that <em class="emphasis">there is a one-to-one correspondence between simple Lie algebras and irreducible root systems (up to isomorphisms)</em>. This is absolutely key. We have already seen how, given a Lie algebra <span class="process-math">\(\mathfrak{g}\text{,}\)</span> we can calculate its roots, which are the weights of its adjoint representation. Then one can show that for any simple Lie algebra, these roots form an irreducible root system, according to the definition above. So we know that we can assign a unique irreducible root system to a simple Lie algebra.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-6-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-lie-classification-6-6">What needs to be shown is the reverse direction. First, we must show that starting with an irreducible root system, we can assign at most one associated simple Lie algebra. In other words, two non-isomorphic simple Lie algebras cannot share the same irreducible root system. This is not so trivial, but intuitively, it is expected, since two non-isomorphic simple Lie algebras cannot have the same structure constants, and hence cannot have the same roots. Second, we must show that to any irreducible root system one can assign at least one simple Lie algebra. In other words, that any irreducible root system arises as the root system of a simple Lie algebra. As we will see, this is clear for the four infinite families of irreducible root systems, since those arise as root systems of basic matrix Lie groups. But it is not so obvious to prove for the five exceptional root systems.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-6-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Subsection 5.9.3: Root systems"><a tabindex="-1" href="#section-lie-classification-6" title="Copy heading and permalink for Subsection 5.9.3: Root systems" aria-label="Copy heading and permalink for Subsection 5.9.3: Root systems">🔗</a></div>
+</section>
+<section class="subsection" id="section-lie-classification-7">
+<h2 class="heading hide-type">
+<span class="type">Subsection</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.4</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Classification of simple Lie algebras</span>
+</h2>
+<div class="para" id="section-lie-classification-7-2">The fact that simple Lie algebras are in one-to-one correspondence with irreducible root systems (up to isomorphisms) implies that to classify simple Lie algebras, we only need to classify irreducible root systems, which is a nice combinatorial problem. Root systems are in fact nicely encapsulated into so-called <dfn class="terminology">Dynkin diagrams</dfn>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-7-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="section-lie-classification-7-3">
+<div class="para">We construct the Dynkin diagram associated to a root system <span class="process-math">\(\Phi\)</span> as follows. We assign a node to each of the simple roots. Then we draw edges between nodes according to the angle between the roots. The definition of a root system implies that the only possible angles between two simple root vectors are <span class="process-math">\(\pi/2\text{,}\)</span> <span class="process-math">\(2 \pi/3\text{,}\)</span> <span class="process-math">\(3 \pi/4\)</span> and <span class="process-math">\(5 \pi /6\text{.}\)</span> We draw an edge between nodes as follows:</div>
+<ul class="disc" id="section-lie-classification-7-3-6">
+<li id="section-lie-classification-7-3-6-1">
+<div class="para" id="p-derived-section-lie-classification-7-3-6-1">No edge if the root vectors are perpendicular (<span class="process-math">\(\pi/2\)</span>);</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#section-lie-classification-7-3-6-1" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="section-lie-classification-7-3-6-2">
+<div class="para" id="p-derived-section-lie-classification-7-3-6-2">A single edge if the angle between the root vectors is <span class="process-math">\(2 \pi /3\text{;}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#section-lie-classification-7-3-6-2" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="section-lie-classification-7-3-6-3">
+<div class="para" id="p-derived-section-lie-classification-7-3-6-3">A double edge if the angle between the root vectors is <span class="process-math">\(3 \pi /4\text{;}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#section-lie-classification-7-3-6-3" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+<li id="section-lie-classification-7-3-6-4">
+<div class="para" id="p-derived-section-lie-classification-7-3-6-4">A triple edge if the angle between the root vectors is <span class="process-math">\(5 \pi /6\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item"><a tabindex="-1" href="#section-lie-classification-7-3-6-4" title="Copy heading and permalink for Item" aria-label="Copy heading and permalink for Item">🔗</a></div>
+</li>
+</ul>
+<div class="para">Moreover, in the last two cases, one can show that the two root vectors cannot have equal length. Thus we draw an arrow pointing towards the shorter vector.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-7-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="section-lie-classification-7-4" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h3 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.16</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Dynkin diagram for <span class="process-math">\(\mathfrak{su}(3)\)</span>.</span>
+</h3></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="section-lie-classification-7-4-2">Going back to <span class="process-math">\(\mathfrak{su}(3)\text{,}\)</span> we found that the two simple roots are given by <span class="process-math">\((\frac{1}{2}, \pm \frac{\sqrt{3}}{2})\text{.}\)</span> So the Dynkin diagram will have two nodes. The angle between the two simple roots is <span class="process-math">\(2 \pi /3\text{,}\)</span> and hence the two nodes are connected by a single edge. The Dynkin diagram of <span class="process-math">\(\mathfrak{su}(3)\)</span> is shown in <a href="section-lie-classification.html#figure-dynkin-su3" class="xref" data-knowl="./knowl/xref/figure-dynkin-su3.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.9.17">Figure 5.9.17</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-7-4-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="figure-dynkin-su3"><div class="image-box" style="width: 15%; margin-left: 42.5%; margin-right: 42.5%;"><img src="external/figures/dynkinsu3.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.17<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>The Dynkin diagram for <span class="process-math">\(\mathfrak{su}(3)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Figure 5.9.17"><a tabindex="-1" href="#figure-dynkin-su3" title="Copy heading and permalink for Figure 5.9.17" aria-label="Copy heading and permalink for Figure 5.9.17">🔗</a></div></figcaption>
+</figure><div class="autopermalink" aria-hidden="true" data-description="Example 5.9.16: Dynkin diagram for \mathfrak{su}(3)"><a tabindex="-1" href="#section-lie-classification-7-4" title="Copy heading and permalink for Example 5.9.16: Dynkin diagram for \mathfrak{su}(3)" aria-label="Copy heading and permalink for Example 5.9.16: Dynkin diagram for \mathfrak{su}(3)">🔗</a></div>
+</article></details>
+<div class="para" id="section-lie-classification-7-5">Using Dynkin diagrams, one can classify all possible irreducible root systems, and hence all simple Lie algebras (up to isomorphisms). The classification is shown in <a href="section-lie-classification.html#figure-dynkin" class="xref" data-knowl="./knowl/xref/figure-dynkin.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.9.18">Figure 5.9.18</a>. It turns out that there are four infinite families, usually denoted by <span class="process-math">\(A_n, B_n, C_n\)</span> and <span class="process-math">\(D_n\text{,}\)</span> and five exceptional cases, denoted by <span class="process-math">\(G_2\text{,}\)</span> <span class="process-math">\(F_4\text{,}\)</span> <span class="process-math">\(E_6\text{,}\)</span> <span class="process-math">\(E_7\)</span> and <span class="process-math">\(E_8\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-7-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<figure class="figure figure-like" id="figure-dynkin"><div class="image-box" style="width: 60%; margin-left: 20%; margin-right: 20%;"><img src="external/figures/dynkin.png" class="contained"></div>
+<figcaption><span class="type">Figure</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.18<span class="period heading-divison-mark heading-divison-mark__period">.</span></span><span class="space heading-divison-mark heading-divison-mark__space"> </span>Classification of irreducible root systems in terms of Dynkin diagrams (taken from <a class="external" href="https://en.wikipedia.org/wiki/Semisimple_Lie_algebra" target="_blank">Wikipedia</a>).<div class="autopermalink" aria-hidden="true" data-description="Figure 5.9.18"><a tabindex="-1" href="#figure-dynkin" title="Copy heading and permalink for Figure 5.9.18" aria-label="Copy heading and permalink for Figure 5.9.18">🔗</a></div></figcaption>
+</figure>
+<div class="para" id="section-lie-classification-7-7">The infinite families correspond to the root systems of well-known simple Lie algebras. We have that <span class="process-math">\(A_n \cong \mathfrak{su}(n+1)\text{,}\)</span> <span class="process-math">\(B_n \cong \mathfrak{so}(2n+1)\text{,}\)</span> <span class="process-math">\(C_n \cong \mathfrak{sp}(2n)\text{,}\)</span> and <span class="process-math">\(D_n \cong \mathfrak{so}(2n)\text{.}\)</span> The only family that we have not studied in this class is <span class="process-math">\(C_n \cong \mathfrak{sp}(2n)\text{,}\)</span> which corresponds to the Lie algebra associated to <span class="process-math">\(2n \times 2n\)</span> symplectic matrices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-7-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="section-lie-classification-7-8">The five exceptional root systems also correspond to simple Lie algebras, but those are not realized in terms of matrices with simple properties (such as orthogonal, unitary, symplectic, etc.). But these exceptional Lie algebras are common in physics: for instance, in one flavour of string theory (so-called “heterotic string theory”), the starting gauge group of the theory is <span class="process-math">\(E_8 \times E_8\text{,}\)</span> where <span class="process-math">\(E_8\)</span> is the Lie group whose Lie algebra has root system given by the <span class="process-math">\(E_8\)</span> exceptional case.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-7-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="remark remark-like" id="section-lie-classification-7-9"><h3 class="heading">
+<span class="type">Remark</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">5.9.19</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h3>
+<div class="para" id="section-lie-classification-7-9-1">Looking at <a href="section-lie-classification.html#figure-dynkin" class="xref" data-knowl="./knowl/xref/figure-dynkin.html" data-reveal-label="Reveal" data-close-label="Close" title="Figure 5.9.18">Figure 5.9.18</a>, we see that the infinite families <span class="process-math">\(A_n\)</span> and <span class="process-math">\(D_n\text{,}\)</span> as well as the exceptional cases <span class="process-math">\(E_6, E_7, E_8\)</span> are special because they only have single edges. We call such diagrams <dfn class="terminology">simply laced</dfn>. Those Dynkin diagrams arise often in many different contexts in mathematics. Whenever these diagrams arise, we refer to their classification in mathematics as an <dfn class="terminology">ADE classification</dfn>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#section-lie-classification-7-9-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Remark 5.9.19"><a tabindex="-1" href="#section-lie-classification-7-9" title="Copy heading and permalink for Remark 5.9.19" aria-label="Copy heading and permalink for Remark 5.9.19">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Subsection 5.9.4: Classification of simple Lie algebras"><a tabindex="-1" href="#section-lie-classification-7" title="Copy heading and permalink for Subsection 5.9.4: Classification of simple Lie algebras" aria-label="Copy heading and permalink for Subsection 5.9.4: Classification of simple Lie algebras">🔗</a></div>
+</section><div class="autopermalink" aria-hidden="true" data-description="Section 5.9: Classification of simple Lie algebras"><a tabindex="-1" href="#section-lie-classification" title="Copy heading and permalink for Section 5.9: Classification of simple Lie algebras" aria-label="Copy heading and permalink for Section 5.9: Classification of simple Lie algebras">🔗</a></div>
+</section>
+</div>
+<div id="ptx-content-footer" class="ptx-content-footer">
+<a class="previous-button button" href="section-poincare.html" title="Previous"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cb;</span><span class="name">Prev</span></a><a class="top-button button" href="#" title="Top"><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5ce;</span><span class="name">Top</span></a><span class="next-button button disabled"><span class="name">Next</span><span class="icon material-symbols-outlined" aria-hidden="true">&#xe5cc;</span></span>
+</div></main>
+</div>
+<div id="ptx-page-footer" class="ptx-page-footer">
+<a class="pretext-link" href="https://pretextbook.org" title="PreTeXt"><div class="logo"><svg xmlns="http://www.w3.org/2000/svg" height="100%" viewBox="338 3000 8772 6866" role="img"><title>PreTeXt logo</title><g style="stroke-width:.025in; stroke:currentColor; fill:none"><polyline points="472,3590 472,9732 " style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round; "></polyline><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,9448 A 4660 4660  0  0  1  8598  9259"></path><path style="stroke-width:174;stroke-linecap:butt;" d="M 4488,9685 A 4228 4228  0  0  0   472  9732"></path><path style="stroke-width:126;stroke-linecap:butt;" d="M 4724,3590 A 4241 4241  0  0  1  8598  3496"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,3496  A 4241 4241  0  0  1  4724  3590"></path><path style="stroke-width:126;stroke-linecap:round;" d="M 850,9259  A 4507 4507  0  0  1  4724  9448"></path><polyline points="5385,4299 4062,8125" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8598,3496 8598,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="850,3496 850,9259" style="stroke-width:126; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="4960,9685 4488,9685" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="3070,4582 1889,6141 3070,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="6418,4582 7600,6141 6418,7700" style="stroke-width:300; stroke-linejoin:miter; stroke-linecap:round;"></polyline><polyline points="8976,3590 8976,9732" style="stroke-width:174; stroke-linejoin:miter; stroke-linecap:round;"></polyline><path style="stroke-width:174;stroke-linecap:butt;" d="M 4960,9685 A 4228 4228  0  0  1  8976  9732"></path></g></svg></div></a><a class="runestone-link" href="https://runestone.academy" title="Runestone Academy"><img class="logo" alt="Runestone Academy logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHYAAABgCAMAAAD/9nalAAABgFBMVEXqZAYScdXkjhrZKQDpVQvsjRF6aXFYYJFnkJevKwCcRzQxbbGHT1nKLwDeQQo/P38AJP94jYKZmWbhKgD/sBHMmWYAAAABfvYBhP0AfvzSPQr1og/yhwvrRgoAAP/+fgD0lg3/AAAAffUAqv8A///0eAoAfvb1pA4AVf8AfvYAffYAfvb0Rgr8qQPaQAoAffb1Zwq+PgD3WAr//wDGNgXzRgnyhAoAgPrJOQoAh/v2pAwAhfn+VQDyhgkAgfz1pQ4AhfwAg/z1pQ0Ah/oAf7+6NgrSKwDrRgnMOQfLOguqVQDxJAD5VwnyeAn0mg35PQHoRgr0oQ71Zwnyegn0mg0AlP/IOAjzmAwAaP/oJgDpRAvxHQDmRQoAVap/AAC2OBG/fwDHOQr1WAn3VgnyeAn0lgzdQAryiQrEOAnyaQkAkP8BkP/xRwf1eQnylgzaJwDUQg75Zwj1aAn0dwnxmRDxoA4Af38Alf/1WQnyiArxmw7/ugN/fwDTQA/anQD0Ugr9ymCvAAAAgHRSTlMhDVAaUyMOGB0HGhgZhrAEB0oFYP8FAPz9B/z8/vwBA/0BLgMB/NCNA09vr3MF/I39Bf0Bj4p10a0TcC0EirBRbo8uTwSPb08S0AMvjY0QB9GrkHWvLm7MB02sLC8DAnEEUm2rVJHTri9zSP8O0E9YcK/RrXPWAgXMzS4GAokHWscQg/MAAArDSURBVHjavZqJW9rKGodj957l7nfIFEkMRExYpAiCyiIULaJVsa51qbVu97THLlq7ntP+6+ebSQIzkwSw2js+T60KefP75lsnSKjHpWP4B4fD4XH4HsHockvq8XWEE67KgUAgWq6EETJ2/h9YjHAlL7dWCsBKRP/R2AgKAyzgLPh/uUB+vfNDsRgVGKgNzlfobr//YVgd4zxPtclVsDUyDOXHYCMo7qaykqf0H4CNIFN2A8mi38smkC/qXt2xCsZRWWAKkmMAVq4YO4ViPCafMsMYj9OvcNiMpcguY4SvFIsxZtXJcmxcfMmHWvllvg/jq8RGUIql5sF5sYF1RdFhvcc4giPwKlMuo4hydViDJApGaxh9cF1diZBXVS9i5u5YNnhkE214vuwDcGPgBleE5YNHjvsq2gDHi8FNXglW0dn8JMsFxfANM5SXwwq+EizmgkeOIr2jE8R7ltsNy7lxpZPXkBRqosjVYDmHCnfCGkpBjm5g5fJYBbF5ES7aMQUaF5DbEauj8YDM+jF7TS1tLa2NBbm4N7lSZxtz2FiXhLBD5eLLYxUmauUAu7UamtnbW1u7kahLSGN3F2P9sliuvsMVGfupaCx0L0TWKEoz+ftlrKfd7YTFOmfjFCP2KZq5B2t4OBRq/t6Si3WoVuO9lCKp96hlbZxGaxRL5NZRsS039jKFLofFfPGJspumFRu2WGLlFlYx9DjcnnEJrCLkCtaPZ9H/7rWwobaV6a3me/Aqqdd8HMBK+2JFlHVMHAqNfNMWmZxhQnxvKN+L5U1MxEbY6CFiQ3+rU+w++DV7t+DNH74TK1JlVqztUKFtNEqwI8W2lck7q92ThuRL5QYBTiyEzxihHkmzdUK9/xwtsi0OcMERlAtjFReVy7Wa5VChN0idaQJ25GNGY99toArUSOM71Jr8qMVXlrTtUNvgWqNAHbkvsbtLuGaXjk7yHAOqApWvPSjdoDZGT4tom2Ifs1amnVW4c+GQunXG1J+4hFdEe9TGCZKMix+Bev9U1dzRZ3aws+RRdsKCVuECs9ShhocXwbUW0SOCHTxoZyqrUht94Pz+aUPqPlZCDWAb4KdO0JL9LCKJYudR0iUXsrPRM5Z0gDw1rnNjhhO0dVrwtMWP9wE7qCLezLoC1ct/HpO6jpV5rHAHBdrThm1jAgIrU+yBprrK18tYz1hxhpbFgmJXAag7s1a5lyj2DKnuNAeNgdITVlFwgMeKd+wErVNlteLpIGDByqq72TX9xiKp4wztilgwbJqKPZqxN1NFjwE62J9zYRXTf2ZyqY3KgolFsXtUbKuDAitT7CeUcbWdsq9TSUJjzNvYPTxaVWA4JFlbS/T/cUKw/Te9rdwLdoePHqjtQiFxqsDRrNbuIZf7gTpQcmNjrj3yxk7xfiy7uk8raIdDCe33YnpxcVElSyJi+z9JmubWMO49v0idekXo2sQ33W3YxYddJ0DtH7gmZCo6QfkMRVKHxOjeWacKNNF2vf7t+fPnv8Fanh+k2JKYIMlw4pMxRJdiJzyua2OqACk+zRFS32mmGOy3sAMLgjNbm9sdq6CNqOxXAtqt2zC0qImQjaVcugZeCQmSZLyo9+ZK/vHj7rMdh9qEtyVGWmod7Irgy5hcznsUl4Q8yjqULpZLDTXsxJimhXaEE0us/IfLeGZ3rMHGj9sbnCpAxgCtiPbv8zYeCL5zyY3Lqe5YLmzd5nGqAC0+mirtszYGscF1l0+l5KiidDdyuxDIUfFUXEN37zHFR0XFU97GAwOfebm0imL0viu2nS3c1kk7QVt0glg6ZcWC3CEeS3zFO2FIftnC/XLVrgKt4lOkxYcRGzxf4HsbRY96b67kcwxFjIOF2mMNl5AYHUlJJPHY4AM+UxHzxb2O7oR00coWED6KV9CCjZnJQ0UHDBWwQzyW9oPYgyv5JCmwjWBjLW0FbYKdAEjVY8QGg194Z9ZpNZjqiGWTlCtqraAdJjbWuA0vDbTFBoOT2jPeypAf+9zTnyQ6noOtCZnRGeA3eWcFCnDb2CVerULkepwZ+WILaMezCiTax1B0ZYqZ4zY1GBQSJC0H7hNByeeIUVTrVAFIjE+FuMqo6wx2QkiQBop7HJFJPuVWTOGaHbSbrdaN2d6b6y1q8FxMkOSBDharil+WEqJcdRyqrqVdbplENweCDhZC1111XWEhVKCC7N2XO1WAPYNiuZ+DrTUkdpAk92HhKYJfmZejbFegITtoR1Haq0dR0asW9vyL5p4hxZlT8jm25o/K7VnAOq7wWl8Y7mexlSPH6sJDE1+1XE6zB/hQc8ZvTv6KJtpWFrGK66GJX3fBYa0BftjXxpadhxzugnscikMeMFxYO7uzngz9vC4ELVt8XAvS1ZKNnUTP/J8RZTKsWlVNZpASYSoQs7fabGOYuHFTlMGlK/WLxf3Pkmhl0BOFHimiZVSVUat+XqB/TLY/cMB5sjY7dq9xdNSs+ziUY+aFpeD5+bk7hCCGanL+zi0abLQToNjkxNDQxORnBf0jRR+3e/TmM+mZmbtdjk3BFMkvX79+dW+A+q9bUXkD3ZwE0CS5KYqdPbj2ivxmaOLBnVg8StE1LktpzL8duBkHzyKf0Z/vXKPaXh1I5O+Wka/lSvPLwCZ/mbj2z5qZimP1v0nm/RpZ3Z8BZDT4ciGTk/TCrw6W50u5m6REUexiIlG/cZDLlZaXc7l39K4eLFhpL6n2APP0bNW664UHxIzvcrnlUi53cKOeqNt7OzX19+16YnQ0kUjcACz8Nffu3RBlU9dQnyUzF2SqySSHJOvgW4JAvm3v9GE7gNamd3f34E4SwIahdZm+7vCQopMXlM0hD+mVln97TmXV93Z3s3uk6ZAQNmvh23NzTx5mpwH+JkEXYRPlBE3YUiu2e0NOEmSpBB4DRLre7O5OZ9eezF3vK9TCoDZFPqRSrlZWC7/MPfk3ha9Z8EePHs/Pw3sPD5d6kG0jkwS5QpHzjx+NWsTp6ezDJ3OLePVFtUziJCzRjtz6hEy+XK2t4p9AOIFn/3xDNsNmH66sUDZNexlxt1mVKyuUCEiw659Zizgzvlqr5m0OtKUSeSrg/GTDK7XVvpkWHN5N2I/nS8cEPdRy8mdqRkAurawclwiRIHkix4iPw6btkM/FxAMBEf6i8PN1gP+anR7LZi32/NnxsSXbkgu7Tb/ZyOMzS2Q2O0aIW0Cs2Bqd60ZTMfIhPslJRhjgkKBaydGCV0H57bmt1w/hSmNjm5ub+/tv354dr6+vLw3Zu02Q6+ufjs/e7u9vbsKrskTjT75EetgskSNkAzvPAnDBjJWjvHDib4XCLQofo3Bgn518IuwJijx5+9YijmUfzm39UnhRKXNEGYgFbD8lwobOlHmFfChHaSlPxaOi1am/bVF4o3HUbH48PTnp7z85/dhsHjWA+Hpr65ZIDATKKdMm6lOU6HXCqtufCKINbjjmAa/UCji9NUfZjWYzdNRoAHHu+u1CTSBG46maQ8TC4wrPx086hhtzhNdiqaiXv/Vd34IU8+vrres/g6uWAwLRDGOnPcf6RZ7f6syW+/jbi1UnAbSJ5YoZ7rOJEdzbob3HIzADT71v+5todZaYj8ccjTv+xJ6wHv5WMKvxqBP+TnAA0f6wmtGFeAFs29+Mlr9VUiTSAkw4okgvxAtjnedo2IF/CJsXJ9L1F+diDpU1L1tmAAAAAElFTkSuQmCC"></a><a class="mathjax-link" href="https://www.mathjax.org" title="MathJax"><img class="logo" alt="MathJax logo" src="data:image/png;base64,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"></a>
+</div>
 </body>
 </html>

@@ -4,9 +4,9 @@
 	<title>Representation theory of Lie groups</title>
 	
 	<introduction>
-	
+		<p>We now study representation theory of Lie groups. This is a brief introduction and overview of the subject and is certainly not meant to be extensive. We also connect with concept in particle physics, such as the Standard Model of particle physics and Grand Unified Theories.</p>
 	</introduction>
-	
+		
 	<section xml:id="section-representation-so3-tensors">
 		<title>Tensor representations of <m>SO(3)</m></title>
 		
@@ -29,11 +29,11 @@
 			
 			<p>Let us start by giving a brief and naive construction of the irreducible representations of <m>SO(2)</m>.</p>
 			
-			<p>We start with the cyclic group <m>\mathbb{Z}_N</m>, which we can think of a discrete set of rotations in two dimensions by angle <m>2 \pi / N</m>. We know its irreducible representations: there are <m>N</m> of them, all one-dimensional, given by sending the generator of <m>\mathbb{Z}_N</m> to <m>e^{2 \pi i k / N}</m> for some <m>k \in \{0,1,\ldots,N-1 \}</m>.</p>
+			<p>We start with the cyclic group <m>\mathbb{Z}_N</m>, which we can think of as a discrete set of rotations in two dimensions by angle <m>2 \pi / N</m>. We know its irreducible representations: there are <m>N</m> of them, all one-dimensional, given by sending the generator of <m>\mathbb{Z}_N</m> to <m>e^{2 \pi i k / N}</m> for some <m>k \in \{0,1,\ldots,N-1 \}</m>.</p>
 			
-			<p>Well, as <m>N</m> goes to infinity, we can think of the group <m>\mathbb{Z}_N</m> as turning into the continuous group <m>SO(2)</m> of rotations in two dimensions. So we could expect the irreducible representations of <m>SO(2)</m> to be all one-dimensional (which is true since <m>SO(2)</m> is abelian), and to be given by the complex numbers <m>e^{i k \theta}</m> for <m>\theta \in [0,2 \pi)</m>, and with <m>k</m> a non-negative integer. So there would be an infinite number of them, indexed by <m>k</m>.</p>
+			<p>Well, as <m>N</m> goes to infinity, we can think of the group <m>\mathbb{Z}_N</m> as turning into the continuous group <m>SO(2)</m> of rotations in two dimensions. So we could expect the irreducible representations of <m>SO(2)</m> to be all one-dimensional (which is true since <m>SO(2)</m> is abelian), and to be given by the complex numbers <m>e^{i k \theta}</m> for <m>\theta \in [0,2 \pi)</m>, and with <m>k</m> an integer. So there would be an infinite number of them, indexed by <m>k</m>.</p>
 			
-			<p>While this construction is of course very naive (since it is not clear what precisely is meant by the limit <m>N \to \infty</m> here), the intuition is correct. Those are the irreducible representations of <m>SO(2)</m>, and they are indexed by a non-negative integer <m>k</m>.</p>
+			<p>While this construction is of course very naive (since it is not clear what precisely is meant by the limit <m>N \to \infty</m> here), the intuition is correct. Those are the irreducible representations of <m>SO(2)</m>, and they are indexed by an integer <m>k</m>.</p>
 		</subsection>
 		
 		<subsection>
@@ -41,19 +41,19 @@
 			
 			<p>Let us now move on to the more interesting case of rotations in three dimensions, that is, <m>SO(3)</m>. What are the irreducible representations? After looking at <m>SO(2)</m>, we expect an infinite number of them. But here we do not expect them to be all one-dimensional, since <m>SO(3)</m> is not abelian.</p>
 			
-			<p>The simplest representation is of course the trivial one, where we sent every element <m>R \in SO(3)</m> to <m>T(R) = 1</m>. This is as usual a rather boring one. It is sometimes called the <term>scalar representation</term> in physics, since, if you think of it as acting on a one-dimensional vector space <m>V</m>, then <m>T(R) v = v</m> for all <m>v \in V</m>, that is, it leaves everything invariant. So a scalar object (which is an object that is invariant under rotations) transforms according to the trivial representation of <m>SO(3)</m>.</p>
+			<p>The simplest representation is of course the trivial one, where we send every element <m>R \in SO(3)</m> to <m>T(R) = 1</m>. This is as usual a rather boring one. It is sometimes called the <term>scalar representation</term> in physics, since, if you think of it as acting on a one-dimensional vector space <m>V</m>, then <m>T(R) v = v</m> for all <m>v \in V</m>, that is, it leaves everything invariant. So a scalar object (which is an object that is invariant under rotations) transforms according to the trivial representation of <m>SO(3)</m>.</p>
 			
 			<p>We have already studied another representation of <m>SO(3)</m>: its defining representation, which associates to every <m>R \in SO(3)</m> a three-dimensional rotation matrix <m>T(R)</m>. In physics, we sometimes call this representation the <term>vector representation</term>. This is because it defines how vectors in <m>\mathbb{R}^3</m> transform under rotations. Indeed, if <m>v \in \mathbb{R}^3</m>, then under a rotation we get <m>v' = R v</m>, where <m>R</m> is a <m>3 \times 3</m> rotation matrix. In index notation, we would write
 			<me>v'_a = \sum_{j=1}^3 R_{aj} v_j.</me>
-			Turing this around, one could think of vectors as being objects that transform according to the three-dimensional defining representation of <m>SO(3)</m>.</p>
+			Turning this around, one could think of vectors as being objects that transform according to the three-dimensional defining representation of <m>SO(3)</m>.</p>
 			
 			<remark>
 				<p>This is a good time to introduce a notation that is standard in physics, which is to denote the representation of a Lie group by its dimension in bold face. For instance, we would write <m>\mathbf{3}</m> for the defining representation of <m>SO(3)</m>. The notation is slightly ambiguous though, because there may be more than one representation of the same dimension. For instance, if a representation is complex, then its complex conjugate has the same dimension (we would then write, say, <m>\mathbf{5}</m> and <m>\overline{\mathbf{5}}</m> for the complex conjugate representations). Nevertheless, this is common notation, and it is usually clear from context what representation is being discussed.</p>
 			</remark>
 			
-			<p>Now you probably see a pattern. How can we get more representations of <m>SO(3)</m>? A natural way to think about representations is to think about how they act. Namely, we think of objects that transform in certain ways under rotations. We have already studied how scalars and vectors transform, which gave us the one-dimensional and three-dimensional representation of <m>SO(3)</m>. What next?</p>
+			<p>Now you probably see a pattern. How can we get more representations of <m>SO(3)</m>? A natural way to think about representations is to think about how they act. Namely, we think of objects that transform in certain ways under rotations. We have already studied how scalars and vectors transform, which gave us the one-dimensional and three-dimensional representations of <m>SO(3)</m>. What next?</p>
 			
-			<p>The next objects to look at are matrices. How do matrices tranform under rotations? Think of a matrix <m>M</m> as being a linear operator on <m>\mathbb{R}^3</m>. Then under a rotation <m>R</m> (which is a change of basis for <m>\mathbb{R}^3</m>) the matrix <m>M</m> will change by a similarity transformation <m>M' = R M R^T</m>, since <m>R</m> is orthogonal. In index notation, this becomes
+			<p>The next objects to look at are matrices. How do matrices transform under rotations? Think of a matrix <m>M</m> as being a linear operator on <m>\mathbb{R}^3</m>. Then under a rotation <m>R</m> (which is a change of basis for <m>\mathbb{R}^3</m>) the matrix <m>M</m> will change by a similarity transformation <m>M' = R M R^T</m>, since <m>R</m> is orthogonal. In index notation, this becomes
 			<me>M'_{ab} = \sum_{i,j=1}^3 R_{a i} M_{ij} R^T_{j b} = \sum_{i,j=1}^3 R_{a i} R_{b j} M_{ij}.</me>
 			This defines a new representation of <m>SO(3)</m>. Indeed, we could place the nine components of the matrix <m>M</m> in a vector, and then the transformation rule above would give us a nine-dimensional representation of <m>SO(3)</m>, where we associate to every group element of <m>SO(3)</m> the <m>9 \times 9</m> matrix with components given by <m>R_{ai} R_{bj}</m>, where <m>R</m> is the corresponding <m>3 \times 3</m> rotation matrix. In other words, if you recall the construction of tensor product representations, what we are constructing here is the nine-dimensional representation that is the tensor product of the defining representation with itself:
 			<me>\mathbf{9} = \mathbf{3} \otimes \mathbf{3}.</me>
@@ -93,10 +93,10 @@
 			<p>Indeed, consider the subspace consisting of the trace <m>S = \sum_{i=1}^3 S_{i i}.</m> Then one sees that
 			<md>
 				<mrow>S' = \amp \sum_{a=1}^3 S'_{aa}</mrow>
-				<mrow> = \amp \sum_{a=1}^d \sum_{i,j=1}^3 R_{a i} R_{a j} S_{i j}</mrow>
-				<mrow>= \amp \sum_{i,j=1}^3  \left(\sum_{a=1}^d R^T_{i a} R_{a j} \right) S_{ij}</mrow>
+				<mrow> = \amp \sum_{a=1}^3 \sum_{i,j=1}^3 R_{a i} R_{a j} S_{i j}</mrow>
+				<mrow>= \amp \sum_{i,j=1}^3  \left(\sum_{a=1}^3 R^T_{i a} R_{a j} \right) S_{ij}</mrow>
 				<mrow>= \amp \sum_{i,j=1}^3 \delta_{ij} S_{ij}</mrow>
-				<mrow>= S,</mrow>
+				<mrow>= \amp S,</mrow>
 			</md>
 			where we used the fact that <m>R</m> is an orthogonal matrix, and hence <m>R^T R = I</m>. Therefore the trace is invariant! Thus the subspace spanned by the trace is a one-dimensional invariant subspace, which transforms according to the trivial one-dimensional representation. We thus get the further decomposition <m>\mathbf{6} = \mathbf{5} \oplus \mathbf{1}</m>. Overall, the nine-dimensional tensor representation decomposes as <m>\mathbf{9} = \mathbf{5} \oplus \mathbf{3} \oplus \mathbf{1}.</m> It turns out that these summands are now all irreducible. The objects that transform according to the five-dimensional representation are the symmetric traceless tensors, which can be written as
 			<me>S_{ij} - \delta_{ij} \frac{S}{3},</me>
@@ -116,12 +116,12 @@
 			</lemma>
 			
 			<proof>
-			<p>We need to count the number of independent components of <m>S</m>. First, let us count the number of components of a symmetric rank <m>j</m> tensor. Suppose first that each index can only take values <m>1</m> and <m>2</m>. There the possibilities are <m>2 \cdots 2</m>, <m>2 \cdots 2 1</m>, <m>2 \cdots 2 1 1</m>, and so on. This gives <m>j+1</m> possibilities. Then we add a <m>3</m>. If we have a <m>3</m> for the first index, then we have <m>j</m> possibilities for <m>2</m>s and <m>1</m>s in the remaining <m>j-1</m> indices. If we have two <m>3</m>s, then we have <m>j-1</m> possibilities for the remaining indices. And so on. Overall we get:
+			<p>We need to count the number of independent components of <m>S</m>. First, let us count the number of components of a symmetric rank <m>j</m> tensor. Suppose first that each index can only take values <m>1</m> and <m>2</m>. Then the possibilities are <m>2 \cdots 2</m>, <m>2 \cdots 2 1</m>, <m>2 \cdots 2 1 1</m>, and so on. This gives <m>j+1</m> possibilities. Then we add a <m>3</m>. If we have a single <m>3</m>, then we have <m>j</m> possibilities for <m>2</m>s and <m>1</m>s in the remaining <m>j-1</m> indices. If we have two <m>3</m>s, then we have <m>j-1</m> possibilities for the remaining indices. And so on. Overall we get:
 			<m>\sum_{k=0}^j (k+1) = \left(\sum_{k=0}^j k\right) + (j+1) = \frac{1}{2}j (j+1) + (j+1) = \frac{1}{2} (j+1)(j+2) </m>
 			possibilities. So a symmetric rank <m>j</m> tensor has <m>\frac{1}{2}(j+1)(j+2)</m> independent components.
 			</p>
 			
-			<p>The tracelessness condition <m>\sum_{k_1, k_2=1}^3 \delta_{k_1 k_2} S_{k_1 k_2 \ldots k_j} = 0</m> consists in a number of independent conditions. The number of conditions here is the number of values that the indices <m>k_3 \cdots k_n</m> can take. From the previous paragraph, this is the number of independent components of a rank <m>j-2</m> symmetric tensor, which is <m>\frac{1}{2} j (j-1)</m>. Therefore, the total number of independent components of a symmetric traceless rank <m>j</m> tensor is
+			<p>The tracelessness condition <m>\sum_{k_1, k_2=1}^3 \delta_{k_1 k_2} S_{k_1 k_2 \ldots k_j} = 0</m> consists of a number of independent conditions. The number of conditions here is the number of values that the indices <m>k_3, \ldots, k_j</m> can take. From the previous paragraph, this is the number of independent components of a rank <m>j-2</m> symmetric tensor, which is <m>\frac{1}{2} j (j-1)</m>. Therefore, the total number of independent components of a symmetric traceless rank <m>j</m> tensor is
 			<me>\frac{1}{2}(j+1)(j+2) -\frac{1}{2} j (j-1) = 2 j + 1.</me>
 			</p>
 			</proof>
@@ -143,7 +143,7 @@
 			
 			<introduction><p>You should be able to:</p></introduction>
     		<ul>
-    			<li>Recall the definition of representations of Lie algebras, and distinguish with representations of Lie groups.</li>
+    			<li>Recall the definition of representations of Lie algebras, and distinguish them from representations of Lie groups.</li>
 				<li>Determine the adjoint representation of a Lie algebra.</li>
    			</ul>
     	</objectives>
@@ -159,16 +159,16 @@
 				
 				<p>Recall that a Lie algebra <m>\mathfrak{g}</m> is a vector space with a bracket <m>[\cdot,\cdot]</m> that satisfies a bunch of axioms. Suppose that <m>\mathfrak{g}</m> is <m>n</m>-dimensional, and pick a basis <m>L_1,\ldots,L_n</m> for <m>\mathfrak{g}</m>. Then we can write
 				<men xml:id="equation-sc">[L_i, L_j] = \sum_{k=1}^n c_{ijk} L_k,</men>
-				for some choice of structure constant <m>c_{ijk}</m>.
+				for some choice of structure constants <m>c_{ijk}</m>.
 				</p>
 				
-				<p>A representation of a Lie algebra is simply a mapping that represents the elements of <m>\mathfrak{g}</m> as matrices, with the bracket <m>[\cdot,\cdot]</m> realized as commutator of matrices. Concretely, one maps the basis <m>L_1,\ldots,L_n</m> to <m>n</m> matrices that satisfy the commutation relations <xref ref="equation-sc" />. As usual, if the matrices are <m>d \times d</m>, we call <m>d</m> the dimension of the representation.</p>
+				<p>A representation of a Lie algebra is simply a mapping that represents the elements of <m>\mathfrak{g}</m> as matrices, with the bracket <m>[\cdot,\cdot]</m> realized as the commutator of matrices. Concretely, one maps the basis <m>L_1,\ldots,L_n</m> to <m>n</m> matrices that satisfy the commutation relations <xref ref="equation-sc" />. As usual, if the matrices are <m>d \times d</m>, we call <m>d</m> the dimension of the representation.</p>
 				
 				<p>More formally:</p>
 				
 				<definition>
 					<title>Representation of a Lie algebra</title>
-					<p>Let <m>\mathfrak{g}</m> be a Lie algebra, and let <m>V</m> be a vector space. Let <m>\mathfrak{gl}(V)</m> be the Lie algebra of all linear endomorphisms (i.e. linear maps <m>V \to V</m>) with bracket given by commutator of matrices <m>[X,Y] = X Y - Y X</m>. A <term>representation</term> <m>\Gamma</m> of <m>\mathfrak{g}</m> is a mapping
+					<p>Let <m>\mathfrak{g}</m> be a Lie algebra, and let <m>V</m> be a vector space. Let <m>\mathfrak{gl}(V)</m> be the Lie algebra of all linear endomorphisms (i.e. linear maps <m>V \to V</m>) with bracket given by the commutator of matrices <m>[X,Y] = X Y - Y X</m>. A <term>representation</term> <m>\Gamma</m> of <m>\mathfrak{g}</m> is a mapping
 					<me>\Gamma: \mathfrak{g} \to \mathfrak{gl}(V)</me>
 					that is compatible with the brackets (this is called a <term>Lie algebra homomorphism</term>):
 					<me>\Gamma([x,y]) = [\Gamma(x), \Gamma(y)] := \Gamma(x) \Gamma(y) - \Gamma(y) \Gamma(x),</me>
@@ -186,7 +186,7 @@
 				<example>
 					<title>Trivial representation</title>
 					
-					<p>As for groups, the trivial representation <m>\Gamma</m> always exists for Lie algebra. It is defined by sending all elements of <m>\mathfrak{g}</m> to the zero endomorphism <m>0</m> of a one-dimensional vector space <m>V</m>, which maps all elements of <m>V</m> to the origin. Indeed, if <m>\Gamma(L_i)=0</m> for <m>i=1,\ldots,n</m>, where <m>L_1,\ldots,L_n</m> is a basis for <m>\mathfrak{g}</m>, then it certainly preserves the bracket, since
+					<p>As for groups, the trivial representation <m>\Gamma</m> always exists for Lie algebras. It is defined by sending all elements of <m>\mathfrak{g}</m> to the zero endomorphism <m>0</m> of a one-dimensional vector space <m>V</m>, which maps all elements of <m>V</m> to the origin. Indeed, if <m>\Gamma(L_i)=0</m> for <m>i=1,\ldots,n</m>, where <m>L_1,\ldots,L_n</m> is a basis for <m>\mathfrak{g}</m>, then it certainly preserves the bracket, since
 					<me>[\Gamma(L_i), \Gamma(L_j)] = \sum_{k=1}^n c_{ijk} \Gamma(L_k),</me>
 					for any choice of structure constants.
 					</p>
@@ -236,11 +236,11 @@
 				
 				<lemma>
 					<title>The adjoint representation</title>
-					<p>Let <m>\mathfrak{g}</m> be a <m>n</m>-dimensional Lie algebra, and pick a basis <m>L_1,\ldots,L_n</m>, with bracket
+					<p>Let <m>\mathfrak{g}</m> be an <m>n</m>-dimensional Lie algebra, and pick a basis <m>L_1,\ldots,L_n</m>, with bracket
 					<me>[L_i, L_j] = \sum_{k=1}^n c_{ijk} L_k.</me>
-					The structure constants define a <m>n</m>-dimensional representation of <m>\mathfrak{g}</m>, called the <term>adjoint representation</term>, as follows. One defines <m>n</m> matrices <m>\Gamma_1, \ldots, \Gamma_n</m> by
+					The structure constants define an <m>n</m>-dimensional representation of <m>\mathfrak{g}</m>, called the <term>adjoint representation</term>, as follows. One defines <m>n</m> matrices <m>\Gamma_1, \ldots, \Gamma_n</m> by
 					<me>(\Gamma_i)_{jk} := - c_{ijk}.</me>
-					What this equation means is that the <m>jk</m>'th component of the matrix <m>\Gamma_i</m> is given by the structure constant <m>- c_{ijk}</m>. Then these <m>\Gamma_1, \ldots, \Gamma_n</m> form a <m>n</m>-dimensional representation of <m>\mathfrak{g}</m>.
+					What this equation means is that the <m>jk</m>'th component of the matrix <m>\Gamma_i</m> is given by the structure constant <m>- c_{ijk}</m>. Then these <m>\Gamma_1, \ldots, \Gamma_n</m> form an <m>n</m>-dimensional representation of <m>\mathfrak{g}</m>.
 					</p>
 				</lemma>
 				
@@ -313,9 +313,9 @@
 					<me>(\Gamma_i)_{jk} = -i \epsilon_{ijk}.</me>
 					Recalling the definition of the Levi-Civita symbol, we see that these matrices take the form
 					<md>
-						<mrow>\Lambda_1 = \amp -i \begin{pmatrix} 0 \amp 0 \amp 0\\ 0 \amp 0 \amp 1 \\ 0 \amp -1 \amp 0 \end{pmatrix},</mrow>
-						<mrow>\Lambda_2 =\amp -i \begin{pmatrix} 0 \amp 0 \amp -1\\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix},</mrow>
-						<mrow>\Lambda_3 =\amp -i \begin{pmatrix} 0 \amp 1 \amp 0\\ -1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}.</mrow>
+						<mrow>\Gamma_1 = \amp -i \begin{pmatrix} 0 \amp 0 \amp 0\\ 0 \amp 0 \amp 1 \\ 0 \amp -1 \amp 0 \end{pmatrix},</mrow>
+						<mrow>\Gamma_2 =\amp -i \begin{pmatrix} 0 \amp 0 \amp -1\\ 0 \amp 0 \amp 0 \\ 1 \amp 0 \amp 0 \end{pmatrix},</mrow>
+						<mrow>\Gamma_3 =\amp -i \begin{pmatrix} 0 \amp 1 \amp 0\\ -1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \end{pmatrix}.</mrow>
 					</md>
 					Those are precisely the generators of <m>SO(3)</m>, see <xref ref="equation-so3-generators" />! Therefore, the adjoint representation of <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m> constructs the infinitesimal generators of <m>SO(3)</m>, and by exponentiation the defining representation of <m>SO(3)</m>. Note that this is particular to <m>SO(3)</m> though; in general, the adjoint representation of a Lie algebra does not construct the defining representation of its associated Lie group. For instance, for <m>SO(n)</m>, the defining representation is <m>n</m>-dimensional (consisting of <m>n \times n</m> rotation matrices), while the adjoint representation of the Lie algebra <m>\mathfrak{so}(n)</m> is <m>\frac{1}{2}n (n-1)</m>-dimensional (the dimension of the Lie algebra). These dimensions match only when <m>n=3</m>.
 					</p>				
@@ -353,7 +353,7 @@
 			<men xml:id="equation-comm-gamma">[\Gamma_i, \Gamma_j] = i \sum_{k=1}^3 \epsilon_{ijk} \Gamma_k.</men>
 			</p>
 			
-			<p>Since we are constructing representations up to equivalence, we can always use similarity transformations to make the representation as simple as possible. Our goal is to use a similarity transformation to simultaneouly diagonalize as many of the matrices <m>\Gamma_i</m>s as possible. But since two matrices that can be diagonalized by the same similarity transformation must commute, we can only diagonalize one of the three <m>\Gamma_i</m>s. Its is conventional to choose <m>\Gamma_3</m> as being diagonal. In other words, we will be constructing representations of <m>\mathfrak{su}(2)</m> such that <m>\Gamma_3</m> is a diagonal matrix.</p>
+			<p>Since we are constructing representations up to equivalence, we can always use similarity transformations to make the representation as simple as possible. Our goal is to use a similarity transformation to simultaneously diagonalize as many of the matrices <m>\Gamma_i</m>s as possible. But since two matrices that can be diagonalized by the same similarity transformation must commute, we can only diagonalize one of the three <m>\Gamma_i</m>s. It is conventional to choose <m>\Gamma_3</m> as being diagonal. In other words, we will be constructing representations of <m>\mathfrak{su}(2)</m> such that <m>\Gamma_3</m> is a diagonal matrix.</p>
 			
 			<p>The idea is to construct the vector space on which the representation acts. We will call a <term>state</term> an element of the vector space on which the representation acts and that is an eigenvector of <m>\Gamma_3</m>. We use the standard Dirac <q>bra-ket</q> notation. We write the eigenstate of <m>\Gamma_3</m> with eigenvalue <m>m</m> as <m>|m\rangle</m>:
 			<me>\Gamma_3 |m \rangle = m |m \rangle.</me>
@@ -362,25 +362,25 @@
 			
 			<remark>
 				<title>The Dirac bra-ket notation</title>
-				<p>The Dirac bra-ket notation is conventional in the treatment of Lie algebras in both physics and mathematics. In this notation, we represent a complex vector <m>v</m> as <m>|v \rangle</m>. We represent its complex conjugate transpose <m>(v^*)^T</m> as <m>\langle v |</m>. Thus the norm square of <m>v</m> can be written as
+				<p>The Dirac bra-ket notation is conventional in the treatment of Lie algebras in both physics and mathematics. In this notation, we represent a complex vector <m>v</m> as <m>|v \rangle</m>. We represent its complex conjugate transpose <m>(v^*)^T</m> as <m>\langle v |</m>. Thus the norm squared of <m>v</m> can be written as
 				<me>\langle v | v \rangle = (v^*)^T v = \sum_{i=1}^n |v_i|^2.</me>
 				In general, for two vectors <m>u,v</m>,
 				<me> \langle u | v \rangle = (u^*)^T v = \sum_{i=1}^n u_i^* v_i.</me>
 				</p>
 			</remark>
 			
-			<p>We are constructing finite-dimensional representations. So we know that <m>\Gamma_3</m> only has a finite number of eigenvectors. We pick the state with the largest eigenvalue, and call this state the <term>highest weight state</term>. We will denote it by <m>|j \rangle</m>, with the letter <m>j</m> reserved to the largest eigenvalue of <m>\Gamma_3</m> in a given representation. We normalize this state so that
+			<p>We are constructing finite-dimensional representations. So we know that <m>\Gamma_3</m> only has a finite number of eigenvectors. We pick the state with the largest eigenvalue, and call this state the <term>highest weight state</term>. We will denote it by <m>|j \rangle</m>, with the letter <m>j</m> reserved for the largest eigenvalue of <m>\Gamma_3</m> in a given representation. We normalize this state so that
 			<me>\langle j | j \rangle = 1.</me>
 			</p>
 			
 			<p>We now define a <term>lowering operator</term> <m>\Gamma_-</m> and a <term>raising operator</term> <m>\Gamma_+</m> by
 			<me>\Gamma_{\pm} = \frac{1}{\sqrt{2}} (\Gamma_1 \pm i \Gamma_2).</me>
-			It will be convenient, for reasons that will become clear shortly, to use <m>\Gamma_-, \Gamma_+, \Gamma_3</m> as basis for our representation, instead of <m>\Gamma_1, \Gamma_2, \Gamma_3</m>. So we should transform the commutation relations <xref ref="equation-comm-gamma" /> into commutations relations for the new basis. A straightforward calculation shows that
+			It will be convenient, for reasons that will become clear shortly, to use <m>\Gamma_-, \Gamma_+, \Gamma_3</m> as a basis for our representation, instead of <m>\Gamma_1, \Gamma_2, \Gamma_3</m>. So we should transform the commutation relations <xref ref="equation-comm-gamma" /> into commutation relations for the new basis. A straightforward calculation shows that
 			<men xml:id="equation-comm-gammapm">[\Gamma_3, \Gamma_{\pm}] = \pm \Gamma_{\pm}, \qquad [\Gamma_+, \Gamma_-] = \Gamma_3.</men>
 			So instead of constructing matrices <m>\Gamma_1, \Gamma_2, \Gamma_3</m> satisfying <xref ref="equation-comm-gamma" />, we are now trying to construct a diagonal matrix <m>\Gamma_3</m> and two matrices <m>\Gamma_{\pm}</m> satisfying <xref ref="equation-comm-gammapm" />.
 			</p>
 			
-			<p><m>\Gamma_{\pm}</m> are called lowering and raising operator for the following reason. Pick a state <m>|m\rangle</m>, and act with <m>\Gamma_3 \Gamma_{\pm}</m>. We get:
+			<p><m>\Gamma_{\pm}</m> are called lowering and raising operators for the following reason. Pick a state <m>|m\rangle</m>, and act with <m>\Gamma_3 \Gamma_{\pm}</m>. We get:
 			<md>
 				<mrow>\Gamma_3 \Gamma_{\pm} |m \rangle =\amp (\Gamma_{\pm} \Gamma_3 \pm \Gamma_{\pm} ) |m \rangle</mrow>
 				<mrow>=\amp (m \pm 1) \Gamma_{\pm} | m \rangle.</mrow>
@@ -388,7 +388,7 @@
 			In other words, <m>\Gamma_{\pm} |m \rangle</m> is also an eigenstate of <m>\Gamma_3</m>, with eigenvalue <m>(m \pm 1)</m>. So acting with <m>\Gamma_-</m> on an eigenstate of <m>\Gamma_3</m> produces a new eigenstate with eigenvalue lowered by <m>1</m> (hence the name lowering operator), while acting with <m>\Gamma_+</m> produces a new eigenstate with eigenvalue raised by <m>1</m> (hence the name raising operator).
 			</p>
 			
-			<p>We will fix the normalization of the eigenstate of <m>\Gamma_3</m> using <m>\Gamma_-</m>:
+			<p>We will fix the normalization of the eigenstates of <m>\Gamma_3</m> using <m>\Gamma_-</m>:
 			<me>|m-1 \rangle := \Gamma_- | m \rangle.</me>
 			Then, acting on the highest weight state <m>|j \rangle</m> with <m>\Gamma_-</m>, we produce a tower of states:
 			<me>|j \rangle, \qquad |j-1 \rangle, \qquad \ldots, \qquad | q \rangle.</me>
@@ -449,10 +449,10 @@
 			
 			<theorem>
 				<title>Irreducible representations of <m>\mathfrak{su}(2)</m></title>
-				<p>There is an infinite tower of irreducible representations for <m>\mathfrak{su}(2)</m>, indexed by a non-negative half-integer <m>j</m>, with dimensions <m>2j + 1</m>. We call the <m>(2j+1)</m>-dimensional representation the <term>spin-<m>j</m> representation</term>, and denote its states by <m>|j,m \rangle</m> (those are eigenstates of <m>\Gamma_3</m> with eigenvalues <m>m=-j,-j+1,\ldots,j-1,j</m> ) .</p>
+				<p>There is an infinite tower of irreducible representations for <m>\mathfrak{su}(2)</m>, indexed by a non-negative half-integer <m>j</m>, with dimensions <m>2j + 1</m>. We call the <m>(2j+1)</m>-dimensional representation the <term>spin-<m>j</m> representation</term>, and denote its states by <m>|j,m \rangle</m> (those are eigenstates of <m>\Gamma_3</m> with eigenvalues <m>m=-j,-j+1,\ldots,j-1,j</m>).</p>
 			</theorem>
 			
-			<p>We have not proved here that these representations are irreducible, and that we have obtained all irreducible representations: this is beyond the scope of this class.</p>
+			<p>We have not proved here that these representations are irreducible, or that we have obtained all irreducible representations: this is beyond the scope of this class.</p>
 
 
 			
@@ -461,7 +461,7 @@
 		<subsection>
 			<title>Normalization of states</title>
 			
-			<p>In the construction above we define the states <m>|j,m \rangle</m> as:
+			<p>In the construction above we defined the states <m>|j,m \rangle</m> as:
 			<me>\Gamma_3 |j,m \rangle = m |j,m \rangle, \qquad \Gamma_- |j,m \rangle = |j ,m-1 \rangle, \qquad \Gamma_+ |j,m \rangle = N_m |j,m+1 \rangle,</me>
 			with <m>N_m = \frac{1}{2}j(j+1) - \frac{1}{2}m (m+1).</m> One can show that these states are orthogonal, that is,
 			<me> \langle j,m' | j,m \rangle = 0 \qquad \text{if } m' \neq m.</me> 
@@ -500,14 +500,14 @@
 				
 			<p>Since <m>\Gamma_{\pm} = \frac{1}{\sqrt{2}} (\Gamma_1 \pm i \Gamma_2),</m> and <m>\Gamma_1, \Gamma_2</m> are Hermitian, we find <m>\Gamma_{+}^\dagger =\Gamma_-</m> and <m>\Gamma_-^\dagger = \Gamma_+</m>. Thus we can write
 			<me>\langle j,m-1 | j,m-1 \rangle = \langle j,m | \Gamma_+ \Gamma_- | j,m \rangle = N_{m-1} \langle j,m | j,m \rangle,</me>
-			where for the second equality we applied <m>\Gamma_+ \Gamma-</m> on the ket <m>| j,m \rangle</m>. Thus, if we write <m>C_m^2 = \langle j,m | j,m \rangle,</m> we get the relation
+			where for the second equality we applied <m>\Gamma_+ \Gamma_-</m> on the ket <m>| j,m \rangle</m>. Thus, if we write <m>C_m^2 = \langle j,m | j,m \rangle,</m> we get the relation
 			<men xml:id="equation-relation-norm">C_{m-1}^2 = N_{m-1} C_m^2 = \frac{1}{2}(j+m)(j-m+1) C_m^2.</men>
 			</p>
 			
 			<p>Now we know that
 			<me>\Gamma_- |j,m \rangle = |j,m-1 \rangle.</me>
 			In terms of the normalized basis, this becomes
-			<me>\Gamma_- \widetilde{|j,m \rangle } = \frac{C_{m-1}}{C_m} \widetilde{|j,m-1 \rangle }</me>
+			<me>\Gamma_- \widetilde{|j,m \rangle } = \frac{C_{m-1}}{C_m} \widetilde{|j,m-1 \rangle }.</me>
 			Substituting <xref ref="equation-relation-norm" />, we get:
 			<me>\Gamma_- \widetilde{|j,m \rangle } = \sqrt{\frac{1}{2}(j+m)(j-m+1)} \widetilde{|j,m-1 \rangle }.</me>
 			As for <m>\Gamma_+</m>, we know that
@@ -544,17 +544,17 @@
 				<me>\Gamma_+ |1/2, 1/2 \rangle = 0, \qquad \Gamma_+ |1/2, -1/2 \rangle = \frac{1}{\sqrt{2}} |1/2, 1/2 \rangle.</me>				
 				</p>
 				
-				<p>To write down a matrix representation, we think of the states as basis vector of a two-dimensional vector space. We define
+				<p>To write down a matrix representation, we think of the states as basis vectors of a two-dimensional vector space. We define
 				<me>\begin{pmatrix} 1 \\ 0 \end{pmatrix} = |1/2,1/2 \rangle, \qquad \begin{pmatrix} 0 \\ 1 \end{pmatrix} = |1/2, -1/2 \rangle.</me>
 				Then the action of the operators <m>\Gamma_3</m> and <m>\Gamma_{\pm}</m> can be rewritten in matrix form as
 				<me>
 					\Gamma_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}, \qquad \Gamma_+ = \frac{1}{\sqrt{2}} \begin{pmatrix} 0 \amp 1 \\ 0 \amp 0 \end{pmatrix}, \qquad \Gamma_- = \frac{1}{\sqrt{2}} \begin{pmatrix} 0 \amp 0 \\ 1 \amp 0 \end{pmatrix}.
 				</me>
 				We are usually interested in going back to the <m>\Gamma_1, \Gamma_2, \Gamma_3</m> basis. Since <m>\Gamma_{\pm} = \frac{1}{\sqrt{2}} (\Gamma_1 \pm i \Gamma_2),</m> we have
-				<men xml:id="equation-gamma12">\Gamma_1 = \frac{1}{\sqrt{2}}(\Gamma_+ + \Gamma_-), \qquad \Gamma_2= -\frac{i}{\sqrt{2}}(\Gamma_+ - \Gamma-).</men>
+				<men xml:id="equation-gamma12">\Gamma_1 = \frac{1}{\sqrt{2}}(\Gamma_+ + \Gamma_-), \qquad \Gamma_2= -\frac{i}{\sqrt{2}}(\Gamma_+ - \Gamma_-).</men>
 				Thus
 				<me>
-					 \qquad \Gamma_1 = \frac{1}{2} \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix}, \qquad \Gamma_2 = -\frac{i}{2} \begin{pmatrix} 0 \amp 1 \\ -1 \amp 0 \end{pmatrix}, \qquad \Gamma_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.
+					 \Gamma_1 = \frac{1}{2} \begin{pmatrix} 0 \amp 1 \\ 1 \amp 0 \end{pmatrix}, \qquad \Gamma_2 = -\frac{i}{2} \begin{pmatrix} 0 \amp 1 \\ -1 \amp 0 \end{pmatrix}, \qquad \Gamma_3 = \frac{1}{2} \begin{pmatrix} 1 \amp 0 \\ 0 \amp -1 \end{pmatrix}.
 				</me>
 				Those are none other than the Pauli matrices giving the defining representation of <m>SU(2)</m>! See <xref ref="example-defining-su2-so3" />. Thus we have recovered the two-dimensional representation of <m>\mathfrak{su}(2)</m> that is obtained from the infinitesimal generators of <m>SU(2)</m>.
 				</p>				
@@ -579,7 +579,7 @@
 					\Gamma_1 = \frac{1}{\sqrt{2}} \begin{pmatrix} 0 \amp 1 \amp 0 \\ 1 \amp 0 \amp 1 \\ 0 \amp 1 \amp 0 \end{pmatrix}, \qquad \Gamma_2 = - \frac{i}{\sqrt{2}} \begin{pmatrix} 0 \amp 1 \amp 0 \\ -1 \amp 0 \amp 1 \\ 0 \amp - 1 \amp 0 \end{pmatrix}, \qquad
 					\Gamma_3 = \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp -1 \end{pmatrix}.					
 				</me>
-				One can check that these matrices indeed satisfy the commutation relations of the <m>\mathfrak{su}(2)</m> Lie algebra. In fact, they are equivalent to the defining representation of <m>SO(3)</m> as presented in <xref ref="example-defining-su2-so3" />. Indeed, one can find a similarity transformation that brings the matrices of the defining representation of <m>SO(3)</m> into the matrices above (this is the similarity trasnformation that diagonalizes <m>\Gamma_3</m>).
+				One can check that these matrices indeed satisfy the commutation relations of the <m>\mathfrak{su}(2)</m> Lie algebra. In fact, they are equivalent to the defining representation of <m>SO(3)</m> as presented in <xref ref="example-defining-su2-so3" />. Indeed, one can find a similarity transformation that brings the matrices of the defining representation of <m>SO(3)</m> into the matrices above (this is the similarity transformation that diagonalizes <m>\Gamma_3</m>).
 				</p>
 			</example>
 		</subsection>
@@ -603,7 +603,7 @@
 			</md>
 			Therefore
 			<me>\Gamma^2 |j,m \rangle = j(j+1) |j,m \rangle.</me>
-			This Casimir invariant in physics corresponds to the total angular momentum, which you may have seen in your quantum mechanics class. It is the same for all states in a given irreducible representation of <m>\mathfrak{su}(2)</m>.
+			This Casimir invariant in physics corresponds to the square of the total angular momentum, which you may have seen in your quantum mechanics class. It is the same for all states in a given irreducible representation of <m>\mathfrak{su}(2)</m>.
 			</p>
 		</subsection>
 		
@@ -619,11 +619,11 @@
 			As mentioned there, these operators correspond to the angular momentum operators in quantum mechanics. 
 			</p>
 			
-			<p>Now comes the power of abstract mathematics. We can apply everyting that we have found about representation theory of <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m> to this particular representation of the Lie algebra. We know that we can decompose the space of functions of <m>(x,y,z)</m> in terms of how they transform under the irreducible representations of <m>SO(3)</m>. It is easier to work in spherical coordinates <m>(r,\theta,\phi)</m>, since the group of symmetries here is rotation, and so functions that are invariant under rotations will depend only on <m>(\theta,\phi)</m>. Then we can write a basis for spherically symmetric functions <m>f(\theta,\phi)</m> given by functions <m>Y^m_j(\theta,\phi)</m> that are eigenfunctions of <m>L_3</m>:
+			<p>Now comes the power of abstract mathematics. We can apply everything that we have found about representation theory of <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m> to this particular representation of the Lie algebra. We know that we can decompose the space of functions of <m>(x,y,z)</m> in terms of how they transform under the irreducible representations of <m>SO(3)</m>. It is easier to work in spherical coordinates <m>(r,\theta,\phi)</m>, since rotations leave <m>r</m> invariant, and hence only act on the angular variables <m>(\theta,\phi)</m>. Then we can write a basis for functions <m>f(\theta,\phi)</m> on the sphere given by functions <m>Y^m_j(\theta,\phi)</m> that are eigenfunctions of <m>L_3</m>:
 			<me>L_3 Y^m_j(\theta,\phi) = m Y^m_j(\theta, \phi).</me>
 			Moreover, by the construction of the Casimir invariant we know that these functions satisfy:
 			<me>L^2 Y^m_j(\theta,\phi) = j (j+1) Y^m_j(\theta,\phi).</me>
-			In other words, we decompose the space of spherically symmetric functions as a direct sum of subspaces that transform according to the irreducible representations of <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m>. Here we want true representations of <m>SO(3)</m>, the group of rotations, so we keep only the representations with <m>j</m> a non-negative integer. As a result, any spherically symmetric function can be written as a linear combination of the functions <m>Y^m_j(\theta,\phi)</m> satisfying the properties above, with <m>j=0,1,2,3,\ldots</m> and <m>m=-j,-j+1,\ldots,j-1,j</m>. The functions <m>Y^m_j(\theta,\phi)</m> are known as <term>spherical harmonics</term>, and will certainly show up when you study for instance the hydrogen atom in quantum mechanics. In our context, this is just a different point of view on representation theory of the group of rotations <m>SO(3)</m>. 
+			In other words, we decompose the space of functions on the sphere as a direct sum of subspaces that transform according to the irreducible representations of <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m>. Here we want true representations of <m>SO(3)</m>, the group of rotations, so we keep only the representations with <m>j</m> a non-negative integer. As a result, any function on the sphere can be written as a linear combination of the functions <m>Y^m_j(\theta,\phi)</m> satisfying the properties above, with <m>j=0,1,2,3,\ldots</m> and <m>m=-j,-j+1,\ldots,j-1,j</m>. The functions <m>Y^m_j(\theta,\phi)</m> are known as <term>spherical harmonics</term>, and will certainly show up when you study for instance the hydrogen atom in quantum mechanics. In our context, this is just a different point of view on representation theory of the group of rotations <m>SO(3)</m>. 
 			</p>
 		</subsection>
 		
@@ -646,7 +646,7 @@
 		<introduction>
 			<p>Now that we understand the irreducible representations of the Lie algebra <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m>, let us now go back to the representations of the Lie group <m>SO(3)</m>. We know that all irreducible representations of <m>\mathfrak{su}(2)</m> correspond to irreducible representations of the universal cover <m>SU(2)</m> by exponentiation. But what do they correspond to in terms of the Lie group <m>SO(3)</m>?</p>
 			
-			<p>To answer this question we need to define projective and spin representations, to which we now turn to.</p>
+			<p>To answer this question we need to define projective and spin representations, to which we now turn.</p>
 			
 		</introduction>
 		
@@ -655,13 +655,13 @@
 			
 			<p>One motivation for the definition of projective representations comes from quantum mechanics. In quantum mechanics, the state of a system is specified by a vector in some vector space (or Hilbert space) of possible states. This state is called the <q>wave-function</q> of the system.</p>
 			
-			<p>But this is not quite precise. The physical probability of finding the system in a state specified by a wave-function <m>\psi</m> is equal to the norm square <m>|\psi|^2 = \psi^* \psi</m>. In particular, two wave-functions that only differ by a phase give the same physical probability. So the wave-function is only really defined up to a phase factor: mathematically, the statement is that the state of a system is a vector in a projective vector space (or projective Hilbert space), where two vectors that differ by overall rescaling are identified.</p>
+			<p>But this is not quite precise. The physical probability of finding the system in a state specified by a wave-function <m>\psi</m> is equal to the norm squared <m>|\psi|^2 = \psi^* \psi</m>. In particular, two wave-functions that only differ by a phase give the same physical probability. So the wave-function is only really defined up to a phase factor: mathematically, the statement is that the state of a system is a vector in a projective vector space (or projective Hilbert space), where two vectors that differ by overall rescaling are identified.</p>
 			
-			<p>Now suppose that the system has a group of symmetries. As we have already seen, the group of symmetries act on the space of states of the system. In other words, we get a representation of the group as acting on the space of states. But in fact, since states are only defined up to overall rescaling, we do not really need an honest representation of the group; it is sufficient for the symmetry operations to transform the wavefunctions only up to rescaling. This is the idea behind projective representations.</p>
+			<p>Now suppose that the system has a group of symmetries. As we have already seen, the group of symmetries acts on the space of states of the system. In other words, we get a representation of the group as acting on the space of states. But in fact, since states are only defined up to overall rescaling, we do not really need an honest representation of the group; it is sufficient for the symmetry operations to transform the wave-functions only up to rescaling. This is the idea behind projective representations.</p>
 			
 			<definition>
 				<title>Projective representations</title>
-				<p>A <term>projective representation</term> of a group <m>G</m> is a collection of matrices <m>T(g)</m>, <m>g \in G</m>, such that it preserves the group structure up to a constant:
+				<p>A <term>projective representation</term> of a group <m>G</m> is a collection of matrices <m>T(g)</m>, <m>g \in G</m>, that preserve the group structure up to a constant:
 				<me>T(g) T(h) = c(g,h) T(g h)</me>
 				for some constants <m>c(g,h)</m>.
 				</p>
@@ -672,9 +672,9 @@
 				</p>
 			</definition>
 			
-			<p>This is precisely what we want in quantum mechanics, since overall rescaling of the wave-function by a phase factor does not change the physics. In other words, given a group of symmetry for a quantum mechanical system, we know that it acts on the space of states of the system as a projective representation. So our goal to understand the system is to classify projective representations of the group of symmetries.</p>
+			<p>This is precisely what we want in quantum mechanics, since overall rescaling of the wave-function by a phase factor does not change the physics. In other words, given a group of symmetries for a quantum mechanical system, we know that it acts on the space of states of the system as a projective representation. So our goal to understand the system is to classify projective representations of the group of symmetries.</p>
 			
-			<p>But how do we construct projective representations of a group <m>G</m>? We have already seen that the irreducible representations of a Lie algebra are in one-to-one correspondence with the irreducible ordinary representations of the associated simply-connected Lie group. As for projective representations, the key result is <term>Bargmann's theorem</term>, which tells us that for a large class of groups (which includes <m>SO(3)</m>, the Lorentz group and the Poincare group), <em>every projective unitary representation of <m>G</m> comes from an ordinary representation of the universal cover</em>. Great! In fact, for finite-dimensional representation this is always true regardless of the group. But in quantum mechanics the Hilbert space is often infinite-dimensional, so one has to be careful, but Bargmann's theorem holds for the groups of interest such as rotations, translations and Lorentz transformations.</p>
+			<p>But how do we construct projective representations of a group <m>G</m>? We have already seen that the irreducible representations of a Lie algebra are in one-to-one correspondence with the irreducible ordinary representations of the associated simply-connected Lie group. As for projective representations, the key result is <term>Bargmann's theorem</term>, which tells us that for a large class of groups (which includes <m>SO(3)</m>, the Lorentz group and the Poincaré group), <em>every projective unitary representation of <m>G</m> comes from an ordinary representation of the universal cover</em>. Great! In fact, for finite-dimensional representations this is always true regardless of the group. But in quantum mechanics the Hilbert space is often infinite-dimensional, so one has to be careful, but Bargmann's theorem holds for the groups of interest such as rotations, translations and Lorentz transformations.</p>
 			
 			<p>In the context of <m>SO(3)</m>, we know that its universal cover is <m>SU(2)</m>. So what this means is that all irreducible projective representations of <m>SO(3)</m> come from ordinary irreducible representations of <m>SU(2)</m>, which in turn correspond to irreducible representations of the Lie algebra <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m>, which we have already constructed. So we already know all projective representations of <m>SO(3)</m>!</p>
 			
@@ -687,9 +687,9 @@
 			
 			<p>There is a particular type of projective representations that is fundamental in physics. Those are called <term>spin representations</term>. They are defined for the special orthogonal groups <m>SO(n)</m> (and more generally for <m>SO(p,q)</m> - the discussion below can be easily adapted to this more general setup).</p>
 			
-			<p>Roughly speaking, spin representations are representations of the elements of <m>SO(n)</m> (which you can think of as rotations) that pick a sign when you rotate by an angle of <m>2 \pi</m> about an axis. Those are particular types of projective representations, since they preserve the group law only up to a sign. We call <term>spinors</term> the objects that transform according to spin representations of <m>SO(n)</m>, which should be contrasted with <term>tensors</term>, which are objects that transform according to ordinary representations of <m>SO(n)</m>.</p>
+			<p>Roughly speaking, spin representations are representations of the elements of <m>SO(n)</m> (which you can think of as rotations) that pick up a sign when you rotate by an angle of <m>2 \pi</m> about an axis. Those are particular types of projective representations, since they preserve the group law only up to a sign. We call <term>spinors</term> the objects that transform according to spin representations of <m>SO(n)</m>, which should be contrasted with <term>tensors</term>, which are objects that transform according to ordinary representations of <m>SO(n)</m>.</p>
 			
-			<p>The more precise definition of spin representations is in terms of the double cover of <m>SO(n)</m>. We have already seen that <m>SO(3)</m> has a double cover, which is given by the group <m>SU(2)</m>. It turns out that in general, the group <m>SO(n)</m> has a unique connected double cover. We call this double cover the <term>spin group</term>, and denote it by <m>Spin(n)</m>. Then there is a group homomorphism <m>Spin(n) \to SO(n)</m> whose kernel is <m>\mathbb{Z}_2</m>. Spin representations of <m>SO(n)</m> are defined as being the ordinary representations of the spin group <m>Spin(n)</m> that do not come from ordinary representations <m>SO(n)</m>.</p>
+			<p>The more precise definition of spin representations is in terms of the double cover of <m>SO(n)</m>. We have already seen that <m>SO(3)</m> has a double cover, which is given by the group <m>SU(2)</m>. It turns out that in general, the group <m>SO(n)</m> has a unique connected double cover. We call this double cover the <term>spin group</term>, and denote it by <m>Spin(n)</m>. Then there is a group homomorphism <m>Spin(n) \to SO(n)</m> whose kernel is <m>\mathbb{Z}_2</m>. Spin representations of <m>SO(n)</m> are defined as being the ordinary representations of the spin group <m>Spin(n)</m> that do not come from ordinary representations of <m>SO(n)</m>.</p>
 			
 			<p>In the case of <m>SO(3)</m>, its unique connected double cover is <m>SU(2)</m>, and hence <m>Spin(3) \cong SU(2)</m>. Therefore, we know that all ordinary representations of <m>SU(2)</m> that do not come from ordinary representations of <m>SO(3)</m> are spin representations.</p>
 			
@@ -700,9 +700,9 @@
 			
 			<p>With this under our belt, we can now go back to representation theory of <m>SO(3)</m>. In the previous section we constructed all irreducible representations of the Lie algebra <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m> using the highest weight construction. We obtained an infinite tower of irreducible representations, indexed by a non-negative half-integer <m>j</m>, with dimensions <m>2j+1</m>.</p>
 			
-			<p>We know that these representations are in one-to-one correspondence with the irreducible representations of the simply connected Lie group <m>SU(2)</m>. But what we are often interested in in physics is the group of rotations <m>SO(3)</m>, not <m>SU(2)</m>. What do the representations of the Lie algebra <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m> correspond to in terms of the non-simply connected Lie group <m>SO(3)</m>?</p>
+			<p>We know that these representations are in one-to-one correspondence with the irreducible representations of the simply connected Lie group <m>SU(2)</m>. But in physics we are often interested in the group of rotations <m>SO(3)</m>, not <m>SU(2)</m>. What do the representations of the Lie algebra <m>\mathfrak{su}(2) \cong \mathfrak{so}(3)</m> correspond to in terms of the non-simply connected Lie group <m>SO(3)</m>?</p>
 			
-			<p>From the previous discussion, from Bargmann's theorem we know that exponentiating the representations of <m>\mathfrak{su}(2)</m> will generally give projective representations of <m>SO(3)</m>. Moreover, since <m>SU(2)</m> is the unique connected double cover of <m>SO(3)</m>, we know that they will all be either ordinary or spin representations of <m>SO(3)</m>. How do we distinguish between the two?</p>
+			<p>From the previous discussion and Bargmann's theorem, we know that exponentiating the representations of <m>\mathfrak{su}(2)</m> will generally give projective representations of <m>SO(3)</m>. Moreover, since <m>SU(2)</m> is the unique connected double cover of <m>SO(3)</m>, we know that they will all be either ordinary or spin representations of <m>SO(3)</m>. How do we distinguish between the two?</p>
 			
 			<p>Let us first work out an example. Consider the spin-<m>1/2</m> representation of <m>\mathfrak{su}(2)</m>, with <m>j=1/2</m>. The representation is given by the Pauli matrices <xref ref="equation-pauli" />, reproduced here for convenience:
 			<me>
@@ -726,7 +726,7 @@
 			where <m>I</m> is the <m>2 \times 2</m> identity matrix. But in <m>SO(3)</m>, rotating about an axis by <m>2 \pi</m> should be the identity transformation, not minus the identity transformation! Thus we conclude that this representation does not quite preserve the group structure: it preserves it only up to sign. That is, it is a spin representation of <m>SO(3)</m>!
 			</p>
 			
-			<p>This was somehow expected, because when we constructed representations of <m>SO(3)</m> in terms of how tensors transform, we only obtained <m>(2j+1)</m>-dimensional representations with <m>j</m> a non-negative integer: we never saw the representations with <m>j</m> a half-integer.</p>
+			<p>This was somewhat expected, because when we constructed representations of <m>SO(3)</m> in terms of how tensors transform, we only obtained <m>(2j+1)</m>-dimensional representations with <m>j</m> a non-negative integer: we never saw the representations with <m>j</m> a half-integer.</p>
 			
 			<p>But what about the other representations of <m>SO(3)</m> with half-integer <m>j</m>? Are they ordinary or spin representations?</p>
 			
@@ -739,7 +739,7 @@
 			</ul>
 			</p>
 			
-			<p>Isn't that cool? Now you see how spinors come about in physics. As you may already know, in physics we call particles that transform according to ordinary representations <term>bosons</term> (they have integer spin), and particles that transform according to spin representations <term>fermions</term> (they have half-integer spins). Those have very different physical properties, due to the difference between Bose-Einstein and Fermi-Dirac statistics (the Pauli exclusion principle). For instance, particles that exchange forces, such as photons, gluons, the W and Z bosons, and the Higgs, are bosons. On the other hand, particles that make up matter, such as electrons, protons, muons, quarks, etc., are fermions. Cool, hey?</p>
+			<p>Isn't that cool? Now you see how spinors come about in physics. As you may already know, in physics we call particles that transform according to ordinary representations <term>bosons</term> (they have integer spin), and particles that transform according to spin representations <term>fermions</term> (they have half-integer spins). Those have very different physical properties, due to the difference between Bose-Einstein and Fermi-Dirac statistics (the Pauli exclusion principle). For instance, particles that mediate forces, such as photons, gluons, the W and Z bosons, and the Higgs, are bosons. On the other hand, particles that make up matter, such as electrons, protons, muons, quarks, etc., are fermions. Cool, hey?</p>
 		</subsection>
     	
 	</section>
@@ -770,7 +770,7 @@
 			
 			<p>We also noticed that symmetry properties of the objects <m>T_{ijk}</m> under permutations of indices are preserved by the transformation rules (for instance, symmetric tensors are mapped to symmetric tensors). Thus restricting to tensors with specific symmetry properties defines proper invariant subspaces, or subrepresentations. In this way we can build all kinds of tensor representations of <m>SO(3)</m>. We claimed in <xref ref="section-representation-so3-tensors"/> that for <m>SO(3)</m>, all irreducible representations correspond to symmetric traceless tensors, which are indexed by a non-negative integer <m>j</m> (the rank of the tensor, or the number of indices), and have dimension <m>2j + 1</m>.</p>
 			
-			<p>The case of <m>SO(N)</m> is very similar. Tensors are still defined by how they transform under <m>n</m>-dimensional rotations, as in <xref ref="equation-trans-tensors-son"/>, but with <m>R \in SO(N)</m>. For instance, a tensor <m>T_{ijk}</m>, as in <xref ref="equation-trans-tensors-son"/>, transforms in the <m>N^3</m>-dimensional tensor product representation <m>\mathbf{N}^3 = \mathbf{N} \otimes \mathbf{N} \otimes \mathbf{N}</m>. As for <m>SO(3)</m>, tensors with particular symmetry properties define subrepresentations of these tensor product representations. However, for <m>SO(N)</m> irreducible representations are not simply given by symmetric traceless tensors anymore. The study of irreducible representations of <m>SO(N)</m> in terms of symmetry properties of tensors uses <term>Young tableaux</term>, which we will not discuss in this class (but feel free to research them if you are interested!). The idea is to look at the general tensor product representation <m> \mathbf{N} \otimes \cdots \otimes \mathbf{N}</m>, which is generally reducible, and look at how it decomposes as a direct sum of irreducible representations. This involves the study of <term>Clebsch-Gordan coefficients,</term> which is another interesting topic that we will not study in this class.</p>
+			<p>The case of <m>SO(N)</m> is very similar. Tensors are still defined by how they transform under <m>N</m>-dimensional rotations, as in <xref ref="equation-trans-tensors-son"/>, but with <m>R \in SO(N)</m>. For instance, a tensor <m>T_{ijk}</m>, as in <xref ref="equation-trans-tensors-son"/>, transforms in the <m>N^3</m>-dimensional tensor product representation <m>\mathbf{N}^3 = \mathbf{N} \otimes \mathbf{N} \otimes \mathbf{N}</m>. As for <m>SO(3)</m>, tensors with particular symmetry properties define subrepresentations of these tensor product representations. However, for <m>SO(N)</m> irreducible representations are not simply given by symmetric traceless tensors anymore. The study of irreducible representations of <m>SO(N)</m> in terms of symmetry properties of tensors uses <term>Young tableaux</term>, which we will not discuss in this class (but feel free to research them if you are interested!). The idea is to look at the general tensor product representation <m> \mathbf{N} \otimes \cdots \otimes \mathbf{N}</m>, which is generally reducible, and look at how it decomposes as a direct sum of irreducible representations. This involves the study of <term>Clebsch-Gordan coefficients</term>, which is another interesting topic that we will not study in this class.</p>
 			
 			<p>Let us also remark that we can identify the special representation known as the adjoint representation (which is the exponentiated version of the adjoint representation for the Lie algebra) in terms of tensors for <m>SO(N)</m> in general. Rank two anti-symmetric tensors <m>A_{ij} = - A_{ji}</m> transform under the adjoint representation. Indeed, a rank two anti-symmetric tensor has <m>\frac{1}{2} N (N-1)</m> independent components, which is the dimension of the adjoint representation of <m>SO(N)</m> (also the dimension of the Lie group).</p>
 		</subsection>
@@ -778,14 +778,14 @@
 		<subsection>
 			<title>Tensor representations of <m>SU(N)</m></title>
 			
-			<p>Let us now move on to the study of tensor representations of <m>SU(N)</m>. We now want to contruct tensors that transform in certain ways under special unitary transformations <m>U \in SU(N)</m>. The key difference with <m>SO(N)</m> is that the matrices <m>U</m> are unitary, and, in particular, complex-valued. So the transformations <m>U</m> and <m>U^\dagger</m> are different transformations. So we should really construct objects that transform according to products of <m>U</m>s and <m>U^\dagger</m>s. More precisely, what we are saying here is that the defining <m>\mathbf{N}</m> representation of <m>SU(N)</m> is complex-valued, so we can construct tensor products of <m>\mathbf{N}</m> with itself, but also with its complex conjugate representation <m>\overline{\mathbf{N}}</m>.</p>
+			<p>Let us now move on to the study of tensor representations of <m>SU(N)</m>. We now want to construct tensors that transform in certain ways under special unitary transformations <m>U \in SU(N)</m>. The key difference with <m>SO(N)</m> is that the matrices <m>U</m> are unitary, and, in particular, complex-valued. So the transformations <m>U</m> and <m>U^\dagger</m> are different transformations. So we should really construct objects that transform according to products of <m>U</m>s and <m>U^\dagger</m>s. More precisely, what we are saying here is that the defining <m>\mathbf{N}</m> representation of <m>SU(N)</m> is complex-valued, so we can construct tensor products of <m>\mathbf{N}</m> with itself, but also with its complex conjugate representation <m>\overline{\mathbf{N}}</m>.</p>
 			
 			<p>There is a neat way of keeping track of objects that transform according to <m>U</m> and <m>U^\dagger</m>. We will use upper and lower indices. An object with upper indices will transform according to products of <m>U</m>s, while an object with lower indices will transform according to products of <m>U^\dagger</m>s. We can of course also have objects with both lower and upper indices, which will transform accordingly. Concretely, what we are doing is identifying the operation of complex conjugation as raising or lowering an index:
 			<me>\psi_i := (\psi^*)^i.</me>
 			This is of course just a notational convention, but it is very useful to keep track of the transformation properties of tensors.
 			</p>
 			
-			<p>We then denote the components of a unitary matrix <m>U</m> by <m>{U^i}_a</m>. Its transpose matrix <m>U^\dagger</m> then have components <m>{(U^\dagger)^a}_i</m>. With this convention the upshot is that to construct objects with appropriate transformation properties under unitary transformations, we should always sum only over one index that is upper and one that is lower. This follows because of the unitary property that <m>U^\dagger U = I</m>, or, in index notation,
+			<p>We then denote the components of a unitary matrix <m>U</m> by <m>{U^i}_a</m>. Its conjugate transpose <m>U^\dagger</m> then has components <m>{(U^\dagger)^a}_i</m>. With this convention the upshot is that to construct objects with appropriate transformation properties under unitary transformations, we should always sum only over one index that is upper and one that is lower. This follows because of the unitary property that <m>U^\dagger U = I</m>, or, in index notation,
 			<me>\sum_{j=1}^N {(U^\dagger)^b}_j {U^j}_a = \delta^b_a.</me>
 			</p>
 			
@@ -794,7 +794,7 @@
 			It thus defines the tensor product representation <m>\mathbf{N} \otimes \mathbf{N} \otimes \overline{\mathbf{N}}</m>.
 			</p>
 			
-			<p>The task now is to identify proper invariant subspaces, or subrepresentations, of these tensor representations. Using the exact same argument as for <m>SO(N)</m>, it is straightforward to show that symmetry properties of tensor according to permutations of upper indices and lower indices separately are preserved by the transformation rule. For instance, a tensor that is fully symmetric under permutations of its upper indices is mapped to a tensor that is also fully symmetric under permutations of its upper indices. However, we cannot exchange upper and lower indices; symmetries under such permutations would not be preserved by the transformation rule.</p>
+			<p>The task now is to identify proper invariant subspaces, or subrepresentations, of these tensor representations. Using the exact same argument as for <m>SO(N)</m>, it is straightforward to show that symmetry properties of tensors with respect to permutations of upper indices and lower indices separately are preserved by the transformation rule. For instance, a tensor that is fully symmetric under permutations of its upper indices is mapped to a tensor that is also fully symmetric under permutations of its upper indices. However, we cannot exchange upper and lower indices; symmetries under such permutations would not be preserved by the transformation rule.</p>
 			
 			<p>Is there an analog of the trace that was preserved by special orthogonal transformations? Yes, but it must now involve summing over an upper and lower index. Indeed, one sees that, for instance,
 			<md>
@@ -806,11 +806,11 @@
 			Therefore, the object <m>\sum_{i=1}^N T^{j i}_i</m> transforms like a tensor with one single upper index (i.e. in the <m>\mathbf{N}</m> defining representation of <m>SU(N)</m>). So summing over one upper and one lower index for any tensor creates a subrepresentation. We call this operation taking the trace of a tensor.
 			</p>
 			
-			<p>Since taking the trace always defines a subrepresentation, to understand irreducible representations of <m>SU(N)</m> we know that we should look for traceless tensors that have appropriate symmetry properties upstairs and downstairs. In general, the study of irreducible representations from this point of view involves Young tableaux, as already mentioned for <m>SO(N)</m>. The idea is similar, where we now look at general tensor products <m>\mathbf{N} \otimes \cdots \mathbf{N} \otimes \overline{\mathbf{N}} \otimes \cdots \otimes \overline{\mathbf{N}},</m> and study their decompositions as direct sums of irreducible representations using Clebsch-Gordan coefficients.</p>
+			<p>Since taking the trace always defines a subrepresentation, to understand irreducible representations of <m>SU(N)</m> we know that we should look for traceless tensors that have appropriate symmetry properties upstairs and downstairs. In general, the study of irreducible representations from this point of view involves Young tableaux, as already mentioned for <m>SO(N)</m>. The idea is similar, where we now look at general tensor products <m>\mathbf{N} \otimes \cdots \otimes \mathbf{N} \otimes \overline{\mathbf{N}} \otimes \cdots \otimes \overline{\mathbf{N}},</m> and study their decompositions as direct sums of irreducible representations using Clebsch-Gordan coefficients.</p>
 			
 			<p>We will not discuss Young tableaux in this course, but let us at least enumerate the first few non-trivial tensor representations of <m>SU(N)</m>:</p>
 			<table>
-				<caption>The first few tensor representations of <m>SU(N)</m></caption>
+				<title>The first few tensor representations of <m>SU(N)</m></title>
 				<tabular left="minor" top="minor">
 					<row bottom="minor">
 						<cell>Tensor</cell>
@@ -847,7 +847,7 @@
 			
 			<p>We already know the irreducible representations of <m>SU(2)</m>, since they are in one-to-one correspondence, through exponentiation, with the irreducible representations of its Lie algebra <m>\mathfrak{su}(2)</m>. We already constructed those using the highest weight construction, and obtained an infinite family indexed by a non-negative half-integer <m>j</m>, with dimensions <m>2j+1</m>. Let us see how those arise from the point of view of tensor representations.</p>
 			
-			<p>Just as for <m>SO(3)</m>, it turns that <m>SU(2)</m> is very special. In the case of <m>SO(3)</m>, what was particular about it is that irreducible representations were all given by symmetric traceless tensors. In the case of <m>SU(2)</m>, it turns out that <em>all irreducible representations are constructed from symmetric tensors with only upper indices</em>. In other words, for <m>SU(2)</m>, we do not need tensors with lower indices. We will see in a second why.</p>
+			<p>Just as for <m>SO(3)</m>, it turns out that <m>SU(2)</m> is very special. In the case of <m>SO(3)</m>, what was particular about it is that irreducible representations were all given by symmetric traceless tensors. In the case of <m>SU(2)</m>, it turns out that <em>all irreducible representations are constructed from symmetric tensors with only upper indices</em>. In other words, for <m>SU(2)</m>, we do not need tensors with lower indices. We will see in a second why.</p>
 			
 			<p>So all irreducible representations of <m>SU(2)</m> correspond to fully symmetric tensors <m>T^{i_1 \cdots i_n}</m>. So we obtain an infinite family of irreducible representations, indexed by a non-negative integer <m>n</m>. What is the dimension of such a representation? Recall that the indices <m>i_1</m> to <m>i_n</m> can only take values <m>1</m> or <m>2</m>, since we are considering <m>SU(2)</m>, and its defining representation is two-dimensional. Thus the independent components of a fully symmetric tensor <m>T^{i_1 \cdots i_n}</m> are:
 			<me>T^{1 1 \cdots 1}, \qquad T^{2 1 \cdots 1}, \qquad T^{2 2 1 \cdots 1}, \qquad \ldots \qquad T^{2 2 \cdots 2}.</me>
@@ -887,12 +887,12 @@
 			</p>
 			
 			<p>One can check using matrix multiplication that Pauli matrices satisfy the property that
-			<me>T_i T_j = - T_j T_i \qquad \text{for } i \neq j, \qquad T_i^2 = I.</me>
+			<me>T_i T_j = - T_j T_i \qquad \text{for } i \neq j, \qquad T_i^2 = \frac{1}{4} I.</me>
 			Since <m>T_1</m> and <m>T_3</m> are real-valued, it thus follows that
-			<me>T_2 T_1^* T_2 = T_2 T_1 T_2 = - T_1, \qquad T_2 T_3^* T_2 = T_2 T_3 T_2 = - T_3.</me>
+			<me>4 T_2 T_1^* T_2 = 4 T_2 T_1 T_2 = - T_1, \qquad 4 T_2 T_3^* T_2 = 4 T_2 T_3 T_2 = - T_3.</me>
 			As for <m>T_2</m>, we see that <m>T_2^* = - T_2</m>, and thus
-			<me>T_2 T_2^* T_2 = - T_2 T_2 T_2 = - T_2.</me>
-			Thus, if we set <m>S=T_2</m>, and hence <m>S^{-1} = T_2</m>, we get that
+			<me>4 T_2 T_2^* T_2 = - 4 T_2 T_2 T_2 = - T_2.</me>
+			Thus, if we set <m>S= 2 T_2</m>, and hence <m>S^{-1} = 2 T_2</m>, we get that
 			<m>T_k^* = - S T_k S^{-1},</m>
 			 as required. Finally, since <m>T_2</m> is anti-symmetric, we conclude that the defining representation of <m>SU(2)</m> is pseudo-real.
 			</p>
@@ -910,9 +910,9 @@
 		<subsection>
 			<title>Tensor representations of <m>SU(3)</m></title>
 			
-			<p>Let us now look at <m>SU(3)</m>. In this case, the defining representation <m>\mathbf{3}</m> is complex, and we need to consider general tensor products <m>\mathbf{3} \otimes \cdots \mathbf{3} \otimes \overline{\mathbf{3}} \otimes \cdots \otimes \overline{\mathbf{3}}.</m></p>
+			<p>Let us now look at <m>SU(3)</m>. In this case, the defining representation <m>\mathbf{3}</m> is complex, and we need to consider general tensor products <m>\mathbf{3} \otimes \cdots \otimes \mathbf{3} \otimes \overline{\mathbf{3}} \otimes \cdots \otimes \overline{\mathbf{3}}.</m></p>
 			
-			<p>For <m>SU(3)</m>, the statement is that <em>all irreducible representations are given by traceless tensors that are fully symmetric upstairs an downstairs individually</em>. That is, tensors of the form <m>T^{i_1 \cdots i_p}_{k_1 \cdots k_q}</m> that are traceless and fully symmetric under permutations of the <m>i_a</m> and the <m>k_b</m> separately.</p>
+			<p>For <m>SU(3)</m>, the statement is that <em>all irreducible representations are given by traceless tensors that are fully symmetric upstairs and downstairs individually</em>. That is, tensors of the form <m>T^{i_1 \cdots i_p}_{k_1 \cdots k_q}</m> that are traceless and fully symmetric under permutations of the <m>i_a</m> and the <m>k_b</m> separately.</p>
 			
 			<p>Thus we conclude that irreducible representations of <m>SU(3)</m> are indexed by two non-negative integers <m>(p,q)</m>, corresponding to the number of upper and lower indices respectively. What is the dimension of such a representation?</p>
 			
@@ -928,12 +928,12 @@
 			<proof>
 				<p>A tensor <m>T^{i_1 \cdots i_p}_{k_1 \cdots k_q}</m> that is fully symmetric under permutations of the <m>i_a</m> and the <m>k_b</m> separately has
 				<men xml:id="equation-number-fully">\left( \frac{1}{2}(p+1)(p+2) \right) \left( \frac{1}{2}(q+1)(q+2) \right)</men>
-				independent components. We then need to impose the tracelessness condition, which will impose a number of constraints. Let us count the number of constraints, which are independent, and then substract this number from the number of above to get the number of independent components of a traceless tensor that is fully symmetric upstairs and downstairs.
+				independent components. We then need to impose the tracelessness condition, which will impose a number of constraints. Let us count the number of constraints, which are independent, and then subtract this number from the number above to get the number of independent components of a traceless tensor that is fully symmetric upstairs and downstairs.
 				</p>
 				
 				<p>To impose that a tensor is traceless, we need to sum over one upper and one lower index. We can choose any of those, since the tensor is fully symmetric upstairs and downstairs. Thus we need to impose the conditions
-				<me>\sum_{a=1}^3 T^{a i_2 \cdots i_p}_{a k_2 \cdots k_p} = 0.</me>
-				How many constraints does this give? Well, the indices <m>i_2, \ldots, i_p</m> and <m>k_2,\ldots, k_p</m> can take any values here. So the number of constraints is the number of independent components of a tensor with <m>p-1</m> upper indices and <m>q-1</m> lower indices that is fully symmetric upstairs and downstairs. By <xref ref="equation-number-fully"/>, this is
+				<me>\sum_{a=1}^3 T^{a i_2 \cdots i_p}_{a k_2 \cdots k_q} = 0.</me>
+				How many constraints does this give? Well, the indices <m>i_2, \ldots, i_p</m> and <m>k_2,\ldots, k_q</m> can take any values here. So the number of constraints is the number of independent components of a tensor with <m>p-1</m> upper indices and <m>q-1</m> lower indices that is fully symmetric upstairs and downstairs. By <xref ref="equation-number-fully"/>, this is
 				<men xml:id="equation-number-constraints">\left( \frac{1}{2}(p)(p+1) \right) \left( \frac{1}{2}(q)(q+1) \right).</men>
 				</p>
 				
@@ -944,9 +944,9 @@
 				</p>
 			</proof>
 			
-			<p>To end this section, let us list the first few irreducible representations of <m>SU(3)</m> in terms of the integers <m>(p,q)</m>. We write the representation in terms of dimension, and give its name when appropriate.</p>
+			<p>To end this section, let us list the first few irreducible representations of <m>SU(3)</m> in terms of the integers <m>(p,q)</m>. We write the representation in terms of its dimension, and give its name when appropriate.</p>
 			<table>
-				<caption>The first few irreducible representations of <m>SU(3)</m></caption>
+				<title>The first few irreducible representations of <m>SU(3)</m></title>
 				<tabular left="minor" top="minor">
 					<row bottom="minor">
 						<cell><m>(p,q)</m></cell>
@@ -987,7 +987,7 @@
 				</tabular>
 			</table>
 			
-			<p>In fact, there is an interesting story here. In the early 1960s, nine short-lived baryonic particles had been observed. They all shared similar properties and masses. So it was believes that those should live some irreducible representation of the symmetry group of the theory. Using the fact that 8 spin 0 mesons and 8 spin 1/2 baryons, Gell-Mann proposed that the symmetry group of the strong force should be <m>SU(3)</m>, and that those came in the adjoint representation of <m>SU(3)</m>. Then, since there is no <m>9</m>-dimensional irreducible representation for <m>SU(3)</m>, he made the striking prediction that there should be a 10th short-lived baryonic particle with similar properties and masses as the nine other ones, so that they transformed in the <m>10</m>-dimensional irreducible representations of <m>SU(3)</m>. The missing particle was soon found. Gell-Mann's prediction is a remarkable achivement of representation theory in particle physics!</p>
+			<p>In fact, there is an interesting story here. In the early 1960s, nine short-lived baryonic particles had been observed. They all shared similar properties and masses. So it was believed that those should live in some irreducible representation of the symmetry group of the theory. Using the fact that 8 spin 0 mesons and 8 spin 1/2 baryons had been observed, Gell-Mann proposed that the symmetry group of the strong force should be <m>SU(3)</m>, and that those came in the adjoint representation of <m>SU(3)</m>. Then, since there is no <m>9</m>-dimensional irreducible representation for <m>SU(3)</m>, he made the striking prediction that there should be a 10th short-lived baryonic particle with properties and mass similar to the nine other ones, so that they transformed in the <m>10</m>-dimensional irreducible representation of <m>SU(3)</m>. The missing particle was soon found. Gell-Mann's prediction is a remarkable achievement of representation theory in particle physics!</p>
 		</subsection>
 		
 	</section>
@@ -1011,20 +1011,20 @@
 		<subsection>
 			<title>The Standard Model of particle physics</title>
 			
-			<p>In this section we summarize some representation-theoretic aspects of the Standard Model in particle physics. For more on the mathematical formulation of the Standard Model, see for instance this <url href="https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model">wikipedia page</url></p>.
+			<p>In this section we summarize some representation-theoretic aspects of the Standard Model in particle physics. For more on the mathematical formulation of the Standard Model, see for instance this <url href="https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model">Wikipedia page</url>.</p>
 			
-			<p>It has been emphasized a number of times in this course that states of a quantum mechanical systems can be labeled using irreducible representations of the group of symmetries. In quantum field theory, these states correspond to particles. So in the particle physics, we can label particles in terms of how they transform under the group of symmetries, i.e., in terms of the corresponding representations.</p>
+			<p>It has been emphasized a number of times in this course that states of a quantum mechanical system can be labeled using irreducible representations of the group of symmetries. In quantum field theory, these states correspond to particles. So in particle physics, we can label particles in terms of how they transform under the group of symmetries, i.e., in terms of the corresponding representations.</p>
 			
-			<p>There are two sources of symmetries in the Standard Model of particle physics. One is the Lorentz group (or Poincare group) corresponding to symmetries of spacetime. So we can label particles according to how they transform under the Lorentz group. We have not seen yet the representations of the Lorentz group, but, roughly speaking, they are similar to the representations of <m>SO(3)</m>. In particular, this source of symmetry gives rise to the spin of a particle, which tells us in which representation of the Lorentz group it transforms.</p>
+			<p>There are two sources of symmetries in the Standard Model of particle physics. One is the Lorentz group (or Poincaré group) corresponding to symmetries of spacetime. So we can label particles according to how they transform under the Lorentz group. We have not seen yet the representations of the Lorentz group, but, roughly speaking, they are similar to the representations of <m>SO(3)</m>. In particular, this source of symmetry gives rise to the spin of a particle, which tells us in which representation of the Lorentz group it transforms.</p>
 			
 			<p>Another source of symmetries is the gauge group of the Standard Model, which is a group of transformations of the theory that leaves the physics invariant (such as the <m>U(1)</m> transformations of the electromagnetic potential in electromagnetism). It turns out that the gauge group of the Standard Model is <m>SU(3) \times SU(2) \times U(1)</m>. The <m>SU(2) \times U(1)</m> factor comes from the electroweak force, while the <m>SU(3)</m> factor corresponds to the strong force. Therefore, particles are labeled by how they transform under this gauge group: in other words, they are labeled by representations of <m>SU(3)</m>, <m>SU(2)</m> and <m>U(1)</m>.</p>
 			
-			<p>Recall the irreducible representations of <m>U(1)</m> are all one-dimensional (since <m>U(1)</m> is abelian), and take the form <m>e^{i k \theta}</m> with <m>\theta \in [0,2 \pi)</m> and <m>k</m> a non-negative integer. So they are indexed by an integer, which we call the charge. It is customary in the Standard Model to specify this charge as being the so-called <q>weak hypercharge</q>, which is not quite an integer, but rather a rational number.</p>
+			<p>Recall that the irreducible representations of <m>U(1)</m> are all one-dimensional (since <m>U(1)</m> is abelian), and take the form <m>e^{i k \theta}</m> with <m>\theta \in [0,2 \pi)</m> and <m>k</m> an integer. So they are indexed by an integer, which we call the charge. It is customary in the Standard Model to specify this charge as being the so-called <q>weak hypercharge</q>, which is not quite an integer, but rather a rational number.</p>
 			
-			<p>So we usually specify a representation of <m>SU(3) \times SU(2) \times U(1)</m> as <m>(\mathbf{p}, \mathbf{q})_n</m>, where <m>\mathbf{p}</m> is the <m>p</m>-dimensional representation of <m>SU(3)</m>, <m>\mathbf{q}</m> is the <m>q</m>-dimensional representation of <m>SU(2)</m>, and <m>n</m> is the weak hypercharge. With this notation, we can list the particles of the Standard Model, with their spin (representation of the Lorentz group) and their representation under <m>SU(3) \times SU(2) \times U(1)</m>. The following standard table is pretty much taken from <url href="https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model">wikipedia</url>.</p>
+			<p>So we usually specify a representation of <m>SU(3) \times SU(2) \times U(1)</m> as <m>(\mathbf{p}, \mathbf{q})_n</m>, where <m>\mathbf{p}</m> is the <m>p</m>-dimensional representation of <m>SU(3)</m>, <m>\mathbf{q}</m> is the <m>q</m>-dimensional representation of <m>SU(2)</m>, and <m>n</m> is the weak hypercharge. With this notation, we can list the particles of the Standard Model, with their spin (representation of the Lorentz group) and their representation under <m>SU(3) \times SU(2) \times U(1)</m>. The following standard table is pretty much taken from <url href="https://en.wikipedia.org/wiki/Mathematical_formulation_of_the_Standard_Model">Wikipedia</url>.</p>
 			
 			<table xml:id="table-standard-model">
-				<caption>The Standard Model of particle physics</caption>
+				<title>The Standard Model of particle physics</title>
 				<tabular left="minor" top="minor">
 					<row bottom="minor">
 						<cell>Particle</cell>
@@ -1038,7 +1038,7 @@
 					</row>
 					<row>
 						<cell><m>B</m></cell>
-						<cell><m>Z</m> boson</cell>
+						<cell><m>B</m> boson</cell>
 						<cell right="minor"><m>(\mathbf{1}, \mathbf{1})_0</m></cell>
 					</row>
 					<row>
@@ -1074,7 +1074,7 @@
 					<row>
 						<cell><m>\ell_L</m></cell>
 						<cell>left-handed lepton</cell>
-						<cell right="minor"><m>(\mathbf{1}, \mathbf{2})_{1}</m></cell>
+						<cell right="minor"><m>(\mathbf{1}, \mathbf{2})_{-1}</m></cell>
 					</row>
 					<row bottom="minor">
 						<cell><m>\ell_L^c</m></cell>
@@ -1098,10 +1098,10 @@
 			
 			<p>A few things to note:			</p>
 			<ul>
-				<li>The spin <m>1</m> particles, which correspond to the gauge bosons (that carry forces), all come in the adjoint representations of <m>SU(3)</m>, <m>SU(2)</m> and <m>U(1)</m>. This is a general feature, gauge bosons generally transform according to the adjoint representation.</li>
-				<li>The matter particles, i.e. those that compose matter, such as electrons, muons, quarks, etc. all correspond to spin <m>1/2</m> particles (i.e. they are spinors).</li>
+				<li>The spin <m>1</m> particles, which correspond to the gauge bosons (that carry forces), all come in the adjoint representations of <m>SU(3)</m>, <m>SU(2)</m> and <m>U(1)</m>. This is a general feature; gauge bosons generally transform according to the adjoint representation.</li>
+				<li>The matter particles, i.e. those that compose matter, such as electrons, muons, quarks, etc., all correspond to spin <m>1/2</m> particles (i.e. they are spinors).</li>
 				<li>The Higgs boson is the only spin <m>0</m> particle.</li>
-				<li>However, with the recent discovery of neutrino masses and neutrino oscillation, it is generally believed that one more particle should be added to the Standard Model, which would responsible for giving masses to the neutrinos. This particle is the <q>right-handed neutrino</q>, which would transform according to the trivial representation <m>(\mathbf{1}, \mathbf{1})_0</m>. The existence of the right-handed neutrino has not been confirmed experimentally however.</li>
+				<li>However, with the recent discovery of neutrino masses and neutrino oscillations, it is generally believed that one more particle should be added to the Standard Model, which would be responsible for giving masses to the neutrinos. This particle is the <q>right-handed neutrino</q>, which would transform according to the trivial representation <m>(\mathbf{1}, \mathbf{1})_0</m>. The existence of the right-handed neutrino has not been confirmed experimentally however.</li>
 			</ul>
 
 			<p>This is all very cool. But, from a theoretical physics viewpoint, the representations that appear in the Standard Model appear rather random. Why are there particles transforming in the <m>(\mathbf{3},\mathbf{2})_{1/3}</m> representation, but not in, say, the <m>(\overline{\mathbf{3}}, \mathbf{2})_{1/3}</m> representation? Who chose this seemingly random list of representations?</p>
@@ -1116,10 +1116,10 @@
 			
 			<p>Perhaps the simplest embedding of <m>SU(3) \times SU(2) \times U(1)</m> as a subgroup of a larger group is
 			<me>SU(3) \times SU(2) \times U(1) \subset SU(5).</me>
-			This embedding can be seen in terms of the defining representations. Roughly speaking, one constructs a subgroup of <m>5 \times 5</m> special unitary matrices by looking at those that are block diagonal, with a <m>3 \times 3</m> block with determinant one (<m>SU(3)</m>) and a <m>2 \times 2</m> block with determinant one (<m>SU(2)</m>). You also include diagonal matrices of the form  <m>\text{diag}(a,a,b,b,b)</m> with <m>a^2 b^3 = 1</m>, which generates a copy of <m>U(1)</m>. 
+			This embedding can be seen in terms of the defining representations. Roughly speaking, one constructs a subgroup of <m>5 \times 5</m> special unitary matrices by looking at those that are block diagonal, with a <m>3 \times 3</m> block with determinant one (<m>SU(3)</m>) and a <m>2 \times 2</m> block with determinant one (<m>SU(2)</m>). You also include diagonal matrices of the form <m>\text{diag}(a,a,a,b,b)</m> with <m>a^3 b^2 = 1</m>, which generate a copy of <m>U(1)</m>. 
 			</p>
 			
-			<p>Now given irreducible representations of <m>SU(5)</m>, one can restrict to the subgroup <m>SU(3) \times SU(2) \times U(1) \subset SU(5)</m>. Those will generally now be reducible representations of the subgroup. One can work out how those decompose as direct sums of irreducible representations of the subgroups. Such restriction and decomposition are called branching rules in physics, and some textbooks include tons of table of such branching rules (see for instance Slansky's book <url href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.126.1581\amp rep=rep1\amp type=pdf">Group Theory for Unified Model Building</url>.)</p>
+			<p>Now given irreducible representations of <m>SU(5)</m>, one can restrict to the subgroup <m>SU(3) \times SU(2) \times U(1) \subset SU(5)</m>. Those will generally now be reducible representations of the subgroup. One can work out how those decompose as direct sums of irreducible representations of the subgroup. Such restriction and decomposition are called branching rules in physics, and some textbooks include tons of tables of such branching rules (see for instance Slansky's review <url href="http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.126.1581&amp;rep=rep1&amp;type=pdf">Group Theory for Unified Model Building</url>).</p>
 			
 			<p>Let us then look at the simplest irreducible representations of <m>SU(5)</m>. We know what those are: they are the tensor representations that we constructed earlier. Here are the first few, with how they decompose as direct sums of irreducible representations of the subgroup <m>SU(3) \times SU(2) \times U(1) \subset SU(5)</m>:
 			<md>
@@ -1127,7 +1127,7 @@
 				<mrow>\mathbf{5} \to\amp (\mathbf{3}, \mathbf{1})_{-1/3} \oplus (\mathbf{1}, \mathbf{2})_{1/2},</mrow>
 				<mrow>\overline{\mathbf{5}} \to\amp (\overline{\mathbf{3}}, \mathbf{1})_{1/3} \oplus (\mathbf{1}, \mathbf{2})_{-1/2},</mrow>
 				<mrow>\mathbf{10} \to\amp (\mathbf{3}, \mathbf{2})_{1/6} \oplus (\overline{\mathbf{3}}, \mathbf{1})_{-2/3} \oplus (\mathbf{1}, \mathbf{1})_1,</mrow>
-				<mrow>\mathbf{24} \to\amp (\mathbf{8}, \mathbf{1})_0 \oplus (\mathbf{1}, \mathbf{3})_0 \oplus (\mathbf{1}, \mathbf{1}_0 \oplus (\mathbf{3}, \mathbf{2})_{-5/6} \oplus (\overline{\mathbf{3}}, \mathbf{2})_{5/6}.</mrow>
+				<mrow>\mathbf{24} \to\amp (\mathbf{8}, \mathbf{1})_0 \oplus (\mathbf{1}, \mathbf{3})_0 \oplus (\mathbf{1}, \mathbf{1})_0 \oplus (\mathbf{3}, \mathbf{2})_{-5/6} \oplus (\overline{\mathbf{3}}, \mathbf{2})_{5/6}.</mrow>
 			</md>
 			The last representation is the adjoint representation, whose decomposition always includes the adjoint representation of the subgroup, and extra stuff.
 			</p>
@@ -1136,7 +1136,7 @@
 			
 			<p>As for the other particles of the Standard Model, the gauge bosons arise from the decomposition of the adjoint <m>\mathbf{24}</m> of <m>SU(5)</m>, and the Higgs arises from the <m>\mathbf{5}</m> and <m>\overline{\mathbf{5}}</m>. The right-handed neutrino, if observed, would need to be added as coming from the trivial representation <m>\mathbf{1}</m> of <m>SU(5).</m></p>
 			
-			<p>This is what motivated <url href="https://en.wikipedia.org/wiki/Georgi%E2%80%93Glashow_model">Georgi and Glashow</url> to try to come up with a gauge theory based on <m>SU(5)</m> that would underly the Standard Model. However, the simplest such models run into trouble; for instance, they predict proton decay with a lifetime that is too short to be consistent with experiments (proton decay has never been observed). But this just means that the simple Georgi-Glashow model cannot be correct. The beauty of the representation-theoretic unification may appear in a different context. It is just too nice to be coincidental.</p>
+			<p>This is what motivated <url href="https://en.wikipedia.org/wiki/Georgi%E2%80%93Glashow_model">Georgi and Glashow</url> to try to come up with a gauge theory based on <m>SU(5)</m> that would underlie the Standard Model. However, the simplest such models run into trouble; for instance, they predict proton decay with a lifetime that is too short to be consistent with experiments (proton decay has never been observed). But this just means that the simple Georgi-Glashow model cannot be correct. The beauty of the representation-theoretic unification may appear in a different context. It is just too nice to be coincidental.</p>
 		</subsection>
 		
 		<subsection>
@@ -1147,7 +1147,7 @@
 			As you will see, things become even nicer!
 			</p>
 			
-			<p>As before, we look at irreducible representations of <m>SO(10)</m>, and see how their restriction to the subgroup decomposes as a direct sum of irreducible representations of the subgroup. The first few non-trivial representations (we include the spin representation <m>\mathbf{16}</m>) decompose as follows.
+			<p>As before, we look at irreducible representations of <m>SO(10)</m>, and see how their restriction to the subgroup decomposes as a direct sum of irreducible representations of the subgroup. The first few non-trivial representations (we include the spin representation <m>\mathbf{16}</m>) decompose as follows:
 			<md>
 				<mrow>\mathbf{10} \to\amp \mathbf{5}_{-2} \oplus \overline{\mathbf{5}}_{2},</mrow>
 				<mrow>\mathbf{16} \to\amp \mathbf{10}_1 \oplus \overline{\mathbf{5}}_{-3} \oplus \mathbf{1}_5,</mrow>
@@ -1157,7 +1157,7 @@
 			
 			<p>Amazingly, all the matter content, <em>including the right-handed neutrino</em>, arises from the decomposition of a single representation, the spin representation <m>\mathbf{16}</m> of <m>SO(10)</m>! Isn't that amazing? This cannot be a coincidence.</p>
 			
-			<p>As for the rest of the particles, the gauge bosons as always come from the decomposition of the adjoint <m>\mathbf{45}</m> of <m>SO(10)</m>, while the Higgs comes from the <m>\mathbf{10}</m> of <m>SO(10)</m>.</p>
+			<p>As for the rest of the particles, the gauge bosons, as always, come from the decomposition of the adjoint <m>\mathbf{45}</m> of <m>SO(10)</m>, while the Higgs comes from the <m>\mathbf{10}</m> of <m>SO(10)</m>.</p>
 			
 			<p>The <url href="https://en.wikipedia.org/wiki/SO(10)_(physics)"><m>SO(10)</m> GUTs</url> do not suffer from the proton decay problem of <m>SU(5)</m>. However, they have other issues, such as the so-called <q>doublet-triplet splitting problem</q>.</p>
 			
@@ -1171,7 +1171,7 @@
 			<me>SU(5) \subset SO(10) \subset E_6 \subset E_7 \subset E_8,</me>
 			where <m>E_6, E_7, E_8</m> are exceptional Lie groups. The fundamental representation of <m>E_6</m> is <m>27</m>-dimensional, and it turns out that for the subgroup <m>SO(10) \times U(1) \subset E_6</m> it decomposes as
 			<me>\mathbf{27} \to \mathbf{16}_{1} \oplus \mathbf{10}_{-2} \oplus \mathbf{1}_4.</me>
-			 In particular, it now gives rise to not only the matter content of the Standard Model (<m>\mathbf{16}_1</m>), but also the Higgs (<m>\mathbf{10}_{-2}</m>). All those unify into a single representation of <m>E_6</m>! Let me state that one more time: all the matter content of the Standard Model, including the Higgs and the right-handed neutrino, all combine into the fundamental representation of <m>E_6</m>. Wow!</p>
+			 In particular, it now gives rise to not only the matter content of the Standard Model (<m>\mathbf{16}_1</m>), but also the Higgs (<m>\mathbf{10}_{-2}</m>). All those unify into a single representation of <m>E_6</m>! Let me state that one more time: all the matter content of the Standard Model, including the Higgs and the right-handed neutrino, combine into the fundamental representation of <m>E_6</m>. Wow!</p>
 			 
 			 <p>As for the gauge bosons, as always, they come from the decomposition of the adjoint of <m>E_6</m>.
 			</p>
@@ -1221,13 +1221,13 @@
 			
 			<p>The double cover of <m>SO(4)</m> is the spin group <m>Spin(4)</m>. We know that the representations of <m>Spin(4)</m> all descend to either ordinary or spin representations of <m>SO(4)</m>, depending on whether they assign the same matrix to the elements of the kernel of the map <m>Spin(4) \to SO(4)</m> (if they do, they descend to ordinary representations; if they do not, they descend to spin representations). Thus, to understand the representations of <m>SO(4)</m>, we want to study representations of <m>Spin(4)</m>.</p>
 			
-			<p>In the case of <m>SO(3)</m>, we found that <m>Spin(3) \cong SU(2)</m>, which was nice and easy. It turns out that <m>Spin(4)</m> is also isomorphic to nice and easy group: <m>Spin(4) \cong SU(2) \times SU(2)</m>.</p>
+			<p>In the case of <m>SO(3)</m>, we found that <m>Spin(3) \cong SU(2)</m>, which was nice and easy. It turns out that <m>Spin(4)</m> is also isomorphic to a nice and easy group: <m>Spin(4) \cong SU(2) \times SU(2)</m>.</p>
 			
 			<remark>
 				<p>Note that the spin groups <m>Spin(N)</m> in general are not necessarily isomorphic to such nice and easy groups. But there are such isomorphisms for small enough <m>N</m>. For instance, <m>Spin(6) \cong SU(4)</m>.</p>
 			</remark>
 			
-			<p>How can we see that <m>Spin(4) \cong SU(2) \times SU(2)</m>? Intuitively, one can think of it as follows. The group <m>SU(2)</m> is in fact the unit three-sphere <m>S^3</m> as a manifold, as we saw in <xref ref="example-unitary-lie"/>. In other words, an element of <m>SU(2)</m> corresponds to a point on a <m>S^3</m>, that is, a point in <m>\mathbb{R}^4</m> that satisfies the equation
+			<p>How can we see that <m>Spin(4) \cong SU(2) \times SU(2)</m>? Intuitively, one can think of it as follows. The group <m>SU(2)</m> is in fact the unit three-sphere <m>S^3</m> as a manifold, as we saw in <xref ref="example-unitary-lie"/>. In other words, an element of <m>SU(2)</m> corresponds to a point on <m>S^3</m>, that is, a point in <m>\mathbb{R}^4</m> that satisfies the equation
 			<me>x_1^2 + x_2^2 + x_3^2 + x_4^2 = 1.</me>
 			Thus, specifying an element of the product group <m>SU(2) \times SU(2)</m> is equivalent to specifying two elements of <m>SU(2)</m>, or, in other words, two points on the three-sphere <m>S^3</m>. But the group of symmetries of a three-sphere is the group of rotations <m>SO(4)</m> in four dimensions. Thus, these two points will be related by a rotation. In summary, to an element of <m>SU(2) \times SU(2)</m>, we can assign an element of <m>SO(4)</m>, corresponding to the rotation that brings the first point on <m>S^3</m> to the second. Finally, one sees that this mapping is not one-to-one, since the two points <m>U,V \in S^3</m> and the opposite points <m>-U, -V \in S^3</m> will be mapped to the same rotation in <m>SO(4)</m>.</p>
 			
@@ -1252,8 +1252,8 @@
 			It is straightforward to check that the bracket becomes, in this new basis,
 			<md>
 				<mrow>[J_{+,i}, J_{-,j}] =\amp 0, \qquad \text{for all } i,j=1,2,3,</mrow>
-				<mrow>[J_{+,i}, J_{+,j} =\amp i \sum_{k=1}^3 \epsilon_{ijk} J_{+, k},</mrow>
-				<mrow>[J_{-,i}, J_{-,j} =\amp i \sum_{k=1}^3 \epsilon_{ijk} J_{-, k}.</mrow>
+				<mrow>[J_{+,i}, J_{+,j}] =\amp i \sum_{k=1}^3 \epsilon_{ijk} J_{+, k},</mrow>
+				<mrow>[J_{-,i}, J_{-,j}] =\amp i \sum_{k=1}^3 \epsilon_{ijk} J_{-, k}.</mrow>
 			</md>
 			We recognize that the <m>J_{+,i}</m> and the <m>J_{-,i}</m> generate two copies of the <m>\mathfrak{su}(2)</m> Lie algebra. Moreover, those commute, and hence the Lie algebra is a direct sum <m>\mathfrak{su}(2) \oplus \mathfrak{su}(2)</m>. We conclude that <m>\mathfrak{so}(4) \cong \mathfrak{su}(2) \oplus \mathfrak{su}(2).</m>
 			</p>
@@ -1273,26 +1273,26 @@
 				</theorem>
 				
 				<proof>
-					<p>We will simply give a rough argument here. To determine whether a representation of <m>SU(2) \times SU(2)</m> descends to ordinary representation of <m>SO(4)</m>, we look at the kernel of the double covering <m>SU(2) \times SU(2) \to SO(4)</m>. If the given representation assigns the same matrix to all elements of the kernel, then it descends to an ordinary representation of <m>SO(4)</m>. If it doesn't, it descends to a spin representation of <m>SO(4)</m>.</p>
+					<p>We will simply give a rough argument here. To determine whether a representation of <m>SU(2) \times SU(2)</m> descends to an ordinary representation of <m>SO(4)</m>, we look at the kernel of the double covering <m>SU(2) \times SU(2) \to SO(4)</m>. If the given representation assigns the same matrix to all elements of the kernel, then it descends to an ordinary representation of <m>SO(4)</m>. If it doesn't, it descends to a spin representation of <m>SO(4)</m>.</p>
 					
 					<p>
-					The kernel of the double covering <m>SU(2) \times SU(2) \to SO(4)</m> is <m>\mathbb{Z}_2</m>. Its non-trivial element is given by the tensor product of the two non-trivial elements in the kernel of the mapping <m>SU(2) \to SO(3)</m> that we studied before. In terms of the fundamental representation of <m>SU(2)</m> given by <m>2 \times 2</m> special unitary matrices, the kernel of <m>SU(2) \to SO(3)</m> was given by the two matrices <m>\{I, -I \}</m>, where <m>I</m> is the <m>2 \times 2</m> identity matrix. For the mapping <m>SU(2) \times SU(2) \to SO(4)</m>, the kernel is then given by the tensor products <m>\{U \otimes I, (-I) \otimes (-I) \}</m>.</p>
+					The kernel of the double covering <m>SU(2) \times SU(2) \to SO(4)</m> is <m>\mathbb{Z}_2</m>. Its non-trivial element is given by the tensor product of the two non-trivial elements in the kernel of the mapping <m>SU(2) \to SO(3)</m> that we studied before. In terms of the fundamental representation of <m>SU(2)</m> given by <m>2 \times 2</m> special unitary matrices, the kernel of <m>SU(2) \to SO(3)</m> was given by the two matrices <m>\{I, -I \}</m>, where <m>I</m> is the <m>2 \times 2</m> identity matrix. For the mapping <m>SU(2) \times SU(2) \to SO(4)</m>, the kernel is then given by the tensor products <m>\{I \otimes I, (-I) \otimes (-I) \}</m>.</p>
 					
 					<p>Let us continue with this particular representation. It corresponds to <m>j_1 = j_2 = 1/2</m>. It is a four-dimensional representation of <m>SU(2) \times SU(2)</m>. Does it descend to an ordinary representation of <m>SO(4)</m>? To the identity element it assigns the matrix <m>I \otimes I</m>, which is of course the <m>4 \times 4</m> identity matrix. To the non-trivial element in the kernel, it assigns the <m>4 \times 4</m> matrix given by the tensor product
 					<me>(-I) \otimes (-I) = I \otimes I,</me>
 					which is again the <m>4 \times 4</m> identity matrix. Therefore, it descends to an ordinary representation of <m>SO(4)</m>: it is in fact the fundamental representation of <m>SO(4)</m> (which is interestingly built by taking the tensor product of two copies of the spin-<m>1/2</m> representation of <m>SU(2)</m>).
 					</p>
 					
-					<p>In general, the non-trivial element of the kernel is given by the matrix obtained as the tensor product <m>e^{2 \pi i T_3^{(1)}} \otimes e^{2 \pi i T_3^{(2)}}</m>, where we use the notation of <xref ref="section-projective-spin" />. Recall that for a given irreducible representation of <m>SU(2)</m> indexed by a half-integer <m>j</m>, the matrix <m>T_3</m> is a diagonal matrix with entries that are half-integers (but not integers). Thus <m>e^{2 \pi i T_3}</m> becomes minus the identity matrix. If <m>j</m> is an integer, then <m>T_3</m> is a diagonal matrix with integer entries, and hence <m>e^{2 \pi i T_3}</m> is the identity matrix. Therefore, since minus signs cancel in the tensor product, we conclude that a representation of <m>SU(2) \times SU(2)</m> descends to an ordinary representation if and only if <m>j_1 + j_2</m> is an integer. It is spin otherwise.</p>
+					<p>In general, the non-trivial element of the kernel is given by the matrix obtained as the tensor product <m>e^{2 \pi i T_3^{(1)}} \otimes e^{2 \pi i T_3^{(2)}}</m>, where we use the notation of <xref ref="section-projective-spin" />. Recall that for a given irreducible representation of <m>SU(2)</m> indexed by a half-integer <m>j</m> (that is not an integer), the matrix <m>T_3</m> is a diagonal matrix with entries that are half-integers (but not integers). Thus <m>e^{2 \pi i T_3}</m> becomes minus the identity matrix. If <m>j</m> is an integer, then <m>T_3</m> is a diagonal matrix with integer entries, and hence <m>e^{2 \pi i T_3}</m> is the identity matrix. Therefore, since minus signs cancel in the tensor product, we conclude that a representation of <m>SU(2) \times SU(2)</m> descends to an ordinary representation if and only if <m>j_1 + j_2</m> is an integer. It is spin otherwise.</p>
 				</proof>
 				
-				<p>In the case of <m>SO(3)</m>, we showed in <xref ref="lemma-su2-pseudoreal"/> that the <m>2</m>-dimensional spin representation of <m>SO(3)</m>, which descends from the fundamental representation of <m>Spin(3) \cong SU(2)</m>, is pseudo-real. For <m>SO(4)</m>, we have found two lowest-dimensional spin representations, the <m>(1/2,0)</m> and <m>(0,1/2)</m>, which also have dimension <m>2</m>. One can ask: are those complex conjugate of each other, or are they both independently real or pseudo-real?</p>
+				<p>In the case of <m>SO(3)</m>, we showed in <xref ref="lemma-su2-pseudoreal"/> that the <m>2</m>-dimensional spin representation of <m>SO(3)</m>, which descends from the fundamental representation of <m>Spin(3) \cong SU(2)</m>, is pseudo-real. For <m>SO(4)</m>, we have found two lowest-dimensional spin representations, the <m>(1/2,0)</m> and <m>(0,1/2)</m>, which also have dimension <m>2</m>. One can ask: are those complex conjugates of each other, or are they both independently real or pseudo-real?</p>
 				
-				<p>We will not prove this here, but it turns out that for <m>SO(4)</m>, the two <m>2</m>-dimensional spin representations are pseudo-real. In fact, there is a nice classification result about spin representations of <m>SO(N)</m> in general. One needs to distinguish between <m>SO(2N)</m> and <m>SO(2N+1)</m>. For <m>SO(2N)</m>, there are always two lowest-dimensional spin representations, and they have dimension <m>2^{N-1}</m>. For <m>SO(2N+1)</m>, there is only one lowest-dimensional spin representation, and it has dimension <m>2^{N-1}</m>. The type of these spin representations (complex, real or pseudo-real) is summarized in the table below. It turns out that the pattern is periodic, with periodicity eight. So, if we write <m>SO(8 k +m)</m> for some integers <m>k \in \mathbb{Z}</m> and <m>0 \leq m \leq 7</m>, then the type of spin representations depends only on <m>m</m>.
+				<p>We will not prove this here, but it turns out that for <m>SO(4)</m>, the two <m>2</m>-dimensional spin representations are pseudo-real. In fact, there is a nice classification result about spin representations of <m>SO(N)</m> in general. One needs to distinguish between <m>SO(2N)</m> and <m>SO(2N+1)</m>. For <m>SO(2N)</m>, there are always two lowest-dimensional spin representations, and they have dimension <m>2^{N-1}</m>. For <m>SO(2N+1)</m>, there is only one lowest-dimensional spin representation, and it has dimension <m>2^N</m>. The type of these spin representations (complex, real or pseudo-real) is summarized in the table below. It turns out that the pattern is periodic, with periodicity eight. So, if we write <m>SO(8 k +m)</m> for some integers <m>k \in \mathbb{Z}</m> and <m>0 \leq m \leq 7</m>, then the type of spin representations depends only on <m>m</m>.
  				</p>
 				
 				<table xml:id="table-spin-son">
-				<caption>Spin representations for <m>SO(8 k + m)</m></caption>
+				<title>Spin representations for <m>SO(8 k + m)</m></title>
 				<tabular left="minor" top="minor">
 					<row bottom="minor">
 						<cell right="minor"><m>m</m></cell>
@@ -1319,7 +1319,7 @@
 				</tabular>
 				</table>
 				
-				<p>To end this section, let us check that the table is consistent with what we have found so far. <m>SO(3)</m> corresponds to <m>k=0</m> and <m>m=3</m>, which says that the one <m>2</m>-dimensional spin reprepresentation is pseudo-real, which is what we have found. For <m>SO(4)</m>, we have <m>k=0</m> and <m>m=4</m>, and hence from the table we conclude that the two <m>2</m>-dimensional spin representations are pseudo-real, which is indeed what we stated above. Great!</p>
+				<p>To end this section, let us check that the table is consistent with what we have found so far. <m>SO(3)</m> corresponds to <m>k=0</m> and <m>m=3</m>, which says that the one <m>2</m>-dimensional spin representation is pseudo-real, which is what we have found. For <m>SO(4)</m>, we have <m>k=0</m> and <m>m=4</m>, and hence from the table we conclude that the two <m>2</m>-dimensional spin representations are pseudo-real, which is indeed what we stated above. Great!</p>
 				
 			</subsubsection>
 
@@ -1328,7 +1328,7 @@
 		<subsection>
 			<title>Representation theory of the Lorentz group</title>
 			
-			<p>This is all very nice, but what does it have to do with the Lorentz group <m>SO(3,1)</m>? The Lorentz group is certainly more complicated. For instance, it is non-compact, which implies that it has no non-trivial finite-dimensional unitary representations. Fortunately, it is however still semi-simple, so all representations are equivalent to direct sums of irreducible representations. So we only need to care about irreducible representations. In any case, at the level of Lie algebras, the irreducible representations of <m>SO(3,1)</m>are indexed in a way very similar to those  of <m>SO(4)</m>. Let us see why.</p>
+			<p>This is all very nice, but what does it have to do with the Lorentz group <m>SO(3,1)</m>? The Lorentz group is certainly more complicated. For instance, it is non-compact, which implies that it has no non-trivial finite-dimensional unitary representations. Fortunately, it is however still semi-simple, so all representations are equivalent to direct sums of irreducible representations. So we only need to care about irreducible representations. In any case, at the level of Lie algebras, the irreducible representations of <m>SO(3,1)</m> are indexed in a way very similar to those of <m>SO(4)</m>. Let us see why.</p>
 			
 			<p>The Lie algebra <m>\mathfrak{so}(4)</m> was presented in <xref ref="equation-lie-so4" />. It turns out that the Lie algebra <m>\mathfrak{so}(3,1)</m> of the Lorentz group is very similar. It is also six-dimensional, and can be written in terms of generators <m>J_i, K_i</m> with <m>i=1,2,3</m> as
 			<mdn>
@@ -1340,12 +1340,12 @@
 			
 			<p>To determine the representations of <m>SO(3,1)</m>, we want to construct its double cover, as we did for <m>SO(4)</m>. Let us first do it at the level of Lie algebras. As in <xref ref="equation-lie-so4"/>, we want to find a change of basis to construct an isomorphism of Lie algebras.</p>
 			
-			<p>The key is to realize that if we do a change of basis <m>K_j \mapsto i K_j</m>, the brackets in <xref ref="equation-lie-so31" /> become exactly equal to those in <xref ref="equation-lie-so4" />. But we are only allowed to do such a change of basis if we consider the <q>complexified Lie algebra</q>, that is, we consider the complex vector space with basis given by the <m>J_i, K_i</m>. We denote this complex Lie algebra as <m>\mathfrak{so}(3,1)_{\mathbb{C}}</m>. Thus what we have found is that the complexified Lie algebra <m>\mathfrak{so}(3,1)_{\mathbb{C}}</m> and <m>\mathfrak{so}(4)_{\mathbb{C}}</m> are isomorphic. In particular, doing the change of basis as for <xref ref="equation-lie-so4"/>, we conclude that
+			<p>The key is to realize that if we do a change of basis <m>K_j \mapsto i K_j</m>, the brackets in <xref ref="equation-lie-so31" /> become exactly equal to those in <xref ref="equation-lie-so4" />. But we are only allowed to do such a change of basis if we consider the <q>complexified Lie algebra</q>, that is, we consider the complex vector space with basis given by the <m>J_i, K_i</m>. We denote this complex Lie algebra as <m>\mathfrak{so}(3,1)_{\mathbb{C}}</m>. Thus what we have found is that the complexified Lie algebras <m>\mathfrak{so}(3,1)_{\mathbb{C}}</m> and <m>\mathfrak{so}(4)_{\mathbb{C}}</m> are isomorphic. In particular, doing the change of basis as for <xref ref="equation-lie-so4"/>, we conclude that
 			<me>\mathfrak{so}(3,1)_{\mathbb{C}} \cong \mathfrak{su}(2)_{\mathbb{C}} \oplus \mathfrak{su}(2)_{\mathbb{C}}.</me>
-			But in the end we want to work with the real Lie algebra <m>\mathfrak{so}(3,1)</m>. So we want to turn the right-hand-side into the complexification of a single Lie algebra (instead of direct sum of complex Lie algebras). 
+			But in the end we want to work with the real Lie algebra <m>\mathfrak{so}(3,1)</m>. So we want to turn the right-hand side into the complexification of a single Lie algebra (instead of a direct sum of complex Lie algebras). 
 			</p>
 			
-			<p>To do so we proceed through a sequence of isomorphisms of Lie algebra. The key is the isomorphism <m>\mathfrak{su}(2)_{\mathbb{C}} \cong \mathfrak{sl}_2(\mathbb{C})</m>, which can be checked from the commutation relations of those. Then we get:
+			<p>To do so we proceed through a sequence of isomorphisms of Lie algebras. The key is the isomorphism <m>\mathfrak{su}(2)_{\mathbb{C}} \cong \mathfrak{sl}_2(\mathbb{C})</m>, which can be checked from the commutation relations of those. Then we get:
 			<mdn>
 				<mrow>\mathfrak{so}(3,1)_{\mathbb{C}} \cong\amp \mathfrak{su}(2)_{\mathbb{C}} \oplus \mathfrak{su}(2)_{\mathbb{C}}</mrow>
 				<mrow> \cong \amp \mathfrak{sl}_2(\mathbb{C}) \oplus \mathfrak{sl}_2(\mathbb{C})</mrow>
@@ -1366,12 +1366,12 @@
 			
 			<p>It turns out that as for <m>SO(4)</m>, the representations with <m>j_1 + j_2 \in \mathbb{Z}</m> descend to ordinary irreducible representations of <m>SO(3,1)</m>, while the other ones are spin. The <m>(1/2,0)</m> and <m>(0,1/2)</m> are the two <m>2</m>-dimensional spin representations; the <m>(1/2,1/2)</m> is the four-dimensional representation (which corresponds to how a four-vector in spacetime transforms).</p>
 			
-			<p>As for <m>SO(4)</m>, we can ask whether the spin representations are real, pseudo-real, or complex. It turns out that for <m>SO(3,1)</m>, the two <m>2</m>-dimensional spin representations are in fact complex conjugate of each other. This is one key difference with <m>SO(4)</m>, in which case they were pseudo-real.</p>
+			<p>As for <m>SO(4)</m>, we can ask whether the spin representations are real, pseudo-real, or complex. It turns out that for <m>SO(3,1)</m>, the two <m>2</m>-dimensional spin representations are in fact complex conjugates of each other. This is one key difference with <m>SO(4)</m>, in which case they were pseudo-real.</p>
 			
-			<p>In fact, the table <xref ref="table-spin-son"/> can be generalized for arbitrary special orthogonal groups <m>SO(p,q)</m>. The type of spin representations is again periodic with periodic eight, but it now depends on <m>p-q</m> mod <m>8</m>. We get the following generalized table, which reduces to <xref ref="table-spin-son"/> for <m>q=0</m>.</p>
+			<p>In fact, the table <xref ref="table-spin-son"/> can be generalized for arbitrary special orthogonal groups <m>SO(p,q)</m>. The type of spin representations is again periodic with periodicity eight, but it now depends on <m>p-q</m> mod <m>8</m>. We get the following generalized table, which reduces to <xref ref="table-spin-son"/> for <m>q=0</m>.</p>
 
 				<table xml:id="table-spin-sopq">
-				<caption>Spin representations for <m>SO(p,q)</m></caption>
+				<title>Spin representations for <m>SO(p,q)</m></title>
 				<tabular left="minor" top="minor">
 					<row bottom="minor">
 						<cell right="minor"><m>p-q</m> mod <m>8</m></cell>
@@ -1404,43 +1404,43 @@
 	
 	
 	<section xml:id="section-poincare">
-		<title>Unitary representations of the Poincare group</title>
+		<title>Unitary representations of the Poincaré group</title>
 		
     	<objectives>
 			<introduction><p>You should be able to:</p></introduction>
     		<ul>
-    			<li>Sketch how unitary irreducible representations of the Poincare group are constructed using little groups.</li>
-				<li>State Wigner's classification of non-negative energy unitary irreducible representations of the Poincare group.</li>
+    			<li>Sketch how unitary irreducible representations of the Poincaré group are constructed using little groups.</li>
+				<li>State Wigner's classification of non-negative energy unitary irreducible representations of the Poincaré group.</li>
    			</ul>
     	</objectives>
 		
 		<introduction>
-			<p>In the previous section we studied finite-dimensional representations of the Lorentz group. As we saw, because the Lorentz group is non-compact, all those representations are not unitary, since there is not non-trivial unitary finite-dimensional representation. But in quantum mechanics and in particle physics in general, we are interested in unitary representations. The reason is that the representations act on the Hilbert space of states, i.e. they tell us how wave-functions transform. Since the norm square of the wavefunction gives the probability that the system is observed in a given state, we want the representations to preserve the norm square, or, in other words, to preserve the inner product. That is, we want unitary representations.</p>
+			<p>In the previous section we studied finite-dimensional representations of the Lorentz group. As we saw, because the Lorentz group is non-compact, none of its non-trivial finite-dimensional representations are unitary, since there is no non-trivial unitary finite-dimensional representation. But in quantum mechanics and in particle physics in general, we are interested in unitary representations. The reason is that the representations act on the Hilbert space of states, i.e. they tell us how wave-functions transform. Since the norm squared of the wave-function gives the probability that the system is observed in a given state, we want the representations to preserve the norm squared, or, in other words, to preserve the inner product. That is, we want unitary representations.</p>
 			
-			<p>Moreover, the symmetry group of spacetime is larger than the Lorentz group: it also includes translations. This is the so-called Poincare group (also called <q>inhomogeneous Lorentz group</q> in older references). Putting this together, in particle physics we can in fact identify particles by how they transform under the group of symmetries. So we think of particles as irreducible unitary representations of the Poincare group. More precisely, since wave-functions are only defined up to scale, we allow irreducible unitary projective representations. This is what we study in this section.</p>
+			<p>Moreover, the symmetry group of spacetime is larger than the Lorentz group: it also includes translations. This is the so-called Poincaré group (also called <q>inhomogeneous Lorentz group</q> in older references). Putting this together, in particle physics we can in fact identify particles by how they transform under the group of symmetries. So we think of particles as irreducible unitary representations of the Poincaré group. More precisely, since wave-functions are only defined up to scale, we allow irreducible unitary projective representations. This is what we study in this section.</p>
 		</introduction>
 		
 		<subsection>
-			<title>The Poincare group</title>
+			<title>The Poincaré group</title>
 			
-			<p>Let us start by recalling the main features of the Poincare group. The Poincare group acts on a four-dimensional spacetime with coordinates <m>x^\mu</m> as
-			<me>x^\mu \mapsto (x')^\mu = \sum_{\nu=1}^4 L^\mu_\nu x^\nu + a^\mu,</me>
-			where <m>L^\mu_\nu</m> are the components of a Lorentz transformation. Thus the Poincare group includes both Lorentz transformations and translations. 
+			<p>Let us start by recalling the main features of the Poincaré group. The Poincaré group acts on a four-dimensional spacetime with coordinates <m>x^\mu</m> as
+			<me>x^\mu \mapsto (x')^\mu = \sum_{\nu=0}^3 L^\mu_\nu x^\nu + a^\mu,</me>
+			where <m>L^\mu_\nu</m> are the components of a Lorentz transformation. Thus the Poincaré group includes both Lorentz transformations and translations. 
 			</p>
 			
-			<p>We can extract the Lie algebra of the Poincare group as usual. It is <m>10</m>-dimensional. A convenient choice of basis uses the generators <m>J_{\mu \nu} = - J_{\nu \mu}</m> for the Lorentz transformations, and four generators <m>P_\mu</m> for the translations. The commutation relations can be written as
+			<p>We can extract the Lie algebra of the Poincaré group as usual. It is <m>10</m>-dimensional. A convenient choice of basis uses the generators <m>J_{\mu \nu} = - J_{\nu \mu}</m> for the Lorentz transformations, and four generators <m>P_\mu</m> for the translations. The commutation relations can be written as
 			<md>
 				<mrow>[P_\mu, P_\nu] =\amp 0,</mrow>
-				<mrow>[J_{\mu \nu}, P_\rho] =\amp -i (\eta_{\mu \rho} P_\nu - \eta_{\nu \rho} P_\mu),</mrow>
-				<mrow>[J_{\mu \nu}, J_{\rho \sigma}] =\amp -i(\eta_{\mu \rho} M_{\nu \sigma} - \eta_{\mu \sigma} M_{\nu \rho} - \eta_{\nu \rho} M_{\mu \sigma} + \eta_{\nu \sigma} M_{\mu \rho}),</mrow>
+				<mrow>[J_{\mu \nu}, P_\rho] =\amp i (\eta_{\mu \rho} P_\nu - \eta_{\nu \rho} P_\mu),</mrow>
+				<mrow>[J_{\mu \nu}, J_{\rho \sigma}] =\amp i (\eta_{\mu \rho} J_{\nu \sigma} - \eta_{\mu \sigma} J_{\nu \rho} - \eta_{\nu \rho} J_{\mu \sigma} + \eta_{\nu \sigma} J_{\mu \rho}),</mrow>
 			</md>
 			where <m>\eta_{\mu \nu}</m> are the components of the Minkowski metric (i.e. the diagonal matrix <m>\text{diag}(-1,1,1,1)</m>).
 			</p>
 			
 			<remark>
-				<p>The generators <m>J_{\mu \nu}</m> for Lorentz transformations are connected to the generators of rotation <m>J_i</m> and boosts <m>K_i</m> introduced in <xref ref="equation-lie-so31" /> by
+				<p>The generators <m>J_{\mu \nu}</m> for Lorentz transformations are connected to the generators of rotations <m>J_i</m> and boosts <m>K_i</m> introduced in <xref ref="equation-lie-so31" /> by
 				<me>J_i = \frac{1}{2}\sum_{m,n=1}^3 \epsilon_{i m n} J^{m n}, \qquad K_i = J_{i 0},</me>
-				where we raised indices using the Minkowksi metric as usual.
+				where we raised indices using the Minkowski metric as usual.
 				</p>
 			</remark>
 		</subsection>
@@ -1449,26 +1449,26 @@
 			<title>Wigner's classification</title>
 			
 			<introduction>
-			<p>The goal of this section is to classify unitary representations of the Poincare group. First, since the group is non-compact, we know that the only finite-dimensional unitary representation is the trivial representation. So all non-trivial unitary representations are infinite-dimensional.</p>
+			<p>The goal of this section is to classify unitary representations of the Poincaré group. First, since the group is non-compact, we know that the only finite-dimensional unitary representation is the trivial representation. So all non-trivial unitary representations are infinite-dimensional.</p>
 			
-			<p>The classification of unitary representations of the Poincare group is known as <term>Wigner's classification</term>, since it was originally achieved in Wigner's famous paper <url href="https://www.jstor.org/stable/pdf/1968551.pdf"><q>On unitary representations of the inhomogeneous Lorentz group</q></url>. This is a very nice paper in fact, have a look!</p>
+			<p>The classification of unitary representations of the Poincaré group is known as <term>Wigner's classification</term>, since it was originally achieved in Wigner's famous paper <url href="https://www.jstor.org/stable/pdf/1968551.pdf"><q>On unitary representations of the inhomogeneous Lorentz group</q></url>. This is a very nice paper in fact, have a look!</p>
 			
-			<p>More precisely, Wigner was interested in representations that are physical, and may correspond to physical particles. Thus, what he classified are irreducible unitary representations that have non-negative, real, mass (<m>m \geq 0</m>) - negative mass representations are not expected to be physical. We will see in a second how mass arises from the point of view of representations of the Poincare group.</p>
+			<p>More precisely, Wigner was interested in representations that are physical, and may correspond to physical particles. Thus, what he classified are irreducible unitary representations that have non-negative, real, mass (<m>m \geq 0</m>) - negative mass representations are not expected to be physical. We will see in a second how mass arises from the point of view of representations of the Poincaré group.</p>
 			
-			<p>The method that he used is the method of induced representations, also known as the method of <term>little groups</term> in physics. In this approach, one constructs the representations of a group starting from the representations of a subgroup. We will not explain how the method of induced representations works in these notes, but will simply go through the main steps in the context of the Poincare group. We will be very hand-wavy, but I suppose that's ok. For more information one could for instance refer to <url href="https://arxiv.org/pdf/hep-th/0611263.pdf">these lecture notes</url>.</p>
+			<p>The method that he used is the method of induced representations, also known as the method of <term>little groups</term> in physics. In this approach, one constructs the representations of a group starting from the representations of a subgroup. We will not explain how the method of induced representations works in these notes, but will simply go through the main steps in the context of the Poincaré group. We will be very hand-wavy, but I suppose that's ok. For more information one could for instance refer to <url href="https://arxiv.org/pdf/hep-th/0611263.pdf">these lecture notes</url>.</p>
 			
-			<p>The starting point is to consider the subgroup of the Poincare group consisting of translations. From the point of view of Lie algebras, we consider the subspace generated by the translation generators <m>P_\mu</m>. Those generators commute, and hence can be simultaneously diagonalized. We pick an eigenvector <m>|p \rangle</m>, with (real) eigenvalues <m>p_\mu</m>:
+			<p>The starting point is to consider the subgroup of the Poincaré group consisting of translations. From the point of view of Lie algebras, we consider the subspace generated by the translation generators <m>P_\mu</m>. Those generators commute, and hence can be simultaneously diagonalized. We pick an eigenvector <m>|p \rangle</m>, with (real) eigenvalues <m>p_\mu</m>:
 			<me>P_\mu |p \rangle = p_\mu |p \rangle.</me>
 			</p>
 			
 			<remark>
-			<p>We note in passing that the Poincare algebra has two Casimir invariants. One of them is <m>P^2 = \sum_{\mu=1}^4 P_\mu P^\mu,</m> and the other is constructed as <m>W^2 = \sum_{\mu=1}^4 W_\mu W^\mu</m> with
-			<me>W_\sigma = - \frac{1}{2} \sum_{\mu,\nu,\sigma=1}^4 \epsilon_{\mu \nu \rho \sigma} J^{\mu \nu} P^\sigma.</me>
-			<m>W_\sigma</m> is known as the <term>Pauli-Lubanski pseudovector</term>. In any case, since those are Casimir invariants, we can label the irreducible representations by the eigenvalues of these operators. In particular, the eigenvalue of <m>P^2</m> on the state <m>| p \rangle</m> is <m>- m^2 := \sum_{\mu=1}^4 p_\mu p^\mu.</m> What this means is that the <q>mass squared</q> <m>m^2</m> is one of the label for representations of the Poincare group. Thus mass appears naturally in this context; it is one of the label that specifies the representations of the Poincare group.
+			<p>We note in passing that the Poincaré algebra has two Casimir invariants. One of them is <m>P^2 = \sum_{\mu=0}^3 P_\mu P^\mu,</m> and the other is constructed as <m>W^2 = \sum_{\mu=0}^3 W_\mu W^\mu</m> with
+			<me>W_\sigma = - \frac{1}{2} \sum_{\mu,\nu,\rho=0}^3 \epsilon_{\mu \nu \rho \sigma} J^{\mu \nu} P^\rho.</me>
+			<m>W_\sigma</m> is known as the <term>Pauli-Lubanski pseudovector</term>. In any case, since those are Casimir invariants, we can label the irreducible representations by the eigenvalues of these operators. In particular, the eigenvalue of <m>P^2</m> on the state <m>| p \rangle</m> is <m>- m^2 := \sum_{\mu=0}^3 p_\mu p^\mu.</m> What this means is that the <q>mass squared</q> <m>m^2</m> is one of the labels for representations of the Poincaré group. Thus mass appears naturally in this context; it is one of the labels that specify the representations of the Poincaré group.
 			</p>
 			</remark>
 			
-			<p>In any case, going back to the classification, we fix an eigenvector <m>|p \rangle</m>, with eigenvalues <m>p_\mu</m>. The idea of the method of little groups is to now consider the subgroup of the Poincare group that leaves <m>p_\mu</m> invariant: this is called the <term>little group</term> (in mathematics, it is called the <q>stabilizer subgroup</q>). The idea of the method is to induce unitary irreducible representations of the whole group from the unitary irreducible representations of the little group. In other words, we classify the states with a fixed momentum <m>p_\mu</m> in terms of the unitary irreducible representations of the little group.
+			<p>In any case, going back to the classification, we fix an eigenvector <m>|p \rangle</m>, with eigenvalues <m>p_\mu</m>. The idea of the method of little groups is to now consider the subgroup of the Poincaré group that leaves <m>p_\mu</m> invariant: this is called the <term>little group</term> (in mathematics, it is called the <q>stabilizer subgroup</q>). The idea of the method is to induce unitary irreducible representations of the whole group from the unitary irreducible representations of the little group. In other words, we classify the states with a fixed momentum <m>p_\mu</m> in terms of the unitary irreducible representations of the little group.
 			</p>
 			
 			<p>Concretely, we need to separate the classification into three cases, depending on the choice of starting eigenvector <m>|p \rangle</m>:
@@ -1484,13 +1484,13 @@
 			<subsubsection>
 				<title>Zero mass and zero momentum</title>
 				
-				<p>Let us start with the case <m>m=0</m> and <m>p_\mu = (0,0,0,0)</m>. In this case, the little group that leaves <m>p_\mu</m> fixed is the whole Lorentz group. But we know that its only finite-dimensional unitary representation is the trivial representation. Thus what this case corresponds to is the trivial representation for the Poincare group. We call a state that transforms according to that representation the <term>vacuum</term>, since it is invariant under all symmetries of the Poincare group.</p>
+				<p>Let us start with the case <m>m=0</m> and <m>p_\mu = (0,0,0,0)</m>. In this case, the little group that leaves <m>p_\mu</m> fixed is the whole Lorentz group. But we know that its only finite-dimensional unitary representation is the trivial representation. Thus what this case corresponds to is the trivial representation for the Poincaré group. We call a state that transforms according to that representation the <term>vacuum</term>, since it is invariant under all symmetries of the Poincaré group.</p>
 			</subsubsection>
 			
 			<subsubsection>
 				<title>Positive mass</title>
 				
-				<p>Next, let us consider the case where <m>m > 0</m> and we are in the rest frame of the particle, that is, <m>p_\mu = (m,0,0,0)</m>. In this case, the little group is the subgroup of the Poincare group that leaves <m>(m,0,0,0)</m> invariant. It turns out that this is given by the group of rotations in three-dimensional space, that is, <m>SO(3)</m>.</p>
+				<p>Next, let us consider the case where <m>m > 0</m> and we are in the rest frame of the particle, that is, <m>p_\mu = (m,0,0,0)</m>. In this case, the little group is the subgroup of the Poincaré group that leaves <m>(m,0,0,0)</m> invariant. It turns out that this is given by the group of rotations in three-dimensional space, that is, <m>SO(3)</m>.</p>
 				
 				<p>Nice! Because we already know the irreducible unitary projective representations of <m>SO(3)</m>. We know that there is an infinite family of them, indexed by a non-negative half-integer <m>j</m> called the spin, and with dimensions <m>2j+1</m>. We know that when <m>j \in \mathbb{Z}</m> we get an ordinary representation, while when <m>j \notin \mathbb{Z}</m> we get a spin representation.</p>
 				
@@ -1523,12 +1523,12 @@
 			
 			<subsubsection>
 				<title>The end result of Wigner's classification</title>
-			<p>The end result of the classification is rather remarkable. What it says is that unitary irreducible representations of the Poincare group, which we call <q>particles</q> in physics, are indexed by two parameters: a continuous parameter <m>m</m>, that we call the <q>mass of the particle</q>, and a discrete parameter <m>j \in \frac{1}{2} \mathbb{Z}</m> or <m>h \in \frac{1}{2} \mathbb{Z}</m>, which we call the <q>spin</q> or <q>helicity</q> of a particle. More precisely, focusing on the case of non-negative mass, particles come in two kinds (we omit the vacuum case here and the continuous spin representations):
+			<p>The end result of the classification is rather remarkable. What it says is that unitary irreducible representations of the Poincaré group, which we call <q>particles</q> in physics, are indexed by two parameters: a continuous parameter <m>m</m>, that we call the <q>mass of the particle</q>, and a discrete parameter <m>j \in \frac{1}{2} \mathbb{Z}</m> or <m>h \in \frac{1}{2} \mathbb{Z}</m>, which we call the <q>spin</q> or <q>helicity</q> of a particle. More precisely, focusing on the case of non-negative mass, particles come in two kinds (we omit the vacuum case here and the continuous spin representations):
 			<ul>
 				<li>Massive particles, which are indexed by a positive real number <m>m >0</m> (the mass), and a half-integer <m>j</m> (the spin).</li>
 				<li>Massless particles, which are indexed by a zero mass (<m>m=0</m>), and a half-integer <m>h</m> (the helicity).</li>
 			</ul>
-			Isn't that great? This is why it makes sense to talk about the mass and spin (or helicity) of particles: that's because those index the unitary irreducible representations of the Poincare group! Moreover, the distinction between massive and massless particles which is crucial in physics appear naturally here in terms of representations. Beautiful!
+			Isn't that great? This is why it makes sense to talk about the mass and spin (or helicity) of particles: that's because those index the unitary irreducible representations of the Poincaré group! Moreover, the distinction between massive and massless particles, which is crucial in physics, appears naturally here in terms of representations. Beautiful!
 			</p>
 			</subsubsection>
 		</subsection>
@@ -1547,7 +1547,7 @@
     	</objectives>
 		
 		<introduction>
-			<p>In this section we will sketch the main ideas behind one of the most fundamental result in Lie theory, the classification of simple Lie algebras.</p>
+			<p>In this section we will sketch the main ideas behind one of the most fundamental results in Lie theory, the classification of simple Lie algebras.</p>
 		</introduction>
 		
 		<subsection>
@@ -1570,7 +1570,7 @@
 			
 			<definition>
 				<title>Simple Lie algebra</title>
-				<p>A Lie algebra is <term>simple</term> if it has no non-trivial invariant Lie subalgebras. It is <term>semisimple</term> if it is a direct sum of simple Lie algebras.</p>
+				<p>A Lie algebra is <term>simple</term> if it is non-abelian and has no non-trivial invariant Lie subalgebras. It is <term>semisimple</term> if it is a direct sum of simple Lie algebras.</p>
 			</definition>
 			
 			<p>This is the algebra counterpart to the notion of simple groups. It turns out that simple Lie algebras are very nice, and in fact can be fully classified. This is what we now turn to.</p>
@@ -1587,7 +1587,7 @@
 			<definition>
 				<title>Cartan subalgebra</title>
 				
-				<p>Let <m>\mathfrak{g}</m> be a Lie algebra. The <term>Cartan subalgebra</term> <m>\mathfrak{h} \subset \mathfrak{g}</m> is the Abelian subalgebra spanned by the largest set of commuting Hermitian generators <m>H_i</m>, <m>i=1,\ldots,m</m>. We call <m>m</m> the <term>rank</term> of the Lie algebra <m>\mathfrak{g}</m>.</p>
+				<p>Let <m>\mathfrak{g}</m> be a Lie algebra. The <term>Cartan subalgebra</term> <m>\mathfrak{h} \subset \mathfrak{g}</m> is the abelian subalgebra spanned by the largest set of commuting Hermitian generators <m>H_i</m>, <m>i=1,\ldots,m</m>. We call <m>m</m> the <term>rank</term> of the Lie algebra <m>\mathfrak{g}</m>.</p>
 			</definition>
 			
 			<p>Note that by definition, the generators <m>H_i</m> of the Cartan subalgebra satisfy
@@ -1609,8 +1609,8 @@
 				<mrow xml:id="equation-gell-mann">\lambda_6 =\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp 1 \\ 0 \amp 1 \amp 0 \end{pmatrix},\amp \lambda_7=\amp \begin{pmatrix} 0 \amp 0 \amp 0 \\ 0 \amp 0 \amp -i \\ 0 \amp i \amp 0 \end{pmatrix}, \amp \lambda_8 =\amp \frac{1}{\sqrt{3}} \begin{pmatrix} 1 \amp 0 \amp 0 \\ 0 \amp 1 \amp 0 \\ 0 \amp 0 \amp -2 \end{pmatrix}.
 				</mrow>
 			</mdn>
-			It is conventional to define the generators of <m>\mathfrak{su}(3)</m> in terms of the Gell-Mann matrices as <m>L_i = \frac{1}{2} \lambda_i</m>. The commutation relations then give
-			<me>[L_i, L_j] = i \sum_{k=1}^8 c_{ijk} L_k,</me>
+			It is conventional to define the generators of <m>\mathfrak{su}(3)</m> in terms of the Gell-Mann matrices as <m>T_i = \frac{1}{2} \lambda_i</m>. The commutation relations then give
+			<me>[T_i, T_j] = i \sum_{k=1}^8 c_{ijk} T_k,</me>
 			with the non-vanishing structure constants given by (with other non-vanishing ones related by symmetry):
 			<md>
 				<mrow>c_{123} =\amp 1,</mrow>
@@ -1619,7 +1619,7 @@
 			</md>
 			</p>
 				
-			<p>Looking at the Gell-Mann matrices, we see that there are two diagonal generators with real eigenvalues: <m>L_3</m> and <m>L_8</m>. We conclude that these generate the Cartan subalgebra of <m>\mathfrak{su}(3)</m>. Thus, while the dimension of <m>\mathfrak{su}(3)</m> is <m>8</m>, its rank is <m>2</m>. In general, the dimension of <m>\mathfrak{su}(N)</m> is <m>N^2-1</m> while its rank is <m>N-1</m>.</p>
+			<p>Looking at the Gell-Mann matrices, we see that there are two diagonal generators with real eigenvalues: <m>T_3</m> and <m>T_8</m>. We conclude that these generate the Cartan subalgebra of <m>\mathfrak{su}(3)</m>. Thus, while the dimension of <m>\mathfrak{su}(3)</m> is <m>8</m>, its rank is <m>2</m>. In general, the dimension of <m>\mathfrak{su}(N)</m> is <m>N^2-1</m> while its rank is <m>N-1</m>.</p>
 			</example>
 			
 			<p>We want to continue mimicking the highest weight construction for <m>\mathfrak{su}(2)</m>. We construct representations of <m>\mathfrak{g}</m> by constructing the vector space on which they act. We take a basis for that vector space consisting of eigenvectors of the simultaneously diagonalizable Cartan generators. To each such basis vector <m>|\alpha \rangle</m> is associated a vector <m>\alpha = (\alpha_1, \ldots, \alpha_m) \in \mathbb{R}^m</m> of eigenvalues of this basis vector under the action of the Cartan generators <m>H_1, \ldots, H_m</m>. That is,
@@ -1640,11 +1640,11 @@
 			<example>
 				<title>The weights of the fundamental representation of <m>\mathfrak{su}(3)</m></title>
 				
-				<p>Going back to <m>\mathfrak{su}(3)</m>, with generators given by the Gell-Mann matrices (see <xref ref="equation-gell-mann" />, we can extract the weights of the representation by calculating the eigenvalues of the Cartan generators for the basis vectors <m>e_1= \begin{pmatrix}1 \\ 0 \\ 0 \end{pmatrix}</m>, <m>e_2=\begin{pmatrix}0 \\ 1 \\ 0 \end{pmatrix}</m>, <m>e_3=\begin{pmatrix}0 \\ 0 \\ 1 \end{pmatrix}</m> on which the representation acts. We get
+				<p>Going back to <m>\mathfrak{su}(3)</m>, with generators given by the Gell-Mann matrices (see <xref ref="equation-gell-mann" />), we can extract the weights of the representation by calculating the eigenvalues of the Cartan generators for the basis vectors <m>e_1= \begin{pmatrix}1 \\ 0 \\ 0 \end{pmatrix}</m>, <m>e_2=\begin{pmatrix}0 \\ 1 \\ 0 \end{pmatrix}</m>, <m>e_3=\begin{pmatrix}0 \\ 0 \\ 1 \end{pmatrix}</m> on which the representation acts. We get
 				<md>
 					<mrow>T_3 e_1 =\amp \frac{1}{2} e_1, \qquad T_8 e_1 = \frac{1}{2 \sqrt{3}} e_1,</mrow>
 					<mrow>T_3 e_2 =\amp - \frac{1}{2} e_2, \qquad T_8 e_2 =\frac{1}{2 \sqrt{3}} e_2,</mrow>
-					<mrow>T_3 e_3 =\amp 0, \qquad T_8 e_3 = - \frac{1}{\sqrt{3}}.</mrow>
+					<mrow>T_3 e_3 =\amp 0, \qquad T_8 e_3 = - \frac{1}{\sqrt{3}} e_3.</mrow>
 				</md>
 				So the weight vectors of the fundamental representation are <m>(\frac{1}{2},\frac{1}{2 \sqrt{3}}) </m>, <m>(-\frac{1}{2},\frac{1}{2 \sqrt{3}})</m> and <m>(0, -\frac{1}{\sqrt{3}})</m>, which live in the weight space <m>\mathbb{R}^2</m>.
 				</p>
@@ -1659,21 +1659,21 @@
 			
 			<p>The roots play an important role in the highest weight construction of representations. First, one can show that if <m>\alpha</m> is a root, then <m>- \alpha</m> is also a root. So roots come in pairs <m>\pm \alpha</m>. It turns out that the generators of the Lie algebra that are not generators of the Cartan subalgebra can also be grouped in pairs <m>E_{\pm \alpha}</m>, which play the role of raising and lowering operators. Indeed, one can show that if <m>|\mu \rangle</m> is an eigenvector of the Cartan generators <m>H_i</m>, <m>i=1,\ldots,m</m> with eigenvalue <m>\mu = (\mu_1, \ldots, \mu_m)</m>, then
 			<me>
-				H_i E_{\pm \alpha} |mu \rangle = (\mu_i \pm \alpha_i) E_{\pm \alpha} |\mu \rangle.
+				H_i E_{\pm \alpha} |\mu \rangle = (\mu_i \pm \alpha_i) E_{\pm \alpha} |\mu \rangle.
 			</me>
 			In other words, <m>E_{\pm \alpha} |\mu \rangle</m> is also an eigenvector of the Cartan generators, but with eigenvalues raised or lowered by the value of the corresponding root <m>\alpha</m>. In this way, we can define the notion of highest weight vector, and construct representations using the raising and lowering operators associated to the roots of the Lie algebra.
 			</p>
 			
-			<p>In fact we can also use the result above to determine the roots. If we can rearrange the remaining generators of the Lie algebra into pairs of raising and lowering operators <m>E_{\pm \alpha}</m>, when we can determine the roots by evaluating <m>[H_i, E_{\pm \alpha} ] = \pm \alpha_i E_{\pm \alpha}.</m> The <m>\alpha_i</m> give the components of the root vector associated to this pair of lowering and raising operators. Note that to calculate these commutators, we can use whatever representation we want. So in this way, if we can identity the pairs of raising and lowering operators, we can obtain the roots without ever writing down the adjoint representation, for instance by calculating commutators using the simpler fundamental representation.</p>
+			<p>In fact we can also use the result above to determine the roots. If we can rearrange the remaining generators of the Lie algebra into pairs of raising and lowering operators <m>E_{\pm \alpha}</m>, then we can determine the roots by evaluating <m>[H_i, E_{\pm \alpha} ] = \pm \alpha_i E_{\pm \alpha}.</m> The <m>\alpha_i</m> give the components of the root vector associated to this pair of lowering and raising operators. Note that to calculate these commutators, we can use whatever representation we want. So in this way, if we can identify the pairs of raising and lowering operators, we can obtain the roots without ever writing down the adjoint representation, for instance by calculating commutators using the simpler fundamental representation.</p>
 			
 			<example xml:id="example-roots-su3">
 				<title>Roots of <m>\mathfrak{su}(3)</m></title>
 				
-				<p>One way to find the roots of <m>\mathfrak{su}(3)</m> is to write down the <m>8\times 8</m> matrices corresponding to the Cartan generators <m>T_3</m> and <m>T_8</m> in the adjoint representation, and extract their eigenvalues. Or, we can use our knowledge of the Gell-Mann matrices <xref ref="equation-gell-mann" /> and deduce the three pairs of raising and lowering operators. Indeed, <m>(T_1, T_2)</m>, <m>(T_4, T_5)</m> and <m>(T_6, T_7)</m> form pair of Pauli matrices embedded in <m>3 \times 3</m> matrices. So the pairs of raising and lowering operators for <m>\mathfrak{su}(3)</m> should be:
+				<p>One way to find the roots of <m>\mathfrak{su}(3)</m> is to write down the <m>8\times 8</m> matrices corresponding to the Cartan generators <m>T_3</m> and <m>T_8</m> in the adjoint representation, and extract their eigenvalues. Or, we can use our knowledge of the Gell-Mann matrices <xref ref="equation-gell-mann" /> and deduce the three pairs of raising and lowering operators. Indeed, <m>(T_1, T_2)</m>, <m>(T_4, T_5)</m> and <m>(T_6, T_7)</m> form pairs of Pauli matrices embedded in <m>3 \times 3</m> matrices. So the pairs of raising and lowering operators for <m>\mathfrak{su}(3)</m> should be:
 				<md>
 					<mrow>E_{\pm \alpha^{(1)}} =\amp \frac{1}{\sqrt{2}} (T_1 \pm i T_2),</mrow>
 					<mrow>E_{\pm \alpha^{(2)}} =\amp \frac{1}{\sqrt{2}} (T_4 \pm i T_5),</mrow>
-					<mrow>E_{\pm \alpha^{(3)}} =\amp \frac{1}{\sqrt{2}} (T_6 \pm i T_7).</mrow>
+					<mrow>E_{\pm \alpha^{(3)}} =\amp \frac{1}{\sqrt{2}} (T_6 \mp i T_7).</mrow>
 				</md>
 				Then we can calculate the commutators to determine the roots <m>\alpha^{(1)}, \alpha^{(2)},\alpha^{(3)}</m>. </p>
 				
@@ -1695,7 +1695,7 @@
 				
 				<figure xml:id="figure-roots-su3">
 					<image source="figures/rootsu3.png" width="40%"></image>
-				<caption>The root system for <m>\mathfrak{su}(3)</m> (taken from <url href="https://en.wikipedia.org/wiki/Root_system">wikipedia</url>).</caption>
+				<caption>The root system for <m>\mathfrak{su}(3)</m> (taken from <url href="https://en.wikipedia.org/wiki/Root_system">Wikipedia</url>).</caption>
 				</figure>
 			</example>
 			
@@ -1723,16 +1723,16 @@
 		<subsection>
 			<title>Root systems</title>
 			
-			<p>The discussion of the preceding section shows that to a Lie algebra <m>\mathfrak{g}</m>, we can associate a bunch of roots living in weight space <m>\mathbb{R}^m</m> by looking at the eigenvalues of the adjoint representation. These roots form what is called a <term>root system</term>. It turns out that root systems are very constrained. Random bunch of vectors in <m>\mathbb{R}^m</m> certainly do not form root systems for some Lie algebra. It turns out that root systems can be defined abstractly, independently of Lie algebras, which we now do. In fact, we note here that root systems appear in many different contexts in mathematics, not just in the context of Lie theory.</p>
+			<p>The discussion of the preceding section shows that to a Lie algebra <m>\mathfrak{g}</m>, we can associate a bunch of roots living in weight space <m>\mathbb{R}^m</m> by looking at the eigenvalues of the adjoint representation. These roots form what is called a <term>root system</term>. It turns out that root systems are very constrained. A random bunch of vectors in <m>\mathbb{R}^m</m> will generally not form a root system for some Lie algebra. It turns out that root systems can be defined abstractly, independently of Lie algebras, which we now do. In fact, we note here that root systems appear in many different contexts in mathematics, not just in the context of Lie theory.</p>
 			
 			<definition>
 				<title>Root system</title>
 				<p>A <term>root system</term> <m>\Phi</m> in <m>\mathbb{R}^m</m> is a finite number of vectors (roots) in <m>\mathbb{R}^m</m> such that:
 				<ul>
 					<li>The roots span <m>\mathbb{R}^m</m>.</li>
-					<li>For any root <m>\alpha \in \Phi</m>, the only scalar multiple of <m>\alpha</m> that is also in <m>\Phi</m> is <m>- \alpha</m>.</li>
+					<li>For any root <m>\alpha \in \Phi</m>, the only scalar multiples of <m>\alpha</m> that are in <m>\Phi</m> are <m>\pm \alpha</m>.</li>
 					<li>For every <m>\alpha \in \Phi</m>, <m>\Phi</m> is closed under reflections through the hyperplane perpendicular to <m>\alpha</m>. This can be rephrased as the condition that for any two <m>\alpha,\beta \in \Phi,</m> we must have that
-					<me>\sigma_\alpha(\beta) = \beta - 2 \frac{\alpha \cdot \beta}{\alpha \cdot \alpha} \in \Phi.</me>
+					<me>\sigma_\alpha(\beta) = \beta - 2 \frac{\alpha \cdot \beta}{\alpha \cdot \alpha} \alpha \in \Phi.</me>
 					</li>
 					<li>For any two <m>\alpha,\beta \in \Phi,</m>
 					<me>2 \frac{\alpha \cdot \beta}{\alpha \cdot \alpha} \in \mathbb{Z}.</me>
@@ -1741,9 +1741,9 @@
 				</p>
 			</definition>
 			
-			<p>Note that one can construct root systems by <q>putting together</q> smaller root systems. Two roots systems can be combined into a bigger one by considering the spaces <m>\mathbb{R}^{m_1}</m> and <m>\mathbb{R}^{m_2}</m> as mutually orthogonal subspaces of a bigger space <m>\mathbb{R}^{m_1 + m_2}</m>. Then the two roots systems form a bigger root system in <m>\mathbb{R}^{m_1+m_2}</m>. We say that root systems that cannot be obtained in this way are <term>irreducible</term>. In other words, a root system <m>\Phi</m> is irreducible if it cannot be partitioned into two roots systems <m>\Phi = \Phi_1 \cup \Phi_2</m> such that <m>\alpha \cdot \beta = 0</m> for all <m>\alpha \in \Phi_1</m> and <m>\beta \in \Phi_2</m>.</p>
+			<p>Note that one can construct root systems by <q>putting together</q> smaller root systems. Two root systems can be combined into a bigger one by considering the spaces <m>\mathbb{R}^{m_1}</m> and <m>\mathbb{R}^{m_2}</m> as mutually orthogonal subspaces of a bigger space <m>\mathbb{R}^{m_1 + m_2}</m>. Then the two root systems form a bigger root system in <m>\mathbb{R}^{m_1+m_2}</m>. We say that root systems that cannot be obtained in this way are <term>irreducible</term>. In other words, a root system <m>\Phi</m> is irreducible if it cannot be partitioned into two root systems <m>\Phi = \Phi_1 \cup \Phi_2</m> such that <m>\alpha \cdot \beta = 0</m> for all <m>\alpha \in \Phi_1</m> and <m>\beta \in \Phi_2</m>.</p>
 
-			<p>The crucial result in our context is that <em>there is a one-to-one correspondence between simple Lie algebras and irreducible roots systems (up to isomorphisms)</em>. This is absolutely key. We have already seen how, given a Lie algebra <m>\mathfrak{g}</m>, we can calculate its roots, which are the weights of its adjoint representation. Then one can show that for any simple Lie algebra, these roots form an irreducible root system, according to the definition above. So we know that we can assign a unique irreducible root system to a simple Lie algebra.</p>
+			<p>The crucial result in our context is that <em>there is a one-to-one correspondence between simple Lie algebras and irreducible root systems (up to isomorphisms)</em>. This is absolutely key. We have already seen how, given a Lie algebra <m>\mathfrak{g}</m>, we can calculate its roots, which are the weights of its adjoint representation. Then one can show that for any simple Lie algebra, these roots form an irreducible root system, according to the definition above. So we know that we can assign a unique irreducible root system to a simple Lie algebra.</p>
 			
 			<p>What needs to be shown is the reverse direction. First, we must show that starting with an irreducible root system, we can assign at most one associated simple Lie algebra. In other words, two non-isomorphic simple Lie algebras cannot share the same irreducible root system. This is not so trivial, but intuitively, it is expected, since two non-isomorphic simple Lie algebras cannot have the same structure constants, and hence cannot have the same roots. Second, we must show that to any irreducible root system one can assign at least one simple Lie algebra. In other words, that any irreducible root system arises as the root system of a simple Lie algebra. As we will see, this is clear for the four infinite families of irreducible root systems, since those arise as root systems of basic matrix Lie groups. But it is not so obvious to prove for the five exceptional root systems.</p>
 
@@ -1752,9 +1752,9 @@
 		<subsection>
 			<title>Classification of simple Lie algebras</title>
 			
-			<p>The fact that simple Lie algebras are in one-to-one correspondence with irreducible root systems (up to isomorphisms) imply that to classify simple Lie algebras, we only need to classify irreducible root systems, which is a nice combinatorial problem. Root systems are in fact nicely encapsulated into so-called <term>Dynkin diagrams</term>.</p>
+			<p>The fact that simple Lie algebras are in one-to-one correspondence with irreducible root systems (up to isomorphisms) implies that to classify simple Lie algebras, we only need to classify irreducible root systems, which is a nice combinatorial problem. Root systems are in fact nicely encapsulated into so-called <term>Dynkin diagrams</term>.</p>
 			
-			<p>We construct the Dynkin diagram associated to a root system <m>\Phi</m> as follows. We assign a node to each of the simple roots. Then we draw edges between nodes according to the angle between the roots. The definition of a root system implies that the only possible angles between root vectors are <m>\pi/2</m>, <m>2 \pi/3</m>, <m>3 \pi/4</m> and <m>5 \pi /6</m>. We draw and edge between nodes as follows:
+			<p>We construct the Dynkin diagram associated to a root system <m>\Phi</m> as follows. We assign a node to each of the simple roots. Then we draw edges between nodes according to the angle between the roots. The definition of a root system implies that the only possible angles between two simple root vectors are <m>\pi/2</m>, <m>2 \pi/3</m>, <m>3 \pi/4</m> and <m>5 \pi /6</m>. We draw an edge between nodes as follows:
 			<ul>
 				<li>No edge if the root vectors are perpendicular (<m>\pi/2</m>);</li>
 				<li>A single edge if the angle between the root vectors is <m>2 \pi /3</m>;</li>
@@ -1775,20 +1775,20 @@
 			
 			
 			
-			<p>Using Dynkin diagrams, one can classify all possible irreducible root systems, and hence all simple Lie algebra (up to isomorphisms). The classification is shown in <xref ref="figure-dynkin" />. It turns out that there are four infinite families, usually denoted by <m>A_n, B_n, C_n</m> and <m>D_n</m>, and five exceptional cases, denoted by <m>G_2</m>, <m>F_4</m>, <m>E_6</m>, <m>E_7</m> and <m>E_8</m>.</p>
+			<p>Using Dynkin diagrams, one can classify all possible irreducible root systems, and hence all simple Lie algebras (up to isomorphisms). The classification is shown in <xref ref="figure-dynkin" />. It turns out that there are four infinite families, usually denoted by <m>A_n, B_n, C_n</m> and <m>D_n</m>, and five exceptional cases, denoted by <m>G_2</m>, <m>F_4</m>, <m>E_6</m>, <m>E_7</m> and <m>E_8</m>.</p>
 			
 			<figure xml:id="figure-dynkin">
 				<image source="figures/dynkin.png" width="60%"></image>
-				<caption>Classification of irreducible root systems in terms of Dynkin diagrams (taken from <url href="https://en.wikipedia.org/wiki/Semisimple_Lie_algebra">wikipedia</url>).</caption>
+				<caption>Classification of irreducible root systems in terms of Dynkin diagrams (taken from <url href="https://en.wikipedia.org/wiki/Semisimple_Lie_algebra">Wikipedia</url>).</caption>
 			</figure>
 			
 			
 			<p>The infinite families correspond to the root systems of well-known simple Lie algebras. We have that <m>A_n \cong \mathfrak{su}(n+1)</m>, <m>B_n \cong \mathfrak{so}(2n+1)</m>, <m>C_n \cong \mathfrak{sp}(2n)</m>, and <m>D_n \cong \mathfrak{so}(2n)</m>. The only family that we have not studied in this class is <m>C_n \cong \mathfrak{sp}(2n)</m>, which corresponds to the Lie algebra associated to <m>2n \times 2n</m> symplectic matrices.</p>
 			
-			<p>The five exceptional root systems also correspond to simple Lie algebras, but those are not realized in terms of matrices with simple properties (such as orthogonal, unitary, symplectic, etc.) But these exceptional Lie algebras are common in physics: for instance, in one flavour of string theory (so-called <q>heterotic string theory</q>), the starting gauge group of the theory is <m>E_8 \times E_8</m>, where <m>E_8</m> is the Lie group whose Lie algebra has root system given by the <m>E_8</m> exceptional case.</p>
+			<p>The five exceptional root systems also correspond to simple Lie algebras, but those are not realized in terms of matrices with simple properties (such as orthogonal, unitary, symplectic, etc.). But these exceptional Lie algebras are common in physics: for instance, in one flavour of string theory (so-called <q>heterotic string theory</q>), the starting gauge group of the theory is <m>E_8 \times E_8</m>, where <m>E_8</m> is the Lie group whose Lie algebra has root system given by the <m>E_8</m> exceptional case.</p>
 			
 			<remark>
-				<p>Looking at <xref ref="figure-dynkin" />, we see that the infinite families <m>A_n</m> and <m>D_n</m>, as well as the exceptional cases <m>E_6, E_7, E_8</m> are special because they only have single edges. We call such diagrams <term>simply laced</term>. Those Dynkin diagrams arise often in many different contexts in mathematics.   Whenever these diagrams arise, we refer to their classification in mathematics as an <term>ADE classification</term>.</p>
+				<p>Looking at <xref ref="figure-dynkin" />, we see that the infinite families <m>A_n</m> and <m>D_n</m>, as well as the exceptional cases <m>E_6, E_7, E_8</m> are special because they only have single edges. We call such diagrams <term>simply laced</term>. Those Dynkin diagrams arise often in many different contexts in mathematics. Whenever these diagrams arise, we refer to their classification in mathematics as an <term>ADE classification</term>.</p>
 			</remark>
 		</subsection>
 		
